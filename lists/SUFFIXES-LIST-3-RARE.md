@@ -8,9 +8,9 @@
 
 435 suffixes: the ones with a bigger number than 40,000 or without a number. The most common come first. **To find one suffix,** press Ctrl+F (⌘F on a Mac) and type it with ～: ～⁠堂. If your suffix isn’t here, [look it up by kana](README.md#suffixes-by-kana).
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
-**The examples:** three common words that follow the accent of the suffix, then every word that breaks it, then common words on which the dictionaries differ. Where short words go another way than long ones (～屋), each length has its own rule, with its words and its exceptions under it.
+**The examples:** three common words that follow the accent of the suffix, then every word that breaks it, then common words on which the dictionaries differ. Where short and long words behave differently (～屋), each length has its own rule, with its words and its exceptions under it.
 
 “89 of 93 printed words follow” = 93 words with this suffix are in the dictionaries, and in 89 of them every dictionary agrees with the accent. ＼ at the start = the pitch drops right before the suffix.
 

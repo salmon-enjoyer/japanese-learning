@@ -10,7 +10,7 @@
 
 **Jump to:** [お](#お) (922) · [ご](#ご) (239) · [み](#み) (60) · [ぎょ](#ぎょ) (26) · [おん](#おん) (20) · [Words with ～⁠さん, ～⁠ちゃん and ～⁠様](#words-with-さん-ちゃん-and-様) (93) · [Other polite words](#other-polite-words) (222) · [Polite phrases](#polite-phrases) (87) · [Polite verbs](#polite-verbs) (78)
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word. Both lists cut some words in two: お元気 = お + 元気. Those show the numbers of the plain word: “日⁠常 736 (元⁠気)”.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word. Both lists cut some words in two: お元気 = お + 元気. Those show the numbers of the plain word: “日⁠常 736 (元⁠気)”.
 
 **How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
 
@@ -1536,7 +1536,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 ## Words with ～さん, ～ちゃん and ～様
 
-93 words, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. The accent of the word inside it is then beside it.
+93 words, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it is shown next to it.
 
 | Word |         Accent         | Without the ending |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
@@ -1638,7 +1638,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 ## Other polite words
 
-222 words, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. The accent of the word inside it is then beside it.
+222 words, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it is shown next to it.
 
 | Word | Accent | Meaning |
 |---|---|---|
@@ -1869,7 +1869,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 ## Polite phrases
 
-87 phrases, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. The accent of the word inside it is then beside it.
+87 phrases, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it is shown next to it.
 
 | Phrase | Accent | Main word | Accent alone | Meaning |
 |---|---|---|---|---|

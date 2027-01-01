@@ -255,7 +255,7 @@ The accent of every form of a verb, with example verbs of each type. Below them:
 
 826 verbs, the most spoken first: the ones among the first 10,000 words of 日常 or Jiten for which NHK prints the forms.
 
-- **Verb and forms:** the verb itself, then ～⁠ない, ～⁠ます, the stem, ～⁠て, ～⁠ば and ～⁠う / ～⁠よう, all as NHK prints them. **(= ～⁠た/たら/てる)** behind the ～⁠て form: ～⁠た, ～⁠たら, ～⁠たり, ～⁠てる and ～⁠ている drop at the same place, so 払って は⁠ら⁠＼⁠っ⁠て also tells you where 払った, 払ったら and 払ってる drop. A flat verb is flat in ～⁠た and ～⁠てる, but gets a drop in ～⁠たら and ～⁠たり: 盛ったら も⁠っ⁠た⁠＼⁠ら. **°** after a kana: its vowel is whispered.
+- **Verb and forms:** the verb itself, then ～⁠ない, ～⁠ます, the stem, ～⁠て, ～⁠ば and ～⁠う / ～⁠よう, all as NHK prints them. **(= ～⁠た/たら/てる)** after the ～⁠て form: ～⁠た, ～⁠たら, ～⁠たり, ～⁠てる and ～⁠ている drop at the same place, so 払って は⁠ら⁠＼⁠っ⁠て also tells you where 払った, 払ったら and 払ってる drop. A flat verb is flat in ～⁠た and ～⁠てる, but gets a drop in ～⁠たら and ～⁠たり: 盛ったら も⁠っ⁠た⁠＼⁠ら. **°** after a kana: its vowel is whispered.
 - **The rest like:** a verb of the same type, with its ～⁠なかった, its ～⁠たい and its “can” form (飲める, so also 選べる). All other forms of this verb are in the tables above. Put the drop at the same place, counted from the end: 知らなかった drops right after な, like も⁠ら⁠な⁠＼⁠か⁠っ⁠た. NHK gives this advice itself (appendix, p. 54).
 
 #### 日常 1 to 1,000 (119)
@@ -1123,7 +1123,7 @@ The accent of every form of a verb, with example verbs of each type. Below them:
 
 ## Auxiliary verbs and adjectives: the full list
 
-143 verbs, adjectives and endings that can stand behind a verb (～出す, ～⁠やすい, ～⁠ながら), the most spoken first. A few of them can also stand behind an adjective or a noun. The ones people use most are on the page [Verbs](../VERBS.md#auxiliary-verbs-and-adjectives-出す-始める-づらい), with what NHK prints.
+143 verbs, adjectives and endings that can come after a verb (～出す, ～⁠やすい, ～⁠ながら), the most spoken first. A few of them can also come after an adjective or a noun. The ones people use most are on the page [Verbs](../VERBS.md#auxiliary-verbs-and-adjectives-出す-始める-づらい), with what NHK prints.
 
 **The examples:** three common words that follow the accent of the row, then every word that breaks it, then common words on which the dictionaries differ. “89 of 93 printed words follow” = 93 words with it are in the dictionaries, and in 89 of them every dictionary agrees with the accent. ＼ at the start = the pitch drops right before it.
 

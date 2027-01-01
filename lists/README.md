@@ -6,11 +6,11 @@
 
 🔎 **Look up a word:** [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · [や](WORDS-YA.md) · [ら](WORDS-RA.md) · [わ](WORDS-WA.md)
 
-Every entry of the guide. Most lists begin with the most common words; the word index and the family names are in the order of the kana, and the honorifics are grouped by prefix. The rules, the trends and the colloquial words are on the page of each topic.
+Every entry of the guide. Most lists begin with the most common words; the word index and the family names are in kana order, and the honorifics are grouped by prefix. The rules, the trends and the colloquial words are on the page of each topic.
 
 **To find one word,** press Ctrl+F (⌘F on a Mac) and type it the way it’s written.
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
 | List | What’s in it |
 |---|---|
@@ -45,7 +45,7 @@ Every entry of the guide. Most lists begin with the most common words; the word 
 
 ## Suffixes by kana
 
-The full list of the suffixes begins with the most common ones and has three parts. Here are all 1,985 suffixes with an accent, or with a printed word that shows how they are said, and 294 without either (⚠), in the order of the kana. Open a line and press the suffix: you come to its row. If several suffixes have the same kana, a word of the meaning stands behind each.
+The full list of the suffixes begins with the most common ones and has three parts. Here are all 1,985 suffixes with an accent, or with a printed word that shows how they are said, and 294 without either (⚠), in kana order. Open a line and press the suffix to go to its row. If several suffixes have the same kana, each one is followed by a word of its meaning.
 
 <details>
 <summary><b>あ</b> (206)</summary>

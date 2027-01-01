@@ -8,14 +8,14 @@
 
 503 counters and units with an accent, the most common first, and all number words. **To find one counter,** press Ctrl+F (⌘F on a Mac) and type it with ～: ～⁠匹.
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
 - **The accent** is the one that most numbers from 2 to 10 have: ＼⁠ひ⁠き = drop right before ひき. “NHK table” = read from NHK’s counting tables.
 - **The examples** are three common number words, and then every sound change and every number (1 to 10, 何) that breaks the accent. A number that isn’t there follows the accent. “NHK also” = NHK accepts it but prefers the form before it.
 - If NHK has no table, you see the number words that the dictionaries print, such as 一案. **⚠** = no source prints a general accent.
 - “～⁠万: NotOrange” in the brackets = this source prints the accent of ～⁠万 for every number, not of this word by itself.
 - “counts: …” in the meaning is Tofugu’s description; “5 people” and “the 3rd; 3 days” only repeat the number; everything else is from JMdict. “Tofugu: common” under a counter = its group on [Tofugu’s list](https://www.tofugu.com/japanese/japanese-counters-list/).
-- **～⁠層, ～⁠通り, ～⁠目, ～⁠連, ～⁠脚, ～⁠人前, ～⁠段落:** the most common number word of these counters mostly means something else: 一層 is usually “even more”, 一通り is usually “generally”, 一目 is usually “glance”. So the lists don’t show how often people count with them. The number here is the one of all other number words.
+- **～⁠層, ～⁠通り, ～⁠目, ～⁠連, ～⁠脚, ～⁠人前, ～⁠段落:** the most common number word of these counters mostly means something else: 一層 is usually “even more”, 一通り is usually “generally”, 一目 is usually “glance”. So the lists don’t show how often people count with them. The number here is for all other number words.
 
 **How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
 
@@ -538,7 +538,7 @@ These are among the first 20,000 of Jiten, but not of 日常.
 
 ## Number of the word alone (9)
 
-Neither list has these counters after a number (no 三樽, no 三籠). So the numbers are the ones of the word alone: 樽, “barrel”, is 日⁠常 11,268, Jiten 19,184.
+Neither list has these counters after a number (no 三樽, no 三籠). So the numbers are for the word alone: 樽, “barrel”, is 日⁠常 11,268, Jiten 19,184.
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|

@@ -150,7 +150,7 @@ The accent of every particle after nouns of each type, joined particles, like �
 
 ## Words that end in a particle: the full list
 
-それだけ, どれくらい, 男らしい: words with one of these 9 particles that stand in a dictionary as one word. The rules are on the page [Nouns](../NOUNS.md#auxiliaries).
+それだけ, どれくらい, 男らしい: words with one of these 9 particles that a dictionary lists as one word. The rules are on the page [Nouns](../NOUNS.md#auxiliaries).
 
 **The examples:** three common words that follow the accent of the row, then every word that breaks it, then common words on which the dictionaries differ. “89 of 93 printed words follow” = 93 words with it are in the dictionaries, and in 89 of them every dictionary agrees with the accent. ＼ at the start = the pitch drops right before it.
 
@@ -190,7 +190,7 @@ The accent of every particle after nouns of each type, joined particles, like �
 
 ## Joined particles: all 98
 
-について, によって, かどうか: a particle and a word behind it that are used like one particle. The accent is the one of the word in the brackets, and the brackets say who prints it: に つ⁠＼⁠い⁠て (ついて: 三⁠省⁠堂, 新⁠明⁠解). The common ones are on the page [Nouns](../NOUNS.md#joined-particles-について-として-という). The most spoken first:
+について, によって, かどうか: a particle and the word after it, used together like one particle. The accent is that of the word in the brackets, and the brackets say who prints it: に つ⁠＼⁠い⁠て (ついて: 三⁠省⁠堂, 新⁠明⁠解). The common ones are on the page [Nouns](../NOUNS.md#joined-particles-について-として-という). The most spoken first:
 
 | Word | Accent | Meaning |
 |---|---|---|

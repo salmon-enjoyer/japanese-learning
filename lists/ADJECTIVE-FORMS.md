@@ -126,7 +126,7 @@ The accent of every form of an い-adjective, with example words of each type, a
 
 163 adjectives, the most spoken first: the ones among the first 20,000 words of 日常 or Jiten for which NHK prints the forms.
 
-- **Adjective and forms:** the adjective itself, then ～⁠くて, ～⁠かった, ～⁠く and ～⁠ければ, all as NHK prints them. **(+ な⁠＼⁠い, な⁠＼⁠る)** behind the ～⁠く form: ～⁠くない is this form and な⁠＼⁠い, ～⁠くなる is this form and な⁠＼⁠る, each with its own drop: う⁠ま⁠＼⁠く・な⁠＼⁠い. Many people now leave out the first of the two, like う⁠ま⁠く⁠な⁠＼⁠い, and NHK calls this [a new form](../ADJECTIVES.md#らしい-くない-くなる-a-drop-of-their-own). If the ～⁠く form is flat, there is only the second drop: あ⁠ま⁠く⁠な⁠＼⁠い, あ⁠ま⁠く⁠な⁠＼⁠る. If there are two accents, NHK’s first one stands first. **°** after a kana: its vowel is whispered.
+- **Adjective and forms:** the adjective itself, then ～⁠くて, ～⁠かった, ～⁠く and ～⁠ければ, all as NHK prints them. **(+ な⁠＼⁠い, な⁠＼⁠る)** after the ～⁠く form: ～⁠くない is this form and な⁠＼⁠い, ～⁠くなる is this form and な⁠＼⁠る, each with its own drop: う⁠ま⁠＼⁠く・な⁠＼⁠い. Many people now leave out the first of the two, like う⁠ま⁠く⁠な⁠＼⁠い, and NHK calls this [a new form](../ADJECTIVES.md#らしい-くない-くなる-a-drop-of-their-own). If the ～⁠く form is flat, there is only the second drop: あ⁠ま⁠く⁠な⁠＼⁠い, あ⁠ま⁠く⁠な⁠＼⁠る. If there are two accents, NHK’s first one comes first. **°** after a kana: its vowel is whispered.
 - **The rest like:** an adjective of the same type, with its ～⁠くない, ～⁠そう and ～⁠です. All other forms of this adjective are in the tables above. Put the drop at the same place, counted from the end. NHK gives this advice itself (appendix, p. 54).
 
 #### 日常 1 to 1,000 (36)

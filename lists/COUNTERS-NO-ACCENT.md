@@ -21,7 +21,7 @@
 
 </details>
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
 **Jump to:** [日常 6,001 and up](#日常-6001-and-up-2) (2) · [Common only in Jiten](#common-only-in-jiten-1) (1) · [Less common: up to 40,000](#less-common-up-to-40000-9) (9) · [Rare: 40,001 and up](#rare-40001-and-up-58) (58) · [Number of the word alone](#number-of-the-word-alone-14) (14) · [Without a number](#without-a-number-54) (54)
 
@@ -125,7 +125,7 @@
 
 ## Number of the word alone (14)
 
-Neither list has these counters after a number (no 三樽, no 三籠). So the numbers are the ones of the word alone: 樽, “barrel”, is 日⁠常 11,268, Jiten 19,184.
+Neither list has these counters after a number (no 三樽, no 三籠). So the numbers are for the word alone: 樽, “barrel”, is 日⁠常 11,268, Jiten 19,184.
 
 | Word | Reading |                     Meaning                     |           Listed by           |
 |---|---|---|---|

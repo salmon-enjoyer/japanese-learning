@@ -8,11 +8,21 @@
 
 **The main rule:** most words on this page are flat or drop inside the word. They almost never drop at the end. Little words like へえ are a case of their own. (新⁠明⁠解 rule 60, p. 73)
 
-Adverbs, sound words, pointing and question words, conjunctions, and little words such as うん and はい.
-
 **On this page:** [Adverbs (副詞)](#adverbs-副詞) · [Nouns that go flat as adverbs](#nouns-that-go-flat-as-adverbs) · [Onomatopoeia (擬声・擬態語)](#onomatopoeia-擬声擬態語) · [Pointing and question words](#pointing-and-question-words) · [Auxiliaries after other words](#auxiliaries-after-other-words) · [Conjunctions (接続詞)](#conjunctions-接続詞) · [Little words: うん, はい, へえ (感動詞)](#little-words-うん-はい-へえ-感動詞)
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · — nothing in the sources. The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. · in the tables, **bold** = an exception. “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- — nothing in the sources.
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- in the tables, **bold** = an exception.
+- “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+
+</details>
 
 ## Adverbs (副詞)
 
@@ -32,7 +42,7 @@ A word is “common” here if it is among the 20,000 most common words of our t
 
 ## Nouns that go flat as adverbs
 
-Two kinds of nouns can lose their drop when used as an adverb, that is, without a particle after them: 明日も あ⁠し⁠た⁠＼⁠も, but 明日行く あ⁠し⁠た⁠￣. The first kind is tail-high words. The second kind is words for time, numbers or amounts that drop right before a final ー, ん or the second half of a double vowel.
+Two kinds of nouns can lose their drop when they’re used as an adverb, without a particle after them:<br>明日も あ⁠し⁠た⁠＼⁠も, but 明日行く あ⁠し⁠た⁠￣<br>One kind is tail-high words. The other is words for time, numbers or amounts that drop right before a final ー, ん or the second half of a double vowel.
 
 | Word | As a noun | As an adverb (no particle) |
 |---|---|---|
@@ -56,7 +66,7 @@ Younger speakers may keep the drop. (新⁠明⁠解) More words of this kind ar
 | 4 kana with っ or ん, ending in り | Drop after the third kana | う⁠っ⁠か⁠＼⁠り<br>が⁠っ⁠か⁠＼⁠り<br>ぼ⁠ん⁠や⁠＼⁠り<br>の⁠ん⁠び⁠＼⁠り |
 
 - **Repeated words** such as どんどん: 140 of 160 (88%) common ones drop after the first kana when they stand alone or before と. ど⁠＼⁠ん⁠ど⁠ん · そ⁠＼⁠ろ⁠そ⁠ろ · ま⁠＼⁠だ⁠ま⁠だ · そ⁠＼⁠も⁠そ⁠も · ド⁠＼⁠キ⁠ド⁠キ · わ⁠＼⁠ざ⁠わ⁠ざ<br>These don’t, in any dictionary: な⁠か⁠な⁠か⁠￣ · い⁠よ⁠＼⁠い⁠よ · め⁠ち⁠ゃ⁠め⁠ち⁠ゃ⁠￣ · た⁠ま⁠た⁠ま⁠￣ · ほ⁠ぼ⁠ほ⁠ぼ⁠￣ · そ⁠こ⁠＼⁠そ⁠こ · ま⁠た⁠＼⁠ま⁠た · ま⁠す⁠＼⁠ま⁠す · よ⁠く⁠よ⁠く⁠￣ · 伸び伸び の⁠び⁠の⁠＼⁠び · ま⁠じ⁠ま⁠＼⁠じ · い⁠や⁠い⁠や⁠＼ · や⁠す⁠や⁠＼⁠す<br>The dictionaries disagree about these: そうそう, だんだん, ただただ, ガチャガチャ, ピチピチ, ボーボー, ぴちゃぴちゃ
-- **Words with っ or ん that end in り:** 61 of 61 (100%) common ones drop after the third kana. や⁠っ⁠ぱ⁠＼⁠り · し⁠っ⁠か⁠＼⁠り · び⁠っ⁠く⁠＼⁠り · ゆ⁠っ⁠く⁠＼⁠り · す⁠っ⁠き⁠＼⁠り · た⁠っ⁠ぷ⁠＼⁠り · ド⁠ッ⁠キ⁠＼⁠リ · は⁠っ⁠き⁠＼⁠り
+- **Words with っ or ん that end in り:** 61 of 61 (100%) common ones drop after the third kana.<br>や⁠っ⁠ぱ⁠＼⁠り · し⁠っ⁠か⁠＼⁠り · び⁠っ⁠く⁠＼⁠り · ゆ⁠っ⁠く⁠＼⁠り · す⁠っ⁠き⁠＼⁠り · た⁠っ⁠ぷ⁠＼⁠り · ド⁠ッ⁠キ⁠＼⁠リ · は⁠っ⁠き⁠＼⁠り
 
 <sub>Source: 新⁠明⁠解 rules 55 (pp. 69–70), 57 (pp. 70–71). Accents: NHK. The numbers are counted from NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.</sub>
 
@@ -85,7 +95,7 @@ Younger speakers may keep the drop. (新⁠明⁠解) More words of this kind ar
 
 ## Auxiliaries after other words
 
-After a noun, a verb or an adjective, see [Nouns](NOUNS.md#auxiliaries), [Verbs](VERBS.md#auxiliaries) and [Adjectives](ADJECTIVES.md#auxiliaries). This is what happens after other words, for example です or だろう:
+For nouns, verbs and adjectives, see [Nouns](NOUNS.md#auxiliaries), [Verbs](VERBS.md#auxiliaries) and [Adjectives](ADJECTIVES.md#auxiliaries). This happens after other words, for example with です or だろう:
 
 | After | Rule | Examples |
 |---|---|---|
@@ -117,7 +127,7 @@ These are the 93 common ones that a dictionary prints with an accent. わあ is 
 - **Greetings and set phrases** mostly don’t: only 7 of 51 do.
 - **Phrases that end in ます** drop after ま, like every verb with ます. Only 三⁠省⁠堂 has another accent for 恐れ入ります.
 
-Intonation often changes them, above all short ones that show a feeling. Called out, a greeting often drops at its very end: た⁠だ⁠い⁠ま⁠＼, こ⁠ん⁠に⁠ち⁠は⁠＼, さ⁠よ⁠な⁠ら⁠＼, ち⁠ょ⁠う⁠だ⁠＼⁠い. (新⁠明⁠解 rule 66, p. 76) ええ and こら have a second accent with another meaning: see [Accent by use](ACCENT-BY-USE.md).
+Intonation often changes them, above all short ones that show a feeling. Called out, a greeting often drops at its very end:<br>た⁠だ⁠い⁠ま⁠＼ · こ⁠ん⁠に⁠ち⁠は⁠＼ · さ⁠よ⁠な⁠ら⁠＼ · ち⁠ょ⁠う⁠だ⁠＼⁠い<br>(新⁠明⁠解 rule 66, p. 76) ええ and こら have a second accent with another meaning: see [Accent by use](ACCENT-BY-USE.md).
 
 |  | Word | Accent | Meaning |
 |---|---|---|---|

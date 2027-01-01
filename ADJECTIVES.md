@@ -6,9 +6,10 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-**The main rule:** an い-adjective drops right before its last い (高い た⁠か⁠＼⁠い), or it is flat (重い お⁠も⁠い⁠￣). Four of five common ones have the drop. な-adjectives follow the rules for nouns. (Accents: NHK)
+**The main rules** (accents: NHK):
 
-The two groups of い-adjectives, what happens when an ending, から or らしい follows, and な-adjectives.
+- An い-adjective drops right before its last い, or it is flat. Four of five common ones have the drop.<br>高い た⁠か⁠＼⁠い · 重い お⁠も⁠い⁠￣
+- な-adjectives follow the rules for nouns.
 
 **On this page:**
 
@@ -19,7 +20,21 @@ The two groups of い-adjectives, what happens when an ending, から or らし�
 - **[Compound adjectives](#compound-adjectives)**
 - **[な-adjectives](#な-adjectives)**
 
-**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · — nothing in the sources. The dictionaries after an accent are the ones that print it. “物: 三⁠省⁠堂” = 三⁠省⁠堂 prints this accent for 物, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. · “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と) · in the tables, **bold** = an exception. “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- — nothing in the sources.
+- The dictionaries after an accent are the ones that print it.
+- “物: 三⁠省⁠堂” = 三⁠省⁠堂 prints this accent for 物, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と)
+- in the tables, **bold** = an exception.
+- “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+
+</details>
 
 <a name="a"></a>
 
@@ -33,9 +48,9 @@ An い-adjective is either **flat** or **accented**. An accented one drops right
 | 3 kana | 重い お⁠も⁠い⁠￣ | 高い た⁠か⁠＼⁠い |
 | 4 kana | 黄色い き⁠い⁠ろ⁠い⁠￣ | 大きい お⁠お⁠き⁠＼⁠い |
 
-**Same sound, different group:** 厚い あ⁠つ⁠い⁠￣, 熱い あ⁠つ⁠＼⁠い.
+**Same sound, different group:**<br>厚い あ⁠つ⁠い⁠￣ · 熱い あ⁠つ⁠＼⁠い
 
-**Flat adjectives are changing.** At the end of a sentence, many people now say them with a drop before い, like 眠い ね⁠む⁠＼⁠い. Before a noun, as in 眠いとき, the change has not gone far. [NHK 2016 appendix, pp. 33–34]
+**Flat adjectives are changing.** At the end of a sentence, many people now say them with a drop before い, like 眠い ね⁠む⁠＼⁠い. Before a noun, as in 眠いとき, the change has not gone far. (NHK 2016 appendix, pp. 33–34)
 
 | Common い-adjectives | Drop before い | Examples | Flat | Examples |
 |---|---|---|---|---|
@@ -45,13 +60,13 @@ An い-adjective is either **flat** or **accented**. An accented one drops right
 
 A word is “common” here if it is among the 20,000 most common words of our two [frequency lists](SOURCES.md#the-numbers). A word counts as following a rule only if every dictionary that has the word prints that accent first.
 
-**All common flat adjectives** (35): お⁠い⁠し⁠い⁠￣ · 危ない あ⁠ぶ⁠な⁠い⁠￣ · い⁠け⁠な⁠い⁠￣ · 優しい や⁠さ⁠し⁠い⁠￣ · 甘い あ⁠ま⁠い⁠￣ · 遅い お⁠そ⁠い⁠￣ · 軽い か⁠る⁠い⁠￣ · 重い お⁠も⁠い⁠￣ · 赤い あ⁠か⁠い⁠￣ · 明るい あ⁠か⁠る⁠い⁠￣ · き⁠つ⁠い⁠￣ · 遠い と⁠お⁠い⁠￣ · 悲しい か⁠な⁠し⁠い⁠￣ · 怪しい あ⁠や⁠し⁠い⁠￣ · 薄い う⁠す⁠い⁠￣ · 暗い く⁠ら⁠い⁠￣ · 気まずい き⁠ま⁠ず⁠い⁠￣ · 眠い ね⁠む⁠い⁠￣ · 硬い か⁠た⁠い⁠￣ · た⁠ま⁠ら⁠な⁠い⁠￣ · 重たい お⁠も⁠た⁠い⁠￣ · い⁠か⁠つ⁠い⁠￣ · 丸い ま⁠る⁠い⁠￣ · 浅い あ⁠さ⁠い⁠￣ · 黄色い き⁠い⁠ろ⁠い⁠￣ · 分厚い ぶ⁠あ⁠つ⁠い⁠￣ · 足りない た⁠り⁠な⁠い⁠￣ · 荒い あ⁠ら⁠い⁠￣ · 厚い あ⁠つ⁠い⁠￣ · 茶色い ち⁠ゃ⁠い⁠ろ⁠い⁠￣ · く⁠だ⁠ら⁠な⁠い⁠￣ · 程遠い ほ⁠ど⁠と⁠お⁠い⁠￣ · お⁠ぼ⁠つ⁠か⁠な⁠い⁠￣ · 妖しい あ⁠や⁠し⁠い⁠￣ · 易しい や⁠さ⁠し⁠い⁠￣
+**All common flat adjectives** (35):<br>お⁠い⁠し⁠い⁠￣ · 危ない あ⁠ぶ⁠な⁠い⁠￣ · い⁠け⁠な⁠い⁠￣ · 優しい や⁠さ⁠し⁠い⁠￣ · 甘い あ⁠ま⁠い⁠￣ · 遅い お⁠そ⁠い⁠￣ · 軽い か⁠る⁠い⁠￣ · 重い お⁠も⁠い⁠￣ · 赤い あ⁠か⁠い⁠￣ · 明るい あ⁠か⁠る⁠い⁠￣ · き⁠つ⁠い⁠￣ · 遠い と⁠お⁠い⁠￣ · 悲しい か⁠な⁠し⁠い⁠￣ · 怪しい あ⁠や⁠し⁠い⁠￣ · 薄い う⁠す⁠い⁠￣ · 暗い く⁠ら⁠い⁠￣ · 気まずい き⁠ま⁠ず⁠い⁠￣ · 眠い ね⁠む⁠い⁠￣ · 硬い か⁠た⁠い⁠￣ · た⁠ま⁠ら⁠な⁠い⁠￣ · 重たい お⁠も⁠た⁠い⁠￣ · い⁠か⁠つ⁠い⁠￣ · 丸い ま⁠る⁠い⁠￣ · 浅い あ⁠さ⁠い⁠￣ · 黄色い き⁠い⁠ろ⁠い⁠￣ · 分厚い ぶ⁠あ⁠つ⁠い⁠￣ · 足りない た⁠り⁠な⁠い⁠￣ · 荒い あ⁠ら⁠い⁠￣ · 厚い あ⁠つ⁠い⁠￣ · 茶色い ち⁠ゃ⁠い⁠ろ⁠い⁠￣ · く⁠だ⁠ら⁠な⁠い⁠￣ · 程遠い ほ⁠ど⁠と⁠お⁠い⁠￣ · お⁠ぼ⁠つ⁠か⁠な⁠い⁠￣ · 妖しい あ⁠や⁠し⁠い⁠￣ · 易しい や⁠さ⁠し⁠い⁠￣
 
-**The dictionaries disagree about these:** 難しい む⁠ず⁠か⁠し⁠い⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / む⁠ず⁠か⁠し⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解); つらい つ⁠ら⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / つ⁠ら⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd); 冷たい つ⁠め⁠た⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / つ⁠め⁠た⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd); 眠たい ね⁠む⁠た⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ね⁠む⁠た⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解); ふさわしい ふ⁠さ⁠わ⁠し⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ふ⁠さ⁠わ⁠＼⁠し⁠い (大⁠辞⁠泉); 四角い し⁠か⁠く⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠か⁠く⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解); 物足りない も⁠の⁠た⁠り⁠な⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / も⁠の⁠た⁠り⁠な⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉); おめでたい お⁠め⁠で⁠た⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / お⁠め⁠で⁠た⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解); 薄暗い う⁠す⁠ぐ⁠ら⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠す⁠ぐ⁠ら⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解); 危うい あ⁠や⁠う⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / あ⁠や⁠う⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd); 気だるい け⁠だ⁠る⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / け⁠だ⁠る⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd); か弱い か⁠よ⁠わ⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / か⁠よ⁠わ⁠い⁠￣ (大⁠辞⁠泉); 気安い き⁠や⁠す⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / き⁠や⁠す⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解); 計り知れない は⁠か⁠り⁠し⁠れ⁠な⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / は⁠か⁠り⁠し⁠れ⁠＼⁠な⁠い (NHK 2nd, 大⁠辞⁠泉) / は⁠か⁠り⁠し⁠れ⁠な⁠＼⁠い (新⁠明⁠解 2nd)
+**The dictionaries disagree about these:**<br>難しい む⁠ず⁠か⁠し⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / む⁠ず⁠か⁠し⁠＼⁠い <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解</sub> · つらい つ⁠ら⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / つ⁠ら⁠＼⁠い <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 冷たい つ⁠め⁠た⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / つ⁠め⁠た⁠＼⁠い <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 眠たい ね⁠む⁠た⁠＼⁠い <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / ね⁠む⁠た⁠い⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解</sub> · ふさわしい ふ⁠さ⁠わ⁠し⁠＼⁠い <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ふ⁠さ⁠わ⁠＼⁠し⁠い <sub>大⁠辞⁠泉</sub> · 四角い し⁠か⁠く⁠＼⁠い <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / し⁠か⁠く⁠い⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解</sub> · 物足りない も⁠の⁠た⁠り⁠な⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / も⁠の⁠た⁠り⁠な⁠＼⁠い <sub>NHK 2nd, 大⁠辞⁠泉</sub> · おめでたい お⁠め⁠で⁠た⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> / お⁠め⁠で⁠た⁠＼⁠い <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> · 薄暗い う⁠す⁠ぐ⁠ら⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / う⁠す⁠ぐ⁠ら⁠＼⁠い <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解</sub> · 危うい あ⁠や⁠う⁠＼⁠い <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / あ⁠や⁠う⁠い⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 気だるい け⁠だ⁠る⁠＼⁠い <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / け⁠だ⁠る⁠い⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · か弱い か⁠よ⁠わ⁠＼⁠い <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / か⁠よ⁠わ⁠い⁠￣ <sub>大⁠辞⁠泉</sub> · 気安い き⁠や⁠す⁠＼⁠い <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / き⁠や⁠す⁠い⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解</sub> · 計り知れない は⁠か⁠り⁠し⁠れ⁠な⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / は⁠か⁠り⁠し⁠れ⁠＼⁠な⁠い <sub>NHK 2nd, 大⁠辞⁠泉</sub> / は⁠か⁠り⁠し⁠れ⁠な⁠＼⁠い <sub>新⁠明⁠解 2nd</sub>
 
-**These drop at another place:** 多い お⁠＼⁠お⁠い (all four) / お⁠お⁠＼⁠い (NHK 2nd); わけない わ⁠＼⁠け な⁠＼⁠い (大⁠辞⁠泉, 三⁠省⁠堂); 間違いない ま⁠ち⁠が⁠＼⁠い な⁠＼⁠い (三⁠省⁠堂); つまんない つ⁠ま⁠＼⁠ん⁠な⁠い (新⁠明⁠解); ありえない あ⁠り⁠え⁠＼⁠な⁠い (大⁠辞⁠泉, 三⁠省⁠堂); 数少ない か⁠＼⁠ず す⁠く⁠な⁠＼⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂); つまらない つ⁠ま⁠ら⁠＼⁠な⁠い (all four); やりきれない や⁠り⁠き⁠れ⁠＼⁠な⁠い (all four) / や⁠り⁠き⁠れ⁠な⁠い⁠￣ (大⁠辞⁠泉 2nd); すまない す⁠ま⁠＼⁠な⁠い (三⁠省⁠堂, 新⁠明⁠解); ままならない ま⁠ま⁠な⁠ら⁠＼⁠な⁠い (三⁠省⁠堂); 言うまでもない い⁠う⁠ま⁠＼⁠で⁠も な⁠＼⁠い (大⁠辞⁠泉, 新⁠明⁠解); せざるを得ない せ⁠ざ⁠＼⁠る⁠を え⁠＼⁠な⁠い (三⁠省⁠堂); やむを得ない や⁠む⁠を⁠え⁠＼⁠な⁠い (all four); 数え切れない か⁠ぞ⁠え⁠き⁠れ⁠＼⁠な⁠い (NHK, 大⁠辞⁠泉) / か⁠ぞ⁠え⁠き⁠れ⁠な⁠い⁠￣ (大⁠辞⁠泉 2nd); かなわない か⁠な⁠わ⁠＼⁠な⁠い (大⁠辞⁠泉, 三⁠省⁠堂); 他でもない ほ⁠か⁠で⁠＼⁠も な⁠＼⁠い (三⁠省⁠堂); 他ならない ほ⁠か⁠な⁠ら⁠＼⁠な⁠い (三⁠省⁠堂, 新⁠明⁠解)
+**These drop at another place:**<br>多い お⁠＼⁠お⁠い <sub>all four</sub> / お⁠お⁠＼⁠い <sub>NHK 2nd</sub> · わけない わ⁠＼⁠け な⁠＼⁠い <sub>大⁠辞⁠泉, 三⁠省⁠堂</sub> · 間違いない ま⁠ち⁠が⁠＼⁠い な⁠＼⁠い <sub>三⁠省⁠堂</sub> · つまんない つ⁠ま⁠＼⁠ん⁠な⁠い <sub>新⁠明⁠解</sub> · ありえない あ⁠り⁠え⁠＼⁠な⁠い <sub>大⁠辞⁠泉, 三⁠省⁠堂</sub> · 数少ない か⁠＼⁠ず す⁠く⁠な⁠＼⁠い <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂</sub> · つまらない つ⁠ま⁠ら⁠＼⁠な⁠い <sub>all four</sub> · やりきれない や⁠り⁠き⁠れ⁠＼⁠な⁠い <sub>all four</sub> / や⁠り⁠き⁠れ⁠な⁠い⁠￣ <sub>大⁠辞⁠泉 2nd</sub> · すまない す⁠ま⁠＼⁠な⁠い <sub>三⁠省⁠堂, 新⁠明⁠解</sub> · ままならない ま⁠ま⁠な⁠ら⁠＼⁠な⁠い <sub>三⁠省⁠堂</sub> · 言うまでもない い⁠う⁠ま⁠＼⁠で⁠も な⁠＼⁠い <sub>大⁠辞⁠泉, 新⁠明⁠解</sub> · せざるを得ない せ⁠ざ⁠＼⁠る⁠を え⁠＼⁠な⁠い <sub>三⁠省⁠堂</sub> · やむを得ない や⁠む⁠を⁠え⁠＼⁠な⁠い <sub>all four</sub> · 数え切れない か⁠ぞ⁠え⁠き⁠れ⁠＼⁠な⁠い <sub>NHK, 大⁠辞⁠泉</sub> / か⁠ぞ⁠え⁠き⁠れ⁠な⁠い⁠￣ <sub>大⁠辞⁠泉 2nd</sub> · かなわない か⁠な⁠わ⁠＼⁠な⁠い <sub>大⁠辞⁠泉, 三⁠省⁠堂</sub> · 他でもない ほ⁠か⁠で⁠＼⁠も な⁠＼⁠い <sub>三⁠省⁠堂</sub> · 他ならない ほ⁠か⁠な⁠ら⁠＼⁠な⁠い <sub>三⁠省⁠堂, 新⁠明⁠解</sub>
 
-**The adjectives that 新⁠明⁠解 lists as flat.** The accents are NHK’s. Where NHK also allows an accented version, both are shown. For some, NHK has the accented one first. For よろしい, NHK has only the accented one.
+**The adjectives that 新⁠明⁠解 lists as flat.** The accents are NHK’s. Where NHK also allows an accented version, both are shown. For some, NHK has the accented one first, and for よろしい it has only that one.
 
 | Length | Adjectives |
 |---|---|
@@ -59,13 +74,13 @@ A word is “common” here if it is among the 20,000 most common words of our t
 | 4 kana | 明るい あ⁠か⁠る⁠い⁠￣ / あ⁠か⁠る⁠＼⁠い, 危ない あ⁠ぶ⁠な⁠い⁠￣ / あ⁠ぶ⁠な⁠＼⁠い, 怪しい あ⁠や⁠し⁠い⁠￣ / あ⁠や⁠し⁠＼⁠い, い⁠か⁠つ⁠い⁠￣ / い⁠か⁠つ⁠＼⁠い, お⁠い⁠し⁠い⁠￣ / お⁠い⁠し⁠＼⁠い, 重たい お⁠も⁠た⁠い⁠￣ / お⁠も⁠た⁠＼⁠い, 悲しい か⁠な⁠し⁠い⁠￣ / か⁠な⁠し⁠＼⁠い, 黄色い き⁠い⁠ろ⁠い⁠￣, 煙たい け⁠む⁠た⁠＼⁠い / け⁠む⁠た⁠い⁠￣, 冷たい つ⁠め⁠た⁠い⁠￣ / つ⁠め⁠た⁠＼⁠い, 眠たい ね⁠む⁠た⁠＼⁠い / ね⁠む⁠た⁠い⁠￣, 平たい ひ⁠ら⁠た⁠い⁠￣ / ひ⁠ら⁠た⁠＼⁠い, 優しい や⁠さ⁠し⁠い⁠￣ / や⁠さ⁠し⁠＼⁠い, 易しい や⁠さ⁠し⁠い⁠￣ / や⁠さ⁠し⁠＼⁠い, よ⁠ろ⁠し⁠＼⁠い |
 | 5 or 6 kana | 難しい む⁠ず⁠か⁠し⁠い⁠￣ / む⁠ず⁠か⁠し⁠＼⁠い, く⁠す⁠ぐ⁠っ⁠た⁠＼⁠い / く⁠す⁠ぐ⁠っ⁠た⁠い⁠￣ |
 
-**Trend:** younger speakers tend to give flat adjectives a drop: あ⁠か⁠＼⁠い. In front of a noun the adjective stays flat.
+**Trend:** younger speakers tend to give flat adjectives a drop:<br>あ⁠か⁠＼⁠い<br>In front of a noun the adjective stays flat.
 
 <sub>Source: 新⁠明⁠解 rule 52 (pp. 66, 68) · Vance §7.5 (pp. 173–175). Accents: NHK.</sub>
 
 ## Auxiliaries
 
-Everything that can stand behind an adjective is here: ～⁠かった and ～⁠くて, particles like から, and ～⁠すぎる. Only the endings よ, ね, よね, か and な are on the page [Sentence pitch](SENTENCES.md#ね-よ-か-の-and-な), because their pitch depends on what you want to say. NHK sorts them by what they do. The examples are NHK’s: 甘い あ⁠ま⁠い⁠￣ (flat) and うまい う⁠ま⁠＼⁠い (with a drop). After an adjective with a drop, everything is low.
+Everything that can follow an adjective is here: ～⁠かった and ～⁠くて, particles like から, and ～⁠すぎる. Only the endings よ, ね, よね, か and な are on the page [Sentence pitch](SENTENCES.md#ね-よ-か-の-and-な), because their pitch depends on what you want to say. NHK sorts them by what they do. The examples are NHK’s:<br>甘い あ⁠ま⁠い⁠￣ (flat) and うまい う⁠ま⁠＼⁠い (with a drop)<br>After an adjective with a drop, everything is low.
 
 ### The most common ones with six adjectives
 
@@ -90,13 +105,13 @@ The forms of 163 common adjectives, like 忙しくて and 寒かった, are in a
 |---|---|---|---|
 | <a name="a1"></a>～だけ<br><sub>日⁠常 88</sub><br><sub>Jiten 38</sub> | だ⁠け⁠￣ | only; just; merely; simply; no more than | 甘いだけ あ⁠ま⁠い⁠だ⁠け⁠￣<br>う⁠ま⁠＼⁠い⁠だ⁠け |
 
-If だ or の follows, it gets a drop before it: 甘いだけだ あ⁠ま⁠い⁠だ⁠け⁠＼⁠だ.
+If だ or の follows, it gets a drop before it:<br>甘いだけだ あ⁠ま⁠い⁠だ⁠け⁠＼⁠だ
 
 <sub>Source: NHK 2016 appendix, p. 104; the examples: pp. 110–119. Meanings: JMdict.</sub>
 
 ### ～から, ～です, ～かった: a flat adjective gets a drop
 
-The drop stands right behind the adjective (あ⁠ま⁠い⁠＼⁠か⁠ら) or one kana earlier (あ⁠ま⁠＼⁠い⁠か⁠ら). People say both. With です, the earlier one is more common: あ⁠ま⁠＼⁠い⁠で⁠す.
+The drop stands right behind the adjective (あ⁠ま⁠い⁠＼⁠か⁠ら) or one kana earlier (あ⁠ま⁠＼⁠い⁠か⁠ら). People say both. With です, the earlier one is more common:<br>あ⁠ま⁠＼⁠い⁠で⁠す
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -126,7 +141,7 @@ The drop stands right behind the adjective (あ⁠ま⁠い⁠＼⁠か⁠ら) o
 
 ### ～らしい, ～くない, ～くなる: a drop of their own
 
-After a flat adjective you hear this drop. After an adjective with a drop it is only a small one. With ぐらい and どころか, the adjective can also lose its drop: う⁠ま⁠い⁠ぐ⁠＼⁠ら⁠い.
+After a flat adjective you hear this drop. After an adjective with a drop it is only a small one. With ぐらい and どころか, the adjective can also lose its drop:<br>う⁠ま⁠い⁠ぐ⁠＼⁠ら⁠い
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -159,7 +174,7 @@ After a flat adjective you hear this drop. After an adjective with a drop it is 
 
 ### ～そうだ (looks like): it follows the group of the adjective
 
-A flat adjective stays flat. With an adjective that has a drop, the drop moves into そうだ. **いい and ない** get a さ: よさそうだ よ⁠さ⁠そ⁠＼⁠う⁠だ (三⁠省⁠堂), なさそうだ な⁠さ⁠そ⁠＼⁠う⁠だ (三⁠省⁠堂).
+A flat adjective stays flat. With an adjective that has a drop, the drop moves into そうだ. **いい and ない** get a さ:<br>よさそうだ よ⁠さ⁠そ⁠＼⁠う⁠だ <sub>三⁠省⁠堂</sub> · なさそうだ な⁠さ⁠そ⁠＼⁠う⁠だ <sub>三⁠省⁠堂</sub>
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -183,10 +198,10 @@ Flat or not, every adjective has its drop at the same place.
 The examples are 赤い (flat) and 白い (with a drop).
 
 - **ほど** changes nothing: 赤いほど あ⁠か⁠い⁠ほ⁠ど⁠￣.
-- **まで and ね** have a drop of their own after a flat adjective: 赤いまで あ⁠か⁠い⁠ま⁠＼⁠で, 赤いね あ⁠か⁠い⁠ね⁠＼.
-- **か** gives a flat adjective a drop, like から: 赤いか あ⁠か⁠＼⁠い⁠か.
-- **だけ after an adjective with a drop:** the whole phrase can also go flat: 白いだけ し⁠ろ⁠＼⁠い⁠だ⁠け or し⁠ろ⁠い⁠だ⁠け⁠￣.
-- **らしい** can also take the drop of the adjective away: 白いらしい し⁠ろ⁠い⁠ら⁠し⁠＼⁠い.
+- **まで and ね** have a drop of their own after a flat adjective:<br>赤いまで あ⁠か⁠い⁠ま⁠＼⁠で · 赤いね あ⁠か⁠い⁠ね⁠＼
+- **か** gives a flat adjective a drop, like から:<br>赤いか あ⁠か⁠＼⁠い⁠か
+- **だけ after an adjective with a drop:** the whole phrase can also go flat:<br>白いだけ し⁠ろ⁠＼⁠い⁠だ⁠け or し⁠ろ⁠い⁠だ⁠け⁠￣
+- **らしい** can also take the drop of the adjective away:<br>白いらしい し⁠ろ⁠い⁠ら⁠し⁠＼⁠い
 
 <sub>Source: 新⁠明⁠解 rules 73, 74 (p. 88), 80–84 (pp. 90–97), 表6–8 (pp. 82–87)</sub>
 
@@ -209,7 +224,11 @@ These are not in NHK’s tables.
 
 ### More grammar points: ～かもしれない, ～とき, ～ものだ
 
-These stand in neither of the tables above. If a dictionary prints the accent for this use, the row has it with its source: ～⁠とき と⁠き⁠＼ (all four). A 🚩 means that no source prints it: the accent still has to be checked. The small line below it is the accent of one word in the phrase, not of the whole phrase. A word in front of the English says that only this word means that: ～⁠ものとして “として: as”.
+The tables above don’t have these.
+
+- If a dictionary prints the accent for this use, the row has it with its source:<br>～⁠とき と⁠き⁠＼ <sub>all four</sub>
+- 🚩 = no source prints it, so the accent still has to be checked. The small line below it is the accent of one word in the phrase, not of the whole phrase.
+- A word in front of the English = only this word means that: ～⁠ものとして “として: as”.
 
 The common ones, the most spoken first. The [full list](lists/ADJECTIVE-FORMS.md#more-grammar-points-after-an-adjective-the-full-list) has all 159.
 
@@ -335,12 +354,12 @@ The common ones, the most spoken first. The [full list](lists/ADJECTIVE-FORMS.md
 
 ## Two accents for accented adjectives
 
-Many accented adjectives have two accents in ～⁠く, ～⁠くて, ～⁠かった and ～⁠ければ, like た⁠＼⁠か⁠く and た⁠か⁠＼⁠く (NHK).
+Many accented adjectives have two accents in ～⁠く, ～⁠くて, ～⁠かった and ～⁠ければ, like た⁠＼⁠か⁠く and た⁠か⁠＼⁠く <sub>NHK</sub>.
 
 - **Older and newer:** the accent with the drop one kana later (た⁠か⁠＼⁠く) is the newer one. Many speakers switch between the two. (新⁠明⁠解 p. 68; kezi)
 - **It depends on the word and the form.** People say し⁠＼⁠ろ⁠く⁠な⁠る more than し⁠ろ⁠＼⁠く⁠な⁠る. (kezi)
-- **Long vowels:** the older accent drops one kana earlier than usual: お⁠＼⁠お⁠き⁠く, ち⁠＼⁠い⁠さ⁠く. (kezi)
-- **っ right before the last two kana:** only the newer accent: す⁠っ⁠ぱ⁠＼⁠く. (Vance pp. 176–177)
+- **Long vowels:** the older accent drops one kana earlier than usual:<br>お⁠＼⁠お⁠き⁠く · ち⁠＼⁠い⁠さ⁠く<br>(kezi)
+- **っ right before the last two kana:** only the newer accent:<br>す⁠っ⁠ぱ⁠＼⁠く<br>(Vance pp. 176–177)
 
 ## Adjectives made from other words
 
@@ -361,7 +380,7 @@ Many accented adjectives have two accents in ～⁠く, ～⁠くて, ～⁠か�
 | Noun + flat adjective | Both | 手荒い て⁠あ⁠ら⁠い⁠￣ / て⁠あ⁠ら⁠＼⁠い |
 | Noun + accented adjective | Tends to be accented | 情けない な⁠さ⁠け⁠な⁠＼⁠い, 間近い ま⁠ぢ⁠か⁠＼⁠い, 息苦しい い⁠き⁠ぐ⁠る⁠し⁠＼⁠い |
 
-**つまらない** follows the verb つまる: つ⁠ま⁠ら⁠＼⁠な⁠い. (kezi)
+**つまらない** follows the verb つまる:<br>つ⁠ま⁠ら⁠＼⁠な⁠い<br>(kezi)
 
 <sub>Source: 新⁠明⁠解 rule 54 (pp. 68–69). Accents: NHK.</sub>
 
@@ -369,7 +388,7 @@ Many accented adjectives have two accents in ～⁠く, ～⁠くて, ～⁠か�
 
 ## な-adjectives
 
-な-adjectives behave like nouns. な itself has no drop. Like だ, it stays high after a flat word and is low after a drop: 必要な ひ⁠つ⁠よ⁠う⁠な⁠￣, 静かな し⁠＼⁠ず⁠か⁠な, 好きな す⁠き⁠＼⁠な. に does the same: 意外に い⁠が⁠い⁠に⁠￣, 新たに あ⁠＼⁠ら⁠た⁠に.
+な-adjectives behave like nouns. な itself has no drop. Like だ, it stays high after a flat word and is low after a drop:<br>必要な ひ⁠つ⁠よ⁠う⁠な⁠￣ · 静かな し⁠＼⁠ず⁠か⁠な · 好きな す⁠き⁠＼⁠な<br>に does the same:<br>意外に い⁠が⁠い⁠に⁠￣ · 新たに あ⁠＼⁠ら⁠た⁠に
 
 The ones that end in か have a clear rule.
 

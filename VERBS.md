@@ -6,9 +6,11 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-**The main rule:** a verb drops right before its last kana (食べる た⁠べ⁠＼⁠る), or it is flat (す⁠る⁠￣), and its endings follow from that. A flat verb stays flat in ～⁠ない, ～⁠て and ～⁠た (し⁠た⁠￣). It gets a drop in ～⁠ます, ～⁠ば, ～⁠たら and ～⁠たり (し⁠ま⁠＼⁠す). (Accents: NHK)
+**The main rules** (accents: NHK):
 
-The two groups of verbs, what happens when ～⁠ます, ～⁠から or ～⁠たい follows, and verbs with another verb behind them (～出す).
+- A verb drops right before its last kana, or it is flat, and its endings follow from that.<br>食べる た⁠べ⁠＼⁠る · す⁠る⁠￣
+- A flat verb stays flat in ～⁠ない, ～⁠て and ～⁠た.<br>し⁠た⁠￣
+- It gets a drop in ～⁠ます, ～⁠ば, ～⁠たら and ～⁠たり.<br>し⁠ま⁠＼⁠す
 
 **On this page:**
 
@@ -20,7 +22,21 @@ The two groups of verbs, what happens when ～⁠ます, ～⁠から or ～⁠�
 - **[する, ずる and じる verbs](#する-ずる-and-じる-verbs)**
 - **[The common flat verbs](#the-common-flat-verbs)**
 
-**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · — nothing in the sources. The dictionaries after an accent are the ones that print it. “あと: all four” = all four print this accent for あと, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. · “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と) · in the tables, **bold** = an exception. “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- — nothing in the sources.
+- The dictionaries after an accent are the ones that print it.
+- “あと: all four” = all four print this accent for あと, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と)
+- in the tables, **bold** = an exception.
+- “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+
+</details>
 
 ## The two verb groups
 
@@ -98,7 +114,7 @@ The dictionaries disagree about most of the others. All common flat verbs are li
 
 ## Auxiliaries
 
-Everything that can stand behind a verb is here: ～⁠ない, ～⁠ます and ～⁠て, particles like から, and verbs like ～⁠出す. Only the endings よ, ね, よね, か and な are on the page [Sentence pitch](SENTENCES.md#ね-よ-か-の-and-な), because their pitch depends on what you want to say. NHK sorts them by what they do. The examples are NHK’s: す⁠る⁠￣ (flat) and 食べる た⁠べ⁠＼⁠る (with a drop). Learn them in this order: the table first, then the first two groups after it.
+Everything that can follow a verb is here: ～⁠ない, ～⁠ます and ～⁠て, particles like から, and verbs like ～⁠出す. Only the endings よ, ね, よね, か and な are on the page [Sentence pitch](SENTENCES.md#ね-よ-か-の-and-な), because their pitch depends on what you want to say. NHK sorts them by what they do. The examples are NHK’s:<br>す⁠る⁠￣ (flat) and 食べる た⁠べ⁠＼⁠る (with a drop)<br>Learn them in this order: the table first, then the first two groups after it.
 
 ### The most common ones with six verbs
 
@@ -116,8 +132,8 @@ Everything that can stand behind a verb is here: ～⁠ない, ～⁠ます and 
 | ～う / ～よう (let’s) | か⁠お⁠＼⁠う | あ⁠け⁠よ⁠＼⁠う | か⁠こ⁠＼⁠う | た⁠べ⁠よ⁠＼⁠う | し⁠よ⁠＼⁠う | こ⁠よ⁠＼⁠う |
 
 - **～⁠ます and ～⁠う / ～⁠よう** (volitional, “let’s …”) have the same accent for both groups.
-- **So 食べました is た⁠べ⁠ま⁠＼⁠し⁠た, 食べたい is た⁠べ⁠た⁠＼⁠い and 食べた is た⁠＼⁠べ⁠た.** 行く goes like 買う: い⁠き⁠ま⁠＼⁠し⁠た, い⁠っ⁠た⁠￣, い⁠き⁠た⁠い⁠￣ or い⁠き⁠た⁠＼⁠い. 行った and 言った sound the same.
-- **～⁠て and ～⁠た, accented verbs:** 一段 verbs (ru-verbs, like 食べる) drop one kana earlier than the dictionary form: た⁠べ⁠＼⁠る → た⁠＼⁠べ⁠て. 五段 verbs (u-verbs, like 書く) keep the drop in the same place: か⁠＼⁠く → か⁠＼⁠い⁠て.
+- **So 食べました is た⁠べ⁠ま⁠＼⁠し⁠た, 食べたい is た⁠べ⁠た⁠＼⁠い and 食べた is た⁠＼⁠べ⁠た.** 行く goes like 買う:<br>い⁠き⁠ま⁠＼⁠し⁠た · い⁠っ⁠た⁠￣ · い⁠き⁠た⁠い⁠￣ or い⁠き⁠た⁠＼⁠い<br>行った and 言った sound the same.
+- **～⁠て and ～⁠た, accented verbs:** 一段 verbs (ru-verbs, like 食べる) drop one kana earlier than the dictionary form:<br>た⁠べ⁠＼⁠る → た⁠＼⁠べ⁠て<br>五段 verbs (u-verbs, like 書く) keep the drop in the same place:<br>か⁠＼⁠く → か⁠＼⁠い⁠て
 - **つけて and たすけて:** NHK gives つ⁠＼⁠け⁠て and た⁠す⁠＼⁠け⁠て. kezi gives つ⁠け⁠＼⁠て and た⁠す⁠け⁠＼⁠て, because the drop doesn’t move onto a whispered vowel.
 - **来て, 来た, 降って and 切って** have a whispered first kana too. 着て き°て⁠￣ is flat, 来て is not: see [Forms that differ only in pitch](lists/SAME-SOUND.md#forms-that-differ-only-in-pitch-着て-and-来て). 新⁠明⁠解 has き⁠て⁠＼ and き⁠た⁠＼ first, then き⁠＼⁠て and き⁠＼⁠た. Beside ふ⁠＼⁠っ⁠て and き⁠＼⁠っ⁠て it also has ふ⁠っ⁠て⁠＼ and き⁠っ⁠て⁠＼.
 
@@ -127,7 +143,7 @@ The forms of 826 common verbs, like 知らない and 待って, are in a [list o
 
 ### ～て, ～た, ～だけ: no drop of their own
 
-A flat verb stays flat, and a verb with a drop keeps its drop. **In ～⁠て, ～⁠た and ～⁠に the drop of verbs like 食べる comes one kana earlier:** た⁠べ⁠＼⁠る, but た⁠＼⁠べ⁠て. See [the table with six verbs](#the-most-common-ones-with-six-verbs), and for one verb the [forms of common verbs](lists/VERB-FORMS.md#the-forms-of-common-verbs-one-by-one).
+A flat verb stays flat, and a verb with a drop keeps its drop. **In ～⁠て, ～⁠た and ～⁠に the drop of verbs like 食べる comes one kana earlier:**<br>た⁠べ⁠＼⁠る, but た⁠＼⁠べ⁠て<br>See [the table with six verbs](#the-most-common-ones-with-six-verbs), and for one verb the [forms of common verbs](lists/VERB-FORMS.md#the-forms-of-common-verbs-one-by-one).
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -163,7 +179,7 @@ A flat verb stays flat, and a verb with a drop keeps its drop. **In ～⁠て, �
 
 ### ～まで, ～たら, ～らしい: a drop of their own
 
-After a flat verb you hear this drop. After a verb with a drop it is only a small one. With ぐらい and どころか, the verb can also lose its drop: た⁠べ⁠る⁠ぐ⁠＼⁠ら⁠い.
+After a flat verb you hear this drop. After a verb with a drop it is only a small one. With ぐらい and どころか, the verb can also lose its drop:<br>た⁠べ⁠る⁠ぐ⁠＼⁠ら⁠い
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -215,7 +231,7 @@ After a flat verb the whole word is flat. After a verb with a drop it has a drop
 
 ### ～ます, ～う, ～やすい: one accent for every verb
 
-Flat or not, every verb has its drop at the same place: し⁠ま⁠＼⁠す, た⁠べ⁠ま⁠＼⁠す.
+Flat or not, every verb has its drop at the same place:<br>し⁠ま⁠＼⁠す · た⁠べ⁠ま⁠＼⁠す
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -240,12 +256,12 @@ Flat or not, every verb has its drop at the same place: し⁠ま⁠＼⁠す, �
 <details>
 <summary><b>What other sources add about particles after verbs</b></summary>
 
-- **と after a quote** (… と言う) is often low: 泣くと な⁠く⁠＼⁠と. (新⁠明⁠解 rule 72)
-- **だけ after a verb with a drop:** the whole phrase can also go flat: 読むだけ よ⁠＼⁠む⁠だ⁠け or よ⁠む⁠だ⁠け⁠￣. (新⁠明⁠解 表6–8)
-- **After ～⁠ない and ～⁠たい,** a particle does the same as [after an adjective](ADJECTIVES.md#auxiliaries): 泣きたいか な⁠き⁠た⁠＼⁠い⁠か, 読みたいか よ⁠み⁠た⁠＼⁠い⁠か. (新⁠明⁠解 rule 78)
-- **か, の, のは, のが and のか** give a flat verb a drop, like から: 泣くか な⁠く⁠＼⁠か, 上がるの あ⁠が⁠る⁠＼⁠の. A verb with a drop keeps it: 読むか よ⁠＼⁠む⁠か, 落ちるの お⁠ち⁠＼⁠る⁠の. (新⁠明⁠解 表6–8; Vance p. 164)
-- **ね** has a drop of its own after a flat verb: 泣くね な⁠く⁠ね⁠＼, but 読むね よ⁠＼⁠む⁠ね. (新⁠明⁠解 表6–8)
-- **らしい** can also take the drop of the verb away: 読むらしい よ⁠む⁠ら⁠し⁠＼⁠い. (新⁠明⁠解 rules 80–84)
+- **と after a quote** (… と言う) is often low:<br>泣くと な⁠く⁠＼⁠と<br>(新⁠明⁠解 rule 72)
+- **だけ after a verb with a drop:** the whole phrase can also go flat:<br>読むだけ よ⁠＼⁠む⁠だ⁠け or よ⁠む⁠だ⁠け⁠￣<br>(新⁠明⁠解 表6–8)
+- **After ～⁠ない and ～⁠たい,** a particle does the same as [after an adjective](ADJECTIVES.md#auxiliaries):<br>泣きたいか な⁠き⁠た⁠＼⁠い⁠か · 読みたいか よ⁠み⁠た⁠＼⁠い⁠か<br>(新⁠明⁠解 rule 78)
+- **か, の, のは, のが and のか** give a flat verb a drop, like から:<br>泣くか な⁠く⁠＼⁠か · 上がるの あ⁠が⁠る⁠＼⁠の<br>A verb with a drop keeps it:<br>読むか よ⁠＼⁠む⁠か · 落ちるの お⁠ち⁠＼⁠る⁠の<br>(新⁠明⁠解 表6–8; Vance p. 164)
+- **ね** has a drop of its own after a flat verb:<br>泣くね な⁠く⁠ね⁠＼, but 読むね よ⁠＼⁠む⁠ね<br>(新⁠明⁠解 表6–8)
+- **らしい** can also take the drop of the verb away:<br>読むらしい よ⁠む⁠ら⁠し⁠＼⁠い<br>(新⁠明⁠解 rules 80–84)
 
 <sub>Source: 新⁠明⁠解 rules 72 (p. 79), 73, 74 (p. 88), 78 (p. 90), 80–84 (pp. 90–97), 表6–8 (pp. 82–87), 表14 (p. 100) · Vance §7.3</sub>
 
@@ -253,7 +269,7 @@ Flat or not, every verb has its drop at the same place: し⁠ま⁠＼⁠す, �
 
 ### ～なきゃ, ～ても, ～ている, “can”: from other sources
 
-These are not in NHK’s tables, or they are forms of the verb itself. The source stands in each row.
+These are not in NHK’s tables, or they are forms of the verb itself. Each row names its source.
 
 | Auxiliary | Flat verb | Accented verb | Source |
 |---|---|---|---|
@@ -279,9 +295,9 @@ These are not in NHK’s tables, or they are forms of the verb itself. The sourc
 
 ### Auxiliary verbs and adjectives: ～出す, ～始める, ～づらい
 
-思い出す, 食べ続ける, 言いづらい: here a second verb or an い-adjective stands behind the first verb. Nearly all of them drop before the last kana, and so do most words made with them. (NHK p. 34) In ～⁠て and ～⁠た the drop comes one kana earlier, as in 食べて: ～⁠すぎる す⁠ぎ⁠＼⁠る, but ～⁠すぎて す⁠＼⁠ぎ⁠て (NHK).
+In 思い出す, 食べ続ける and 言いづらい, a second verb or an い-adjective follows the first verb. Nearly all of them drop before the last kana, and so do most words made with them. (NHK p. 34) In ～⁠て and ～⁠た the drop comes one kana earlier, as in 食べて:<br>～⁠すぎる す⁠ぎ⁠＼⁠る, but ～⁠すぎて す⁠＼⁠ぎ⁠て <sub>NHK</sub>
 
-These are the 88 common ones, the most spoken first. The accent is the one that most words with it have in NHK’s dictionary. An exception is a word for which NHK prints another accent first. The [full list](lists/VERB-FORMS.md#auxiliary-verbs-and-adjectives-the-full-list) has all 143, with every exception and with what 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解 print.
+These are the 88 common ones, the most spoken first. The accent is the one that most words with it have in NHK’s dictionary. A word is an exception if NHK prints another accent first. The [full list](lists/VERB-FORMS.md#auxiliary-verbs-and-adjectives-the-full-list) has all 143, with every exception and with what 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解 print.
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -309,7 +325,7 @@ These are the 88 common ones, the most spoken first. The accent is the one that 
 | <a name="s0199"></a>～返る<br><sub>日⁠常 1,688</sub><br><sub>Jiten 901</sub> | か⁠＼⁠え⁠る (NHK: 20 of 23 words) | to return; to come back; to go back / to turn over | 振り返る ふ⁠り⁠か⁠＼⁠え⁠る<br>ひっくり返る ひ⁠っ⁠く⁠り⁠か⁠＼⁠え⁠る<br>若返る わ⁠か⁠が⁠＼⁠え⁠る<br>Exception: 寝返る ね⁠が⁠え⁠＼⁠る<br>[all words](lists/VERB-FORMS.md#s0199) |
 | <a name="s1050"></a>～かかる・～掛かる<br><sub>日⁠常 1,789</sub><br><sub>Jiten 732</sub> | か⁠か⁠＼⁠る (NHK: 25 of 25 words) | to have started to; to be on the verge of / to (come) at | 取りかかる と⁠り⁠か⁠か⁠＼⁠る / と⁠り⁠か⁠か⁠る⁠￣<br>突っかかる つ⁠っ⁠か⁠か⁠＼⁠る<br>差し掛かる さ⁠し⁠か⁠か⁠＼⁠る / さ⁠し⁠か⁠か⁠る⁠￣ |
 | <a name="s0812"></a>～回る<br><sub>日⁠常 1,924</sub><br><sub>Jiten 832</sub> | ま⁠わ⁠＼⁠る (NHK: 25 of 30 words) | to ... around; to ... about | 飛び回る と⁠び⁠ま⁠わ⁠＼⁠る<br>走り回る は⁠し⁠り⁠ま⁠わ⁠＼⁠る<br>歩き回る あ⁠る⁠き⁠ま⁠わ⁠＼⁠る<br>Exceptions: 出回る で⁠ま⁠わ⁠る⁠￣ / で⁠ま⁠わ⁠＼⁠る · 立ち回る た⁠ち⁠ま⁠わ⁠る⁠￣ / た⁠ち⁠ま⁠わ⁠＼⁠る · 見回る み⁠ま⁠わ⁠る⁠￣ / み⁠ま⁠わ⁠＼⁠る<br>[all words](lists/VERB-FORMS.md#s0812) |
-| <a name="s1201"></a>～下さい<br><sub>日⁠常 1,942</sub><br><sub>Jiten 4,489</sub> | く⁠だ⁠さ⁠＼⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | please (do for me) | ごめんください・御免下さい ご⁠め⁠ん⁠く⁠だ⁠さ⁠＼⁠い (三⁠省⁠堂, 新⁠明⁠解) |
+| <a name="s1201"></a>～下さい<br><sub>日⁠常 1,942</sub><br><sub>Jiten 4,489</sub> | く⁠だ⁠さ⁠＼⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | please (do for me) | ごめんください・御免下さい ご⁠め⁠ん⁠く⁠だ⁠さ⁠＼⁠い <sub>三⁠省⁠堂, 新⁠明⁠解</sub> |
 | <a name="s1999"></a>～払う<br><sub>日⁠常 2,045</sub><br><sub>Jiten 1,197</sub> | は⁠ら⁠＼⁠う (NHK: 14 of 15 words) | to brush off; to wipe away; to clear away / to drive away (e.g. one's competitors) / 酔っ払う (よっぱらう): to get drunk | 追い払う お⁠い⁠は⁠ら⁠＼⁠う<br>振り払う ふ⁠り⁠は⁠ら⁠＼⁠う<br>薙ぎ払う な⁠ぎ⁠は⁠ら⁠＼⁠う / な⁠ぎ⁠は⁠ら⁠う⁠￣<br>Exception: 酔っ払う よ⁠っ⁠ぱ⁠ら⁠う⁠￣ / よ⁠っ⁠ぱ⁠ら⁠＼⁠う<br>[all words](lists/VERB-FORMS.md#s1999) |
 | <a name="s1751"></a>～違う<br><sub>日⁠常 2,168</sub><br><sub>Jiten 675</sub> | ち⁠が⁠＼⁠う (NHK: 7 of 7 words) | 違う (ちがう): to differ (from); to be different / to be wrong; to be incorrect; to be mistaken / すれ違う (すれちがう): to pass (by) each other; to brush past | 間違う ま⁠ち⁠が⁠＼⁠う<br>すれ違う す⁠れ⁠ち⁠が⁠＼⁠う / す⁠れ⁠ち⁠が⁠う⁠￣<br>食い違う く⁠い⁠ち⁠が⁠＼⁠う / く⁠い⁠ち⁠が⁠う⁠￣ |
 | <a name="s2199"></a>～まくる・～捲る<br><sub>日⁠常 2,400</sub><br><sub>Jiten 1,761</sub> | ま⁠く⁠＼⁠る (NHK: 5 of 5 words) | to do over and over again; to do relentlessly | 言いまくる い⁠い⁠ま⁠く⁠＼⁠る<br>吹きまくる ふ⁠き⁠ま⁠く⁠＼⁠る / ふ⁠き⁠ま⁠く⁠る⁠￣<br>打ちまくる う⁠ち⁠ま⁠く⁠＼⁠る<br>[all words](lists/VERB-FORMS.md#s2199) |
@@ -320,7 +336,7 @@ These are the 88 common ones, the most spoken first. The accent is the one that 
 | <a name="s0560"></a>～立てる<br><sub>日⁠常 3,165</sub><br><sub>Jiten 1,191</sub> | た⁠て⁠＼⁠る (NHK: 44 of 45 words) | to stand (something) up; to put upright / to do ... vigorously; to do ... to the utmost / 見立てる (みたてる): to (see and) choose; to select | 見立てる み⁠た⁠て⁠＼⁠る / み⁠た⁠て⁠る⁠￣<br>仕立てる し⁠た⁠て⁠＼⁠る<br>引き立てる ひ⁠き⁠た⁠て⁠＼⁠る<br>Exception: 掻き立てる か⁠き⁠た⁠て⁠る⁠￣ / か⁠き⁠た⁠て⁠＼⁠る<br>[all words](lists/VERB-FORMS.md#s0560) |
 | <a name="s0672"></a>～抜く<br><sub>日⁠常 3,269</sub><br><sub>Jiten 1,058</sub> | ぬ⁠＼⁠く (NHK: 29 of 30 words) | to do to the end; to do thoroughly / to pull out; to draw out; to extract | 見抜く み⁠ぬ⁠＼⁠く / み⁠ぬ⁠く⁠￣<br>勝ち抜く か⁠ち⁠ぬ⁠＼⁠く / か⁠ち⁠ぬ⁠く⁠￣<br>引っこ抜く ひ⁠っ⁠こ⁠ぬ⁠＼⁠く<br>Exception: 書き抜く か⁠き⁠ぬ⁠く⁠￣ / か⁠き⁠ぬ⁠＼⁠く<br>[all words](lists/VERB-FORMS.md#s0672) |
 | <a name="s0810"></a>～回す<br><sub>日⁠常 3,329</sub><br><sub>Jiten 1,144</sub> | ま⁠わ⁠＼⁠す (NHK: 22 of 24 words) | to ... around (e.g. chase, fool, play) | 振り回す ふ⁠り⁠ま⁠わ⁠＼⁠す<br>連れ回す つ⁠れ⁠ま⁠わ⁠＼⁠す<br>撫で回す な⁠で⁠ま⁠わ⁠＼⁠す / な⁠で⁠ま⁠わ⁠す⁠￣<br>Exceptions: かき回す か⁠き⁠ま⁠わ⁠す⁠￣ / か⁠き⁠ま⁠わ⁠＼⁠す · 見回す み⁠ま⁠わ⁠す⁠￣ / み⁠ま⁠わ⁠＼⁠す<br>[all words](lists/VERB-FORMS.md#s0810) |
-| <a name="s2136"></a>～べく<br><sub>日⁠常 3,626</sub><br><sub>Jiten 1,912</sub> | ⚠ べく | in order to; for the purpose of / must; should / なるべく: as (much) as possible; as (much) as one can | なるべく な⁠る⁠べ⁠く⁠￣ (all four)<br>然るべく し⁠か⁠る⁠べ⁠＼⁠く (NHK, 三⁠省⁠堂, 新⁠明⁠解) |
+| <a name="s2136"></a>～べく<br><sub>日⁠常 3,626</sub><br><sub>Jiten 1,912</sub> | ⚠ べく | in order to; for the purpose of / must; should / なるべく: as (much) as possible; as (much) as one can | なるべく な⁠る⁠べ⁠く⁠￣ <sub>all four</sub><br>然るべく し⁠か⁠る⁠べ⁠＼⁠く <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> |
 | <a name="s0153"></a>～入る<br><sub>日⁠常 3,639</sub><br><sub>Jiten 1,167</sub> | い⁠＼⁠る (NHK: 26 of 27 words) | to do fully; to do intently; to do sincerely / to (reach a state) completely / to enter; to go in; to get in; to come in | 寝入る ね⁠い⁠＼⁠る<br>分け入る わ⁠け⁠い⁠＼⁠る / わ⁠け⁠い⁠る⁠￣<br>見入る み⁠い⁠＼⁠る / み⁠い⁠る⁠￣<br>Exception: 恐れ入る お⁠そ⁠＼⁠れ⁠い⁠る<br>[all words](lists/VERB-FORMS.md#s0153) |
 | <a name="s1874"></a>～止める<br><sub>日⁠常 4,176</sub><br><sub>Jiten 941</sub> | と⁠め⁠＼⁠る (NHK: 15 of 15 words) | to stop; to turn off / to prevent; to suppress (a cough) / 突き止める (つきとめる): to determine (esp. a culprit or underlying cause) | 受け止める う⁠け⁠と⁠め⁠＼⁠る / う⁠け⁠と⁠め⁠る⁠￣<br>突き止める つ⁠き⁠と⁠め⁠＼⁠る<br>引き止める ひ⁠き⁠と⁠め⁠＼⁠る<br>[all words](lists/VERB-FORMS.md#s1874) |
 | <a name="s0600"></a>～尽くす<br><sub>日⁠常 4,196</sub><br><sub>Jiten 2,160</sub> | つ⁠く⁠＼⁠す (NHK: 12 of 12 words) | to do to exhaustion; to do completely | 埋め尽くす う⁠め⁠つ⁠く⁠＼⁠す<br>知り尽くす し⁠り⁠つ⁠く⁠＼⁠す<br>し尽くす し⁠つ⁠く⁠＼⁠す |
@@ -338,11 +354,11 @@ These are the 88 common ones, the most spoken first. The accent is the one that 
 | <a name="s2368"></a>～渡す<br><sub>日⁠常 8,825</sub><br><sub>Jiten 1,705</sub> | わ⁠た⁠＼⁠す (NHK: 9 of 10 words) | to lay across; to build across / to hand over; to hand in; to pass; to give / 見渡す (みわたす): to look out over; to survey (scene) | 手渡す て⁠わ⁠た⁠＼⁠す<br>引き渡す ひ⁠き⁠わ⁠た⁠＼⁠す<br>言い渡す い⁠い⁠わ⁠た⁠＼⁠す<br>Exception: 見渡す み⁠わ⁠た⁠す⁠￣ / み⁠わ⁠た⁠＼⁠す<br>[all words](lists/VERB-FORMS.md#s2368) |
 | <a name="s1373"></a>～去る<br><sub>日⁠常 8,828</sub><br><sub>Jiten 973</sub> | さ⁠＼⁠る (NHK: 16 of 16 words) | to leave; to go away / to (do) completely / to pass; to elapse | 立ち去る た⁠ち⁠さ⁠＼⁠る / た⁠ち⁠さ⁠る⁠￣<br>走り去る は⁠し⁠り⁠さ⁠＼⁠る<br>過ぎ去る す⁠ぎ⁠さ⁠＼⁠る / す⁠ぎ⁠さ⁠る⁠￣<br>[all words](lists/VERB-FORMS.md#s1373) |
 | <a name="s1001"></a>～終える<br><sub>日⁠常 9,154</sub><br><sub>Jiten 3,604</sub> | お⁠え⁠＼⁠る (NHK p. 34) | to finish doing ...; to be done doing ... | — |
-| <a name="s0986"></a>～得ない<br><sub>日⁠常 9,164</sub><br><sub>Jiten 3,306</sub> | ⚠ えない | unable to ...; cannot ... | ありえない・有り得ない あ⁠り⁠え⁠＼⁠な⁠い (大⁠辞⁠泉, 三⁠省⁠堂) |
+| <a name="s0986"></a>～得ない<br><sub>日⁠常 9,164</sub><br><sub>Jiten 3,306</sub> | ⚠ えない | unable to ...; cannot ... | ありえない・有り得ない あ⁠り⁠え⁠＼⁠な⁠い <sub>大⁠辞⁠泉, 三⁠省⁠堂</sub> |
 | <a name="s1555"></a>～進む<br><sub>日⁠常 9,300</sub><br><sub>Jiten 5,226</sub> | す⁠す⁠＼⁠む (NHK: 3 of 3 words) | to advance (spatially); to go forward | 突き進む つ⁠き⁠す⁠す⁠＼⁠む<br>勝ち進む か⁠ち⁠す⁠す⁠＼⁠む / か⁠ち⁠す⁠す⁠む⁠￣<br>買い進む か⁠い⁠す⁠す⁠＼⁠む<br>[all words](lists/VERB-FORMS.md#s1555) |
-| <a name="s0292"></a>～きれない・～切れない<br><sub>日⁠常 9,480</sub><br><sub>Jiten 6,115</sub> | ⚠ きれない | cannot completely ... (because it is excessive) | やりきれない・やり切れない や⁠り⁠き⁠れ⁠＼⁠な⁠い (all four) / や⁠り⁠き⁠れ⁠な⁠い⁠￣ (大⁠辞⁠泉 2nd)<br>待ちきれない ま⁠ち⁠き⁠れ⁠な⁠い⁠￣ (NHK) / ま⁠ち⁠き⁠れ⁠＼⁠な⁠い (NHK 2nd)<br>数え切れない か⁠ぞ⁠え⁠き⁠れ⁠＼⁠な⁠い (NHK, 大⁠辞⁠泉) / か⁠ぞ⁠え⁠き⁠れ⁠な⁠い⁠￣ (大⁠辞⁠泉 2nd) |
+| <a name="s0292"></a>～きれない・～切れない<br><sub>日⁠常 9,480</sub><br><sub>Jiten 6,115</sub> | ⚠ きれない | cannot completely ... (because it is excessive) | やりきれない・やり切れない や⁠り⁠き⁠れ⁠＼⁠な⁠い <sub>all four</sub> / や⁠り⁠き⁠れ⁠な⁠い⁠￣ <sub>大⁠辞⁠泉 2nd</sub><br>待ちきれない ま⁠ち⁠き⁠れ⁠な⁠い⁠￣ <sub>NHK</sub> / ま⁠ち⁠き⁠れ⁠＼⁠な⁠い <sub>NHK 2nd</sub><br>数え切れない か⁠ぞ⁠え⁠き⁠れ⁠＼⁠な⁠い <sub>NHK, 大⁠辞⁠泉</sub> / か⁠ぞ⁠え⁠き⁠れ⁠な⁠い⁠￣ <sub>大⁠辞⁠泉 2nd</sub> |
 | <a name="s2214"></a>～惑う<br><sub>日⁠常 9,764</sub><br><sub>Jiten 2,588</sub> | ま⁠ど⁠＼⁠う (NHK: 4 of 4 words) | to get lost; to lose one's bearings / to be puzzled; to be perplexed; to be confused | 戸惑う と⁠ま⁠ど⁠＼⁠う<br>逃げ惑う に⁠げ⁠ま⁠ど⁠＼⁠う / に⁠げ⁠ま⁠ど⁠う⁠￣<br>踏み惑う ふ⁠み⁠ま⁠ど⁠＼⁠う |
-| <a name="s0633"></a>～通る<br><sub>日⁠常 11,008</sub><br><sub>Jiten 7,039</sub> | the word alone: と⁠＼⁠お⁠る (NHK)<br>words with it: と⁠＼⁠お⁠る | to do ... completely; to do ... thoroughly / to penetrate; to pierce; to skewer / to permeate; to soak into | 透き通る す⁠き⁠と⁠＼⁠お⁠る (all four)<br>染み通る し⁠み⁠と⁠＼⁠お⁠る (all four)<br>突き通る つ⁠き⁠と⁠＼⁠お⁠る (NHK, 大⁠辞⁠泉, 新⁠明⁠解) |
+| <a name="s0633"></a>～通る<br><sub>日⁠常 11,008</sub><br><sub>Jiten 7,039</sub> | the word alone: と⁠＼⁠お⁠る (NHK)<br>words with it: と⁠＼⁠お⁠る | to do ... completely; to do ... thoroughly / to penetrate; to pierce; to skewer / to permeate; to soak into | 透き通る す⁠き⁠と⁠＼⁠お⁠る <sub>all four</sub><br>染み通る し⁠み⁠と⁠＼⁠お⁠る <sub>all four</sub><br>突き通る つ⁠き⁠と⁠＼⁠お⁠る <sub>NHK, 大⁠辞⁠泉, 新⁠明⁠解</sub> |
 | <a name="s0501"></a>～過ごす<br><sub>日⁠常 11,231</sub><br><sub>Jiten 3,305</sub> | す⁠ご⁠＼⁠す (NHK: 5 of 7 words) | to overdo; to do too much / to ... without acting on it | やり過ごす や⁠り⁠す⁠ご⁠＼⁠す<br>寝過ごす ね⁠す⁠ご⁠＼⁠す<br>乗り過ごす の⁠り⁠す⁠ご⁠＼⁠す<br>Exception: 見過ごす み⁠す⁠ご⁠す⁠￣ / み⁠す⁠ご⁠＼⁠す<br>[all words](lists/VERB-FORMS.md#s0501) |
 | <a name="s2369"></a>～渡る<br><sub>日⁠常 11,601</sub><br><sub>Jiten 2,644</sub> | わ⁠た⁠＼⁠る (NHK: 11 of 11 words) | to extend; to cover; to range; to span | 染み渡る し⁠み⁠わ⁠た⁠＼⁠る<br>知れ渡る し⁠れ⁠わ⁠た⁠＼⁠る<br>行き渡る い⁠き⁠わ⁠た⁠＼⁠る |
 | <a name="s0660"></a>～なさそう・～無さそう<br><sub>日⁠常 11,621</sub><br><sub>Jiten 2,173</sub> | the word alone: な⁠さ⁠そ⁠＼⁠う (NHK) | does not seem; unlikely; improbable | — |
@@ -366,11 +382,11 @@ These are the 88 common ones, the most spoken first. The accent is the one that 
 | <a name="s1562"></a>～澄ます<br><sub>日⁠常 27,165</sub><br><sub>Jiten 8,588</sub> | す⁠ま⁠＼⁠す (NHK: 4 of 5 words) | to clear; to make clear / to strain (one's ears); to listen carefully | 研ぎ澄ます と⁠ぎ⁠す⁠ま⁠＼⁠す / と⁠ぎ⁠す⁠ま⁠す⁠￣<br>取り澄ます と⁠り⁠す⁠ま⁠＼⁠す / と⁠り⁠す⁠ま⁠す⁠￣<br>聞き澄ます き⁠き⁠す⁠ま⁠＼⁠す<br>Exception: 見澄ます み⁠す⁠ま⁠す⁠￣ / み⁠す⁠ま⁠＼⁠す<br>[all words](lists/VERB-FORMS.md#s1562) |
 | <a name="s1335"></a>～ごとく・～如く<br><sub>日⁠常 32,352</sub><br><sub>Jiten 5,036</sub> | ご⁠＼⁠と⁠く (NHK: 2 of 2 words) | like; as | かくの如く か⁠く⁠の⁠ご⁠＼⁠と⁠く<br>きら星の如く き⁠ら⁠ぼ⁠し⁠の⁠ご⁠＼⁠と⁠く<br>[all words](lists/VERB-FORMS.md#s1335) |
 | <a name="s1964"></a>～のめす<br><sub>日⁠常 35,134</sub><br><sub>Jiten 6,304</sub> | の⁠め⁠＼⁠す (NHK: 3 of 3 words) | to do thoroughly | 打ちのめす う⁠ち⁠の⁠め⁠＼⁠す / う⁠ち⁠の⁠め⁠す⁠￣<br>叩きのめす た⁠た⁠き⁠の⁠め⁠＼⁠す<br>ぶちのめす ぶ⁠ち⁠の⁠め⁠＼⁠す / ぶ⁠ち⁠の⁠め⁠す⁠￣ |
-| <a name="s1066"></a>～かねない・～兼ねない<br><sub>日⁠常 36,308</sub><br><sub>Jiten 4,093</sub> | か⁠ね⁠＼⁠な⁠い (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | quite capable of ...; not unlikely to ... | しかねない・仕兼ねない し⁠か⁠ね⁠＼⁠な⁠い (大⁠辞⁠泉) |
+| <a name="s1066"></a>～かねない・～兼ねない<br><sub>日⁠常 36,308</sub><br><sub>Jiten 4,093</sub> | か⁠ね⁠＼⁠な⁠い (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | quite capable of ...; not unlikely to ... | しかねない・仕兼ねない し⁠か⁠ね⁠＼⁠な⁠い <sub>大⁠辞⁠泉</sub> |
 | <a name="s1203"></a>～下す<br><sub>日⁠常 41,862</sub><br><sub>Jiten 4,907</sub> | く⁠だ⁠＼⁠す (NHK: 3 of 4 words) | to do in one go / to let go down; to lower | 飲み下す の⁠み⁠く⁠だ⁠＼⁠す / の⁠み⁠く⁠だ⁠す⁠￣<br>読み下す よ⁠み⁠く⁠だ⁠＼⁠す / よ⁠み⁠く⁠だ⁠す⁠￣<br>書き下す か⁠き⁠く⁠だ⁠＼⁠す / か⁠き⁠く⁠だ⁠す⁠￣<br>Exception: 見下す み⁠く⁠だ⁠す⁠￣ / み⁠く⁠だ⁠＼⁠す |
 | <a name="s0547"></a>～そびれる<br><sub>日⁠常 75,189</sub><br><sub>Jiten 9,660</sub> | そ⁠び⁠れ⁠＼⁠る (NHK: 2 of 2 words) | to miss a chance to do; to fail to do | 言いそびれる い⁠い⁠そ⁠び⁠れ⁠＼⁠る<br>寝そびれる ね⁠そ⁠び⁠れ⁠＼⁠る<br>[all words](lists/VERB-FORMS.md#s0547) |
 | <a name="s1690"></a>～たまえ・～給え<br><sub>Jiten 3,030</sub> | た⁠ま⁠＼⁠え (大⁠辞⁠泉, 三⁠省⁠堂) | please ... | 見たまえ<br>待ちたまえ |
-| <a name="s1334"></a>～ごとき・～如き<br><sub>Jiten 3,493</sub> | ご⁠＼⁠と⁠き (三⁠省⁠堂, 新⁠明⁠解) | like; similar to / something like ...; someone like ... | 生けるが如き い⁠け⁠＼⁠る⁠が ご⁠＼⁠と⁠き (三⁠省⁠堂) |
+| <a name="s1334"></a>～ごとき・～如き<br><sub>Jiten 3,493</sub> | ご⁠＼⁠と⁠き (三⁠省⁠堂, 新⁠明⁠解) | like; similar to / something like ...; someone like ... | 生けるが如き い⁠け⁠＼⁠る⁠が ご⁠＼⁠と⁠き <sub>三⁠省⁠堂</sub> |
 | <a name="s1306"></a>～ことなく・～事無く<br><sub>Jiten 3,728</sub> | 🚩 ことなく (REVIEW ACCENT) | without ... | 休むことなく<br>諦めることなく |
 | <a name="s2094"></a>～伏せる<br><sub>Jiten 5,931</sub> | ふ⁠せ⁠＼⁠る (NHK: 6 of 6 words) | to bring (someone) down; to kill / to place in hiding (e.g. troops for an ambush) | ねじ伏せる ね⁠じ⁠ふ⁠せ⁠＼⁠る / ね⁠じ⁠ふ⁠せ⁠る⁠￣<br>組み伏せる く⁠み⁠ふ⁠せ⁠＼⁠る / く⁠み⁠ふ⁠せ⁠る⁠￣<br>説き伏せる と⁠き⁠ふ⁠せ⁠＼⁠る / と⁠き⁠ふ⁠せ⁠る⁠￣<br>[all words](lists/VERB-FORMS.md#s2094) |
 
@@ -378,7 +394,11 @@ These are the 88 common ones, the most spoken first. The accent is the one that 
 
 ### More grammar points: ～かもしれない, ～ことができる, ～てから
 
-These stand in neither of the tables above. If a dictionary prints the accent for this use, the row has it with its source: ～⁠とき と⁠き⁠＼ (all four). A 🚩 means that no source prints it: the accent still has to be checked. The small line below it is the accent of one word in the phrase, not of the whole phrase. A word in front of the English says that only this word means that: ～⁠ばいい “いい: good”.
+The tables above don’t have these.
+
+- If a dictionary prints the accent for this use, the row has it with its source:<br>～⁠とき と⁠き⁠＼ <sub>all four</sub>
+- 🚩 = no source prints it, so the accent still has to be checked. The small line below it is the accent of one word in the phrase, not of the whole phrase.
+- A word in front of the English = only this word means that: ～⁠ばいい “いい: good”.
 
 The common ones, the most spoken first. The [full list](lists/VERB-FORMS.md#more-grammar-points-after-a-verb-the-full-list) has all 386. Particles like にもかかわらず and かどうか also stand behind verbs. They have a [table on the page Nouns](NOUNS.md#joined-particles-について-として-という).
 
@@ -689,7 +709,7 @@ The common ones, the most spoken first. The [full list](lists/VERB-FORMS.md#more
 
 <sub>Accents: NHK.</sub>
 
-**All common verbs that drop one kana earlier** (36): 入る は⁠＼⁠い⁠る · 帰る か⁠＼⁠え⁠る · 参る ま⁠＼⁠い⁠る · 通る と⁠＼⁠お⁠る · 申す も⁠＼⁠う⁠す · 返す か⁠＼⁠え⁠す · 繰り返す く⁠り⁠か⁠＼⁠え⁠す · 通す と⁠＼⁠お⁠す · 返る か⁠＼⁠え⁠る · 振り返る ふ⁠り⁠か⁠＼⁠え⁠る · 旅する た⁠び⁠＼⁠す⁠る · 持ち帰る も⁠ち⁠か⁠＼⁠え⁠る · 愛す あ⁠＼⁠い⁠す · ひっくり返す ひ⁠っ⁠く⁠り⁠か⁠＼⁠え⁠す · ひっくり返る ひ⁠っ⁠く⁠り⁠か⁠＼⁠え⁠る · 読み返す よ⁠み⁠か⁠＼⁠え⁠す · 若返る わ⁠か⁠が⁠＼⁠え⁠る · 思い返す お⁠も⁠い⁠か⁠＼⁠え⁠す · 裏返す う⁠ら⁠が⁠＼⁠え⁠す · 買い替える か⁠い⁠か⁠＼⁠え⁠る · 生き返る い⁠き⁠か⁠＼⁠え⁠る · 帰す か⁠＼⁠え⁠す · 取り返す と⁠り⁠か⁠＼⁠え⁠す · 透き通る す⁠き⁠と⁠＼⁠お⁠る · 蘇る よ⁠み⁠が⁠＼⁠え⁠る · やり返す や⁠り⁠か⁠＼⁠え⁠す · 引き返す ひ⁠き⁠か⁠＼⁠え⁠す · 割って入る わ⁠っ⁠て⁠は⁠＼⁠い⁠る · 覆す く⁠つ⁠が⁠＼⁠え⁠す · 追い返す お⁠い⁠か⁠＼⁠え⁠す · 溢れかえる あ⁠ふ⁠れ⁠か⁠＼⁠え⁠る · 言い返す い⁠い⁠か⁠＼⁠え⁠す · 聞き返す き⁠き⁠か⁠＼⁠え⁠す · 押し返す お⁠し⁠か⁠＼⁠え⁠す · 静まり返る し⁠ず⁠ま⁠り⁠か⁠＼⁠え⁠る · 翻す ひ⁠る⁠が⁠＼⁠え⁠す
+**All common verbs that drop one kana earlier** (36):<br>入る は⁠＼⁠い⁠る · 帰る か⁠＼⁠え⁠る · 参る ま⁠＼⁠い⁠る · 通る と⁠＼⁠お⁠る · 申す も⁠＼⁠う⁠す · 返す か⁠＼⁠え⁠す · 繰り返す く⁠り⁠か⁠＼⁠え⁠す · 通す と⁠＼⁠お⁠す · 返る か⁠＼⁠え⁠る · 振り返る ふ⁠り⁠か⁠＼⁠え⁠る · 旅する た⁠び⁠＼⁠す⁠る · 持ち帰る も⁠ち⁠か⁠＼⁠え⁠る · 愛す あ⁠＼⁠い⁠す · ひっくり返す ひ⁠っ⁠く⁠り⁠か⁠＼⁠え⁠す · ひっくり返る ひ⁠っ⁠く⁠り⁠か⁠＼⁠え⁠る · 読み返す よ⁠み⁠か⁠＼⁠え⁠す · 若返る わ⁠か⁠が⁠＼⁠え⁠る · 思い返す お⁠も⁠い⁠か⁠＼⁠え⁠す · 裏返す う⁠ら⁠が⁠＼⁠え⁠す · 買い替える か⁠い⁠か⁠＼⁠え⁠る · 生き返る い⁠き⁠か⁠＼⁠え⁠る · 帰す か⁠＼⁠え⁠す · 取り返す と⁠り⁠か⁠＼⁠え⁠す · 透き通る す⁠き⁠と⁠＼⁠お⁠る · 蘇る よ⁠み⁠が⁠＼⁠え⁠る · やり返す や⁠り⁠か⁠＼⁠え⁠す · 引き返す ひ⁠き⁠か⁠＼⁠え⁠す · 割って入る わ⁠っ⁠て⁠は⁠＼⁠い⁠る · 覆す く⁠つ⁠が⁠＼⁠え⁠す · 追い返す お⁠い⁠か⁠＼⁠え⁠す · 溢れかえる あ⁠ふ⁠れ⁠か⁠＼⁠え⁠る · 言い返す い⁠い⁠か⁠＼⁠え⁠す · 聞き返す き⁠き⁠か⁠＼⁠え⁠す · 押し返す お⁠し⁠か⁠＼⁠え⁠す · 静まり返る し⁠ず⁠ま⁠り⁠か⁠＼⁠え⁠る · 翻す ひ⁠る⁠が⁠＼⁠え⁠す
 
 <sub>Accents: all four dictionaries, but 旅する, 割って入る in 三⁠省⁠堂; 愛す, 溢れかえる in NHK, 三⁠省⁠堂, 新⁠明⁠解; 買い替える in NHK, 新⁠明⁠解.</sub>
 
@@ -699,7 +719,7 @@ Two verbs with the same kanji and kana are listed once.
 
 ## Which group is it in?
 
-**Verbs with the same kanji and the same reading of it are nearly always in the same group:** 235 of 249 (94%) pairs of common verbs. 行く い⁠く⁠￣ and い⁠け⁠る⁠￣; 見る み⁠＼⁠る and 見える み⁠え⁠＼⁠る. Exceptions: 食う く⁠＼⁠う and 食らう く⁠ら⁠う⁠￣; 食える く⁠え⁠＼⁠る and 食らう く⁠ら⁠う⁠￣; 食らう く⁠ら⁠う⁠￣ and 食わす く⁠わ⁠＼⁠す; 感じる か⁠ん⁠じ⁠る⁠￣ and 感づく か⁠ん⁠づ⁠＼⁠く; 感ずる か⁠ん⁠ず⁠る⁠￣ and 感づく か⁠ん⁠づ⁠＼⁠く; 積む つ⁠む⁠￣ and 積もる つ⁠も⁠＼⁠る; 広がる ひ⁠ろ⁠が⁠る⁠￣ and 広める ひ⁠ろ⁠め⁠＼⁠る; 広がる ひ⁠ろ⁠が⁠る⁠￣ and 広まる ひ⁠ろ⁠ま⁠＼⁠る; 広げる ひ⁠ろ⁠げ⁠る⁠￣ and 広める ひ⁠ろ⁠め⁠＼⁠る; 広げる ひ⁠ろ⁠げ⁠る⁠￣ and 広まる ひ⁠ろ⁠ま⁠＼⁠る; 照れる て⁠れ⁠＼⁠る and 照らす て⁠ら⁠す⁠￣; 暴れる あ⁠ば⁠れ⁠る⁠￣ and 暴く あ⁠ば⁠＼⁠く; 及ぶ お⁠よ⁠ぶ⁠￣ and 及ぼす お⁠よ⁠ぼ⁠＼⁠す; 駆ける か⁠け⁠＼⁠る and 駆る か⁠る⁠￣.
+**Verbs with the same kanji and the same reading of it are nearly always in the same group:** 235 of 249 (94%) pairs of common verbs.<br>行く い⁠く⁠￣ and い⁠け⁠る⁠￣ · 見る み⁠＼⁠る and 見える み⁠え⁠＼⁠る<br>Exceptions:<br>食う く⁠＼⁠う and 食らう く⁠ら⁠う⁠￣ · 食える く⁠え⁠＼⁠る and 食らう く⁠ら⁠う⁠￣ · 食らう く⁠ら⁠う⁠￣ and 食わす く⁠わ⁠＼⁠す · 感じる か⁠ん⁠じ⁠る⁠￣ and 感づく か⁠ん⁠づ⁠＼⁠く · 感ずる か⁠ん⁠ず⁠る⁠￣ and 感づく か⁠ん⁠づ⁠＼⁠く · 積む つ⁠む⁠￣ and 積もる つ⁠も⁠＼⁠る · 広がる ひ⁠ろ⁠が⁠る⁠￣ and 広める ひ⁠ろ⁠め⁠＼⁠る · 広がる ひ⁠ろ⁠が⁠る⁠￣ and 広まる ひ⁠ろ⁠ま⁠＼⁠る · 広げる ひ⁠ろ⁠げ⁠る⁠￣ and 広める ひ⁠ろ⁠め⁠＼⁠る · 広げる ひ⁠ろ⁠げ⁠る⁠￣ and 広まる ひ⁠ろ⁠ま⁠＼⁠る · 照れる て⁠れ⁠＼⁠る and 照らす て⁠ら⁠す⁠￣ · 暴れる あ⁠ば⁠れ⁠る⁠￣ and 暴く あ⁠ば⁠＼⁠く · 及ぶ お⁠よ⁠ぶ⁠￣ and 及ぼす お⁠よ⁠ぼ⁠＼⁠す · 駆ける か⁠け⁠＼⁠る and 駆る か⁠る⁠￣
 
 新⁠明⁠解 says there is no real rule for simple verbs, but it lists these tendencies:
 
@@ -739,7 +759,7 @@ In the traditional rule, the first verb decides the accent. Today most compound 
 | Adjective + verb | Usually accented | 青ざめる あ⁠お⁠ざ⁠め⁠＼⁠る, 長引く な⁠が⁠び⁠＼⁠く |
 | Noun + verb, 4 kana or more | Usually accented | 手伝う て⁠つ⁠だ⁠＼⁠う, 気遣う き⁠づ⁠か⁠＼⁠う, 傷付ける き⁠ず⁠つ⁠け⁠＼⁠る, 横切る よ⁠こ⁠ぎ⁠＼⁠る |
 
-**～⁠ていく and ～⁠てくる:** kezi gives two words in which the first verb loses its drop: も⁠っ⁠て⁠い⁠く⁠￣, も⁠っ⁠て⁠く⁠＼⁠る.
+**～⁠ていく and ～⁠てくる:** kezi gives two words in which the first verb loses its drop:<br>も⁠っ⁠て⁠い⁠く⁠￣ · も⁠っ⁠て⁠く⁠＼⁠る
 
 <sub>Source: 新⁠明⁠解 rules 45 (pp. 60–61) and 46 (p. 61) · kezi, “Changes to verbs when combined”. Accents: NHK.</sub>
 

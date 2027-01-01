@@ -6,13 +6,30 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-**使い分け:** some words change their accent with the way you use them. 一番 is い⁠ち⁠＼⁠ば⁠ん for “number one”, but in 一番大きい “the biggest” it is い⁠ち⁠ば⁠ん⁠￣ (NHK). **The main rule:** a noun that drops at its end goes flat when you use it as an adverb. As an adverb it says when, how or how many, and no particle follows it: 二人で会う ふ⁠た⁠り⁠＼, but 二人来る ふ⁠た⁠り⁠￣ (NHK).
+**使い分け:** some words change their accent with the way you use them.
 
-**On this page:** the trends, and in seven groups the 545 colloquial words: the ones among the 20,000 most common words of our two [frequency lists](SOURCES.md#the-numbers). The **[full list](lists/ACCENT-BY-USE-LIST-1-COMMON.md)** has all 919 in two parts, the most common first, with what every dictionary says.
+- 一番 “number one” い⁠ち⁠＼⁠ば⁠ん → 一番大きい “the biggest” い⁠ち⁠ば⁠ん⁠￣ <sub>NHK</sub>
 
-**Jump to:** [The trends](#the-trends) · **[Colloquial words](#colloquial-words)** (545): [Noun or adverb](#noun-or-adverb) (130) · [Different meanings of one word](#different-meanings-of-one-word) (200) · [Two words with one spelling](#two-words-with-one-spelling) (22) · [Sound words](#sound-words) (103) · [Alone, after another word, or as an ending](#alone-after-another-word-or-as-an-ending) (57) · [Other differences in use](#other-differences-in-use) (24) · [Before だ, の, な, に or と](#before-だ-の-な-に-or-と) (9) · [Full lists](#full-lists)
+**The main rule:** a noun that drops at its end goes flat when you use it as an adverb. As an adverb it says when, how or how many, and no particle follows it.
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · — nothing in the sources · 「 」 = an example of the dictionary that stands after it; a longer word in an example (鬼退治) can have another accent · 🚩 with (大⁠辞⁠林) = this note comes from 大⁠辞⁠林, so it still has to be checked. The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- あ⁠あ⁠＼ → あ⁠あ⁠￣<br>二人で会う ふ⁠た⁠り⁠＼ → 二人来る ふ⁠た⁠り⁠￣ <sub>NHK</sub>
+
+This page has 563 colloquial words in seven groups: the ones among the 20,000 most common words of our two [frequency lists](SOURCES.md#the-numbers). The **[full list](lists/ACCENT-BY-USE-LIST-1-COMMON.md)** has all 937 in two parts, the most common first, with what every dictionary says.
+
+**Jump to:** [The trends](#the-trends) · **[Colloquial words](#colloquial-words)** (563): [Noun or adverb](#noun-or-adverb) (132) · [Different meanings of one word](#different-meanings-of-one-word) (203) · [Two words with one spelling](#two-words-with-one-spelling) (35) · [Sound words](#sound-words) (103) · [Alone, after another word, or as an ending](#alone-after-another-word-or-as-an-ending) (57) · [Other differences in use](#other-differences-in-use) (24) · [Before だ, の, な, に or と](#before-だ-の-な-に-or-と) (9) · [Full lists](#full-lists)
+
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- — nothing in the sources
+- 「 」 = an example of the dictionary that stands after it; a longer word in an example (鬼退治) can have another accent
+- 🚩 with (大⁠辞⁠林) = this note comes from 大⁠辞⁠林, so it still has to be checked.
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+
+</details>
 
 ## The trends
 
@@ -20,16 +37,16 @@ Each trend is counted twice: with the common words (the ones among the first 20,
 
 | What happens | Common words | All words | Examples |
 |---|---|---|---|
-| **A noun that drops at its end** (二人, 明日): flat when you use it as an adverb | 68 of 71 (96%) | 91 of 94 (97%) | また: ま⁠た⁠￣ 「また伺います」 / ま⁠た⁠＼ 「またの機会に行きましょう」 (NHK)<br>二人: ふ⁠た⁠り⁠＼ 「二人で会う」 / ふ⁠た⁠り⁠￣ 「二人来る」 (NHK)<br>明日: あ⁠し⁠た⁠＼ 「明日は晴れる」 / あ⁠し⁠た⁠￣ 「明日そちらに向かう」 (NHK) |
-| **A noun that drops right before a last ん, ー or long vowel** (半分, 昨日): flat too when you use it as an adverb | 19 of 21 (90%) | 25 of 27 (93%) | そう: そ⁠＼⁠う 「あ，そう」 / そ⁠う⁠￣ 「そういう」 (NHK)<br>こう: こ⁠＼⁠う 「こうだ」 / こ⁠う⁠￣ 「こうする」 (NHK)<br>一旦: い⁠っ⁠た⁠ん⁠￣ 「一旦会社に戻る」 (NHK) |
-| **A sound word as an adverb** (ふわふわ): the drop comes after its first kana | 99 of 101 (98%) | 174 of 181 (96%) | ギリギリ: ギ⁠＼⁠リ⁠ギ⁠リ 「ギリギリ締めつける」 / ギ⁠リ⁠ギ⁠リ⁠￣ 「ギリギリで間に合う」 (NHK)<br>ごちゃごちゃ: ご⁠ち⁠ゃ⁠ご⁠ち⁠ゃ⁠￣ 「ごちゃごちゃになる」 / ご⁠＼⁠ち⁠ゃ⁠ご⁠ち⁠ゃ 「ごちゃごちゃ言う」 (NHK)<br>パンパン: パ⁠ン⁠パ⁠ン⁠￣ 「パンパンに膨らむ」 / パ⁠＼⁠ン⁠パ⁠ン 「パンパン打つ」 (NHK) |
-| **A sound word before だ, な, に or の:** flat | 83 of 83 (100%) | 152 of 152 (100%) | スカスカ: ス⁠＼⁠カ⁠ス⁠カ 「茨など生いしげりて…スカスカと切って払いて」 / ス⁠カ⁠ス⁠カ⁠￣ 「水気のないスカスカな大根」 (大⁠辞⁠泉)<br>ガチャガチャ: ガ⁠＼⁠チ⁠ャ⁠ガ⁠チ⁠ャ 「鍵束をガチャガチャいわせる」 (NHK)<br>ガンガン: ガ⁠＼⁠ン⁠ガ⁠ン 「ガンガン鳴らす」 (NHK) |
+| **A noun that drops at its end** (二人, 明日): flat when you use it as an adverb<br>あ⁠あ⁠＼ → あ⁠あ⁠￣ | 68 of 71 (96%) | 91 of 94 (97%) | また: ま⁠た⁠￣ 「また伺います」 / ま⁠た⁠＼ 「またの機会に行きましょう」 <sub>NHK</sub><br>二人: ふ⁠た⁠り⁠＼ 「二人で会う」 / ふ⁠た⁠り⁠￣ 「二人来る」 <sub>NHK</sub><br>明日: あ⁠し⁠た⁠＼ 「明日は晴れる」 / あ⁠し⁠た⁠￣ 「明日そちらに向かう」 <sub>NHK</sub> |
+| **A noun that drops right before a last ん, ー or long vowel** (半分, 昨日): flat too when you use it as an adverb<br>あ⁠あ⁠＼⁠ん → あ⁠あ⁠ん⁠￣ | 19 of 21 (90%) | 25 of 27 (93%) | そう: そ⁠＼⁠う 「あ，そう」 / そ⁠う⁠￣ 「そういう」 <sub>NHK</sub><br>こう: こ⁠＼⁠う 「こうだ」 / こ⁠う⁠￣ 「こうする」 <sub>NHK</sub><br>一旦: い⁠っ⁠た⁠ん⁠￣ 「一旦会社に戻る」 <sub>NHK</sub> |
+| **A sound word as an adverb** (ふわふわ): the drop comes after its first kana<br>あ⁠＼⁠い⁠あ⁠い | 99 of 101 (98%) | 174 of 181 (96%) | ギリギリ: ギ⁠＼⁠リ⁠ギ⁠リ 「ギリギリ締めつける」 / ギ⁠リ⁠ギ⁠リ⁠￣ 「ギリギリで間に合う」 <sub>NHK</sub><br>ごちゃごちゃ: ご⁠ち⁠ゃ⁠ご⁠ち⁠ゃ⁠￣ 「ごちゃごちゃになる」 / ご⁠＼⁠ち⁠ゃ⁠ご⁠ち⁠ゃ 「ごちゃごちゃ言う」 <sub>NHK</sub><br>パンパン: パ⁠ン⁠パ⁠ン⁠￣ 「パンパンに膨らむ」 / パ⁠＼⁠ン⁠パ⁠ン 「パンパン打つ」 <sub>NHK</sub> |
+| **A sound word before だ, な, に or の:** flat<br>あ⁠い⁠あ⁠い⁠￣ | 83 of 83 (100%) | 152 of 152 (100%) | スカスカ: ス⁠＼⁠カ⁠ス⁠カ 「茨など生いしげりて…スカスカと切って払いて」 / ス⁠カ⁠ス⁠カ⁠￣ 「水気のないスカスカな大根」 <sub>大⁠辞⁠泉</sub><br>ガチャガチャ: ガ⁠＼⁠チ⁠ャ⁠ガ⁠チ⁠ャ 「鍵束をガチャガチャいわせる」 <sub>NHK</sub><br>ガンガン: ガ⁠＼⁠ン⁠ガ⁠ン 「ガンガン鳴らす」 <sub>NHK</sub> |
 
 **Exceptions among the common words**, the most common first
 
-- **A noun that drops at its end:** ただいま: た⁠だ⁠＼⁠い⁠ま 「ただいま参ります」 / た⁠だ⁠い⁠ま⁠＼ あいさつ (NHK) · つまり: つ⁠ま⁠り⁠＼ 「水道のつまり」 / つ⁠＼⁠ま⁠り 結局 (NHK) · パクリ: パ⁠ク⁠＼⁠リ / パ⁠ク⁠リ⁠＼ 「パクリと食べる」 (NHK)
-- **A noun that drops right before a last ん, ー or long vowel:** もう: も⁠＼⁠う / も⁠う⁠￣ 「もうだめだ」 / も⁠う⁠￣ 「もう一度」 (NHK) · 勢い: い⁠き⁠お⁠＼⁠い 「勢いがいい」 / い⁠き⁠お⁠＼⁠い / い⁠き⁠お⁠い⁠￣ 「勢い…することになった」 (NHK)
-- **A sound word as an adverb:** ぼちぼち: ぼ⁠＼⁠ち⁠ぼ⁠ち 「ぼちぼち始まる」 (NHK) · グリグリ: グ⁠リ⁠グ⁠リ⁠￣ / グ⁠リ⁠グ⁠リ⁠＼ 「グリグリが出来る」 / グ⁠＼⁠リ⁠グ⁠リ 「つぼをグリグリ押す」 (NHK)
+- **A noun that drops at its end:** ただいま: た⁠だ⁠＼⁠い⁠ま 「ただいま参ります」 / た⁠だ⁠い⁠ま⁠＼ あいさつ <sub>NHK</sub> · つまり: つ⁠ま⁠り⁠＼ 「水道のつまり」 / つ⁠＼⁠ま⁠り 結局 (NHK) · パクリ: パ⁠ク⁠＼⁠リ / パ⁠ク⁠リ⁠＼ 「パクリと食べる」 <sub>NHK</sub>
+- **A noun that drops right before a last ん, ー or long vowel:** もう: も⁠＼⁠う / も⁠う⁠￣ 「もうだめだ」 / も⁠う⁠￣ 「もう一度」 <sub>NHK</sub> · 勢い: い⁠き⁠お⁠＼⁠い 「勢いがいい」 / い⁠き⁠お⁠＼⁠い / い⁠き⁠お⁠い⁠￣ 「勢い…することになった」 <sub>NHK</sub>
+- **A sound word as an adverb:** ぼちぼち: ぼ⁠＼⁠ち⁠ぼ⁠ち 「ぼちぼち始まる」 <sub>NHK</sub> · グリグリ: グ⁠リ⁠グ⁠リ⁠￣ / グ⁠リ⁠グ⁠リ⁠＼ 「グリグリが出来る」 / グ⁠＼⁠リ⁠グ⁠リ 「つぼをグリグリ押す」 <sub>NHK</sub>
 
 ### Noun or adverb: the common pairs
 
@@ -67,16 +84,21 @@ These common words have a drop as an adverb and are flat in another use. [Sound 
 
 ## Colloquial words
 
-545 words, the most spoken first in each group. Under a word stands its place in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”): a small number is common. The order follows 日常. 🚩 behind the number = probably less common than 日常 says: every other list has it much further back ([more](SOURCES.md#the-numbers)). In brackets: the reading the numbers belong to, such as あした for 明日 read あす.
+563 words, the most spoken first in each group. The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)). In brackets: the reading the numbers belong to, such as あした for 明日 read あす.
 
 - A word is here only if a dictionary says which accent goes with which use. Verbs are not in this list.
-- One row for each meaning, with every accent that the dictionaries print for it. “For every use” = dictionaries that print one accent for all uses. A word in front of a meaning (“男一匹 (おとこいっぴき): shining example of a man”) is the word that the dictionary uses in its example or explanation; the English is the meaning of that word. “Set phrases” = phrases that have an entry of their own with another accent.
-- An empty first cell = still the same word. An empty cell under “Meaning” = the same meaning as above; — = JMdict has no English for this use. 「 」 is a printed example. “ / ” between two accents = both are fine, the dictionary prints the left one first; between two meanings = both have this accent.
+- There is one row for each meaning, with every accent that the dictionaries print for it.
+- “For every use” = dictionaries that print one accent for all uses. A word in front of a meaning (“男一匹 (おとこいっぴき): shining example of a man”) is the word that the dictionary uses in its example or explanation; the English is the meaning of that word.
+- “Set phrases” = phrases that have an entry of their own with another accent.
+- An empty first cell = still the same word. An empty cell under “Meaning” = the same meaning as above.
+- — = JMdict has no English for this use.
+- 「 」 = a printed example.
+- “ / ” between two accents = both are fine, and the dictionary prints the left one first. Between two meanings = both have this accent.
 - Only the everyday meanings and one or two examples are given. Everything else is in the [full lists](#full-lists).
 
 ### Noun or adverb
 
-One accent as a noun, another as an adverb. 130 words, the most common first.
+One accent as a noun, another as an adverb. 132 words, the most common first.
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
@@ -92,11 +114,11 @@ One accent as a noun, another as an adverb. 130 words, the most common first.
 |  | そ⁠＼⁠う (all four) | so; the same; that's the case / so? | interjection 「あ，そう」 (NHK) |
 | <a name="u0002"></a>ああ<br><sub>日⁠常 92 (嗚⁠呼)</sub><br><sub>Jiten 69</sub> | あ⁠あ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | like that; so | 「ああ言う」 (NHK)<br>adverb (三⁠省⁠堂) |
 |  | あ⁠＼⁠あ (三⁠省⁠堂, 新⁠明⁠解) |  | before は / も / だ 「ああも高いとは」 (三⁠省⁠堂) |
-|  | For every use: あ⁠あ⁠￣ (大⁠辞⁠泉) |  | ああ (ah!; oh!; alas!) is another word: あ⁠＼⁠あ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>Set phrases: ああだこうだ あ⁠あ⁠だ⁠こ⁠＼⁠う⁠だ (大⁠辞⁠泉) / あ⁠＼⁠あ⁠だ こ⁠＼⁠う⁠だ (大⁠辞⁠泉 2nd, 三⁠省⁠堂) |
+|  | For every use: あ⁠あ⁠￣ (大⁠辞⁠泉) |  | ああ (ah!; oh!; alas!) is another word: あ⁠＼⁠あ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub><br>Set phrases: ああだこうだ あ⁠あ⁠だ⁠こ⁠＼⁠う⁠だ <sub>大⁠辞⁠泉</sub> / あ⁠＼⁠あ⁠だ こ⁠＼⁠う⁠だ <sub>大⁠辞⁠泉 2nd, 三⁠省⁠堂</sub> |
 | <a name="u0003"></a>こう・斯う<br><sub>日⁠常 123</sub><br><sub>Jiten 222</sub> | こ⁠＼⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解) | in this way; like this; so; thus / this (much); so | 「こうだ」 (NHK)<br>before は / も / だ 「こうも雨が続くとは」 (三⁠省⁠堂) |
 |  | こ⁠う⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | in this way; like this; so; thus / this (much); so | 「こうする」 (NHK)<br>adverb (三⁠省⁠堂) |
 |  | こ⁠う⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | uh; er; mm; well | interjection 「何かこう、もやもやするね」 (三⁠省⁠堂) |
-|  | For every use: こ⁠う⁠￣ (大⁠辞⁠泉) |  | こ⁠う⁠￣ spoken, one meaning (三⁠省⁠堂)<br>Set phrases: ああだこうだ あ⁠あ⁠だ⁠こ⁠＼⁠う⁠だ (大⁠辞⁠泉) / あ⁠＼⁠あ⁠だ こ⁠＼⁠う⁠だ (大⁠辞⁠泉 2nd, 三⁠省⁠堂) |
+|  | For every use: こ⁠う⁠￣ (大⁠辞⁠泉) |  | こ⁠う⁠￣ spoken, one meaning (三⁠省⁠堂)<br>Set phrases: ああだこうだ あ⁠あ⁠だ⁠こ⁠＼⁠う⁠だ <sub>大⁠辞⁠泉</sub> / あ⁠＼⁠あ⁠だ こ⁠＼⁠う⁠だ <sub>大⁠辞⁠泉 2nd, 三⁠省⁠堂</sub> |
 | <a name="u0004"></a>多分<br>たぶん<br><sub>日⁠常 126</sub><br><sub>Jiten 1,304</sub> | た⁠＼⁠ぶ⁠ん (all four) | probably; likely; perhaps; maybe | 「多分行けると思う」 (NHK)<br>adverb 「多分雨だろう」 (大⁠辞⁠泉) |
 |  | た⁠ぶ⁠ん⁠￣ (all four) | a lot of; much; many; considerable; large (amount); generous | 「ご祝儀を多分に頂く」 (NHK)<br>noun, with だ/な 「多分な寄付にあずかる」 (大⁠辞⁠泉) |
 |  |  |  | た⁠ぶ⁠ん⁠￣ literary (三⁠省⁠堂) |
@@ -105,7 +127,7 @@ One accent as a noun, another as an adverb. 130 words, the most common first.
 |  | ま⁠た⁠￣ (三⁠省⁠堂, 新⁠明⁠解)<br>ま⁠＼⁠た (新⁠明⁠解 2nd) | and; in addition; besides; moreover; furthermore | conjunction 「画家でもあり、また俳人でもあった」 (三⁠省⁠堂) |
 |  | ま⁠た⁠￣ (新⁠明⁠解)<br>ま⁠＼⁠た (新⁠明⁠解 2nd) | or; otherwise | conjunction 「浅草に行って映画を見た。また帰りに上野にも寄ってみた」 (新⁠明⁠解) |
 |  | For every use: ま⁠た⁠＼ (大⁠辞⁠泉)<br>ま⁠た⁠￣ (大⁠辞⁠泉 2nd) | Other meanings: indirect |  |
-|  |  |  | Set phrases: 又の日 ま⁠た⁠＼⁠の⁠ひ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) · 又の名 ま⁠た⁠＼⁠の⁠な (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / ま⁠た⁠の⁠な⁠￣ (NHK 2nd) |
+|  |  |  | Set phrases: 又の日 ま⁠た⁠＼⁠の⁠ひ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂</sub> · 又の名 ま⁠た⁠＼⁠の⁠な <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂</sub> / ま⁠た⁠の⁠な⁠￣ <sub>NHK 2nd</sub> |
 | <a name="u0005"></a>みんな・皆・皆んな・皆な<br><sub>日⁠常 160</sub><br><sub>Jiten 119</sub> | み⁠ん⁠な⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | everyone; everybody; all | noun 「みんなが集まる」 (NHK) |
 |  | み⁠ん⁠な⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | everyone; everybody; all / everything; all | adverb 「家族がみんな集まる」 (NHK)<br>adverb 「ごちそうはみんなたいらげた」 (三⁠省⁠堂) |
 |  | み⁠ん⁠な⁠＼ (NHK, 三⁠省⁠堂) | everything; all | noun (NHK, 三⁠省⁠堂) |
@@ -142,7 +164,7 @@ One accent as a noun, another as an adverb. 130 words, the most common first.
 |  | い⁠っ⁠た⁠＼⁠ん (大⁠辞⁠泉) |  | noun 「一旦は中止と決まっていた」 (大⁠辞⁠泉) |
 | <a name="u0012"></a>昨日・きのう<br><sub>日⁠常 516</sub><br><sub>Jiten 380</sub> | き⁠の⁠＼⁠う (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | yesterday | noun 「昨日まで留守にしていた」 (NHK) |
 |  | き⁠の⁠う⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) |  | adverb 「昨日渋谷で会った」 (NHK) |
-|  | For every use: き⁠の⁠＼⁠う (三⁠省⁠堂) |  | 🚩 also flat as an adverb (大⁠辞⁠林)<br>Set phrases: 昨日の今日 き⁠の⁠う⁠の⁠き⁠ょ⁠＼⁠う (三⁠省⁠堂) |
+|  | For every use: き⁠の⁠＼⁠う (三⁠省⁠堂) |  | 🚩 also flat as an adverb (大⁠辞⁠林)<br>Set phrases: 昨日の今日 き⁠の⁠う⁠の⁠き⁠ょ⁠＼⁠う <sub>三⁠省⁠堂</sub> |
 | <a name="u0334"></a>かなり・可なり<br><sub>日⁠常 530</sub><br><sub>Jiten 616</sub> | か⁠＼⁠な⁠り (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | considerably; fairly; quite; rather; pretty | adverb, with だ/な 「かなりな収入がある」 (大⁠辞⁠泉) |
 |  | か⁠＼ な⁠＼⁠り (新⁠明⁠解) | — | してもよろしい (新⁠明⁠解) |
 |  | For every use: か⁠＼⁠な⁠り (NHK) |  |  |
@@ -265,7 +287,7 @@ One accent as a noun, another as an adverb. 130 words, the most common first.
 |  | For every use: め⁠＼⁠ち⁠ゃ (NHK, 新⁠明⁠解) |  |  |
 | <a name="u0038"></a>鬼<br>おに<br><sub>日⁠常 2,691</sub><br><sub>Jiten 2,193</sub> | お⁠に⁠＼ (三⁠省⁠堂, 新⁠明⁠解) | ogre; demon; oni / it (in a game of tag, hide-and-seek, etc.); seeker; chaser; tagger; tigger | noun 「鬼退治」 (三⁠省⁠堂) |
 |  | お⁠に⁠￣ (三⁠省⁠堂) | very; extremely; super- | adverb 「鬼かっこいい」 (三⁠省⁠堂) |
-|  | For every use: お⁠に⁠＼ (NHK, 大⁠辞⁠泉) |  | お⁠に⁠＼ slang/informal, one meaning (三⁠省⁠堂)<br>お⁠に⁠￣ slang/informal (三⁠省⁠堂)<br>Set phrases: 鬼は外福は内 お⁠に⁠は⁠＼⁠そ⁠と ふ⁠く⁠は⁠＼⁠う⁠ち (大⁠辞⁠泉) |
+|  | For every use: お⁠に⁠＼ (NHK, 大⁠辞⁠泉) |  | お⁠に⁠＼ slang/informal, one meaning (三⁠省⁠堂)<br>お⁠に⁠￣ slang/informal (三⁠省⁠堂)<br>Set phrases: 鬼は外福は内 お⁠に⁠は⁠＼⁠そ⁠と ふ⁠く⁠は⁠＼⁠う⁠ち <sub>大⁠辞⁠泉</sub> |
 | <a name="u0046"></a>つまり・詰まり・詰り<br><sub>日⁠常 2,773</sub><br><sub>Jiten 410</sub> | つ⁠＼⁠ま⁠り (NHK, 三⁠省⁠堂, 新⁠明⁠解) | that is to say; that is; in other words; I mean; that (this, it) means / in short; in brief; to sum up; ultimately; in the end; in the long run; when all is said and done; what it all comes down to; when you get right down to it; basically | adverb, conjunction 「弟の子、つまりおいに当たる」 (三⁠省⁠堂) |
 |  | つ⁠ま⁠り⁠＼ (NHK, 三⁠省⁠堂) | clogging; obstruction; stuffing; (degree of) blockage | 「水道のつまり」 (NHK)<br>noun 「排水溝のつまり」 (三⁠省⁠堂) |
 |  | For every use: つ⁠＼⁠ま⁠り (大⁠辞⁠泉) |  |  |
@@ -312,7 +334,7 @@ One accent as a noun, another as an adverb. 130 words, the most common first.
 | <a name="u0360"></a>この上・此の上・此上<br>このうえ<br><sub>日⁠常 3,848</sub><br><sub>Jiten 8,950</sub> | こ⁠の⁠う⁠え⁠￣ (NHK, 三⁠省⁠堂) | (any) more; further; in addition (to this); on top of this | 「この上ない」 (NHK)<br>adverb 「この上税金を引かれたらもうけはなくなる」 (三⁠省⁠堂) |
 |  | こ⁠の⁠う⁠え⁠＼ (新⁠明⁠解) | (any) more; further; in addition (to this); on top of this / at this stage; now; now that things have come to this | 「この上は一刻も早く帰ってほしい」 (新⁠明⁠解) |
 |  | こ⁠の⁠う⁠え⁠￣ (新⁠明⁠解) | at this stage; now; now that things have come to this | adverb (新⁠明⁠解) |
-|  | For every use: こ⁠の⁠う⁠え⁠￣ (大⁠辞⁠泉) |  | Set phrases: この上は こ⁠の⁠う⁠え⁠＼⁠は (三⁠省⁠堂) |
+|  | For every use: こ⁠の⁠う⁠え⁠￣ (大⁠辞⁠泉) |  | Set phrases: この上は こ⁠の⁠う⁠え⁠＼⁠は <sub>三⁠省⁠堂</sub> |
 | <a name="u0350"></a>十月<br>じゅうがつ<br><sub>日⁠常 3,940</sub><br><sub>Jiten 7,817</sub> | じ⁠ゅ⁠う⁠が⁠つ⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | October / tenth month of the lunar calendar | noun 「十月になる」 (NHK) |
 |  | じ⁠ゅ⁠う⁠が⁠つ⁠￣ (NHK, 新⁠明⁠解) |  | adverb 「十月行われる伝統行事」 (NHK) |
 |  | For every use: じ⁠ゅ⁠う⁠が⁠つ⁠＼ (大⁠辞⁠泉) |  | 🚩 also flat as an adverb (大⁠辞⁠林) |
@@ -445,11 +467,14 @@ One accent as a noun, another as an adverb. 130 words, the most common first.
 |  | な⁠か⁠ば⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | half (e.g. done, jokingly); partly; in part; partially | adverb 「半ばあきらめる」 (三⁠省⁠堂) |
 |  | な⁠か⁠ば⁠￣ (三⁠省⁠堂) | mostly; almost; nearly |  |
 |  | For every use: な⁠か⁠ば⁠＼ (NHK, 大⁠辞⁠泉)<br>な⁠か⁠ば⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd)<br>な⁠か⁠＼⁠ば (NHK 3rd, 大⁠辞⁠泉 3rd) |  |  |
+| <a name="u0937"></a>危機一髪<br>ききいっぱつ<br><sub>日⁠常 15,902</sub><br><sub>Jiten 28,872</sub> | き⁠＼⁠き い⁠っ⁠ぱ⁠つ⁠＼ (新⁠明⁠解) | by a hair's breadth; in the nick of time; touch and go; close call; critical moment | noun (新⁠明⁠解) |
+|  | き⁠＼⁠き い⁠っ⁠ぱ⁠つ⁠￣ (新⁠明⁠解) |  | adverb (新⁠明⁠解) |
+|  | For every use: き⁠＼⁠き い⁠っ⁠ぱ⁠つ⁠＼ (NHK, 三⁠省⁠堂)<br>き⁠き⁠＼ い⁠っ⁠ぱ⁠つ⁠＼ (NHK 2nd)<br>き⁠＼⁠き い⁠っ⁠ぱ⁠つ⁠￣ (大⁠辞⁠泉) |  |  |
 | <a name="u0287"></a>一段<br>いちだん<br><sub>日⁠常 17,507</sub><br><sub>Jiten 4,971</sub> | い⁠ち⁠だ⁠ん⁠￣ (all four) | even more; still more; much more; further | 「一段とよい」 (NHK)<br>adverb 「一段りっぱになった」 (大⁠辞⁠泉) |
 |  | い⁠ち⁠＼⁠だ⁠ん (all four) | one step; one rung; one level; one grade; one rank | 「階段を一段のぼる」 (NHK)<br>noun 「段位が一段上がる」 (大⁠辞⁠泉) |
 | <a name="u0355"></a>いっとき・一時<br><sub>日⁠常 17,785</sub><br><sub>Jiten 11,854</sub> | い⁠っ⁠と⁠き⁠＼ (all four) | a (short) time; a while; moment / one time (in the past); a period; former times | noun 「いっときはどうなることかと心配したが…」 (NHK) |
 |  | い⁠っ⁠と⁠き⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) |  | adverb 「いっとき会社を休む」 (NHK) |
-|  |  |  | Set phrases: 一時に い⁠っ⁠と⁠＼⁠き⁠に (三⁠省⁠堂) · 一時も い⁠っ⁠と⁠き⁠＼⁠も (NHK) / い⁠っ⁠と⁠き⁠も⁠￣ (NHK 2nd) / い⁠っ⁠と⁠＼⁠き⁠も (NHK 3rd) |
+|  |  |  | Set phrases: 一時に い⁠っ⁠と⁠＼⁠き⁠に <sub>三⁠省⁠堂</sub> · 一時も い⁠っ⁠と⁠き⁠＼⁠も <sub>NHK</sub> / い⁠っ⁠と⁠き⁠も⁠￣ <sub>NHK 2nd</sub> / い⁠っ⁠と⁠＼⁠き⁠も <sub>NHK 3rd</sub> |
 | <a name="u0289"></a>一滴<br>いってき<br><sub>日⁠常 19,588</sub><br><sub>Jiten 6,471</sub> | い⁠っ⁠て⁠き⁠＼ (NHK) | one drop (of fluid) | noun 「この一滴が命を救う」 (NHK) |
 |  | い⁠っ⁠て⁠き⁠￣ (NHK) |  | adverb 「一滴垂らす」 (NHK) |
 |  | For every use: い⁠っ⁠て⁠き⁠＼ (大⁠辞⁠泉)<br>い⁠っ⁠て⁠き⁠￣ (新⁠明⁠解) |  |  |
@@ -496,6 +521,9 @@ One accent as a noun, another as an adverb. 130 words, the most common first.
 | <a name="u0307"></a>一節<br>いっせつ<br><sub>日⁠常 41,040</sub><br><sub>Jiten 19,963</sub> | い⁠っ⁠せ⁠つ⁠＼ (NHK, 三⁠省⁠堂)<br>い⁠っ⁠せ⁠つ⁠￣ (NHK 2nd) | one passage; one paragraph; one stanza; one verse; one section (of a piece of music); one syllable | noun 「小説の一節を朗読する」 (NHK) |
 |  | い⁠っ⁠せ⁠つ⁠￣ (NHK) |  | adverb 「一節読み聞かせる」 (NHK) |
 |  | For every use: い⁠っ⁠せ⁠つ⁠＼ (大⁠辞⁠泉) |  | 🚩 also flat as an adverb (大⁠辞⁠林) |
+| <a name="u0938"></a>思うまま・思う儘<br>おもうまま<br><sub>日⁠常 45,915</sub><br><sub>Jiten 16,846</sub> | お⁠も⁠＼⁠う ま⁠ま⁠＼ (新⁠明⁠解) | as one wishes; as one pleases; to one's heart's content | noun (新⁠明⁠解) |
+|  | お⁠も⁠＼⁠う ま⁠ま⁠￣ (新⁠明⁠解) |  | adverb (新⁠明⁠解) |
+|  | For every use: お⁠も⁠＼⁠う ま⁠ま⁠＼ (NHK) |  |  |
 | <a name="u0340"></a>いささか・聊か・些か<br><sub>日⁠常 47,919</sub><br><sub>Jiten 6,506</sub> | い⁠さ⁠＼⁠さ⁠か (大⁠辞⁠泉) | a little; a bit; somewhat; slightly; rather | with だ/な 「いささかな蓄えはある」 (大⁠辞⁠泉) |
 |  | い⁠さ⁠さ⁠か⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>い⁠さ⁠＼⁠さ⁠か (新⁠明⁠解 2nd) |  | adverb 「この問題はいささか難しい」 (大⁠辞⁠泉) |
 |  | For every use: い⁠さ⁠＼⁠さ⁠か (NHK)<br>い⁠さ⁠さ⁠か⁠￣ (NHK 2nd) |  |  |
@@ -513,7 +541,7 @@ One accent as a noun, another as an adverb. 130 words, the most common first.
 
 ### Different meanings of one word
 
-The accent tells you which meaning is meant. 200 words, the most common first.
+The accent tells you which meaning is meant. 203 words, the most common first.
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
@@ -523,7 +551,7 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 | <a name="u0069"></a>あれ<br><sub>日⁠常 106</sub><br><sub>Jiten 103</sub> | あ⁠れ⁠￣ (all four) | that; that thing | 「あれとこれとは別だ」 (NHK)<br>pronoun 「あれは何だ」 (大⁠辞⁠泉) |
 |  | あ⁠れ⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | huh?; eh?; what?; oh; hey!; look!; listen! | interjection 「あれカバンに財布がない」 (新⁠明⁠解) |
 |  | あ⁠＼⁠れ (新⁠明⁠解) | help! | interjection (新⁠明⁠解) |
-|  |  |  | Set phrases: あれやこれや あ⁠れ⁠＼⁠や こ⁠れ⁠＼⁠や (三⁠省⁠堂, 新⁠明⁠解) |
+|  |  |  | Set phrases: あれやこれや あ⁠れ⁠＼⁠や こ⁠れ⁠＼⁠や <sub>三⁠省⁠堂, 新⁠明⁠解</sub> |
 | <a name="u0071"></a>ええ<br><sub>日⁠常 128</sub><br><sub>Jiten 153</sub> | え⁠＼⁠え (三⁠省⁠堂, 新⁠明⁠解) | yes; that is correct; right | 「ええ、そうです」 (三⁠省⁠堂) |
 |  | え⁠え⁠￣ (新⁠明⁠解) | um; errr; well | 「あの人は、ええ、ちょっと名前が思い出せません」 (新⁠明⁠解) |
 |  | For every use: え⁠＼⁠え (大⁠辞⁠泉) |  |  |
@@ -531,13 +559,13 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 |  | も⁠の⁠￣ (三⁠省⁠堂) | one's things; possessions; property; belongings | noun 「学校のもの」 (三⁠省⁠堂) |
 |  | も⁠の⁠￣ (NHK, 三⁠省⁠堂) | quality | noun 「ものがいいから高いよ」 (三⁠省⁠堂) |
 |  | For every use: も⁠の⁠＼ (大⁠辞⁠泉, 新⁠明⁠解)<br>も⁠の⁠￣ (新⁠明⁠解 2nd) | Other meanings: item classified as ...; item related to ...; work in the genre of ... / cause of ...; cause for ... |  |
-|  |  |  | Set phrases: 物にする も⁠の⁠に⁠す⁠る⁠￣ (NHK, 大⁠辞⁠泉) · 物になる も⁠の⁠に⁠な⁠＼⁠る (NHK, 大⁠辞⁠泉) |
+|  |  |  | Set phrases: 物にする も⁠の⁠に⁠す⁠る⁠￣ <sub>NHK, 大⁠辞⁠泉</sub> · 物になる も⁠の⁠に⁠な⁠＼⁠る <sub>NHK, 大⁠辞⁠泉</sub> |
 | <a name="u0072"></a>ところ・所・処<br><sub>日⁠常 315</sub><br><sub>Jiten 144</sub> | と⁠こ⁠ろ⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | place; spot; scene; site / point; aspect; side; facet | 「彼のところに行く」 (NHK)<br>noun 「姉のところに身を寄せる」 (三⁠省⁠堂) |
 |  | と⁠こ⁠ろ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | district; area; locality | 「ところによっては雨，ところ変われば」 (NHK)<br>in ～⁠により雨となるでしょう (三⁠省⁠堂) |
 |  | For every use: と⁠こ⁠ろ⁠＼ (大⁠辞⁠泉) |  |  |
 | <a name="u0073"></a>なんだ・何だ<br><sub>日⁠常 350</sub><br><sub>Jiten 102</sub> | な⁠＼⁠ん⁠だ (新⁠明⁠解) | what!; oh / what the heck; what the; damn | 「あの騒ぎは一体なんだ」 (新⁠明⁠解) |
 |  | な⁠ん⁠だ⁠￣ (新⁠明⁠解) | well; um; you know | 「そう言っちゃなんだけどとても君には出来まい」 (新⁠明⁠解) |
-|  | For every use: な⁠＼⁠ん⁠だ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) |  | Set phrases: 何だかんだ な⁠ん⁠だ⁠か⁠＼⁠ん⁠だ (三⁠省⁠堂, 新⁠明⁠解 2nd) / な⁠＼⁠ん⁠だ か⁠＼⁠ん⁠だ (新⁠明⁠解) |
+|  | For every use: な⁠＼⁠ん⁠だ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) |  | Set phrases: 何だかんだ な⁠ん⁠だ⁠か⁠＼⁠ん⁠だ <sub>三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / な⁠＼⁠ん⁠だ か⁠＼⁠ん⁠だ <sub>新⁠明⁠解</sub> |
 | <a name="u0074"></a>気<br>き<br><sub>日⁠常 627</sub><br><sub>Jiten 257</sub> | き⁠￣ (新⁠明⁠解) | spirit; mind; heart / mood; feelings | 「こちらの挨拶を無視されて、いやな気がした」 (新⁠明⁠解) |
 |  | き⁠￣ (新⁠明⁠解 2nd)<br>き⁠＼ (新⁠明⁠解) | (the) air; atmosphere / ambience; atmosphere (of); air (of); mood / fragrance; aroma; flavour; taste | 「陰惨の気がこもる」 (新⁠明⁠解) |
 |  | For every use: き⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) |  |  |
@@ -550,6 +578,9 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 | <a name="u0077"></a>ちょうど・丁度<br><sub>日⁠常 770</sub><br><sub>Jiten 812</sub> | ち⁠ょ⁠う⁠ど⁠￣ (NHK) | exactly; precisely; just; right; opportunely; fortunately / just (like); as if; as though | 「ちょうどいい温度」 (NHK) |
 |  | ち⁠ょ⁠う⁠ど⁠＼ (NHK) |  | 「1000円ちょうどだ」 (NHK) |
 |  | For every use: ち⁠ょ⁠う⁠ど⁠＼ (大⁠辞⁠泉)<br>ち⁠ょ⁠う⁠ど⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) |  |  |
+| <a name="u0935"></a>見つける・みつける・見付ける<br><sub>日⁠常 868</sub><br><sub>Jiten 340</sub> | み⁠つ⁠け⁠る⁠￣ (三⁠省⁠堂) | to find; to discover; to come across; to spot; to catch (someone doing) | 「落とし物を見つける」 (三⁠省⁠堂) |
+|  | み⁠つ⁠け⁠＼⁠る (三⁠省⁠堂) | to be used to seeing; to be familiar with | 「いつも見つけている風景」 (三⁠省⁠堂) |
+|  | For every use: み⁠つ⁠け⁠る⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) |  |  |
 | <a name="u0078"></a>誰も<br>だれも<br><sub>日⁠常 932</sub><br><sub>Jiten 338</sub> | だ⁠れ⁠も⁠￣ (三⁠省⁠堂) | no one; nobody | adverb 「誰も来ない」 (三⁠省⁠堂) |
 |  | だ⁠＼⁠れ⁠も (三⁠省⁠堂) | everyone; anyone | adverb, noun 「誰も知るとおり」 (三⁠省⁠堂) |
 |  | For every use: だ⁠れ⁠も⁠￣ (NHK)<br>だ⁠＼⁠れ⁠も (NHK 2nd) |  |  |
@@ -564,7 +595,7 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 |  | For every use: ボ⁠ー⁠ル⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |  |  |
 | <a name="u0082"></a>何でも・なんでも<br><sub>日⁠常 1,134</sub><br><sub>Jiten 1,048</sub> | な⁠＼⁠ん⁠で⁠も (新⁠明⁠解)<br>な⁠ん⁠で⁠も⁠￣ (新⁠明⁠解 2nd) | any; anything; whatever; whatever one likes; everything; all | adverb 「何でもいいから取ってこい」 (新⁠明⁠解) |
 |  | な⁠＼⁠ん⁠で⁠も (新⁠明⁠解) | I am told; I hear; I understand; they say / 何が何でも (なにがなんでも): by all means; at all costs | adverb 「何でも近いうちに引越すそうだ」 (新⁠明⁠解) |
-|  | For every use: な⁠＼⁠ん⁠で⁠も (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>な⁠ん⁠で⁠も⁠￣ (大⁠辞⁠泉 2nd) |  | Set phrases: 何でもない な⁠ん⁠で⁠も⁠な⁠＼⁠い (all four) · 何でもかんでも な⁠ん⁠で⁠も⁠か⁠＼⁠ん⁠で⁠も (三⁠省⁠堂) |
+|  | For every use: な⁠＼⁠ん⁠で⁠も (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>な⁠ん⁠で⁠も⁠￣ (大⁠辞⁠泉 2nd) |  | Set phrases: 何でもない な⁠ん⁠で⁠も⁠な⁠＼⁠い <sub>all four</sub> · 何でもかんでも な⁠ん⁠で⁠も⁠か⁠＼⁠ん⁠で⁠も <sub>三⁠省⁠堂</sub> |
 | <a name="u0083"></a>大人・おとな<br><sub>日⁠常 1,154</sub><br><sub>Jiten 895</sub> | お⁠と⁠な⁠￣ (新⁠明⁠解) | adult; grown-up |  |
 |  | お⁠と⁠な⁠￣ (新⁠明⁠解)<br>お⁠と⁠＼⁠な (新⁠明⁠解 2nd) | — | 事情を聞き分けて、静かにしている様子 (新⁠明⁠解) |
 |  | For every use: お⁠と⁠な⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) |  |  |
@@ -652,6 +683,9 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 |  |  |  | し⁠ょ⁠く⁠￣ literary, one meaning (三⁠省⁠堂) |
 | <a name="u0103"></a>こら<br><sub>日⁠常 2,609</sub><br><sub>Jiten 1,162</sub> | こ⁠＼⁠ら (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | hey! | 「こら待て」 (三⁠省⁠堂) |
 |  | こ⁠ら⁠￣ (新⁠明⁠解)<br>こ⁠＼⁠ら (新⁠明⁠解 2nd) | — | 「これはどうした事か」と、意想外な事態にあきれて発する語 「こらまた何と」 (新⁠明⁠解) |
+| <a name="u0936"></a>出かける・出掛ける・でかける<br><sub>日⁠常 2,625</sub><br><sub>Jiten 1,356</sub> | で⁠か⁠け⁠る⁠￣ (三⁠省⁠堂) | to go out (e.g. on an excursion or outing); to leave; to depart; to start; to set out | 「散歩に出かける」 (三⁠省⁠堂) |
+|  | で⁠か⁠け⁠＼⁠る (三⁠省⁠堂) | to be about to leave; to be just going out | 「出かけたところに客が来た」 (三⁠省⁠堂) |
+|  | For every use: で⁠か⁠け⁠る⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) |  |  |
 | <a name="u0542"></a>ハゲ・禿げ<br><sub>日⁠常 2,761 🚩</sub><br><sub>Jiten 17,306</sub> | ハ⁠＼⁠ゲ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | baldness; bald head | 「ハゲを隠す」 (新⁠明⁠解) |
 |  | ハ⁠ゲ⁠＼ (三⁠省⁠堂) | baldness; bald head | はげること (三⁠省⁠堂) |
 |  | ハ⁠＼⁠ゲ (三⁠省⁠堂, 新⁠明⁠解) | bald person; baldy *(derogatory)* |  |
@@ -877,7 +911,7 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 |  | For every use: タ⁠＼⁠ブ⁠レ⁠ッ⁠ト (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>タ⁠ブ⁠レ⁠＼⁠ッ⁠ト (大⁠辞⁠泉 2nd)<br>タ⁠ブ⁠レ⁠ッ⁠ト⁠￣ (大⁠辞⁠泉 3rd) | Other meanings: tablet; (inscribed) slab / drawing tablet; graphics tablet |  |
 | <a name="u0161"></a>ガード<br><sub>日⁠常 7,475</sub><br><sub>Jiten 6,497</sub> | ガ⁠＼⁠ー⁠ド (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ガ⁠ー⁠ド⁠￣ (新⁠明⁠解 2nd) | guarding; guard | 「ガードを固める」 (新⁠明⁠解) |
 |  | ガ⁠ー⁠ド⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ガ⁠＼⁠ー⁠ド (NHK 2nd, 新⁠明⁠解 2nd) | 後衛 (こうえい): back (player) | noun (三⁠省⁠堂) |
-|  | For every use: ガ⁠＼⁠ー⁠ド (大⁠辞⁠泉) |  | ガード (railway bridge) is another word: ガ⁠＼⁠ー⁠ド (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ガ⁠ー⁠ド⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) |
+|  | For every use: ガ⁠＼⁠ー⁠ド (大⁠辞⁠泉) |  | ガード (railway bridge) is another word: ガ⁠＼⁠ー⁠ド <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ガ⁠ー⁠ド⁠￣ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> |
 | <a name="u0162"></a>ドリル<br><sub>日⁠常 7,582</sub><br><sub>Jiten 15,662</sub> | ド⁠＼⁠リ⁠ル (新⁠明⁠解)<br>ド⁠リ⁠ル⁠￣ (新⁠明⁠解 2nd) | drill bit; drill |  |
 |  | ド⁠＼⁠リ⁠ル (新⁠明⁠解) | drill (practice) | 「漢字のドリル」 (新⁠明⁠解) |
 |  | For every use: ド⁠＼⁠リ⁠ル (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>ド⁠リ⁠ル⁠￣ (大⁠辞⁠泉 2nd) | Other meanings: drill (Mandrillus leucophaeus) |  |
@@ -887,7 +921,7 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 | <a name="u0164"></a>何とも<br>なんとも<br><sub>日⁠常 7,643</sub><br><sub>Jiten 4,241</sub> | な⁠＼⁠ん⁠と⁠も (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | really; very; extremely; terribly; awfully | 「何ともユニークだ」 (NHK) |
 |  | な⁠ん⁠と⁠も⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | (not) anything; (not) at all; (not) a bit | 「何とも思わない」 (NHK) |
 |  | な⁠＼⁠ん⁠と⁠も (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>な⁠ん⁠と⁠も⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | (not) anything; (not) at all; (not) a bit | 「何とも言えない」 (NHK) |
-|  | For every use: な⁠＼⁠ん⁠と⁠も (三⁠省⁠堂) |  | Set phrases: 何ともない な⁠ん⁠と⁠も⁠な⁠＼⁠い (NHK, 三⁠省⁠堂) |
+|  | For every use: な⁠＼⁠ん⁠と⁠も (三⁠省⁠堂) |  | Set phrases: 何ともない な⁠ん⁠と⁠も⁠な⁠＼⁠い <sub>NHK, 三⁠省⁠堂</sub> |
 | <a name="u0165"></a>陽気<br>ようき<br><sub>日⁠常 8,125</sub><br><sub>Jiten 6,615</sub> | よ⁠う⁠き⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | cheerful; jovial; merry; lively / weather; season | 「秋らしい陽気，陽気な人」 (NHK) |
 |  | よ⁠＼⁠う⁠き (NHK) | spirit of yang | 「陽気が発する」 (NHK) |
 |  | For every use: よ⁠＼⁠う⁠き (大⁠辞⁠泉) |  |  |
@@ -923,7 +957,7 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 | <a name="u0175"></a>余・予・餘<br>よ<br><sub>日⁠常 9,772</sub><br><sub>Jiten 11,411</sub> | よ⁠＼ (NHK) | I; me; (royal) we | 一人称 (NHK) |
 |  | よ⁠＼ (NHK)<br>よ⁠￣ (NHK 2nd) | other; another; remaining; leftover | 「余の儀にあらず」 (NHK) |
 |  | For every use: よ⁠＼ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | Other meanings: over; more than |  |
-|  |  |  | Set phrases: 余の儀 よ⁠の⁠ぎ⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) / よ⁠＼⁠の⁠ぎ (三⁠省⁠堂) |
+|  |  |  | Set phrases: 余の儀 よ⁠の⁠ぎ⁠￣ <sub>大⁠辞⁠泉, 新⁠明⁠解</sub> / よ⁠＼⁠の⁠ぎ <sub>三⁠省⁠堂</sub> |
 | <a name="u0176"></a>ピッチ<br><sub>日⁠常 9,979</sub><br><sub>Jiten 26,503</sub> | ピ⁠＼⁠ッ⁠チ (大⁠辞⁠泉, 新⁠明⁠解) | pace; speed; rate / pitch (of a sound) | 「酒のピッチが上がる」 (大⁠辞⁠泉) |
 |  | ピ⁠＼⁠ッ⁠チ (大⁠辞⁠泉)<br>ピ⁠ッ⁠チ⁠￣ (新⁠明⁠解) | pitch (soccer, rugby, etc.); field |  |
 |  | ピ⁠ッ⁠チ⁠￣ (大⁠辞⁠泉) | personal handy-phone system; PHS |  |
@@ -976,6 +1010,9 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 |  | い⁠っ⁠せ⁠い⁠￣ (all four) | the age; the day | 「一世をふうびする」 (NHK) |
 | <a name="u0189"></a>南部<br>なんぶ<br><sub>日⁠常 11,524</sub><br><sub>Jiten 17,510</sub> | な⁠＼⁠ん⁠ぶ (all four) | southern part; the south (of a region) | 「合衆国南部」 (大⁠辞⁠泉) |
 |  | な⁠ん⁠ぶ⁠￣ (all four) | — | place name 青森，岩手 (NHK) |
+| <a name="u0934"></a>かます・噛ます<br><sub>日⁠常 11,672</sub><br><sub>Jiten 8,814</sub> | か⁠ま⁠＼⁠す (三⁠省⁠堂) | to force someone to clamp with their teeth; to force into someone's mouth (e.g. a gag) / to wedge into a space | 「さるぐつわを（口に）かます」 (三⁠省⁠堂) |
+|  | か⁠ま⁠す⁠￣ (三⁠省⁠堂) | to inflict (a blow); to deal (a hit) / to pull (a joke); to say or do (something stupid); to try (a bluff) | 「パンチをかます」 (三⁠省⁠堂) |
+|  | For every use: か⁠ま⁠＼⁠す (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br>か⁠ま⁠す⁠￣ (大⁠辞⁠泉 2nd) |  |  |
 | <a name="u0190"></a>急ぎ<br>いそぎ<br><sub>日⁠常 11,761</sub><br><sub>Jiten 4,193</sub> | い⁠そ⁠ぎ⁠＼ (三⁠省⁠堂, 新⁠明⁠解 2nd)<br>い⁠そ⁠ぎ⁠￣ (新⁠明⁠解) | haste; hurry; urgency; pressingness | noun 「急ぎの用」 (三⁠省⁠堂) |
 |  | い⁠そ⁠＼⁠ぎ (三⁠省⁠堂)<br>い⁠そ⁠ぎ⁠￣ (新⁠明⁠解) | in a hurry; quickly; with haste | 「急ぎ帰京した」 (三⁠省⁠堂) |
 |  | For every use: い⁠そ⁠ぎ⁠＼ (NHK, 大⁠辞⁠泉) |  |  |
@@ -1176,7 +1213,7 @@ The accent tells you which meaning is meant. 200 words, the most common first.
 
 ### Two words with one spelling
 
-They are written the same, but each word has its own accent. The number is the one of the more common word. 22 words, the most common first.
+They are written the same, but each word has its own accent. The number is the one of the more common word. 35 words, the most common first.
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
@@ -1185,7 +1222,7 @@ They are written the same, but each word has its own accent. The number is the o
 | <a name="u0897"></a>バイト<br><sub>日⁠常 1,417</sub><br><sub>Jiten 2,328</sub> | バ⁠イ⁠ト⁠￣ (all four) | part-time job; side job / part-time worker; part-timer | 「夏休みにバイトする」 (大⁠辞⁠泉) |
 |  | バ⁠＼⁠イ⁠ト (all four)<br>バ⁠イ⁠ト⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | byte; octet | 「キロバイト」 (新⁠明⁠解) |
 | <a name="u0896"></a>いくら・イクラ<br><sub>日⁠常 1,585</sub><br><sub>Jiten 497</sub> | い⁠＼⁠く⁠ら (all four) | how much / however (much); no matter how | 「いくら働いても，値段はいくらですか」 (NHK) |
-|  | い⁠く⁠ら⁠￣ (イクラ) (all four) | salted salmon roe | 「イクラの軍艦巻き」 (三⁠省⁠堂) |
+|  | イ⁠ク⁠ラ⁠￣ (イクラ) (all four) | salted salmon roe | 「イクラの軍艦巻き」 (三⁠省⁠堂) |
 | <a name="u0898"></a>ボタン<br><sub>日⁠常 1,883</sub><br><sub>Jiten 2,703</sub> | ボ⁠タ⁠ン⁠￣ (all four)<br>ボ⁠＼⁠タ⁠ン (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | button (clothing) | 「ボタンを外す」 (NHK) |
 |  | ボ⁠タ⁠ン⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>ボ⁠＼⁠タ⁠ン (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | push-button; button | 「エレベーターのボタン」 (三⁠省⁠堂) |
 |  | ボ⁠＼⁠タ⁠ン (牡丹) (all four) | tree peony (Paeonia suffruticosa); moutan | 植物 (NHK) |
@@ -1199,9 +1236,15 @@ They are written the same, but each word has its own accent. The number is the o
 | <a name="u0901"></a>バット<br><sub>日⁠常 3,182</sub><br><sub>Jiten 8,674</sub> | バ⁠＼⁠ッ⁠ト (NHK, 三⁠省⁠堂) | bat (in baseball, cricket, etc.) | 「バットを振る」 (NHK) |
 |  | バ⁠＼⁠ッ⁠ト (NHK)<br>バ⁠ッ⁠ト⁠￣ (NHK 2nd, 三⁠省⁠堂) | shallow tray (usu. steel or plastic) | 「バットに材料を入れておく」 (NHK) |
 |  | For every use: バ⁠＼⁠ッ⁠ト (大⁠辞⁠泉, 新⁠明⁠解) |  |  |
+| <a name="u0923"></a>コップ<br><sub>日⁠常 3,231</sub><br><sub>Jiten 5,865</sub> | コ⁠ッ⁠プ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | glass (drinking vessel); tumbler | 「コップが砕ける」 (新⁠明⁠解) |
+|  | コ⁠＼⁠ッ⁠プ (大⁠辞⁠泉) | cop; police officer |  |
+|  | For every use: コ⁠ッ⁠プ⁠￣ (NHK) |  |  |
 | <a name="u0914"></a>あり・アリ<br><sub>日⁠常 3,324</sub><br><sub>Jiten 4,777</sub> | あ⁠＼⁠り (NHK, 三⁠省⁠堂) | alright; acceptable; passable | 「それもありだ」 (NHK) |
 |  | あ⁠＼⁠り (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | existing (at the present moment) | 「制服ありのアルバイト」 (三⁠省⁠堂) |
 |  | あ⁠り⁠￣ (蟻) (all four) | ant | 虫 (NHK) |
+| <a name="u0930"></a>豆・まめ<br><sub>日⁠常 3,351</sub><br><sub>Jiten 7,594</sub> | ま⁠め⁠＼ (豆) (all four) | legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses); bean; pea | 「豆ごはん」 (三⁠省⁠堂) |
+|  | ま⁠め⁠＼ (肉刺) (all four) | 肉刺 (まめ): blister; corn | 「足にまめが出来た」 (NHK) |
+|  | ま⁠め⁠￣ (まめ) (all four) | diligent; hardworking; conscientious | 忠実，壮健 「まめな人，まめに暮らす」 (NHK) |
 | <a name="u0902"></a>オール<br><sub>日⁠常 3,694</sub><br><sub>Jiten 8,877</sub> | オ⁠＼⁠ー⁠ル (大⁠辞⁠泉)<br>オ⁠ー⁠ル⁠￣ (三⁠省⁠堂) | (pulling an) all-nighter; staying up all night | 「オールで飲み明かす」 (大⁠辞⁠泉) |
 |  | オ⁠＼⁠ー⁠ル (大⁠辞⁠泉) | all | 「成績がオールA」 (大⁠辞⁠泉) |
 |  | オ⁠ー⁠ル⁠￣ (all four) | oar | 「オールをこぐ」 (NHK) |
@@ -1209,9 +1252,14 @@ They are written the same, but each word has its own accent. The number is the o
 |  | つ⁠ま⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | garnish (esp. one served with sashimi); trimmings | 「刺身のつま」 (NHK) |
 |  | つ⁠ま⁠＼ (三⁠省⁠堂, 新⁠明⁠解) | accompaniment; side (remark) | 「話のつま」 (三⁠省⁠堂) |
 |  | For every use: つ⁠＼⁠ま (大⁠辞⁠泉) |  |  |
+| <a name="u0928"></a>柄・がら<br><sub>日⁠常 4,393</sub><br><sub>Jiten 3,579</sub> | が⁠ら⁠￣ (柄) (all four) | pattern; design / body build; figure; physique | 「柄でもない」 (NHK) |
+|  | が⁠＼⁠ら (がら) (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>が⁠ら⁠￣ (大⁠辞⁠泉) | chicken bones (e.g. for soup); chicken carcass | 「鶏のがらでスープをとる」 (NHK) |
 | <a name="u0903"></a>ノリ<br><sub>日⁠常 4,469</sub><br><sub>Jiten 4,551</sub> | ノ⁠リ⁠＼ (海苔) (all four) | nori; laver; edible seaweed, usu. Porphyra yezoensis or P. tenera, usu. dried and pressed into sheets | 「海苔を巻く」 (NHK) |
 |  | ノ⁠リ⁠＼ (糊) (all four) | paste; glue | 「糊をつける」 (NHK) |
 |  | ノ⁠リ⁠￣ (all four) | (getting into the) mood; (entering into the) spirit; energy; enthusiasm; rhythm; feeling | 「ノリが悪い」 (NHK) |
+| <a name="u0921"></a>ウエスト<br><sub>日⁠常 4,703</sub><br><sub>Jiten 18,897</sub> | ウ⁠エ⁠ス⁠ト⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | waist; waistline; waist measurement |  |
+|  | ウ⁠エ⁠＼⁠ス⁠ト (大⁠辞⁠泉) | west |  |
+|  | For every use: ウ⁠エ⁠ス⁠ト⁠￣ (NHK)<br>ウ⁠エ⁠＼⁠ス⁠ト (NHK 2nd) |  |  |
 | <a name="u0904"></a>メス<br><sub>日⁠常 5,242</sub><br><sub>Jiten 8,069</sub> | メ⁠ス⁠＼ (雌) (all four) | female (animal, plant) |  |
 |  | メ⁠＼⁠ス (all four) | scalpel; surgical knife | 「メスを入れる」 (新⁠明⁠解) |
 | <a name="u0905"></a>バラ<br><sub>日⁠常 5,250</sub><br><sub>Jiten 8,668</sub> | バ⁠ラ⁠￣ (薔薇) (all four) | rose | 植物 (NHK) |
@@ -1222,6 +1270,8 @@ They are written the same, but each word has its own accent. The number is the o
 |  | ラ⁠＼⁠ッ⁠プ (all four)<br>ラ⁠ッ⁠プ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | plastic wrap; cling film; cling wrap; food wrap | 「ラップで包む」 (NHK) |
 | <a name="u0917"></a>ぼっち<br><sub>日⁠常 5,716</sub><br><sub>Jiten 16,122</sub> | ぼ⁠＼⁠っ⁠ち (大⁠辞⁠泉, 三⁠省⁠堂) | aloneness; loneliness; solitude | 「ぼっち飯」 (大⁠辞⁠泉) |
 |  | ぼ⁠っ⁠ち⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | small point; knob; protuberance | 「ぼっちをつまむ」 (大⁠辞⁠泉) |
+| <a name="u0927"></a>バリ<br><sub>日⁠常 5,733</sub><br><sub>Jiten 27,140</sub> | バ⁠＼⁠リ (三⁠省⁠堂) | burr (e.g. on a machined edge) | 「バリを取る」 (三⁠省⁠堂) |
+|  | バ⁠リ⁠￣ (三⁠省⁠堂) | very; extremely; awfully; immensely | 「バリ近い」 (三⁠省⁠堂) |
 | <a name="u0913"></a>カキ<br><sub>日⁠常 6,260</sub><br><sub>Jiten 36,301</sub> | カ⁠＼⁠キ (牡蠣) (all four) | oyster; oyster shell | 「牡蠣鍋」 (三⁠省⁠堂) |
 |  | カ⁠キ⁠￣ (柿) (all four) | kaki; Japanese persimmon (Diospyros kaki) |  |
 | <a name="u0907"></a>ハブ<br><sub>日⁠常 6,264</sub><br><sub>Jiten 27,857</sub> | ハ⁠ブ⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br>ハ⁠＼⁠ブ (NHK 2nd) | hub |  |
@@ -1237,12 +1287,32 @@ They are written the same, but each word has its own accent. The number is the o
 |  | マ⁠ス⁠＼ (升) (all four)<br>マ⁠ス⁠￣ (新⁠明⁠解 2nd) | measuring container; measuring box; measure | 「酒を升で飲む」 (NHK) |
 |  | マ⁠ス⁠＼ (鱒) (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>マ⁠ス⁠￣ (新⁠明⁠解) | trout; sea trout | 「鱒のムニエル」 (三⁠省⁠堂) |
 |  | マ⁠＼⁠ス (all four) | mass (media, production, etc.) | 大衆 「マスに向けての宣伝」 (NHK) |
+| <a name="u0922"></a>ライター<br><sub>日⁠常 7,970</sub><br><sub>Jiten 10,497</sub> | ラ⁠＼⁠イ⁠タ⁠ー (all four) | lighter | 「ライターで火をつける」 (NHK) |
+|  | ラ⁠＼⁠イ⁠タ⁠ー (all four)<br>ラ⁠イ⁠タ⁠ー⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | writer | 「雑誌のライター」 (NHK) |
 | <a name="u0911"></a>メジャー<br><sub>日⁠常 7,983</sub><br><sub>Jiten 13,640</sub> | メ⁠＼⁠ジ⁠ャ⁠ー (NHK)<br>メ⁠ジ⁠ャ⁠ー⁠￣ (NHK 2nd, 大⁠辞⁠泉) | major; large; important; famous; mainstream | 「メジャーな音楽家，メジャーに挑戦する」 (NHK) |
 |  | メ⁠＼⁠ジ⁠ャ⁠ー (NHK, 大⁠辞⁠泉)<br>メ⁠ジ⁠ャ⁠ー⁠￣ (大⁠辞⁠泉 2nd) | measure; measuring tape; measuring | 巻き尺 「メジャーで寸法を測る」 (NHK) |
 |  | For every use: メ⁠＼⁠ジ⁠ャ⁠ー (三⁠省⁠堂, 新⁠明⁠解)<br>メ⁠ジ⁠ャ⁠ー⁠￣ (新⁠明⁠解 2nd) |  |  |
+| <a name="u0924"></a>ビート<br><sub>日⁠常 8,848</sub><br><sub>Jiten 26,836</sub> | ビ⁠＼⁠ー⁠ト (NHK, 新⁠明⁠解)<br>ビ⁠ー⁠ト⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | beat *(music)* | 音楽 「ビートの効いた音楽」 (NHK) |
+|  | ビ⁠＼⁠ー⁠ト (all four) | beat *(music)* / beet | 植物；てんさい (NHK)<br>see てんさい (三⁠省⁠堂) |
 | <a name="u0912"></a>ポップ<br><sub>日⁠常 9,062</sub><br><sub>Jiten 21,400</sub> | ポ⁠＼⁠ッ⁠プ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | pop; popular; fashionable / pop (music) | 「ポップなファッション」 (大⁠辞⁠泉) |
 |  | ポ⁠ッ⁠プ⁠￣ (ＰＯＰ) (大⁠辞⁠泉, 三⁠省⁠堂) | point-of-purchase advertising |  |
 |  | For every use: ポ⁠＼⁠ッ⁠プ (新⁠明⁠解) |  |  |
+| <a name="u0929"></a>かんな・鉋・カンナ<br><sub>日⁠常 10,449</sub><br><sub>Jiten 15,686</sub> | か⁠ん⁠な⁠＼ (かんな) (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>か⁠＼⁠ん⁠な (大⁠辞⁠泉) | plane (woodworking tool) | 「かんなをかける」 (NHK) |
+|  | カ⁠＼⁠ン⁠ナ (all four) | — | カンナ科の多年草 (大⁠辞⁠泉) |
+| <a name="u0925"></a>モール<br><sub>日⁠常 14,308</sub><br><sub>Jiten 23,138</sub> | モ⁠＼⁠ー⁠ル (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>モ⁠ー⁠ル⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | (shopping) mall; shopping centre | 「モールで買い物をする」 (NHK) |
+|  | モ⁠＼⁠ー⁠ル (all four)<br>モ⁠ー⁠ル⁠￣ (新⁠明⁠解 2nd) | lace; lacing braid | 「金のモール」 (NHK) |
+|  | モ⁠ー⁠ル⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | maul (rugby) |  |
+| <a name="u0926"></a>ばつ・バツ<br><sub>日⁠常 15,127</sub><br><sub>Jiten 20,419</sub> | ば⁠＼⁠つ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ば⁠つ⁠￣ (大⁠辞⁠泉) | x (mark); cross | ×，ばってん 「丸とばつ，ばつをつける」 (NHK) |
+|  | ば⁠つ⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | coherence (e.g. of a conversation) | 「むりにばつを合わせる」 (三⁠省⁠堂) |
+|  | ば⁠つ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | ばつが悪い (ばつがわるい): awkward; uncomfortable; embarrassing | 「ばつが悪い」 (NHK) |
+| <a name="u0933"></a>コマンド<br><sub>日⁠常 16,532</sub><br><sub>Jiten 22,760</sub> | コ⁠マ⁠ン⁠ド⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | command | see 命令 「コマンドを打ちこむ」 (三⁠省⁠堂) |
+|  | コ⁠マ⁠ン⁠ド⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>コ⁠マ⁠＼⁠ン⁠ド (三⁠省⁠堂, 新⁠明⁠解) | commando |  |
+|  | For every use: コ⁠マ⁠ン⁠ド⁠￣ (NHK)<br>コ⁠マ⁠＼⁠ン⁠ド (NHK 2nd) |  |  |
+| <a name="u0932"></a>シカト・しかと<br><sub>日⁠常 26,642</sub><br><sub>Jiten 14,142</sub> | シ⁠カ⁠ト⁠￣ (シカト) (大⁠辞⁠泉, 三⁠省⁠堂) | ignoring (someone); ostracizing; leaving (someone) out | 「友だちをシカトするな」 (三⁠省⁠堂) |
+|  | し⁠か⁠＼⁠と (しかと) (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>し⁠＼⁠か⁠と (NHK 2nd, 新⁠明⁠解) | certainly; for sure / firmly; tightly | 「しかと承る」 (NHK) |
+|  | し⁠か⁠＼⁠と (しかと) (大⁠辞⁠泉, 三⁠省⁠堂) | distinctly; clearly; exactly |  |
+| <a name="u0931"></a>くすくす・クスクス<br><sub>日⁠常 26,787</sub><br><sub>Jiten 7,971</sub> | く⁠＼⁠す⁠く⁠す (くすくす) (all four)<br>く⁠す⁠＼⁠く⁠す (NHK 2nd, 新⁠明⁠解 2nd) | chuckle; giggle | 「くすくす笑う」 (NHK) |
+|  | ク⁠ス⁠ク⁠ス⁠￣ (クスクス) (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | couscous | 食 (NHK) |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -1371,7 +1441,7 @@ One accent alone, another after a modifier (この, ～⁠の) or as an ending. 
 |  | ず⁠き⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | love of; affection for; enthusiast for; lover of; fan; -phile | suffix 「外出好き」 (三⁠省⁠堂) |
 | <a name="u0204"></a>前<br>まえ<br><sub>日⁠常 164</sub><br><sub>Jiten 70</sub> | ま⁠＼⁠え (all four) | in front (of); before (e.g. a building) / before; earlier; previously; prior; ago; (minutes) to (the hour) | noun 「駅の前の大通り」 (大⁠辞⁠泉)<br>noun 「前に来たことがある」 (三⁠省⁠堂) |
 |  | ま⁠え⁠￣ (大⁠辞⁠泉) | portion; helping | suffix 「五人前」 (大⁠辞⁠泉) |
-|  |  |  | Set phrases: 前の日 ま⁠え⁠の⁠ひ⁠＼ (NHK) · 前の晩 ま⁠え⁠の⁠ば⁠ん⁠￣ (NHK) |
+|  |  |  | Set phrases: 前の日 ま⁠え⁠の⁠ひ⁠＼ <sub>NHK</sub> · 前の晩 ま⁠え⁠の⁠ば⁠ん⁠￣ <sub>NHK</sub> |
 | <a name="u0205"></a>上<br>うえ<br><sub>日⁠常 254</sub><br><sub>Jiten 211</sub> | う⁠え⁠￣ (all four) | above; over; up / top; summit; upper part; head (e.g. of a staircase) | 「上を向く」 (NHK) |
 |  | う⁠え⁠＼ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂 2nd, 新⁠明⁠解)<br>う⁠え⁠￣ (三⁠省⁠堂) | above; over; up / top; summit; upper part; head (e.g. of a staircase) | after a modifier 「机の上に」 (NHK) |
 |  | う⁠え⁠＼ (all four) | with respect to ...; in terms of; as far as ... is concerned; when (e.g. drunk) / besides ...; in addition to ...; on top of ...; as well as ... / after ...; upon ...; on ...; with (e.g. full awareness); as a result of ... | 「ねだんが安い上に、品質が優れている」 (大⁠辞⁠泉) |
@@ -1409,7 +1479,7 @@ One accent alone, another after a modifier (この, ～⁠の) or as an ending. 
 |  |  |  | 🚩 also flat as an adverb (大⁠辞⁠林) |
 | <a name="u0212"></a>心<br>こころ<br><sub>日⁠常 955</sub><br><sub>Jiten 276</sub> | こ⁠こ⁠＼⁠ろ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>こ⁠こ⁠ろ⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | mind; heart; spirit | noun 「心とからだの成長」 (三⁠省⁠堂) |
 |  | ご⁠＼⁠こ⁠ろ (三⁠省⁠堂) | — | suffix: 絵・歌などについての心得 「歌心」 (三⁠省⁠堂) |
-|  |  |  | Set phrases: 心の友 こ⁠こ⁠ろ⁠の⁠と⁠＼⁠も (三⁠省⁠堂) · 心の闇 こ⁠こ⁠ろ⁠の⁠や⁠み⁠＼ (三⁠省⁠堂) / こ⁠こ⁠ろ⁠の⁠￣ や⁠み⁠＼ (新⁠明⁠解) / こ⁠こ⁠＼⁠ろ⁠の や⁠み⁠＼ (新⁠明⁠解 2nd) |
+|  |  |  | Set phrases: 心の友 こ⁠こ⁠ろ⁠の⁠と⁠＼⁠も <sub>三⁠省⁠堂</sub> · 心の闇 こ⁠こ⁠ろ⁠の⁠や⁠み⁠＼ <sub>三⁠省⁠堂</sub> / こ⁠こ⁠ろ⁠の⁠￣ や⁠み⁠＼ <sub>新⁠明⁠解</sub> / こ⁠こ⁠＼⁠ろ⁠の や⁠み⁠＼ <sub>新⁠明⁠解 2nd</sub> |
 | <a name="u0213"></a>相当<br>そうとう<br><sub>日⁠常 1,099</sub><br><sub>Jiten 1,129</sub> | そ⁠う⁠と⁠う⁠￣ (all four) | corresponding to (in meaning, function, etc.); being equivalent to / considerably; rather; quite; fairly; pretty | 「相当勉強したらしい」 (大⁠辞⁠泉)<br>noun 「自衛隊の一佐は陸軍の大佐に相当する」 (三⁠省⁠堂) |
 |  | そ⁠＼⁠う⁠と⁠う (三⁠省⁠堂) | corresponding to (in meaning, function, etc.); being equivalent to | suffix 「五千円相当の品」 (三⁠省⁠堂) |
 | <a name="u0214"></a>辛い・つらい<br><sub>日⁠常 1,187</sub><br><sub>Jiten 1,174</sub> | つ⁠ら⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>つ⁠ら⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | painful; bitter; heart-breaking; difficult (emotionally) / tough; difficult; hard (usu. of situations) | 「辛い別れ」 (三⁠省⁠堂) |
@@ -1634,7 +1704,7 @@ Pronoun or interjection, prefix or noun, one fixed phrase, and so on. 24 words, 
 |  | For every use: に⁠＼⁠わ⁠か (NHK, 三⁠省⁠堂, 新⁠明⁠解) | Other meanings: bandwagon fan; fair-weather fan |  |
 | <a name="u0879"></a>及び<br>および<br><sub>日⁠常 30,731</sub><br><sub>Jiten 7,842</sub> | お⁠＼⁠よ⁠び (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>お⁠よ⁠び⁠￣ (NHK 2nd, 新⁠明⁠解) | and; as well as | conjunction 「Ａ及びＢならびにＣ及びＤ」 (三⁠省⁠堂) |
 |  | お⁠よ⁠び⁠＼ (三⁠省⁠堂)<br>お⁠よ⁠び⁠￣ (新⁠明⁠解) | 及びもつかない (およびもつかない): far beyond one's power; not at all equal; no match for | 「及びもつかない」 (新⁠明⁠解) |
-|  |  |  | お⁠よ⁠び⁠￣ literary (三⁠省⁠堂)<br>Set phrases: 及びもつかない お⁠よ⁠び⁠＼⁠も⁠つ⁠か⁠な⁠い (三⁠省⁠堂) |
+|  |  |  | お⁠よ⁠び⁠￣ literary (三⁠省⁠堂)<br>Set phrases: 及びもつかない お⁠よ⁠び⁠＼⁠も⁠つ⁠か⁠な⁠い <sub>三⁠省⁠堂</sub> |
 | <a name="u0881"></a>引き換え<br>ひきかえ<br><sub>日⁠常 32,775</sub><br><sub>Jiten 6,488</sub> | ひ⁠き⁠か⁠え⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | exchange; conversion | noun 「代金と引き換えに品物を渡す」 (大⁠辞⁠泉) |
 |  | ひ⁠き⁠か⁠＼⁠え (三⁠省⁠堂) | に引き換え (にひきかえ): in contrast to ...; unlike ...; while ...; whereas ... | conjunction 「駅の向こうがにぎやかなのに引き換え、こっちはさっぱりだ」 (三⁠省⁠堂) |
 |  | For every use: ひ⁠き⁠か⁠え⁠￣ (NHK) |  |  |
@@ -1656,7 +1726,7 @@ The accent changes only before certain small words. 9 words, the most common fir
 |  |  |  | い⁠や⁠＼ literary, one meaning (三⁠省⁠堂)<br>い⁠や⁠￣ spoken, one meaning (三⁠省⁠堂) |
 | <a name="u0275"></a>あの・彼の・彼<br><sub>日⁠常 94</sub><br><sub>Jiten 62</sub> | あ⁠の⁠￣ (NHK, 新⁠明⁠解) | that; those; the | before a noun 「あの山の向こうが私の故郷だ」 (新⁠明⁠解) |
 |  | あ⁠の⁠＼ (NHK, 新⁠明⁠解)<br>あ⁠の⁠￣ (NHK 2nd) |  | in あの人 (NHK) |
-|  | For every use: あ⁠の⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) |  | Set phrases: あの人 あ⁠の⁠＼⁠ひ⁠と (NHK) / あ⁠の⁠ひ⁠と⁠＼ (NHK 2nd) · あの子 あ⁠の⁠＼⁠こ (NHK, 新⁠明⁠解) |
+|  | For every use: あ⁠の⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) |  | Set phrases: あの人 あ⁠の⁠＼⁠ひ⁠と <sub>NHK</sub> / あ⁠の⁠ひ⁠と⁠＼ <sub>NHK 2nd</sub> · あの子 あ⁠の⁠＼⁠こ <sub>NHK, 新⁠明⁠解</sub> |
 | <a name="u0260"></a>大事<br>だいじ<br><sub>日⁠常 499</sub><br><sub>Jiten 342</sub> | だ⁠い⁠じ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>だ⁠い⁠じ⁠＼ (NHK 2nd) | important; serious; crucial | 「大事なこと」 (NHK) |
 |  | だ⁠い⁠じ⁠＼ (大⁠辞⁠泉, 新⁠明⁠解) | important; serious; crucial / valuable; precious | with だ/な 「大事な品」 (大⁠辞⁠泉)<br>before に 「からだを大事にしろ」 (新⁠明⁠解) |
 |  | だ⁠い⁠じ⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | valuable; precious | with だ/な 「大事な皿」 (三⁠省⁠堂) |
@@ -1666,11 +1736,11 @@ The accent changes only before certain small words. 9 words, the most common fir
 |  |  |  | だ⁠＼⁠い⁠じ literary (三⁠省⁠堂) |
 | <a name="u0265"></a>バカ・ばか・馬鹿・莫迦<br><sub>日⁠常 902</sub><br><sub>Jiten 476</sub> | バ⁠＼⁠カ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | idiot; moron; fool / stupid; foolish; dull; absurd; ridiculous | with だ/な 「バカなことをした」 (三⁠省⁠堂) |
 |  | バ⁠カ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>バ⁠＼⁠カ (NHK 2nd) |  | in ～⁠にする (NHK) |
-|  | For every use: バ⁠＼⁠カ (大⁠辞⁠泉) |  | Set phrases: 馬鹿にする ば⁠か⁠に⁠す⁠る⁠￣ (NHK, 三⁠省⁠堂) · 馬鹿にならない ば⁠か⁠に⁠な⁠ら⁠＼⁠な⁠い (NHK, 三⁠省⁠堂) / ば⁠＼⁠か⁠に な⁠ら⁠＼⁠な⁠い (NHK 2nd) |
+|  | For every use: バ⁠＼⁠カ (大⁠辞⁠泉) |  | Set phrases: 馬鹿にする ば⁠か⁠に⁠す⁠る⁠￣ <sub>NHK, 三⁠省⁠堂</sub> · 馬鹿にならない ば⁠か⁠に⁠な⁠ら⁠＼⁠な⁠い <sub>NHK, 三⁠省⁠堂</sub> / ば⁠＼⁠か⁠に な⁠ら⁠＼⁠な⁠い <sub>NHK 2nd</sub> |
 | <a name="u0272"></a>まま・儘・侭<br><sub>日⁠常 1,041</sub><br><sub>Jiten 271</sub> | ま⁠ま⁠＼ (NHK, 新⁠明⁠解) | as (it is); remaining (in a state); keeping (the same); leaving (unchanged) | 「そのまま」 (NHK) |
 |  | ま⁠ま⁠＼ (新⁠明⁠解) | as (one pleases, one is told, etc.); according to | 「言われたままにする」 (新⁠明⁠解) |
 |  | ま⁠ま⁠￣ (NHK, 新⁠明⁠解) | as (one pleases, one is told, etc.); according to | in ～⁠にならぬ (NHK) |
-|  | For every use: ま⁠ま⁠＼ (大⁠辞⁠泉, 三⁠省⁠堂) |  | Set phrases: ままならない ま⁠ま⁠な⁠ら⁠＼⁠な⁠い (三⁠省⁠堂) · 儘ならぬ ま⁠ま⁠な⁠ら⁠＼⁠ぬ (NHK, 新⁠明⁠解) |
+|  | For every use: ま⁠ま⁠＼ (大⁠辞⁠泉, 三⁠省⁠堂) |  | Set phrases: ままならない ま⁠ま⁠な⁠ら⁠＼⁠な⁠い <sub>三⁠省⁠堂</sub> · 儘ならぬ ま⁠ま⁠な⁠ら⁠＼⁠ぬ <sub>NHK, 新⁠明⁠解</sub> |
 | <a name="u0262"></a>楽<br>らく<br><sub>日⁠常 1,194</sub><br><sub>Jiten 871</sub> | ら⁠く⁠＼ (all four) | comfort; ease; relief; (at) peace; relaxation | 「楽をする」 (NHK)<br>noun, with だ/な 「気が楽になる」 (大⁠辞⁠泉) |
 |  | ら⁠く⁠＼ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | easy; simple; without trouble; without hardships | with だ/な 「楽な計算問題」 (大⁠辞⁠泉) |
 |  | ら⁠＼⁠く (all four) | final day (of a tournament); final performance (of a run) | 千秋楽 「芝居の楽を迎える」 (NHK)<br>noun 「今日で楽を迎える」 (大⁠辞⁠泉) |
@@ -1679,7 +1749,7 @@ The accent changes only before certain small words. 9 words, the most common fir
 |  | さ⁠ま⁠￣ (NHK, 新⁠明⁠解) | state; situation; appearance; manner | in ～⁠になる (NHK) |
 |  | さ⁠＼⁠ま (新⁠明⁠解) | — | pronoun: いとしいあの方 (新⁠明⁠解) |
 |  |  | Other meanings: Mr; Mrs; Miss; Ms / makes a word more polite (usu. in fixed expressions) |  |
-|  |  |  | Set phrases: 様になる さ⁠ま⁠に⁠な⁠＼⁠る (NHK) |
+|  |  |  | Set phrases: 様になる さ⁠ま⁠に⁠な⁠＼⁠る <sub>NHK</sub> |
 | <a name="u0267"></a>限り・限<br>かぎり<br><sub>日⁠常 5,503</sub><br><sub>Jiten 1,362</sub> | か⁠ぎ⁠り⁠＼ (all four) | limit; limits; bounds | 「限りがない」 (NHK)<br>noun (三⁠省⁠堂) |
 |  | か⁠ぎ⁠り⁠＼ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>か⁠＼⁠ぎ⁠り (新⁠明⁠解) | the end; the last | noun 「今を限りと戦う」 (三⁠省⁠堂) |
 |  | か⁠＼⁠ぎ⁠り (all four) | as long as ...; as far as ...; as much as ...; to the limits of ...; all of ... | 「やめない限り」 (NHK) |
@@ -1688,7 +1758,7 @@ The accent changes only before certain small words. 9 words, the most common fir
 |  | か⁠＼⁠ぎ⁠り (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>か⁠ぎ⁠り⁠＼ (新⁠明⁠解 2nd) | being very much (in a certain state); extreme amount (of a feeling, etc.) | 「力強い限りだ」 (新⁠明⁠解) |
 | <a name="u0268"></a>それから<br><sub>日⁠常 14,598</sub><br><sub>Jiten 2,634</sub> | そ⁠れ⁠か⁠ら⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | and then; after that | conjunction 「家を出て、それから駅へ向かった」 (大⁠辞⁠泉) |
 |  | そ⁠れ⁠か⁠ら⁠＼ (新⁠明⁠解) |  | before は / も (新⁠明⁠解) |
-|  | For every use: そ⁠れ⁠か⁠ら⁠￣ (NHK, 三⁠省⁠堂) |  | Set phrases: それからというもの そ⁠れ⁠か⁠ら⁠＼⁠と⁠い⁠う⁠も⁠の (三⁠省⁠堂) |
+|  | For every use: そ⁠れ⁠か⁠ら⁠￣ (NHK, 三⁠省⁠堂) |  | Set phrases: それからというもの そ⁠れ⁠か⁠ら⁠＼⁠と⁠い⁠う⁠も⁠の <sub>三⁠省⁠堂</sub> |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -1696,7 +1766,7 @@ The accent changes only before certain small words. 9 words, the most common fir
 
 | List | What’s in it |
 |---|---|
-| [All words, part 1](lists/ACCENT-BY-USE-LIST-1-COMMON.md) | 547 common words, with what every dictionary says |
+| [All words, part 1](lists/ACCENT-BY-USE-LIST-1-COMMON.md) | 565 common words, with what every dictionary says |
 | [All words, part 2](lists/ACCENT-BY-USE-LIST-2-RARE.md) | 372 less common words, the most common first |
 | [One counter, two accents](COUNTERS.md#one-counter-two-accents) | 組, 段, 着, 点 and other counters whose accent depends on what you count |
 

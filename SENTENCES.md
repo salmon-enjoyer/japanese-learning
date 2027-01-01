@@ -6,9 +6,10 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-**The main rule:** after a flat word, go on high (広島の魚と ひ⁠ろ⁠し⁠ま⁠の⁠さ⁠か⁠な⁠と⁠￣). After a word with a drop, start the next one lower than the word before (岡山の卵と お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と). In careful speech it still goes up a little. In everyday speech it usually stays low. (Vance pp. 180–183)
+**The main rules** (Vance pp. 180–183):
 
-What happens to the pitch when words are put together, how a sentence ends, and how to read a text aloud.
+- After a flat word, go on high.<br>広島の魚と ひ⁠ろ⁠し⁠ま⁠の⁠さ⁠か⁠な⁠と⁠￣
+- After a word with a drop, start the next one lower than the word before. In careful speech it still goes up a little. In everyday speech it usually stays low.<br>岡山の卵と お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と
 
 **On this page:**
 
@@ -16,7 +17,19 @@ What happens to the pitch when words are put together, how a sentence ends, and 
 - **[Sentence intonation](#sentence-intonation)**: [Core ideas](#core-ideas) · [Words that change in a sentence](#words-that-change-in-a-sentence) · [Sentence endings](#sentence-endings) · [Emphasis and pausing](#emphasis-and-pausing) · [Practice sentences](#practice-sentences) · [Where to learn more](#where-to-learn-more) · [Kinds of intonation](#kinds-of-intonation) · [When the second word gets weaker](#when-the-second-word-gets-weaker) · [Focus (フォーカス)](#focus-フォーカス) · [Tones at the end of a sentence](#tones-at-the-end-of-a-sentence) · [だろう and でしょう](#だろう-and-でしょう) · [ね, よ, か, の and な](#ね-よ-か-の-and-な) · [Where the rises go](#where-the-rises-go) · [The fall between two phrases](#the-fall-between-two-phrases) · [Sentence endings, kana by kana](#sentence-endings-kana-by-kana)
 - **[Reading aloud](#reading-aloud)**: [Which accents to make smaller](#which-accents-to-make-smaller) · [Six points for everyday texts](#six-points-for-everyday-texts) · [Reading stories](#reading-stories) · [Marking a script](#marking-a-script) · [Reading numbers](#reading-numbers)
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · — nothing in the sources. The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. · “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と) · in the tables, **bold** = an exception. “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- — nothing in the sources.
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と)
+- in the tables, **bold** = an exception.
+- “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+
+</details>
 
 ## Phrases
 
@@ -39,7 +52,7 @@ What matters most is whether the **first** one has a drop.
 
 This works the same way for:
 
-- この, その, あの + noun: these words are flat, so the two join: この男の子 こ⁠の⁠お⁠と⁠こ⁠＼⁠の⁠こ. この店 works the same way. どの has a drop (ど⁠＼⁠の). この人, その人 and あの人 are words of their own: こ⁠の⁠＼⁠ひ⁠と, そ⁠の⁠＼⁠ひ⁠と, あ⁠の⁠＼⁠ひ⁠と.
+- この, その, あの + noun: these words are flat, so the two join:<br>この男の子 こ⁠の⁠お⁠と⁠こ⁠＼⁠の⁠こ<br>この店 works the same way. どの has a drop (ど⁠＼⁠の). この人, その人 and あの人 are words of their own:<br>こ⁠の⁠＼⁠ひ⁠と · そ⁠の⁠＼⁠ひ⁠と · あ⁠の⁠＼⁠ひ⁠と
 - adjective + noun: 重いおもちゃも joins (お⁠も⁠い⁠お⁠も⁠＼⁠ち⁠ゃ⁠も), 高いおもちゃも does not (た⁠か⁠＼⁠い・お⁠も⁠＼⁠ち⁠ゃ⁠も). 好きな has a drop too (す⁠き⁠＼⁠な), so 好きな動物 is like 高いおもちゃも.
 - ～⁠く + ない: 遅くない joins (お⁠そ⁠く⁠な⁠＼⁠い), 広くない does not (ひ⁠＼⁠ろ⁠く・な⁠＼⁠い or ひ⁠ろ⁠＼⁠く・な⁠＼⁠い).
 - noun + verb: かまぼこも食べる joins (か⁠ま⁠ぼ⁠こ⁠も⁠た⁠べ⁠＼⁠る), 果物も食べる does not (く⁠だ⁠＼⁠も⁠の⁠も・た⁠べ⁠＼⁠る).
@@ -77,7 +90,7 @@ You only hear these drops when a particle follows, like the が and に above.
 
 ### こと, とき, ため and similar words
 
-These words almost always have another word before them. They keep their accent, but you say them much lower. After a word with a drop, you often hear no movement at all: 好きなこと す⁠き⁠＼⁠な⁠こ⁠と.
+These words almost always have another word before them. They keep their accent, but you say them much lower. After a word with a drop, you often hear no movement at all:<br>好きなこと す⁠き⁠＼⁠な⁠こ⁠と
 
 | Word | Accent |
 |---|---|
@@ -96,7 +109,7 @@ These words almost always have another word before them. They keep their accent,
 | はず・筈 | は⁠ず⁠￣: その筈だ そ⁠の⁠は⁠ず⁠だ⁠￣ |
 | 場合 | ば⁠あ⁠い⁠￣ |
 
-**こと and とき** can also drop after their first kana, mostly after a flat word: そんなこと そ⁠ん⁠な⁠こ⁠＼⁠と, そのとき そ⁠の⁠と⁠＼⁠き.
+**こと and とき** can also drop after their first kana, mostly after a flat word:<br>そんなこと そ⁠ん⁠な⁠こ⁠＼⁠と · そのとき そ⁠の⁠と⁠＼⁠き
 
 <sub>Source: 郡 §3.1.2 (pp. 60–61) · Examples with 上京した, 君の and その筈だ: NHK</sub>
 
@@ -120,22 +133,22 @@ These words almost always have another word before them. They keep their accent,
 
 ### Words that change in a sentence
 
-- **昨日** goes flat when used as an adverb: き⁠の⁠う⁠￣. [kezi]
-- **～⁠んです** after a flat phrase: the drop comes right before ん. 寝ちゃったんですよ ね⁠ち⁠ゃ⁠っ⁠た⁠＼⁠ん⁠で⁠す⁠よ. [kezi]
-- **～⁠のだ** after a flat verb: the drop comes right before の. するのだ す⁠る⁠＼⁠の⁠だ. [NHK 2016 appendix, pp. 80–103]
+- **昨日** goes flat when used as an adverb:<br>き⁠の⁠う⁠￣<br>[kezi]
+- **～⁠んです** after a flat phrase: the drop comes right before ん.<br>寝ちゃったんですよ ね⁠ち⁠ゃ⁠っ⁠た⁠＼⁠ん⁠で⁠す⁠よ<br>[kezi]
+- **～⁠のだ** after a flat verb: the drop comes right before の.<br>するのだ す⁠る⁠＼⁠の⁠だ<br>[NHK 2016 appendix, pp. 80–103]
 
 ### Sentence endings
 
-- **Question:** a high rise at the end. [J_ToBI] The drops inside the words stay: 食べた？ た⁠＼⁠べ⁠た↗. More about questions: [which rise](#tones-at-the-end-of-a-sentence), [か](#ね-よ-か-の-and-な) and [which word stands out](#focus-フォーカス).
+- **Question:** a high rise at the end. [J_ToBI] The drops inside the words stay:<br>食べた？ た⁠＼⁠べ⁠た↗<br>More about questions: [which rise](#tones-at-the-end-of-a-sentence), [か](#ね-よ-か-の-and-な) and [which word stands out](#focus-フォーカス).
 - **Insisting:** a smaller rise at the end. [J_ToBI]
 - **Explaining:** a rise, then a fall. [J_ToBI]
 - **ね and よ:** can be low or high, depending on what you want to say. See [the table for ね, よ, か, の and な](#ね-よ-か-の-and-な). Details: 郡 §5.6.1 (p. 165) and §5.6.2 (p. 168). [[Resources](RESOURCES-TOKYO-BEN.md)]
 
 ### Emphasis and pausing
 
-- **To stress one word,** say it higher and slower, and make every accent after it smaller. Examples: [Focus (フォーカス)](#focus-フォーカス).
-- **Contrasting は** (“this one, not the others”) makes the word before it stand out. は itself doesn’t have to go up. See [Focus (フォーカス)](#focus-フォーカス).
-- **Don’t stress particles** like が, を and に when reading aloud. Stress the words that carry the meaning. [[Resources](RESOURCES-TOKYO-BEN.md)]
+- To stress one word, say it higher and slower, and make every accent after it smaller. Examples: [Focus (フォーカス)](#focus-フォーカス).
+- Contrasting は (“this one, not the others”) makes the word before it stand out. は itself doesn’t have to go up. See [Focus (フォーカス)](#focus-フォーカス).
+- Don’t stress particles like が, を and に when reading aloud. Stress the words that carry the meaning. [[Resources](RESOURCES-TOKYO-BEN.md)]
 
 ### Practice sentences
 
@@ -197,7 +210,7 @@ Focus is the part you most want to get across.
 
 - **On the focus:** keep the full accent or make it bigger, and say it a little slower.
 - **After the focus:** make every accent much smaller, and say it a little faster. This alone is enough to show where the focus is.
-- **If the focus word is flat,** stay high after it until the next drop: 豚肉で肉じゃがを作ったんです ぶたにくでにくじゃがをつく⁠＼⁠ったんです.
+- **If the focus word is flat,** stay high after it until the next drop:<br>豚肉で肉じゃがを作ったんです ぶたにくでにくじゃがをつく⁠＼⁠ったんです
 
 | きょうはレモンでゼリーを作ったんです | Focus |
 |---|---|
@@ -232,10 +245,10 @@ Focus is the part you most want to get across.
 | ↓ **Sudden fall** (急下降調) | A fall from a high ending | Realizing something. It also takes the place of ↷ when the word already ends high. | なるほど！ やめろ！ |
 | **No added tone** (無音調) | Just the accent | Neutral statements | わかってる。 |
 
-- **The accent normally stays.** The tone is added to the last kana. If the word ends in a long syllable, it often starts one kana earlier: 絶対？ ぜっ↗たい.
-- **A question about someone’s personal details** can sound blunt with ↗. Leaving the sentence open with no tone is softer: お名前は…
-- **The last short vowel gets longer** to carry a question rise. (Vance p. 142)
-- **After a flat word the rise is smaller.** 見た？ and 食べます？ have a drop, so the pitch climbs from low to high. 本当？ and やんだ？ are flat: the pitch is high already and goes up only a little more. (郡 p. 217)
+- The accent normally stays. The tone is added to the last kana. If the word ends in a long syllable, it often starts one kana earlier: 絶対？ ぜっ↗たい.
+- A question about someone’s personal details can sound blunt with ↗. Leaving the sentence open with no tone is softer: お名前は…
+- The last short vowel gets longer to carry a question rise. (Vance p. 142)
+- After a flat word the rise is smaller. 見た？ and 食べます？ have a drop, so the pitch climbs from low to high. 本当？ and やんだ？ are flat: the pitch is high already and goes up only a little more. (郡 p. 217)
 
 **さびしくない？ has two meanings**
 
@@ -244,7 +257,7 @@ Focus is the part you most want to get across.
 | “Is it really not lonely?” | ない keeps its accent, only smaller: さ⁠び⁠し⁠＼⁠く・な⁠＼⁠い↗ |
 | “It’s lonely, don’t you think?” | ない loses its accent and just goes up: さ⁠び⁠し⁠＼⁠く⁠な↗い |
 
-The second way also works for かわいくない？, 高くない？, 隠してない？, 涼しい？ and あったかい？. The pitch before ない is the one of the ～⁠く form: かわいい → か⁠わ⁠い⁠＼⁠く (NHK). For other words, see the [forms of common adjectives](lists/ADJECTIVE-FORMS.md#the-forms-of-common-adjectives-one-by-one).
+The second way also works for かわいくない？, 高くない？, 隠してない？, 涼しい？ and あったかい？. The pitch before ない is the one of the ～⁠く form:<br>かわいい → か⁠わ⁠い⁠＼⁠く <sub>NHK</sub><br>For other words, see the [forms of common adjectives](lists/ADJECTIVE-FORMS.md#the-forms-of-common-adjectives-one-by-one).
 
 **じゃない has two meanings too**
 
@@ -272,7 +285,7 @@ The second way also works for かわいくない？, 高くない？, 隠して�
 
 ### ね, よ, か, の and な
 
-↗ keeps going up · ↑ jumps up one step · ↷ goes up one step, then straight down · ↓ falls from a high ending ([more about these tones](#tones-at-the-end-of-a-sentence)). The sign stands before the particle: い⁠き⁠た⁠＼⁠い↷ね.
+↗ keeps going up · ↑ jumps up one step · ↷ goes up one step, then straight down · ↓ falls from a high ending ([more about these tones](#tones-at-the-end-of-a-sentence)). The sign stands before the particle:<br>い⁠き⁠た⁠＼⁠い↷ね
 
 | Particle | You want to… | Typical tone |
 |---|---|---|
@@ -296,8 +309,8 @@ The second way also works for かわいくない？, 高くない？, 隠して�
 | **な** | Say something you have just realized | Any of them |
 
 - **の** is low when the kana before it is high.
-- **Too big a rise on か** can sound like strong doubt.
-- **な is also a man’s ね.** Then it has the same tones as ね.
+- Too big a rise on か can sound like strong doubt.
+- な is also a man’s ね. Then it has the same tones as ね.
 
 **Two other な**
 
@@ -331,10 +344,10 @@ R, Lv, F, AP and IP are explained in [Rising, level and falling](WORD-ACCENT.md#
 | Answer | The part that answers the question |
 
 - **Words that belong together:** if the last part of such a group gets its own rise, the part before it has to rise too. Small words like たぶん and ちょっと don’t have to follow this when they only fill a pause. (Kyouro PDF pp. 25–26)
-- **An AP starts with** a noun, verb, adverb or similar. Particles such as が, を, に and は join the word before them. (Kyouro PDF pp. 29–30)
-- **Long particles** like まで can get a phrase of their own after an accented noun. だけ and ばかり often carry the focus. (Vance p. 186) In にだけ, a new phrase also starts, right after the first kana. (Kyouro PDF pp. 110–111)
-- **A break is not a pause.** A new phrase can start without any silence. (J_ToBI pp. 185–188)
-- **The high point can come late.** In a flat phrase it is often on the third kana or later. (J_ToBI pp. 180–181)
+- An AP starts with a noun, verb, adverb or similar. Particles such as が, を, に and は join the word before them. (Kyouro PDF pp. 29–30)
+- Long particles like まで can get a phrase of their own after an accented noun. だけ and ばかり often carry the focus. (Vance p. 186) In にだけ, a new phrase also starts, right after the first kana. (Kyouro PDF pp. 110–111)
+- A break is not a pause: a new phrase can start without any silence. (J_ToBI pp. 185–188)
+- The high point can come late. In a flat phrase it is often on the third kana or later. (J_ToBI pp. 180–181)
 
 ### The fall between two phrases
 
@@ -377,14 +390,12 @@ Kyouro describes three movements on the last kana: **R%** (up), **Lv%** (stays) 
 | Low first, then a rise | Asks in disbelief |
 | Rise, then fall | Explains |
 
-- **The last verb can almost disappear.** It is often said very low and flat, after a rise on the phrase before it, so its accent is hard to hear. (J_ToBI pp. 189–191)
-- **Rise and fall on every phrase** (京都でぇ) can sound immature. (Vance p. 186)
+- The last verb can almost disappear. It is often said very low and flat, after a rise on the phrase before it, so its accent is hard to hear. (J_ToBI pp. 189–191)
+- Rise and fall on every phrase (京都でぇ) can sound immature. (Vance p. 186)
 
 <sub>Page numbers for Kyouro are PDF pages.</sub>
 
 ## Reading aloud
-
-Using intonation and pauses when you read a text.
 
 ### Which accents to make smaller
 
@@ -403,21 +414,21 @@ See [When the second word gets weaker](#when-the-second-word-gets-weaker) and [F
 
 ### Six points for everyday texts
 
-1. **Don’t chop.** Pause only at big breaks in meaning, not after every phrase. Some commas need no pause.
-2. **Don’t weaken the wrong words,** above all not the first phrase. Starting every sentence low sounds unnatural.
-3. **Do weaken the words that should be weak.** Stressing everything is tiring to listen to.
-4. **Don’t raise or stretch particles** like は and が.
-5. **Use your high voice too.** A narrow range sounds like mumbling.
-6. **Match the situation and the text.** For something cheerful, use a wider range and read a little faster. For something serious, don’t go too high and read slower.
+1. Pause only at big breaks in meaning, not after every phrase. Some commas need no pause.
+2. Don’t weaken the wrong words, above all not the first phrase. Starting every sentence low sounds unnatural.
+3. Do weaken the words that should be weak. Stressing everything is tiring to listen to.
+4. Don’t raise or stretch particles like は and が.
+5. Use your high voice too. A narrow range sounds like mumbling.
+6. Match the situation and the text. For something cheerful, use a wider range and read a little faster. For something serious, don’t go too high and read slower.
 
 <sub>Source: 郡 §4.2 (pp. 91–99)</sub>
 
 ### Reading stories
 
-- **Say what each sentence means, plainly.** Don’t exaggerate or use a fake voice.
-- **Use a wide range.** Skilled readers use about one and a half to two octaves. Untrained readers use about half an octave.
-- **Widen it upward.** Your relaxed voice is already near your lowest note.
-- **Description and side notes** are often read lower. **Tense scenes** can be higher and a little faster. (p. 88)
+- Say what each sentence means, plainly. Don’t exaggerate or use a fake voice.
+- Use a wide range. Skilled readers use about one and a half to two octaves. Untrained readers use about half an octave.
+- Widen it upward. Your relaxed voice is already near your lowest note.
+- Description and side notes are often read lower. Tense scenes can be higher and a little faster. (p. 88)
 
 <sub>Source: 郡 §3.3 (p. 88), §4.3 (pp. 99–101)</sub>
 

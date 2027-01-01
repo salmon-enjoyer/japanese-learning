@@ -6,9 +6,12 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-**The main rule:** most nouns of four kana are flat (生活 せ⁠い⁠か⁠つ⁠￣), and most nouns of two kana drop after the first one (意味 い⁠＼⁠み). When words are put together, the last one decides: 夏休み な⁠つ⁠や⁠＼⁠す⁠み. A particle usually leaves the drop of the noun where it is: みそが み⁠＼⁠そ⁠が. (Accents: NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)
+**The main rules** (accents: NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解):
 
-Where the pitch drops in single nouns, what happens when が, は, の, です or だろう follows, and what happens when nouns are put together.
+- Most nouns of four kana are flat.<br>生活 せ⁠い⁠か⁠つ⁠￣
+- Most nouns of two kana drop after the first one.<br>意味 い⁠＼⁠み
+- When words are put together, the last one decides.<br>夏休み な⁠つ⁠や⁠＼⁠す⁠み
+- A particle usually leaves the drop of the noun where it is.<br>みそが み⁠＼⁠そ⁠が
 
 **On this page:**
 
@@ -17,7 +20,21 @@ Where the pitch drops in single nouns, what happens when が, は, の, です o
 - **[Single nouns](#single-nouns)**: [By length](#by-length) · [Japanese-origin nouns (和語)](#japanese-origin-nouns-和語) · [Chinese-origin nouns (漢語)](#chinese-origin-nouns-漢語) · [Loanwords (外来語)](#loanwords-外来語) · [Shortened words (省略語)](#shortened-words-省略語) · [Words read letter by letter](#words-read-letter-by-letter) · [Repeated words (畳語)](#repeated-words-畳語)
 - **[Compound nouns](#compound-nouns)**: [The main rule](#the-main-rule) · [Short second parts (1–2 kana)](#short-second-parts-12-kana) · [Second part made from a verb](#second-part-made-from-a-verb) · [Both parts have 1–2 kana](#both-parts-have-12-kana) · [Words that mean “A and B”](#words-that-mean-a-and-b) · [Second part is a loanword](#second-part-is-a-loanword) · [When words don’t join](#when-words-dont-join) · [Very long compounds](#very-long-compounds)
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · — nothing in the sources. The dictionaries after an accent are the ones that print it. “言う: all four” = all four print this accent for 言う, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. · “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と) · in the tables, **bold** = an exception. “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- — nothing in the sources.
+- The dictionaries after an accent are the ones that print it.
+- “言う: all four” = all four print this accent for 言う, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と)
+- in the tables, **bold** = an exception.
+- “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+
+</details>
 
 <a name="i"></a>
 
@@ -48,7 +65,7 @@ A word is “common” here if it is among the 20,000 most common words of our t
 
 ### Nouns that drop at the end
 
-Said alone, these nouns sound flat. You hear the drop when a particle follows: 山 や⁠ま⁠＼, や⁠ま⁠＼⁠が. Nouns made from verbs have a rule (see below). The others have none, so learn them one by one. The 388 common ones with two kana or more, the most common first:
+Said alone, these nouns sound flat. You hear the drop when a particle follows:<br>山 や⁠ま⁠＼ · や⁠ま⁠＼⁠が<br>Nouns made from verbs have a rule (see below). The others have none, so learn them one by one. The 388 common ones with two kana or more, the most common first:
 
 こ⁠と⁠＼ · 時 と⁠き⁠＼ · も⁠の⁠＼ · こ⁠っ⁠ち⁠＼ · 好き す⁠き⁠＼ · み⁠ん⁠な⁠＼ · 服 ふ⁠く⁠＼ · ダ⁠メ⁠＼ · 次 つ⁠ぎ⁠＼ · 二人 ふ⁠た⁠り⁠＼ · 話 は⁠な⁠し⁠＼ · 家 い⁠え⁠＼ · 部屋 へ⁠や⁠＼ · 方 か⁠た⁠＼ · と⁠こ⁠ろ⁠＼ · 男 お⁠と⁠こ⁠＼ · 町 ま⁠ち⁠＼ · 明日 あ⁠し⁠た⁠＼ · 色 い⁠ろ⁠＼ · そ⁠っ⁠ち⁠＼ · 旅 た⁠び⁠＼ · 音 お⁠と⁠＼ · あ⁠っ⁠ち⁠＼ · そ⁠の⁠ま⁠ま⁠＼ · 頭 あ⁠た⁠ま⁠＼ · 言葉 こ⁠と⁠ば⁠＼ · 店 み⁠せ⁠＼ · 肉 に⁠く⁠＼ · 靴 く⁠つ⁠＼ · 一日 い⁠ち⁠に⁠ち⁠＼ · 足 あ⁠し⁠＼ · ゴ⁠ミ⁠＼ · 女 お⁠ん⁠な⁠＼ · た⁠め⁠＼ · 山 や⁠ま⁠＼ · 夢 ゆ⁠め⁠＼ · 夏 な⁠つ⁠＼ · 島 し⁠ま⁠＼ · 残り の⁠こ⁠り⁠＼ · ま⁠ま⁠＼ · 相手 あ⁠い⁠て⁠＼ · 歌 う⁠た⁠＼ · 袋 ふ⁠く⁠ろ⁠＼ · 初 は⁠つ⁠＼ · 一発 い⁠っ⁠ぱ⁠つ⁠＼ · 髪 か⁠み⁠＼ · ボ⁠ケ⁠＼ · 飯 め⁠し⁠＼ · 裏 う⁠ら⁠＼ · 犬 い⁠ぬ⁠＼ · 下手 へ⁠た⁠＼ · 川 か⁠わ⁠＼ · 塩 し⁠お⁠＼ · 冬 ふ⁠ゆ⁠＼ · 勝ち か⁠ち⁠＼ · 流れ な⁠が⁠れ⁠＼ · 親 お⁠や⁠＼ · 動き う⁠ご⁠き⁠＼ · 上手 じ⁠ょ⁠う⁠ず⁠＼ · 片付け か⁠た⁠づ⁠け⁠＼ · 紙 か⁠み⁠＼ · 娘 む⁠す⁠め⁠＼ · 枠 わ⁠く⁠＼ · ア⁠ホ⁠＼ · 鍵 か⁠ぎ⁠＼ · 穴 あ⁠な⁠＼ · 光 ひ⁠か⁠り⁠＼ · 波 な⁠み⁠＼ · 雪 ゆ⁠き⁠＼ · 腹 は⁠ら⁠＼ · 通り と⁠お⁠り⁠＼ · 石 い⁠し⁠＼ · 仲間 な⁠か⁠ま⁠＼ · 村 む⁠ら⁠＼ · 玉 た⁠ま⁠＼ · 指 ゆ⁠び⁠＼ · 技 わ⁠ざ⁠＼ · 刺身 さ⁠し⁠み⁠＼ · 組 く⁠み⁠＼ · 鏡 か⁠が⁠み⁠＼ · 道具 ど⁠う⁠ぐ⁠＼ · 耳 み⁠み⁠＼ · 腕 う⁠で⁠＼ · 半年 は⁠ん⁠と⁠し⁠＼ · 一匹 い⁠っ⁠ぴ⁠き⁠＼ · 橋 は⁠し⁠＼ · 馬 う⁠ま⁠＼ · 風呂 ふ⁠ろ⁠＼ · 地味 じ⁠み⁠＼ · 休み や⁠す⁠み⁠＼ · 闇 や⁠み⁠＼ · 殻 か⁠ら⁠＼ · 花 は⁠な⁠＼ · 鬼 お⁠に⁠＼ · 実 じ⁠つ⁠＼ · 月 つ⁠き⁠＼ · 過ぎ す⁠ぎ⁠＼ · 昼 ひ⁠る⁠＼ · 出汁 だ⁠し⁠＼ · 皮 か⁠わ⁠＼ · 弟 お⁠と⁠う⁠と⁠＼ · 者 も⁠の⁠＼ · 胸 む⁠ね⁠＼ · こ⁠な⁠い⁠だ⁠＼ · 八月 は⁠ち⁠が⁠つ⁠＼ · 妹 い⁠も⁠う⁠と⁠＼ · 型 か⁠た⁠＼ · 付き つ⁠き⁠＼ · 帰り か⁠え⁠り⁠＼ · 熱 ね⁠つ⁠＼ · 癖 く⁠せ⁠＼ · 米 こ⁠め⁠＼ · 作り つ⁠く⁠り⁠＼ · 役 や⁠く⁠＼ · 餌 え⁠さ⁠＼ · 一泊 い⁠っ⁠ぱ⁠く⁠＼ · 悩み な⁠や⁠み⁠＼ · 豆 ま⁠め⁠＼ · 式 し⁠き⁠＼ · 骨 ほ⁠ね⁠＼ · 年 と⁠し⁠＼ · 一月 い⁠ち⁠が⁠つ⁠＼ · 粉 こ⁠な⁠＼ · き⁠り⁠＼ · 夜中 よ⁠な⁠か⁠＼ · 四月 し⁠が⁠つ⁠＼ · 二月 に⁠が⁠つ⁠＼ · 下 も⁠と⁠＼ · 十二月 じ⁠ゅ⁠う⁠に⁠が⁠つ⁠＼ · し⁠ゃ⁠べ⁠り⁠＼ · 十月 じ⁠ゅ⁠う⁠が⁠つ⁠＼ · 手間 て⁠ま⁠＼ · 沼 ぬ⁠ま⁠＼ · ケ⁠ガ⁠＼ · 岩 い⁠わ⁠＼ · 派手 は⁠で⁠＼ · 七月 し⁠ち⁠が⁠つ⁠＼ · 目玉 め⁠だ⁠ま⁠＼ · オ⁠チ⁠＼ · 疲れ つ⁠か⁠れ⁠＼ · 舌 し⁠た⁠＼ · 土 つ⁠ち⁠＼ · 網 あ⁠み⁠＼ · 尻 し⁠り⁠＼ · 一日目 い⁠ち⁠に⁠ち⁠め⁠＼ · 草 く⁠さ⁠＼ · 六月 ろ⁠く⁠が⁠つ⁠＼ · 泡 あ⁠わ⁠＼ · 一着 い⁠っ⁠ち⁠ゃ⁠く⁠＼ · 池 い⁠け⁠＼ · 顎 あ⁠ご⁠＼ · 知恵 ち⁠え⁠＼ · 浜 は⁠ま⁠＼ · 十一月 じ⁠ゅ⁠う⁠い⁠ち⁠が⁠つ⁠＼ · 福 ふ⁠く⁠＼ · 毒 ど⁠く⁠＼ · 返事 へ⁠ん⁠じ⁠＼ · メ⁠ス⁠＼ · 海苔 ノ⁠リ⁠＼ · 真っ赤 ま⁠っ⁠か⁠＼ · 痛み い⁠た⁠み⁠＼ · 風呂場 ふ⁠ろ⁠ば⁠＼ · た⁠び⁠＼ · タ⁠レ⁠＼ · 竿 さ⁠お⁠＼ · 小屋 こ⁠や⁠＼ · 昼間 ひ⁠る⁠ま⁠＼ · ハ⁠サ⁠ミ⁠＼ · 寺 て⁠ら⁠＼ · 坂 さ⁠か⁠＼ · オ⁠ス⁠＼ · 芋 い⁠も⁠＼ · 二番目 に⁠ば⁠ん⁠め⁠＼ · 室 し⁠つ⁠＼ · 尺 し⁠ゃ⁠く⁠＼ · 酔い よ⁠い⁠＼ · 色気 い⁠ろ⁠け⁠＼ · 泥 ど⁠ろ⁠＼ · 食い く⁠い⁠＼ · 花見 は⁠な⁠み⁠＼ · 孫 ま⁠ご⁠＼ · 返し か⁠え⁠し⁠＼ · 覚え お⁠ぼ⁠え⁠＼ · 眺め な⁠が⁠め⁠＼ · 作り方 つ⁠く⁠り⁠か⁠た⁠＼ · お正月 お⁠し⁠ょ⁠う⁠が⁠つ⁠＼ · 欲 よ⁠く⁠＼ · 下手くそ へ⁠た⁠く⁠そ⁠＼ · マ⁠ス⁠＼ · 気味 き⁠み⁠＼ · 洗面所 せ⁠ん⁠め⁠ん⁠じ⁠ょ⁠＼ · 串 く⁠し⁠＼ · 墓 は⁠か⁠＼ · 投げ な⁠げ⁠＼ · 軸 じ⁠く⁠＼ · 持ち も⁠ち⁠＼ · 辛み か⁠ら⁠み⁠＼ · か⁠け⁠＼ · 脇 わ⁠き⁠＼ · 正月 し⁠ょ⁠う⁠が⁠つ⁠＼ · 尻尾 し⁠っ⁠ぽ⁠＼ · 旗 は⁠た⁠＼ · 炭 す⁠み⁠＼ · 意地 い⁠じ⁠＼ · 表紙 ひ⁠ょ⁠う⁠し⁠＼ · 弟子 で⁠し⁠＼ · 別れ わ⁠か⁠れ⁠＼ · 締め し⁠め⁠＼ · 吉 き⁠ち⁠＼ · 宝 た⁠か⁠ら⁠＼ · 晴れ は⁠れ⁠＼ · 表 お⁠も⁠て⁠＼ · 苦み に⁠が⁠み⁠＼ · あ⁠り⁠の⁠ま⁠ま⁠＼ · 二度目 に⁠ど⁠め⁠＼ · 肘 ひ⁠じ⁠＼ · 賭け か⁠け⁠＼ · 峠 と⁠う⁠げ⁠＼ · 読み よ⁠み⁠＼ · 白髪 し⁠ら⁠が⁠＼ · よ⁠そ⁠＼ · 走り は⁠し⁠り⁠＼ · 手入れ て⁠い⁠れ⁠＼ · 助け た⁠す⁠け⁠＼ · カ⁠ラ⁠＼ · 股 ま⁠た⁠＼ · 世話 せ⁠わ⁠＼ · 絡み か⁠ら⁠み⁠＼ · 浦 う⁠ら⁠＼ · 蔵 く⁠ら⁠＼ · 育ち そ⁠だ⁠ち⁠＼ · 取り方 と⁠り⁠か⁠た⁠＼ · 一冊 い⁠っ⁠さ⁠つ⁠＼ · 岸 き⁠し⁠＼ · 試し た⁠め⁠し⁠＼ · ハ⁠ン⁠コ⁠＼ · 潮 し⁠お⁠＼ · い⁠び⁠き⁠＼ · 臭み く⁠さ⁠み⁠＼ · 四角 し⁠か⁠く⁠＼ · 落とし お⁠と⁠し⁠＼ · ご⁠ざ⁠＼ · コ⁠ケ⁠＼ · 役目 や⁠く⁠め⁠＼ · 蹴り け⁠り⁠＼ · 響き ひ⁠び⁠き⁠＼ · 切れ き⁠れ⁠＼ · 恥 は⁠じ⁠＼ · 堀 ほ⁠り⁠＼ · 役場 や⁠く⁠ば⁠＼ · 術 じ⁠ゅ⁠つ⁠＼ · 伸び の⁠び⁠＼ · 谷 た⁠に⁠＼ · 伝手 つ⁠て⁠＼ · 被り か⁠ぶ⁠り⁠＼ · 合わせ あ⁠わ⁠せ⁠＼ · 屋敷 や⁠し⁠き⁠＼ · 滑り す⁠べ⁠り⁠＼ · 調べ し⁠ら⁠べ⁠＼ · 副 ふ⁠く⁠＼ · つ⁠か⁠み⁠＼ · ダ⁠ニ⁠＼ · 栗 く⁠り⁠＼ · 半日 は⁠ん⁠に⁠ち⁠＼ · 折り お⁠り⁠＼ · 節 ふ⁠し⁠＼ · 十八日 じ⁠ゅ⁠う⁠は⁠ち⁠に⁠ち⁠＼ · 開き ひ⁠ら⁠き⁠＼ · 受け う⁠け⁠＼ · 十二日 じ⁠ゅ⁠う⁠に⁠に⁠ち⁠＼ · 慣れ な⁠れ⁠＼ · 見せ場 み⁠せ⁠ば⁠＼ · 見もの み⁠も⁠の⁠＼ · 梨 な⁠し⁠＼ · 干し ほ⁠し⁠＼ · 丈 た⁠け⁠＼ · 拍子 ひ⁠ょ⁠う⁠し⁠＼ · 攻め せ⁠め⁠＼ · あ⁠ざ⁠＼ · 昼過ぎ ひ⁠る⁠す⁠ぎ⁠＼ · 幕 ま⁠く⁠＼ · な⁠じ⁠み⁠＼ · 茎 く⁠き⁠＼ · 粘り ね⁠ば⁠り⁠＼ · 柵 さ⁠く⁠＼ · 根元 ね⁠も⁠と⁠＼ · 土間 ど⁠ま⁠＼ · 柱 は⁠し⁠ら⁠＼ · 流行り は⁠や⁠り⁠＼ · 抑え お⁠さ⁠え⁠＼ · 群れ む⁠れ⁠＼ · 曇り く⁠も⁠り⁠＼ · 綱 つ⁠な⁠＼ · お手 お⁠て⁠＼ · 真下 ま⁠し⁠た⁠＼ · た⁠た⁠き⁠＼ · ト⁠ゲ⁠＼ · 輪っか わ⁠っ⁠か⁠＼ · ア⁠ラ⁠＼ · 区切り く⁠ぎ⁠り⁠＼ · 便所 べ⁠ん⁠じ⁠ょ⁠＼ · 真上 ま⁠う⁠え⁠＼ · 十一日 じ⁠ゅ⁠う⁠い⁠ち⁠に⁠ち⁠＼ · 嫌味 い⁠や⁠み⁠＼ · その手 そ⁠の⁠て⁠＼ · 十六日 じ⁠ゅ⁠う⁠ろ⁠く⁠に⁠ち⁠＼ · サ⁠シ⁠＼ · 役所 や⁠く⁠し⁠ょ⁠＼ · 略 り⁠ゃ⁠く⁠＼ · 半ば な⁠か⁠ば⁠＼ · 小豆 あ⁠ず⁠き⁠＼ · 咳 せ⁠き⁠＼ · 根っこ ね⁠っ⁠こ⁠＼ · 房 ふ⁠さ⁠＼ · 強み つ⁠よ⁠み⁠＼ · 叫び さ⁠け⁠び⁠＼ · ず⁠れ⁠＼ · 革 か⁠わ⁠＼ · 名残 な⁠ご⁠り⁠＼ · 襟 え⁠り⁠＼ · 詰め つ⁠め⁠＼ · 逃げ に⁠げ⁠＼ · 淵 ふ⁠ち⁠＼ · こ⁠り⁠＼ · 面 つ⁠ら⁠＼ · 義理 ぎ⁠り⁠＼ · 丸一日 ま⁠る⁠い⁠ち⁠に⁠ち⁠＼ · 極み き⁠わ⁠み⁠＼ · 礼儀 れ⁠い⁠ぎ⁠＼ · ザ⁠ル⁠＼ · 手柄 て⁠が⁠ら⁠＼ · 勝ち目 か⁠ち⁠め⁠＼ · 支え さ⁠さ⁠え⁠＼ · 果て は⁠て⁠＼ · 写し う⁠つ⁠し⁠＼ · 逃げ場 に⁠げ⁠ば⁠＼ · 墓場 は⁠か⁠ば⁠＼ · 目先 め⁠さ⁠き⁠＼ · ざ⁠ま⁠＼ · 恨み う⁠ら⁠み⁠＼ · 手先 て⁠さ⁠き⁠＼ · 旨 む⁠ね⁠＼ · 守り ま⁠も⁠り⁠＼ · 檻 お⁠り⁠＼ · 糧 か⁠て⁠＼ · 届け と⁠ど⁠け⁠＼ · 吐き気 は⁠き⁠け⁠＼ · 弓 ゆ⁠み⁠＼ · 膜 ま⁠く⁠＼ · 縄 な⁠わ⁠＼ · 恐れ お⁠そ⁠れ⁠＼ · 脈 み⁠ゃ⁠く⁠＼ · 目元 め⁠も⁠と⁠＼ · 弱み よ⁠わ⁠み⁠＼ · 寒気 さ⁠む⁠け⁠＼ · 仇 あ⁠だ⁠＼ · 夜明け よ⁠あ⁠け⁠＼ · ゆ⁠え⁠＼ · ゆ⁠う⁠べ⁠＼ · 手分け て⁠わ⁠け⁠＼ · 乱れ み⁠だ⁠れ⁠＼ · 愛想 あ⁠い⁠そ⁠＼ · 歩み あ⁠ゆ⁠み⁠＼ · 手下 て⁠し⁠た⁠＼ · 雫 し⁠ず⁠く⁠＼ · 祈り い⁠の⁠り⁠＼ · 包み つ⁠つ⁠み⁠＼ · 一刻 い⁠っ⁠こ⁠く⁠＼ · 居間 い⁠ま⁠＼ · 指揮 し⁠き⁠＼ · 取り柄 と⁠り⁠え⁠＼ · 報告書 ほ⁠う⁠こ⁠く⁠し⁠ょ⁠＼ · 許し ゆ⁠る⁠し⁠＼ · 務め つ⁠と⁠め⁠＼ · 道理 ど⁠う⁠り⁠＼ · 節目 ふ⁠し⁠め⁠＼ · 鉢 は⁠ち⁠＼ · 絞り し⁠ぼ⁠り⁠＼ · 湯飲み ゆ⁠の⁠み⁠＼ · 霜 し⁠も⁠＼ · ノ⁠ミ⁠＼ · 漏れ も⁠れ⁠＼ · 櫛 く⁠し⁠＼ · 定め さ⁠だ⁠め⁠＼ · 糊 の⁠り⁠＼ · 縞 し⁠ま⁠＼ · 秋分の日 し⁠ゅ⁠う⁠ぶ⁠ん⁠の⁠ひ⁠＼ · 敬老の日 け⁠い⁠ろ⁠う⁠の⁠ひ⁠＼
 
@@ -58,9 +75,9 @@ Said alone, these nouns sound flat. You hear the drop when a particle follows: �
 
 ## Auxiliaries
 
-**After a noun with a drop, everything is low:** みそが み⁠＼⁠そ⁠が, みそから み⁠＼⁠そ⁠か⁠ら, 米が こ⁠め⁠＼⁠が. **After a flat noun, the word behind it decides:** 魚が さ⁠か⁠な⁠が⁠￣, but 魚です さ⁠か⁠な⁠で⁠＼⁠す. (NHK 2016 appendix, pp. 55–57)
+**After a noun with a drop, everything is low:**<br>みそが み⁠＼⁠そ⁠が · みそから み⁠＼⁠そ⁠か⁠ら · 米が こ⁠め⁠＼⁠が<br>**After a flat noun, the word behind it decides:**<br>魚が さ⁠か⁠な⁠が⁠￣, but 魚です さ⁠か⁠な⁠で⁠＼⁠す<br>(NHK 2016 appendix, pp. 55–57)
 
-NHK sorts these little words into three groups, and の is a case of its own. The examples are NHK’s: 魚 さ⁠か⁠な⁠￣ (flat), みそ み⁠＼⁠そ (a drop inside the word) and 米 こ⁠め⁠＼ (a drop at the end, which you hear only when something follows). More nouns are in the list [Every auxiliary after a noun](lists/PARTICLE-FORMS.md).
+NHK sorts these little words into three groups, and の is a case of its own. The examples are NHK’s:<br>魚 さ⁠か⁠な⁠￣ (flat) · みそ み⁠＼⁠そ (a drop inside the word) and 米 こ⁠め⁠＼ (a drop at the end, which you hear only when something follows)<br>More nouns are in the list [Every auxiliary after a noun](lists/PARTICLE-FORMS.md).
 
 ### が, は, に, から: no drop of their own
 
@@ -85,7 +102,7 @@ They are high after a flat noun and low after a drop.
 | <a name="n15"></a>へ<br><sub>日⁠常 309</sub><br><sub>Jiten 61</sub> | へ⁠￣ | to; towards; for | 魚へ さ⁠か⁠な⁠へ⁠￣<br>み⁠＼⁠そ⁠へ<br>米へ こ⁠め⁠＼⁠へ |
 | <a name="n16"></a>ほど<br><sub>日⁠常 649</sub><br><sub>Jiten 185</sub> | ほ⁠ど⁠￣ | about; around; approximately; or so / as much as ...; to the extent of ...; like ... | 魚ほど さ⁠か⁠な⁠ほ⁠ど⁠￣<br>み⁠＼⁠そ⁠ほ⁠ど<br>米ほど こ⁠め⁠＼⁠ほ⁠ど |
 
-Two of them together: a flat noun gets a drop before the last one. 酒だけだ さ⁠け⁠だ⁠け⁠＼⁠だ, 酒からは さ⁠け⁠か⁠ら⁠＼⁠は. ほどは can also stay flat: 酒ほどは さ⁠け⁠ほ⁠ど⁠＼⁠は / さ⁠け⁠ほ⁠ど⁠は⁠￣. (NHK p. 56)
+Two of them together: a flat noun gets a drop before the last one.<br>酒だけだ さ⁠け⁠だ⁠け⁠＼⁠だ · 酒からは さ⁠け⁠か⁠ら⁠＼⁠は<br>ほどは can also stay flat:<br>酒ほどは さ⁠け⁠ほ⁠ど⁠＼⁠は / さ⁠け⁠ほ⁠ど⁠は⁠￣<br>(NHK p. 56)
 
 <sub>Source: NHK 2016 appendix, pp. 54–56; the examples: pp. 60–71. Meanings: JMdict.</sub>
 
@@ -139,7 +156,7 @@ With らしい “typical of”, the noun loses its drop, and only らしい has
 
 ### の makes some words flat
 
-の has no drop of its own. But a noun that drops at the end usually turns flat before it: 米が こ⁠め⁠＼⁠が, but 米の こ⁠め⁠の⁠￣.
+の has no drop of its own. But a noun that drops at the end usually turns flat before it:<br>米が こ⁠め⁠＼⁠が, but 米の こ⁠め⁠の⁠￣
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -172,7 +189,7 @@ With らしい “typical of”, the noun loses its drop, and only らしい has
 
 ### Two particles in a row
 
-The second one is usually low: こ⁠れ⁠に⁠＼⁠は. (新⁠明⁠解 rule 77, p. 89)
+The second one is usually low:<br>こ⁠れ⁠に⁠＼⁠は<br>(新⁠明⁠解 rule 77, p. 89)
 
 | | Rule | Examples |
 |---|---|---|
@@ -187,7 +204,7 @@ The second one is usually low: こ⁠れ⁠に⁠＼⁠は. (新⁠明⁠解 rul
 
 ### Joined particles: ～について, ～として, ～という
 
-NHK’s tables have only として of these words. The dictionaries print the accent at the word inside, and the brackets say which word that is: に つ⁠＼⁠い⁠て (ついて: 三⁠省⁠堂, 新⁠明⁠解) = both print つ⁠＼⁠い⁠て for ついて. The particle before it (に, と, を …) has no drop of its own.
+NHK’s tables have only として of these words. The dictionaries print the accent of the word inside, and the brackets say which word that is: に つ⁠＼⁠い⁠て (ついて: 三⁠省⁠堂, 新⁠明⁠解) = both print つ⁠＼⁠い⁠て for ついて. The particle before it (に, と, を …) has no drop of its own.
 
 The 51 common ones, the most spoken first. All 98 are in the list [Every auxiliary after a noun](lists/PARTICLE-FORMS.md#joined-particles-all-98).
 
@@ -250,13 +267,13 @@ The 51 common ones, the most spoken first. All 98 are in the list [Every auxilia
 <details>
 <summary><b>What other sources add about particles after nouns</b></summary>
 
-- **After a word of one kana,** only the particle is high: 実を み⁠を⁠￣. (NHK p. 60)
+- **After a word of one kana,** only the particle is high:<br>実を み⁠を⁠￣<br>(NHK p. 60)
 - **と after a quote** (… と言う) is often low. (新⁠明⁠解 rule 71)
 - **しか after a flat noun:** 三⁠省⁠堂 has う⁠し⁠し⁠＼⁠か (牛しか) like NHK, 新⁠明⁠解 has う⁠し⁠し⁠か⁠￣ or う⁠し⁠＼⁠し⁠か.
 - **だけ after a noun with a drop:** the whole phrase can also go flat. (新⁠明⁠解 rule 71)
-- **ばかり:** the noun can lose its drop, as with ぐらい: 男ばかり お⁠と⁠こ⁠ば⁠＼⁠か⁠り. (新⁠明⁠解 rule 71)
-- **ね** has a drop of its own after a flat noun: 牛ね う⁠し⁠ね⁠＼. After a noun with a drop it is low. (新⁠明⁠解 表5)
-- **より** is also a word of its own that means “more”, as in より早く. That word is flat: よ⁠り⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / よ⁠＼⁠り (新⁠明⁠解 2nd).
+- **ばかり:** the noun can lose its drop, as with ぐらい:<br>男ばかり お⁠と⁠こ⁠ば⁠＼⁠か⁠り<br>(新⁠明⁠解 rule 71)
+- **ね** has a drop of its own after a flat noun:<br>牛ね う⁠し⁠ね⁠＼<br>After a noun with a drop it is low. (新⁠明⁠解 表5)
+- **より** is also a word of its own that means “more”, as in より早く. That word is flat:<br>よ⁠り⁠￣ <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> / よ⁠＼⁠り <sub>新⁠明⁠解 2nd</sub>
 
 <sub>Source: 新⁠明⁠解 rule 71, 表5 (pp. 78–81) · Vance §7.3 (p. 154)</sub>
 
@@ -266,7 +283,11 @@ Particles at the end of a sentence, like ね and よ, change with intonation. Se
 
 ### More grammar points: かもしれない, ために, に比べて
 
-These stand in neither of the tables above. If a dictionary prints the accent for this use, the row has it with its source: に比べて に く⁠ら⁠べ⁠て⁠￣ (比べて: NHK). A 🚩 means that no source prints it: the accent still has to be checked. The small line below it is the accent of one word in the phrase, not of the whole phrase. A word in front of the English says that only this word means that: を中心に “中心: center”.
+The tables above don’t have these.
+
+- If a dictionary prints the accent for this use, the row has it with its source:<br>に比べて に く⁠ら⁠べ⁠て⁠￣ (比べて: NHK)
+- 🚩 = no source prints it, so the accent still has to be checked. The small line below it is the accent of one word in the phrase, not of the whole phrase.
+- A word in front of the English = only this word means that: を中心に “中心: center”.
 
 The common ones, the most spoken first. The [full list](lists/PARTICLE-FORMS.md#more-grammar-points-after-a-noun-the-full-list) has all 286.
 
@@ -498,11 +519,11 @@ The accent of a noun depends on its length and on where the word comes from. Mos
 
 ### Japanese-origin nouns (和語)
 
-Simple Japanese-origin nouns have no rule. You have to learn each one. New words tend to follow the table above.
+Simple Japanese-origin nouns have no rule, so you have to learn each one. New words tend to follow the table above.
 
 **Nouns made from verbs**
 
-A flat verb nearly always gives a flat noun: 遊ぶ あ⁠そ⁠ぶ⁠￣ → 遊び あ⁠そ⁠び⁠￣. A verb with a drop mostly gives a noun that drops at its end: 勝つ か⁠＼⁠つ → 勝ち か⁠ち⁠＼, 光る ひ⁠か⁠＼⁠る → 光 ひ⁠か⁠り⁠＼ / ひ⁠か⁠り⁠￣.
+A flat verb nearly always gives a flat noun:<br>遊ぶ あ⁠そ⁠ぶ⁠￣ → 遊び あ⁠そ⁠び⁠￣<br>A verb with a drop mostly gives a noun that drops at its end:<br>勝つ か⁠＼⁠つ → 勝ち か⁠ち⁠＼ · 光る ひ⁠か⁠＼⁠る → 光 ひ⁠か⁠り⁠＼ / ひ⁠か⁠り⁠￣
 
 | The verb | The noun | Common words | Examples |
 |---|---|---|---|
@@ -512,11 +533,11 @@ A flat verb nearly always gives a flat noun: 遊ぶ あ⁠そ⁠ぶ⁠￣ → �
 
 **All exceptions**
 
-- **Flat verb:** 抜き ぬ⁠＼⁠き · 向き む⁠＼⁠き · 支え さ⁠さ⁠え⁠＼ · 狩り か⁠＼⁠り · 次 つ⁠ぎ⁠＼
-- **Verb with a drop:** 思い お⁠も⁠＼⁠い · 楽しみ た⁠の⁠し⁠＼⁠み · 喜び よ⁠ろ⁠こ⁠び⁠￣ · 払い は⁠ら⁠＼⁠い · 集まり あ⁠つ⁠ま⁠＼⁠り · 流し な⁠＼⁠が⁠し · 答え こ⁠た⁠＼⁠え · 味わい あ⁠じ⁠わ⁠い⁠￣ · 断り こ⁠と⁠わ⁠り⁠￣ · 驚き お⁠ど⁠ろ⁠き⁠￣ · 願い ね⁠が⁠＼⁠い · 誇り ほ⁠こ⁠り⁠￣ · 構え か⁠ま⁠＼⁠え · 関わり か⁠か⁠わ⁠り⁠￣ · 頼り た⁠＼⁠よ⁠り · 癒やし い⁠や⁠し⁠￣ · 匂い に⁠お⁠＼⁠い · 騒ぎ さ⁠＼⁠わ⁠ぎ · 悲しみ か⁠な⁠し⁠み⁠￣ · 苦しみ く⁠る⁠し⁠み⁠￣ · 心がけ こ⁠こ⁠ろ⁠が⁠け⁠￣ · 呟き つ⁠ぶ⁠や⁠き⁠￣ · 占い う⁠ら⁠な⁠い⁠￣ · 争い あ⁠ら⁠そ⁠い⁠￣ · 引きこもり ひ⁠き⁠こ⁠も⁠り⁠￣ · 問い と⁠い⁠￣ · 好み こ⁠＼⁠の⁠み · 親しみ し⁠た⁠し⁠み⁠￣ · 彩り い⁠ろ⁠ど⁠り⁠￣ · 帯 お⁠＼⁠び · 思いやり お⁠も⁠い⁠や⁠り⁠￣ · 実り み⁠の⁠り⁠￣ · 偽り い⁠つ⁠わ⁠り⁠￣ · 住まい す⁠＼⁠ま⁠い · 誤り あ⁠や⁠ま⁠＼⁠り · さ⁠さ⁠や⁠き⁠￣ · 試み こ⁠こ⁠ろ⁠み⁠￣ · 悔い く⁠＼⁠い · 企み た⁠く⁠ら⁠み⁠￣ · 富 と⁠＼⁠み · 裁き さ⁠＼⁠ば⁠き · 哀れみ あ⁠わ⁠れ⁠み⁠￣
-- **Made of two verbs:** 付き合い つ⁠き⁠あ⁠＼⁠い
+- **Flat verb:**<br>抜き ぬ⁠＼⁠き · 向き む⁠＼⁠き · 支え さ⁠さ⁠え⁠＼ · 狩り か⁠＼⁠り · 次 つ⁠ぎ⁠＼
+- **Verb with a drop:**<br>思い お⁠も⁠＼⁠い · 楽しみ た⁠の⁠し⁠＼⁠み · 喜び よ⁠ろ⁠こ⁠び⁠￣ · 払い は⁠ら⁠＼⁠い · 集まり あ⁠つ⁠ま⁠＼⁠り · 流し な⁠＼⁠が⁠し · 答え こ⁠た⁠＼⁠え · 味わい あ⁠じ⁠わ⁠い⁠￣ · 断り こ⁠と⁠わ⁠り⁠￣ · 驚き お⁠ど⁠ろ⁠き⁠￣ · 願い ね⁠が⁠＼⁠い · 誇り ほ⁠こ⁠り⁠￣ · 構え か⁠ま⁠＼⁠え · 関わり か⁠か⁠わ⁠り⁠￣ · 頼り た⁠＼⁠よ⁠り · 癒やし い⁠や⁠し⁠￣ · 匂い に⁠お⁠＼⁠い · 騒ぎ さ⁠＼⁠わ⁠ぎ · 悲しみ か⁠な⁠し⁠み⁠￣ · 苦しみ く⁠る⁠し⁠み⁠￣ · 心がけ こ⁠こ⁠ろ⁠が⁠け⁠￣ · 呟き つ⁠ぶ⁠や⁠き⁠￣ · 占い う⁠ら⁠な⁠い⁠￣ · 争い あ⁠ら⁠そ⁠い⁠￣ · 引きこもり ひ⁠き⁠こ⁠も⁠り⁠￣ · 問い と⁠い⁠￣ · 好み こ⁠＼⁠の⁠み · 親しみ し⁠た⁠し⁠み⁠￣ · 彩り い⁠ろ⁠ど⁠り⁠￣ · 帯 お⁠＼⁠び · 思いやり お⁠も⁠い⁠や⁠り⁠￣ · 実り み⁠の⁠り⁠￣ · 偽り い⁠つ⁠わ⁠り⁠￣ · 住まい す⁠＼⁠ま⁠い · 誤り あ⁠や⁠ま⁠＼⁠り · さ⁠さ⁠や⁠き⁠￣ · 試み こ⁠こ⁠ろ⁠み⁠￣ · 悔い く⁠＼⁠い · 企み た⁠く⁠ら⁠み⁠￣ · 富 と⁠＼⁠み · 裁き さ⁠＼⁠ば⁠き · 哀れみ あ⁠わ⁠れ⁠み⁠￣
+- **Made of two verbs:**<br>付き合い つ⁠き⁠あ⁠＼⁠い
 
-Nouns from a verb with another word in front of it (手伝う → 手伝い) have no clear pattern; 7 of 15 (47%) are flat. Flat: 引っ越し ひ⁠っ⁠こ⁠し⁠￣ · 裏切り う⁠ら⁠ぎ⁠り⁠￣ · 支払い し⁠は⁠ら⁠い⁠￣ · 戸惑い と⁠ま⁠ど⁠い⁠￣ · 振る舞い ふ⁠る⁠ま⁠い⁠￣ · 微笑み ほ⁠ほ⁠え⁠み⁠￣ · 真似 ま⁠ね⁠￣. Not flat: 手放し て⁠ば⁠＼⁠な⁠し · 手伝い て⁠つ⁠だ⁠＼⁠い · 流行り は⁠や⁠り⁠＼ · 間違い ま⁠ち⁠が⁠＼⁠い · な⁠じ⁠み⁠＼ · 気遣い き⁠づ⁠＼⁠か⁠い · 物語 も⁠の⁠が⁠＼⁠た⁠り · 区切り く⁠ぎ⁠り⁠＼.
+Nouns from a verb with another word in front of it (手伝う → 手伝い) have no clear pattern; 7 of 15 (47%) are flat. Flat:<br>引っ越し ひ⁠っ⁠こ⁠し⁠￣ · 裏切り う⁠ら⁠ぎ⁠り⁠￣ · 支払い し⁠は⁠ら⁠い⁠￣ · 戸惑い と⁠ま⁠ど⁠い⁠￣ · 振る舞い ふ⁠る⁠ま⁠い⁠￣ · 微笑み ほ⁠ほ⁠え⁠み⁠￣ · 真似 ま⁠ね⁠￣<br>Not flat:<br>手放し て⁠ば⁠＼⁠な⁠し · 手伝い て⁠つ⁠だ⁠＼⁠い · 流行り は⁠や⁠り⁠＼ · 間違い ま⁠ち⁠が⁠＼⁠い · な⁠じ⁠み⁠＼ · 気遣い き⁠づ⁠＼⁠か⁠い · 物語 も⁠の⁠が⁠＼⁠た⁠り · 区切り く⁠ぎ⁠り⁠＼
 
 **Nouns made from adjectives**
 
@@ -528,17 +549,17 @@ Nouns from a verb with another word in front of it (手伝う → 手伝い) hav
 
 | The adjective | The noun with ～さ | Common words | Examples |
 |---|---|---|---|
-| Flat | Flat | 17 of 22 (77%) | 甘い あ⁠ま⁠い⁠￣ → あ⁠ま⁠さ⁠￣ (NHK, 新⁠明⁠解)<br>遅い お⁠そ⁠い⁠￣ → お⁠そ⁠さ⁠￣ (新⁠明⁠解)<br>軽い か⁠る⁠い⁠￣ → か⁠る⁠さ⁠￣ (NHK, 新⁠明⁠解) |
-| With a drop | Drop one kana earlier than the adjective | 79 of 152 (52%) | 怖い こ⁠わ⁠＼⁠い → こ⁠＼⁠わ⁠さ (NHK, 新⁠明⁠解)<br>多い お⁠＼⁠お⁠い → お⁠＼⁠お⁠さ (新⁠明⁠解)<br>面白い お⁠も⁠し⁠ろ⁠＼⁠い → お⁠も⁠し⁠＼⁠ろ⁠さ (NHK, 新⁠明⁠解) / お⁠も⁠し⁠ろ⁠＼⁠さ (NHK 2nd, 新⁠明⁠解 2nd) |
+| Flat | Flat | 17 of 22 (77%) | 甘い あ⁠ま⁠い⁠￣ → あ⁠ま⁠さ⁠￣ <sub>NHK, 新⁠明⁠解</sub><br>遅い お⁠そ⁠い⁠￣ → お⁠そ⁠さ⁠￣ <sub>新⁠明⁠解</sub><br>軽い か⁠る⁠い⁠￣ → か⁠る⁠さ⁠￣ <sub>NHK, 新⁠明⁠解</sub> |
+| With a drop | Drop one kana earlier than the adjective | 79 of 152 (52%) | 怖い こ⁠わ⁠＼⁠い → こ⁠＼⁠わ⁠さ <sub>NHK, 新⁠明⁠解</sub><br>多い お⁠＼⁠お⁠い → お⁠＼⁠お⁠さ <sub>新⁠明⁠解</sub><br>面白い お⁠も⁠し⁠ろ⁠＼⁠い → お⁠も⁠し⁠＼⁠ろ⁠さ <sub>NHK, 新⁠明⁠解</sub> / お⁠も⁠し⁠ろ⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> |
 
-**Two accents are normal here.** For 131 of the 152 words with a drop, a dictionary prints the earlier drop. For 75 of these, a dictionary also prints the drop in the same place as in the adjective: 楽しさ た⁠の⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / た⁠の⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解)
+**Two accents are normal here.** For 131 of the 152 words with a drop, a dictionary prints the earlier drop. For 75 of these, a dictionary also prints the drop in the same place as in the adjective:<br>楽しさ た⁠の⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / た⁠の⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub>
 
-**Exceptions** (no dictionary prints the accent of the rule): **危なさ** あ⁠ぶ⁠な⁠＼⁠さ (新⁠明⁠解), **良さ** よ⁠＼⁠さ (all four), **無さ** な⁠＼⁠さ (NHK, 三⁠省⁠堂, 新⁠明⁠解), **大きさ** お⁠お⁠き⁠さ⁠￣ (NHK, 新⁠明⁠解), **小ささ** ち⁠い⁠さ⁠＼⁠さ (新⁠明⁠解), **濃さ** こ⁠＼⁠さ (新⁠明⁠解), **柔らかさ** や⁠わ⁠ら⁠か⁠＼⁠さ (新⁠明⁠解), **切なさ** せ⁠つ⁠な⁠＼⁠さ (新⁠明⁠解), **賢さ** か⁠し⁠こ⁠＼⁠さ (NHK, 新⁠明⁠解), **酸っぱさ** す⁠っ⁠ぱ⁠＼⁠さ (新⁠明⁠解), **安っぽさ** や⁠す⁠っ⁠ぽ⁠＼⁠さ (NHK, 新⁠明⁠解), **幼さ** お⁠さ⁠な⁠＼⁠さ (新⁠明⁠解), **潔さ** い⁠さ⁠ぎ⁠よ⁠＼⁠さ (新⁠明⁠解), **快さ** こ⁠こ⁠ろ⁠よ⁠＼⁠さ (新⁠明⁠解), **色っぽさ** い⁠ろ⁠っ⁠ぽ⁠＼⁠さ (新⁠明⁠解), **尊さ** と⁠う⁠と⁠＼⁠さ (NHK, 新⁠明⁠解), **甘酸っぱさ** あ⁠ま⁠ず⁠っ⁠ぱ⁠＼⁠さ (新⁠明⁠解), **手早さ** て⁠ば⁠や⁠＼⁠さ (新⁠明⁠解), **図々しさ** ず⁠う⁠ず⁠う⁠し⁠＼⁠さ (新⁠明⁠解), **人懐っこさ** ひ⁠と⁠な⁠つ⁠っ⁠こ⁠＼⁠さ (新⁠明⁠解), **慌ただしさ** あ⁠わ⁠た⁠だ⁠し⁠＼⁠さ (新⁠明⁠解), **か細さ** か⁠ぼ⁠そ⁠＼⁠さ (新⁠明⁠解)
+**Exceptions** (no dictionary prints the accent of the rule):<br>**危なさ** あ⁠ぶ⁠な⁠＼⁠さ <sub>新⁠明⁠解</sub> · **良さ** よ⁠＼⁠さ <sub>all four</sub> · **無さ** な⁠＼⁠さ <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> · **大きさ** お⁠お⁠き⁠さ⁠￣ <sub>NHK, 新⁠明⁠解</sub> · **小ささ** ち⁠い⁠さ⁠＼⁠さ <sub>新⁠明⁠解</sub> · **濃さ** こ⁠＼⁠さ <sub>新⁠明⁠解</sub> · **柔らかさ** や⁠わ⁠ら⁠か⁠＼⁠さ <sub>新⁠明⁠解</sub> · **切なさ** せ⁠つ⁠な⁠＼⁠さ <sub>新⁠明⁠解</sub> · **賢さ** か⁠し⁠こ⁠＼⁠さ <sub>NHK, 新⁠明⁠解</sub> · **酸っぱさ** す⁠っ⁠ぱ⁠＼⁠さ <sub>新⁠明⁠解</sub> · **安っぽさ** や⁠す⁠っ⁠ぽ⁠＼⁠さ <sub>NHK, 新⁠明⁠解</sub> · **幼さ** お⁠さ⁠な⁠＼⁠さ <sub>新⁠明⁠解</sub> · **潔さ** い⁠さ⁠ぎ⁠よ⁠＼⁠さ <sub>新⁠明⁠解</sub> · **快さ** こ⁠こ⁠ろ⁠よ⁠＼⁠さ <sub>新⁠明⁠解</sub> · **色っぽさ** い⁠ろ⁠っ⁠ぽ⁠＼⁠さ <sub>新⁠明⁠解</sub> · **尊さ** と⁠う⁠と⁠＼⁠さ <sub>NHK, 新⁠明⁠解</sub> · **甘酸っぱさ** あ⁠ま⁠ず⁠っ⁠ぱ⁠＼⁠さ <sub>新⁠明⁠解</sub> · **手早さ** て⁠ば⁠や⁠＼⁠さ <sub>新⁠明⁠解</sub> · **図々しさ** ず⁠う⁠ず⁠う⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> · **人懐っこさ** ひ⁠と⁠な⁠つ⁠っ⁠こ⁠＼⁠さ <sub>新⁠明⁠解</sub> · **慌ただしさ** あ⁠わ⁠た⁠だ⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> · **か細さ** か⁠ぼ⁠そ⁠＼⁠さ <sub>新⁠明⁠解</sub>
 
 <details>
 <summary>The 56 words where a dictionary puts another accent first</summary>
 
-**優しさ** や⁠さ⁠し⁠さ⁠￣ (NHK, 新⁠明⁠解 2nd) / や⁠さ⁠＼⁠し⁠さ (NHK 2nd, 新⁠明⁠解 3rd) / や⁠さ⁠し⁠＼⁠さ (NHK 3rd, 新⁠明⁠解), **悲しさ** か⁠な⁠＼⁠し⁠さ (NHK) / か⁠な⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解) / か⁠な⁠し⁠さ⁠￣ (NHK 3rd, 三⁠省⁠堂, 新⁠明⁠解 2nd), **気まずさ** き⁠ま⁠ず⁠＼⁠さ (新⁠明⁠解) / き⁠ま⁠ず⁠さ⁠￣ (新⁠明⁠解 2nd), **易しさ** や⁠さ⁠し⁠さ⁠￣ (NHK, 新⁠明⁠解 2nd) / や⁠さ⁠＼⁠し⁠さ (NHK 2nd, 新⁠明⁠解 3rd) / や⁠さ⁠し⁠＼⁠さ (NHK 3rd, 新⁠明⁠解), **楽しさ** た⁠の⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / た⁠の⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **近さ** ち⁠か⁠＼⁠さ (NHK, 新⁠明⁠解) / ち⁠＼⁠か⁠さ (NHK 2nd, 新⁠明⁠解 2nd), **少なさ** す⁠く⁠な⁠＼⁠さ (NHK, 新⁠明⁠解) / す⁠く⁠＼⁠な⁠さ (NHK 2nd), **恥ずかしさ** は⁠ず⁠か⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / は⁠ず⁠か⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **厳しさ** き⁠び⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / き⁠び⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **汚さ** き⁠た⁠な⁠＼⁠さ (新⁠明⁠解) / き⁠た⁠＼⁠な⁠さ (新⁠明⁠解 2nd), **短さ** み⁠じ⁠か⁠＼⁠さ (新⁠明⁠解) / み⁠じ⁠＼⁠か⁠さ (新⁠明⁠解 2nd), **寂しさ** さ⁠び⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / さ⁠び⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **美しさ** う⁠つ⁠く⁠し⁠＼⁠さ (新⁠明⁠解) / う⁠つ⁠く⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **悔しさ** く⁠や⁠し⁠＼⁠さ (新⁠明⁠解) / く⁠や⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **臭さ** く⁠さ⁠＼⁠さ (新⁠明⁠解) / く⁠＼⁠さ⁠さ (新⁠明⁠解 2nd), **詳しさ** く⁠わ⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / く⁠わ⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **激しさ** は⁠げ⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / は⁠げ⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **太さ** ふ⁠と⁠＼⁠さ (NHK, 新⁠明⁠解) / ふ⁠＼⁠と⁠さ (NHK 2nd, 新⁠明⁠解 2nd), **苦しさ** く⁠る⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / く⁠る⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **細かさ** こ⁠ま⁠か⁠＼⁠さ (新⁠明⁠解) / こ⁠ま⁠＼⁠か⁠さ (新⁠明⁠解 2nd), **正しさ** た⁠だ⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / た⁠だ⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **涼しさ** す⁠ず⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / す⁠ず⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **生々しさ** な⁠ま⁠な⁠ま⁠し⁠＼⁠さ (新⁠明⁠解) / な⁠ま⁠な⁠ま⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **鬱陶しさ** う⁠っ⁠と⁠う⁠し⁠＼⁠さ (新⁠明⁠解) / う⁠っ⁠と⁠う⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **久しさ** ひ⁠さ⁠し⁠＼⁠さ (新⁠明⁠解) / ひ⁠さ⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **馬鹿馬鹿しさ** ば⁠か⁠ば⁠か⁠し⁠＼⁠さ (新⁠明⁠解) / ば⁠か⁠ば⁠か⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **鋭さ** す⁠る⁠ど⁠＼⁠さ (新⁠明⁠解) / す⁠る⁠＼⁠ど⁠さ (新⁠明⁠解 2nd), **険しさ** け⁠わ⁠し⁠＼⁠さ (新⁠明⁠解) / け⁠わ⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **清々しさ** す⁠が⁠す⁠が⁠し⁠＼⁠さ (新⁠明⁠解) / す⁠が⁠す⁠が⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **瑞々しさ** み⁠ず⁠み⁠ず⁠し⁠＼⁠さ (新⁠明⁠解) / み⁠ず⁠み⁠ず⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **恋しさ** こ⁠い⁠し⁠＼⁠さ (新⁠明⁠解) / こ⁠い⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **頼もしさ** た⁠の⁠も⁠し⁠＼⁠さ (新⁠明⁠解) / た⁠の⁠も⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **儚さ** は⁠か⁠な⁠＼⁠さ (NHK, 新⁠明⁠解) / は⁠か⁠＼⁠な⁠さ (NHK 2nd), **見苦しさ** み⁠ぐ⁠る⁠し⁠＼⁠さ (新⁠明⁠解) / み⁠ぐ⁠る⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **神々しさ** こ⁠う⁠ご⁠う⁠し⁠＼⁠さ (新⁠明⁠解) / こ⁠う⁠ご⁠う⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **誇らしさ** ほ⁠こ⁠ら⁠し⁠＼⁠さ (新⁠明⁠解) / ほ⁠こ⁠ら⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **凛々しさ** り⁠り⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / り⁠り⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **手強さ** て⁠ご⁠わ⁠＼⁠さ (新⁠明⁠解) / て⁠ご⁠＼⁠わ⁠さ (新⁠明⁠解 2nd), **初々しさ** う⁠い⁠う⁠い⁠し⁠＼⁠さ (新⁠明⁠解) / う⁠い⁠う⁠い⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **素早さ** す⁠ば⁠や⁠＼⁠さ (新⁠明⁠解) / す⁠ば⁠＼⁠や⁠さ (新⁠明⁠解 2nd), **愛おしさ** い⁠と⁠お⁠し⁠＼⁠さ (新⁠明⁠解) / い⁠と⁠お⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **痛々しさ** い⁠た⁠い⁠た⁠し⁠＼⁠さ (新⁠明⁠解) / い⁠た⁠い⁠た⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **腹立たしさ** は⁠ら⁠だ⁠た⁠し⁠＼⁠さ (新⁠明⁠解) / は⁠ら⁠だ⁠た⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **貧しさ** ま⁠ず⁠し⁠＼⁠さ (新⁠明⁠解) / ま⁠ず⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **拙さ** つ⁠た⁠な⁠＼⁠さ (新⁠明⁠解) / つ⁠た⁠＼⁠な⁠さ (新⁠明⁠解 2nd), **堅苦しさ** か⁠た⁠く⁠る⁠し⁠＼⁠さ (新⁠明⁠解) / か⁠た⁠く⁠る⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **虚しさ** む⁠な⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / む⁠な⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **乏しさ** と⁠ぼ⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / と⁠ぼ⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **喜ばしさ** よ⁠ろ⁠こ⁠ば⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) / よ⁠ろ⁠こ⁠ば⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **微笑ましさ** ほ⁠ほ⁠え⁠ま⁠し⁠＼⁠さ (新⁠明⁠解) / ほ⁠ほ⁠え⁠ま⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **等しさ** ひ⁠と⁠し⁠＼⁠さ (新⁠明⁠解) / ひ⁠と⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **騒々しさ** そ⁠う⁠ぞ⁠う⁠し⁠＼⁠さ (新⁠明⁠解) / そ⁠う⁠ぞ⁠う⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **弱々しさ** よ⁠わ⁠よ⁠わ⁠＼⁠し⁠さ (NHK) / よ⁠わ⁠よ⁠わ⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解), **艶めかしさ** な⁠ま⁠め⁠か⁠し⁠＼⁠さ (新⁠明⁠解) / な⁠ま⁠め⁠か⁠＼⁠し⁠さ (新⁠明⁠解 2nd), **醜さ** み⁠に⁠く⁠＼⁠さ (新⁠明⁠解) / み⁠に⁠＼⁠く⁠さ (新⁠明⁠解 2nd), **馴れ馴れしさ** な⁠れ⁠な⁠れ⁠し⁠＼⁠さ (新⁠明⁠解) / な⁠れ⁠な⁠れ⁠＼⁠し⁠さ (新⁠明⁠解 2nd)
+**優しさ** や⁠さ⁠し⁠さ⁠￣ <sub>NHK, 新⁠明⁠解 2nd</sub> / や⁠さ⁠＼⁠し⁠さ <sub>NHK 2nd, 新⁠明⁠解 3rd</sub> / や⁠さ⁠し⁠＼⁠さ <sub>NHK 3rd, 新⁠明⁠解</sub> · **悲しさ** か⁠な⁠＼⁠し⁠さ <sub>NHK</sub> / か⁠な⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> / か⁠な⁠し⁠さ⁠￣ <sub>NHK 3rd, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> · **気まずさ** き⁠ま⁠ず⁠＼⁠さ <sub>新⁠明⁠解</sub> / き⁠ま⁠ず⁠さ⁠￣ <sub>新⁠明⁠解 2nd</sub> · **易しさ** や⁠さ⁠し⁠さ⁠￣ <sub>NHK, 新⁠明⁠解 2nd</sub> / や⁠さ⁠＼⁠し⁠さ <sub>NHK 2nd, 新⁠明⁠解 3rd</sub> / や⁠さ⁠し⁠＼⁠さ <sub>NHK 3rd, 新⁠明⁠解</sub> · **楽しさ** た⁠の⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / た⁠の⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **近さ** ち⁠か⁠＼⁠さ <sub>NHK, 新⁠明⁠解</sub> / ち⁠＼⁠か⁠さ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> · **少なさ** す⁠く⁠な⁠＼⁠さ <sub>NHK, 新⁠明⁠解</sub> / す⁠く⁠＼⁠な⁠さ <sub>NHK 2nd</sub> · **恥ずかしさ** は⁠ず⁠か⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / は⁠ず⁠か⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **厳しさ** き⁠び⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / き⁠び⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **汚さ** き⁠た⁠な⁠＼⁠さ <sub>新⁠明⁠解</sub> / き⁠た⁠＼⁠な⁠さ <sub>新⁠明⁠解 2nd</sub> · **短さ** み⁠じ⁠か⁠＼⁠さ <sub>新⁠明⁠解</sub> / み⁠じ⁠＼⁠か⁠さ <sub>新⁠明⁠解 2nd</sub> · **寂しさ** さ⁠び⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / さ⁠び⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **美しさ** う⁠つ⁠く⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / う⁠つ⁠く⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **悔しさ** く⁠や⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / く⁠や⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **臭さ** く⁠さ⁠＼⁠さ <sub>新⁠明⁠解</sub> / く⁠＼⁠さ⁠さ <sub>新⁠明⁠解 2nd</sub> · **詳しさ** く⁠わ⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / く⁠わ⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **激しさ** は⁠げ⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / は⁠げ⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **太さ** ふ⁠と⁠＼⁠さ <sub>NHK, 新⁠明⁠解</sub> / ふ⁠＼⁠と⁠さ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> · **苦しさ** く⁠る⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / く⁠る⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **細かさ** こ⁠ま⁠か⁠＼⁠さ <sub>新⁠明⁠解</sub> / こ⁠ま⁠＼⁠か⁠さ <sub>新⁠明⁠解 2nd</sub> · **正しさ** た⁠だ⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / た⁠だ⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **涼しさ** す⁠ず⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / す⁠ず⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **生々しさ** な⁠ま⁠な⁠ま⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / な⁠ま⁠な⁠ま⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **鬱陶しさ** う⁠っ⁠と⁠う⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / う⁠っ⁠と⁠う⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **久しさ** ひ⁠さ⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / ひ⁠さ⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **馬鹿馬鹿しさ** ば⁠か⁠ば⁠か⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / ば⁠か⁠ば⁠か⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **鋭さ** す⁠る⁠ど⁠＼⁠さ <sub>新⁠明⁠解</sub> / す⁠る⁠＼⁠ど⁠さ <sub>新⁠明⁠解 2nd</sub> · **険しさ** け⁠わ⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / け⁠わ⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **清々しさ** す⁠が⁠す⁠が⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / す⁠が⁠す⁠が⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **瑞々しさ** み⁠ず⁠み⁠ず⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / み⁠ず⁠み⁠ず⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **恋しさ** こ⁠い⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / こ⁠い⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **頼もしさ** た⁠の⁠も⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / た⁠の⁠も⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **儚さ** は⁠か⁠な⁠＼⁠さ <sub>NHK, 新⁠明⁠解</sub> / は⁠か⁠＼⁠な⁠さ <sub>NHK 2nd</sub> · **見苦しさ** み⁠ぐ⁠る⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / み⁠ぐ⁠る⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **神々しさ** こ⁠う⁠ご⁠う⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / こ⁠う⁠ご⁠う⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **誇らしさ** ほ⁠こ⁠ら⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / ほ⁠こ⁠ら⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **凛々しさ** り⁠り⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / り⁠り⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **手強さ** て⁠ご⁠わ⁠＼⁠さ <sub>新⁠明⁠解</sub> / て⁠ご⁠＼⁠わ⁠さ <sub>新⁠明⁠解 2nd</sub> · **初々しさ** う⁠い⁠う⁠い⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / う⁠い⁠う⁠い⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **素早さ** す⁠ば⁠や⁠＼⁠さ <sub>新⁠明⁠解</sub> / す⁠ば⁠＼⁠や⁠さ <sub>新⁠明⁠解 2nd</sub> · **愛おしさ** い⁠と⁠お⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / い⁠と⁠お⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **痛々しさ** い⁠た⁠い⁠た⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / い⁠た⁠い⁠た⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **腹立たしさ** は⁠ら⁠だ⁠た⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / は⁠ら⁠だ⁠た⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **貧しさ** ま⁠ず⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / ま⁠ず⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **拙さ** つ⁠た⁠な⁠＼⁠さ <sub>新⁠明⁠解</sub> / つ⁠た⁠＼⁠な⁠さ <sub>新⁠明⁠解 2nd</sub> · **堅苦しさ** か⁠た⁠く⁠る⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / か⁠た⁠く⁠る⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **虚しさ** む⁠な⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / む⁠な⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **乏しさ** と⁠ぼ⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / と⁠ぼ⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **喜ばしさ** よ⁠ろ⁠こ⁠ば⁠＼⁠し⁠さ <sub>NHK, 新⁠明⁠解 2nd</sub> / よ⁠ろ⁠こ⁠ば⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **微笑ましさ** ほ⁠ほ⁠え⁠ま⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / ほ⁠ほ⁠え⁠ま⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **等しさ** ひ⁠と⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / ひ⁠と⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **騒々しさ** そ⁠う⁠ぞ⁠う⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / そ⁠う⁠ぞ⁠う⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **弱々しさ** よ⁠わ⁠よ⁠わ⁠＼⁠し⁠さ <sub>NHK</sub> / よ⁠わ⁠よ⁠わ⁠し⁠＼⁠さ <sub>NHK 2nd, 新⁠明⁠解</sub> · **艶めかしさ** な⁠ま⁠め⁠か⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / な⁠ま⁠め⁠か⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub> · **醜さ** み⁠に⁠く⁠＼⁠さ <sub>新⁠明⁠解</sub> / み⁠に⁠＼⁠く⁠さ <sub>新⁠明⁠解 2nd</sub> · **馴れ馴れしさ** な⁠れ⁠な⁠れ⁠し⁠＼⁠さ <sub>新⁠明⁠解</sub> / な⁠れ⁠な⁠れ⁠＼⁠し⁠さ <sub>新⁠明⁠解 2nd</sub>
 
 </details>
 
@@ -548,7 +569,7 @@ Nouns from a verb with another word in front of it (手伝う → 手伝い) hav
 
 ### Chinese-origin nouns (漢語)
 
-**One kanji:** the drop usually comes after the first kana: 愛 あ⁠＼⁠い, 天 て⁠＼⁠ん. 新⁠明⁠解 counts 68% of the words with one kana and 77% of those with two. Many everyday words are different, above all those that end in き, く, ち or つ: 服 ふ⁠く⁠＼, 肉 に⁠く⁠＼, 客 き⁠ゃ⁠く⁠￣, 敵 て⁠き⁠￣. 気 き⁠￣ and 茶 ち⁠ゃ⁠￣ are flat too.
+**One kanji:** the drop usually comes after the first kana:<br>愛 あ⁠＼⁠い · 天 て⁠＼⁠ん<br>新⁠明⁠解 counts 68% of the words with one kana and 77% of those with two. Many everyday words are different, above all those that end in き, く, ち or つ:<br>服 ふ⁠く⁠＼ · 肉 に⁠く⁠＼ · 客 き⁠ゃ⁠く⁠￣ · 敵 て⁠き⁠￣<br>気 き⁠￣ and 茶 ち⁠ゃ⁠￣ are flat too.
 
 **Two kanji:** count the kana of each kanji. 電話 is でん + わ, so 2 + 1. 時間 is じ + かん, so 1 + 2.
 
@@ -563,8 +584,8 @@ Nouns from a verb with another word in front of it (手伝う → 手伝い) hav
 | … and it can take する | Flat | 1,034 of 1,092 (95%) | — | 生活 せ⁠い⁠か⁠つ⁠￣<br>収納 し⁠ゅ⁠う⁠の⁠う⁠￣<br>紹介 し⁠ょ⁠う⁠か⁠い⁠￣ |
 
 - **Things and actions:** 新⁠明⁠解 says that words for actions are flat more often than words for things. The words that can take する show the same.
-- **化, 科, 家, 画, 語, 書, 派 or 話 at the end (2 + 1):** 新⁠明⁠解 lists these as flat, but only 25 of 45 (56%) common words are. Flat: 動画 ど⁠う⁠が⁠￣ · 実家 じ⁠っ⁠か⁠￣ · 電話 で⁠ん⁠わ⁠￣ · 会話 か⁠い⁠わ⁠￣ · 英語 え⁠い⁠ご⁠￣ · 漫画 ま⁠ん⁠が⁠￣ · 作家 さ⁠っ⁠か⁠￣ · 敬語 け⁠い⁠ご⁠￣ · 録画 ろ⁠く⁠が⁠￣ · 消化 し⁠ょ⁠う⁠か⁠￣ · 単語 た⁠ん⁠ご⁠￣ · 国語 こ⁠く⁠ご⁠￣ · 悪化 あ⁠っ⁠か⁠￣ · 落語 ら⁠く⁠ご⁠￣ · 通話 つ⁠う⁠わ⁠￣ · 劣化 れ⁠っ⁠か⁠￣ · 学科 が⁠っ⁠か⁠￣ · 用語 よ⁠う⁠ご⁠￣ · 神話 し⁠ん⁠わ⁠￣ · 対話 た⁠い⁠わ⁠￣ · 老化 ろ⁠う⁠か⁠￣ · 内科 な⁠い⁠か⁠￣ · 談話 だ⁠ん⁠わ⁠￣ · 眼科 が⁠ん⁠か⁠￣ · 酸化 さ⁠ん⁠か⁠￣. Not flat: 変化 へ⁠＼⁠ん⁠か · 進化 し⁠＼⁠ん⁠か · 農家 の⁠＼⁠う⁠か · 文化 ぶ⁠＼⁠ん⁠か · 強化 き⁠ょ⁠＼⁠う⁠か · 本家 ほ⁠＼⁠ん⁠け · 読書 ど⁠＼⁠く⁠し⁠ょ · 言語 げ⁠＼⁠ん⁠ご · 民家 み⁠＼⁠ん⁠か · 絵画 か⁠＼⁠い⁠が · 国家 こ⁠＼⁠っ⁠か · 本書 ほ⁠＼⁠ん⁠し⁠ょ · 教科 き⁠ょ⁠＼⁠う⁠か · 文書 ぶ⁠＼⁠ん⁠し⁠ょ · 聖書 せ⁠＼⁠い⁠し⁠ょ · 白書 は⁠＼⁠く⁠し⁠ょ. The dictionaries disagree: 映画 え⁠＼⁠い⁠が (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / え⁠い⁠が⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 特化 と⁠＼⁠っ⁠か (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / と⁠っ⁠か⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) · 浄化 じ⁠ょ⁠う⁠か⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / じ⁠ょ⁠＼⁠う⁠か (NHK 2nd, 新⁠明⁠解) · 硬化 こ⁠＼⁠う⁠か (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / こ⁠う⁠か⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd).
-- **王, 后, 数, 皇 or 料 at the end (2 + 2):** the drop comes after the third kana in 17 of 23 (74%) common words: 枚数 ま⁠い⁠す⁠＼⁠う · 点数 て⁠ん⁠す⁠＼⁠う · 回数 か⁠い⁠す⁠＼⁠う · 材料 ざ⁠い⁠り⁠ょ⁠＼⁠う · 本数 ほ⁠ん⁠す⁠＼⁠う · 複数 ふ⁠く⁠す⁠＼⁠う · 少数 し⁠ょ⁠う⁠す⁠＼⁠う · 竜王 り⁠ゅ⁠う⁠お⁠＼⁠う · 燃料 ね⁠ん⁠り⁠ょ⁠＼⁠う · 日数 に⁠っ⁠す⁠＼⁠う · 半数 は⁠ん⁠す⁠＼⁠う · 国王 こ⁠く⁠お⁠＼⁠う · 原料 げ⁠ん⁠り⁠ょ⁠＼⁠う · 算数 さ⁠ん⁠す⁠＼⁠う · 総数 そ⁠う⁠す⁠＼⁠う · 天皇 て⁠ん⁠の⁠＼⁠う · 皇后 こ⁠う⁠ご⁠＼⁠う. Not here: 人数 に⁠＼⁠ん⁠ず⁠う · 給料 き⁠ゅ⁠＼⁠う⁠り⁠ょ⁠う · 有料 ゆ⁠う⁠り⁠ょ⁠う⁠￣ · 有数 ゆ⁠う⁠す⁠う⁠￣ · 食料 し⁠ょ⁠く⁠＼⁠り⁠ょ⁠う · 送料 そ⁠＼⁠う⁠り⁠ょ⁠う.
+- **化, 科, 家, 画, 語, 書, 派 or 話 at the end (2 + 1):** 新⁠明⁠解 lists these as flat, but only 25 of 45 (56%) common words are. Flat:<br>動画 ど⁠う⁠が⁠￣ · 実家 じ⁠っ⁠か⁠￣ · 電話 で⁠ん⁠わ⁠￣ · 会話 か⁠い⁠わ⁠￣ · 英語 え⁠い⁠ご⁠￣ · 漫画 ま⁠ん⁠が⁠￣ · 作家 さ⁠っ⁠か⁠￣ · 敬語 け⁠い⁠ご⁠￣ · 録画 ろ⁠く⁠が⁠￣ · 消化 し⁠ょ⁠う⁠か⁠￣ · 単語 た⁠ん⁠ご⁠￣ · 国語 こ⁠く⁠ご⁠￣ · 悪化 あ⁠っ⁠か⁠￣ · 落語 ら⁠く⁠ご⁠￣ · 通話 つ⁠う⁠わ⁠￣ · 劣化 れ⁠っ⁠か⁠￣ · 学科 が⁠っ⁠か⁠￣ · 用語 よ⁠う⁠ご⁠￣ · 神話 し⁠ん⁠わ⁠￣ · 対話 た⁠い⁠わ⁠￣ · 老化 ろ⁠う⁠か⁠￣ · 内科 な⁠い⁠か⁠￣ · 談話 だ⁠ん⁠わ⁠￣ · 眼科 が⁠ん⁠か⁠￣ · 酸化 さ⁠ん⁠か⁠￣<br>Not flat:<br>変化 へ⁠＼⁠ん⁠か · 進化 し⁠＼⁠ん⁠か · 農家 の⁠＼⁠う⁠か · 文化 ぶ⁠＼⁠ん⁠か · 強化 き⁠ょ⁠＼⁠う⁠か · 本家 ほ⁠＼⁠ん⁠け · 読書 ど⁠＼⁠く⁠し⁠ょ · 言語 げ⁠＼⁠ん⁠ご · 民家 み⁠＼⁠ん⁠か · 絵画 か⁠＼⁠い⁠が · 国家 こ⁠＼⁠っ⁠か · 本書 ほ⁠＼⁠ん⁠し⁠ょ · 教科 き⁠ょ⁠＼⁠う⁠か · 文書 ぶ⁠＼⁠ん⁠し⁠ょ · 聖書 せ⁠＼⁠い⁠し⁠ょ · 白書 は⁠＼⁠く⁠し⁠ょ<br>The dictionaries disagree:<br>映画 え⁠＼⁠い⁠が <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / え⁠い⁠が⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 特化 と⁠＼⁠っ⁠か <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / と⁠っ⁠か⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解</sub> · 浄化 じ⁠ょ⁠う⁠か⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / じ⁠ょ⁠＼⁠う⁠か <sub>NHK 2nd, 新⁠明⁠解</sub> · 硬化 こ⁠＼⁠う⁠か <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / こ⁠う⁠か⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub>
+- **王, 后, 数, 皇 or 料 at the end (2 + 2):** the drop comes after the third kana in 17 of 23 (74%) common words:<br>枚数 ま⁠い⁠す⁠＼⁠う · 点数 て⁠ん⁠す⁠＼⁠う · 回数 か⁠い⁠す⁠＼⁠う · 材料 ざ⁠い⁠り⁠ょ⁠＼⁠う · 本数 ほ⁠ん⁠す⁠＼⁠う · 複数 ふ⁠く⁠す⁠＼⁠う · 少数 し⁠ょ⁠う⁠す⁠＼⁠う · 竜王 り⁠ゅ⁠う⁠お⁠＼⁠う · 燃料 ね⁠ん⁠り⁠ょ⁠＼⁠う · 日数 に⁠っ⁠す⁠＼⁠う · 半数 は⁠ん⁠す⁠＼⁠う · 国王 こ⁠く⁠お⁠＼⁠う · 原料 げ⁠ん⁠り⁠ょ⁠＼⁠う · 算数 さ⁠ん⁠す⁠＼⁠う · 総数 そ⁠う⁠す⁠＼⁠う · 天皇 て⁠ん⁠の⁠＼⁠う · 皇后 こ⁠う⁠ご⁠＼⁠う<br>Not here:<br>人数 に⁠＼⁠ん⁠ず⁠う · 給料 き⁠ゅ⁠＼⁠う⁠り⁠ょ⁠う · 有料 ゆ⁠う⁠り⁠ょ⁠う⁠￣ · 有数 ゆ⁠う⁠す⁠う⁠￣ · 食料 し⁠ょ⁠く⁠＼⁠り⁠ょ⁠う · 送料 そ⁠＼⁠う⁠り⁠ょ⁠う
 - **会議 and 講義:** 新⁠明⁠解’s rule has the drop at the end (か⁠い⁠ぎ⁠＼). All four dictionaries now print か⁠＼⁠い⁠ぎ and こ⁠＼⁠う⁠ぎ first.
 
 <sub>Source: 新⁠明⁠解 rules 6 (pp. 17–18), 7 (pp. 18–19), 8 (p. 19) · kezi, “2 Character Chinese Origin Words (二字漢語)”. The common words are counted from NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解, the kana of each kanji with the Chinese readings in 大⁠辞⁠泉.</sub>
@@ -581,9 +602,9 @@ Nouns from a verb with another word in front of it (手伝う → 手伝い) hav
 | 5 or more | Drop after the third kana from the end: 284 of 529 (54%). One earlier if that kana is ー, ん or っ. | ス⁠ト⁠ラ⁠＼⁠イ⁠ク<br>エ⁠レ⁠ベ⁠＼⁠ー⁠タ⁠ー<br>ア⁠ナ⁠ウ⁠＼⁠ン⁠サ⁠ー |
 
 - **Countries** mostly follow the table too: カ⁠＼⁠ナ⁠ダ, but ア⁠メ⁠リ⁠カ⁠￣ ([the list](NAMES.md#countries-and-cities-abroad)).
-- **Old, common loanwords are often flat:** ガ⁠ラ⁠ス⁠￣, バ⁠ケ⁠ツ⁠￣, ボ⁠＼⁠タ⁠ン / ボ⁠タ⁠ン⁠￣, テ⁠ー⁠ブ⁠ル⁠￣, ア⁠ル⁠コ⁠ー⁠ル⁠￣.
+- **Old, common loanwords are often flat:**<br>ガ⁠ラ⁠ス⁠￣ · バ⁠ケ⁠ツ⁠￣ · ボ⁠＼⁠タ⁠ン / ボ⁠タ⁠ン⁠￣ · テ⁠ー⁠ブ⁠ル⁠￣ · ア⁠ル⁠コ⁠ー⁠ル⁠￣
 - **Words that young people or specialists use a lot tend to go flat:** サークル, メール, マネージャー.
-- **The English stress is not the rule,** but it often shows in new words and in the speech of people who know the language: オ⁠＼⁠ー⁠デ⁠ィ⁠オ (audio), サ⁠ク⁠セ⁠＼⁠ス (success), ア⁠セ⁠＼⁠ス⁠メ⁠ン⁠ト (assessment). It can also show in words of three kana that end in ー: ス⁠タ⁠＼⁠ー (star), タ⁠ブ⁠＼⁠ー (taboo). (新⁠明⁠解 rule 9)
+- **The English stress is not the rule,** but it often shows in new words and in the speech of people who know the language:<br>オ⁠＼⁠ー⁠デ⁠ィ⁠オ (audio) · サ⁠ク⁠セ⁠＼⁠ス (success) · ア⁠セ⁠＼⁠ス⁠メ⁠ン⁠ト (assessment)<br>It can also show in words of three kana that end in ー:<br>ス⁠タ⁠＼⁠ー (star) · タ⁠ブ⁠＼⁠ー (taboo)<br>(新⁠明⁠解 rule 9)
 
 <sub>Source: 新⁠明⁠解 rule 9 (p. 20) · kezi, “4 Kana Foreign Words”. Accents: NHK. The numbers are counted from NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.</sub>
 
@@ -601,11 +622,11 @@ Nouns from a verb with another word in front of it (手伝う → 手伝い) hav
 <details>
 <summary>The 14 common words that don’t follow</summary>
 
-**One word cut to 3 kana:** バ⁠イ⁠ト⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · ネ⁠＼⁠ッ⁠ト (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ネ⁠ッ⁠ト⁠￣ (NHK by use, 大⁠辞⁠泉 by use, 三⁠省⁠堂 by use, 新⁠明⁠解 by use) · メ⁠ー⁠ル⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · サ⁠ム⁠ネ⁠￣ (大⁠辞⁠泉) · コ⁠ー⁠デ⁠￣ (三⁠省⁠堂) · ア⁠ル⁠ミ⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)
+**One word cut to 3 kana:** バ⁠イ⁠ト⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · ネ⁠＼⁠ッ⁠ト <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ネ⁠ッ⁠ト⁠￣ <sub>NHK by use, 大⁠辞⁠泉 by use, 三⁠省⁠堂 by use, 新⁠明⁠解 by use</sub> · メ⁠ー⁠ル⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · サ⁠ム⁠ネ⁠￣ <sub>大⁠辞⁠泉</sub> · コ⁠ー⁠デ⁠￣ <sub>三⁠省⁠堂</sub> · ア⁠ル⁠ミ⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub>
 
-**One word cut to 4 kana:** ア⁠パ⁠＼⁠ー⁠ト (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · ハ⁠ン⁠カ⁠＼⁠チ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ハ⁠ン⁠カ⁠チ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) · デ⁠パ⁠＼⁠ー⁠ト (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)
+**One word cut to 4 kana:** ア⁠パ⁠＼⁠ー⁠ト <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · ハ⁠ン⁠カ⁠＼⁠チ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ハ⁠ン⁠カ⁠チ⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd</sub> · デ⁠パ⁠＼⁠ー⁠ト <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub>
 
-**Two words:** 通販 つ⁠＼⁠う⁠は⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) / つ⁠う⁠は⁠ん⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) · 陽キャ よ⁠う⁠キ⁠ャ⁠￣ (大⁠辞⁠泉) / よ⁠＼⁠う⁠キ⁠ャ (三⁠省⁠堂) · 四駆 よ⁠ん⁠く⁠￣ (三⁠省⁠堂, 新⁠明⁠解 2nd) / よ⁠＼⁠ん⁠く (新⁠明⁠解) · 陰キャ い⁠ん⁠キ⁠ャ⁠￣ (大⁠辞⁠泉) / い⁠＼⁠ん⁠キ⁠ャ (三⁠省⁠堂) · パ⁠ト⁠＼⁠カ⁠ー (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / パ⁠ト⁠カ⁠＼⁠ー (NHK 2nd, 新⁠明⁠解 2nd)
+**Two words:** 通販 つ⁠＼⁠う⁠は⁠ん <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> / つ⁠う⁠は⁠ん⁠￣ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> · 陽キャ よ⁠う⁠キ⁠ャ⁠￣ <sub>大⁠辞⁠泉</sub> / よ⁠＼⁠う⁠キ⁠ャ <sub>三⁠省⁠堂</sub> · 四駆 よ⁠ん⁠く⁠￣ <sub>三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / よ⁠＼⁠ん⁠く <sub>新⁠明⁠解</sub> · 陰キャ い⁠ん⁠キ⁠ャ⁠￣ <sub>大⁠辞⁠泉</sub> / い⁠＼⁠ん⁠キ⁠ャ <sub>三⁠省⁠堂</sub> · パ⁠ト⁠＼⁠カ⁠ー <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / パ⁠ト⁠カ⁠＼⁠ー <sub>NHK 2nd, 新⁠明⁠解 2nd</sub>
 
 </details>
 
@@ -619,7 +640,7 @@ VTR ブ⁠イ⁠テ⁠ィ⁠ー⁠ア⁠＼⁠ー⁠ル · AI エ⁠ー⁠ア⁠
 
 Not so: OK オ⁠＼⁠ー⁠ケ⁠ー · CM シ⁠ー⁠エ⁠ム⁠￣.
 
-The rule in 新⁠明⁠解 is another one: flat, unless the last letter ends in ー or in a second vowel.
+新⁠明⁠解 has a different rule: flat, unless the last letter ends in ー or in a second vowel.
 
 <sub>Source: counted from NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解 · 新⁠明⁠解 rule 16 (p. 27)</sub>
 
@@ -637,7 +658,7 @@ The rule in 新⁠明⁠解 is another one: flat, unless the last letter ends in
 | Chinese-origin | Flat, | 3 of 9 (33%) | 別々 べ⁠つ⁠べ⁠つ⁠￣<br>年々 ね⁠ん⁠ね⁠ん⁠￣<br>上々 じ⁠ょ⁠う⁠じ⁠ょ⁠う⁠￣ |
 |  | or not flat | 6 of 9 (67%) | い⁠ち⁠＼⁠い⁠ち<br>少々 し⁠ょ⁠＼⁠う⁠し⁠ょ⁠う<br>半々 は⁠ん⁠は⁠＼⁠ん |
 
-新⁠明⁠解 has a rule for the last two groups. Japanese words are flat or drop after the second kana. Chinese-origin words are mostly flat, and some drop after the third kana: 面々 め⁠ん⁠め⁠＼⁠ん. If the halves are joined only loosely, the word keeps the pitch of the first half: 数々 か⁠＼⁠ず⁠か⁠ず, 代々 だ⁠＼⁠い⁠だ⁠い.
+新⁠明⁠解 has a rule for the last two groups. Japanese words are flat or drop after the second kana. Chinese-origin words are mostly flat, and some drop after the third kana:<br>面々 め⁠ん⁠め⁠＼⁠ん<br>If the halves are joined only loosely, the word keeps the pitch of the first half:<br>数々 か⁠＼⁠ず⁠か⁠ず · 代々 だ⁠＼⁠い⁠だ⁠い
 
 <sub>Source: 新⁠明⁠解 rule 11 (pp. 21–22). Accents and numbers: NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.</sub>
 
@@ -661,11 +682,11 @@ A compound noun is a noun made of two or more words. It usually has one accent.
 <details>
 <summary>The 30 common words that don’t follow</summary>
 
-**3–4 kana, flat or a drop after the first or last kana:** 居酒屋 い⁠ざ⁠か⁠や⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · バカ野郎 バ⁠カ⁠ヤ⁠ロ⁠＼⁠ウ (三⁠省⁠堂, 新⁠明⁠解) · ぬ⁠い⁠ぐ⁠る⁠み⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 寝袋 ね⁠ぶ⁠く⁠ろ⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ね⁠ぶ⁠＼⁠く⁠ろ (NHK 2nd, 大⁠辞⁠泉) · 見どころ み⁠ど⁠こ⁠ろ⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 台所 だ⁠い⁠ど⁠こ⁠ろ⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 寝心地 ね⁠ご⁠こ⁠ち⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 一直線 い⁠っ⁠ち⁠ょ⁠＼⁠く⁠せ⁠ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / い⁠っ⁠ち⁠ょ⁠く⁠＼⁠せ⁠ん (NHK 2nd, 新⁠明⁠解) · フ⁠ォ⁠＼⁠ア⁠ボ⁠ー⁠ル (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / フ⁠ォ⁠ア⁠ボ⁠＼⁠ー⁠ル (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / フ⁠ォ⁠ア⁠＼⁠ボ⁠ー⁠ル (NHK 3rd, 新⁠明⁠解 3rd) · ガ⁠ソ⁠リ⁠ン⁠ス⁠タ⁠＼⁠ン⁠ド (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 座り心地 す⁠わ⁠り⁠ご⁠こ⁠ち⁠￣ (大⁠辞⁠泉) · 居心地 い⁠ご⁠こ⁠ち⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 寝不足 ね⁠ぶ⁠そ⁠く⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ね⁠ぶ⁠＼⁠そ⁠く (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 気まぐれ き⁠ま⁠ぐ⁠れ⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 丸一日 ま⁠る⁠い⁠ち⁠に⁠ち⁠＼ (NHK) · ラ⁠ブ⁠レ⁠＼⁠タ⁠ー (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ラ⁠ブ⁠＼⁠レ⁠タ⁠ー (大⁠辞⁠泉) · 人一倍 ひ⁠と⁠い⁠ち⁠ば⁠い⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ひ⁠と⁠い⁠ち⁠＼⁠ば⁠い (NHK 2nd) · 好き勝手 す⁠き⁠か⁠＼⁠っ⁠て (NHK, 三⁠省⁠堂, 新⁠明⁠解) / す⁠き⁠＼⁠か⁠っ⁠て (大⁠辞⁠泉, 新⁠明⁠解 2nd) · 一安心 ひ⁠と⁠＼⁠あ⁠ん⁠し⁠ん (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ひ⁠と⁠あ⁠＼⁠ん⁠し⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 一苦労 ひ⁠と⁠く⁠＼⁠ろ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ひ⁠と⁠＼⁠く⁠ろ⁠う (NHK 2nd, 新⁠明⁠解) · 不必要 ふ⁠ひ⁠つ⁠＼⁠よ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解) / ふ⁠ひ⁠＼⁠つ⁠よ⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 言いがかり い⁠い⁠が⁠か⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 真っただ中 ま⁠っ⁠た⁠だ⁠＼⁠な⁠か (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ま⁠っ⁠た⁠＼⁠だ⁠な⁠か (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 半導体 は⁠ん⁠ど⁠う⁠た⁠い⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)
+**3–4 kana, flat or a drop after the first or last kana:**<br>居酒屋 い⁠ざ⁠か⁠や⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · バカ野郎 バ⁠カ⁠ヤ⁠ロ⁠＼⁠ウ <sub>三⁠省⁠堂, 新⁠明⁠解</sub> · ぬ⁠い⁠ぐ⁠る⁠み⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 寝袋 ね⁠ぶ⁠く⁠ろ⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ね⁠ぶ⁠＼⁠く⁠ろ <sub>NHK 2nd, 大⁠辞⁠泉</sub> · 見どころ み⁠ど⁠こ⁠ろ⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 台所 だ⁠い⁠ど⁠こ⁠ろ⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 寝心地 ね⁠ご⁠こ⁠ち⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 一直線 い⁠っ⁠ち⁠ょ⁠＼⁠く⁠せ⁠ん <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / い⁠っ⁠ち⁠ょ⁠く⁠＼⁠せ⁠ん <sub>NHK 2nd, 新⁠明⁠解</sub> · フ⁠ォ⁠＼⁠ア⁠ボ⁠ー⁠ル <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / フ⁠ォ⁠ア⁠ボ⁠＼⁠ー⁠ル <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd</sub> / フ⁠ォ⁠ア⁠＼⁠ボ⁠ー⁠ル <sub>NHK 3rd, 新⁠明⁠解 3rd</sub> · ガ⁠ソ⁠リ⁠ン⁠ス⁠タ⁠＼⁠ン⁠ド <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 座り心地 す⁠わ⁠り⁠ご⁠こ⁠ち⁠￣ <sub>大⁠辞⁠泉</sub> · 居心地 い⁠ご⁠こ⁠ち⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 寝不足 ね⁠ぶ⁠そ⁠く⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ね⁠ぶ⁠＼⁠そ⁠く <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 気まぐれ き⁠ま⁠ぐ⁠れ⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 丸一日 ま⁠る⁠い⁠ち⁠に⁠ち⁠＼ <sub>NHK</sub> · ラ⁠ブ⁠レ⁠＼⁠タ⁠ー <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ラ⁠ブ⁠＼⁠レ⁠タ⁠ー <sub>大⁠辞⁠泉</sub> · 人一倍 ひ⁠と⁠い⁠ち⁠ば⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ひ⁠と⁠い⁠ち⁠＼⁠ば⁠い <sub>NHK 2nd</sub> · 好き勝手 す⁠き⁠か⁠＼⁠っ⁠て <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> / す⁠き⁠＼⁠か⁠っ⁠て <sub>大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 一安心 ひ⁠と⁠＼⁠あ⁠ん⁠し⁠ん <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ひ⁠と⁠あ⁠＼⁠ん⁠し⁠ん <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 一苦労 ひ⁠と⁠く⁠＼⁠ろ⁠う <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / ひ⁠と⁠＼⁠く⁠ろ⁠う <sub>NHK 2nd, 新⁠明⁠解</sub> · 不必要 ふ⁠ひ⁠つ⁠＼⁠よ⁠う <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> / ふ⁠ひ⁠＼⁠つ⁠よ⁠う <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 言いがかり い⁠い⁠が⁠か⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 真っただ中 ま⁠っ⁠た⁠だ⁠＼⁠な⁠か <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ま⁠っ⁠た⁠＼⁠だ⁠な⁠か <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 半導体 は⁠ん⁠ど⁠う⁠た⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub>
 
-**3–4 kana, a drop in the middle:** タ⁠イ⁠ム⁠ス⁠＼⁠リ⁠ッ⁠プ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / タ⁠イ⁠ム⁠ス⁠リ⁠＼⁠ッ⁠プ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · ク⁠リ⁠ス⁠マ⁠ス⁠ツ⁠リ⁠＼⁠ー (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ク⁠リ⁠ス⁠マ⁠ス⁠ツ⁠＼⁠リ⁠ー (大⁠辞⁠泉) · 温泉卵 お⁠ん⁠せ⁠ん⁠た⁠ま⁠＼⁠ご (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / お⁠ん⁠せ⁠ん⁠た⁠＼⁠ま⁠ご (NHK, 新⁠明⁠解 2nd) · 不自由 ふ⁠＼⁠じ⁠ゆ⁠う (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ふ⁠じ⁠＼⁠ゆ⁠う (NHK 2nd, 大⁠辞⁠泉 2nd) / ふ⁠じ⁠ゆ⁠＼⁠う (NHK 3rd) · 大多数 だ⁠い⁠た⁠＼⁠す⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / だ⁠い⁠た⁠す⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)
+**3–4 kana, a drop in the middle:**<br>タ⁠イ⁠ム⁠ス⁠＼⁠リ⁠ッ⁠プ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / タ⁠イ⁠ム⁠ス⁠リ⁠＼⁠ッ⁠プ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · ク⁠リ⁠ス⁠マ⁠ス⁠ツ⁠リ⁠＼⁠ー <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ク⁠リ⁠ス⁠マ⁠ス⁠ツ⁠＼⁠リ⁠ー <sub>大⁠辞⁠泉</sub> · 温泉卵 お⁠ん⁠せ⁠ん⁠た⁠ま⁠＼⁠ご <sub>NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / お⁠ん⁠せ⁠ん⁠た⁠＼⁠ま⁠ご <sub>NHK, 新⁠明⁠解 2nd</sub> · 不自由 ふ⁠＼⁠じ⁠ゆ⁠う <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ふ⁠じ⁠＼⁠ゆ⁠う <sub>NHK 2nd, 大⁠辞⁠泉 2nd</sub> / ふ⁠じ⁠ゆ⁠＼⁠う <sub>NHK 3rd</sub> · 大多数 だ⁠い⁠た⁠＼⁠す⁠う <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / だ⁠い⁠た⁠す⁠＼⁠う <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解</sub>
 
-**5 or more kana:** 身分証明書 み⁠ぶ⁠ん⁠し⁠ょ⁠う⁠め⁠い⁠し⁠ょ⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) / み⁠ぶ⁠ん⁠し⁠ょ⁠う⁠め⁠い⁠し⁠ょ⁠＼ (大⁠辞⁠泉 2nd, 新⁠明⁠解)
+**5 or more kana:** 身分証明書 み⁠ぶ⁠ん⁠し⁠ょ⁠う⁠め⁠い⁠し⁠ょ⁠￣ <sub>大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> / み⁠ぶ⁠ん⁠し⁠ょ⁠う⁠め⁠い⁠し⁠ょ⁠＼ <sub>大⁠辞⁠泉 2nd, 新⁠明⁠解</sub>
 
 </details>
 
@@ -683,24 +704,24 @@ These are the endings that 新⁠明⁠解 names, after a first part with 3 kana
 
 **Endings of Japanese origin**
 
-- **Drop right before it** (17 of 18 (94%)): 児 (こ), 酢, 田, 戸, 歯, 菜, 日, 火, 犬 (いぬ), 歌, 川, 鮨, 寿司, 灘, 町, 虫, 指, 岳, 池, 市 (いち), 瓜, 紙 (かみ), 酒, 筋, 旗, 橋, 浜, 姫, 餅<br>For example 秋田犬 あ⁠き⁠た⁠＼⁠い⁠ぬ, 人差し指 ひ⁠と⁠さ⁠し⁠＼⁠ゆ⁠び, 誕生日 た⁠ん⁠じ⁠ょ⁠＼⁠う⁠び, 水曜日 す⁠い⁠よ⁠＼⁠う⁠び
-- **The whole word is flat** (11 of 14 (79%)): 芋, 色 (いろ), 形, 型, 髪, 側, 切れ, 際, 種, 組, 腰, 先, 縞, 玉, 面 (つら), 寺, 沼, 腹, 節, 縁, 骨, 村, 山 (やま), 小屋, 部屋, 手 (て), 場 (ば), 目, 湯 (ゆ)<br>For example 緑色 み⁠ど⁠り⁠い⁠ろ⁠￣, 隣村 と⁠な⁠り⁠む⁠ら⁠￣, 左手 ひ⁠だ⁠り⁠て⁠￣, 向こう側 む⁠こ⁠う⁠が⁠わ⁠￣
-- **Drop after its first kana** (6 of 9 (67%)): 汗, 雨, 糸, 笠, 傘, 粕, 黍, 雲, 声, 頃, ころ, 空, 汁, 杖, 鶴, 凧, 船 (ふね), 前, 窓, 麦, 婿<br>For example にわか雨 に⁠わ⁠か⁠あ⁠＼⁠め, ガラス窓 が⁠ら⁠す⁠ま⁠＼⁠ど, 笑い声 わ⁠ら⁠い⁠ご⁠＼⁠え, 屋形船 や⁠か⁠た⁠ぶ⁠＼⁠ね
+- **Drop right before it** (17 of 18 common words, 94%): 児 (こ), 酢, 田, 戸, 歯, 菜, 日, 火, 犬 (いぬ), 歌, 川, 鮨, 寿司, 灘, 町, 虫, 指, 岳, 池, 市 (いち), 瓜, 紙 (かみ), 酒, 筋, 旗, 橋, 浜, 姫, 餅<br>秋田犬 あ⁠き⁠た⁠＼⁠い⁠ぬ · 人差し指 ひ⁠と⁠さ⁠し⁠＼⁠ゆ⁠び · 誕生日 た⁠ん⁠じ⁠ょ⁠＼⁠う⁠び · 水曜日 す⁠い⁠よ⁠＼⁠う⁠び
+- **The whole word is flat** (11 of 14 common words, 79%): 芋, 色 (いろ), 形, 型, 髪, 側, 切れ, 際, 種, 組, 腰, 先, 縞, 玉, 面 (つら), 寺, 沼, 腹, 節, 縁, 骨, 村, 山 (やま), 小屋, 部屋, 手 (て), 場 (ば), 目, 湯 (ゆ)<br>緑色 み⁠ど⁠り⁠い⁠ろ⁠￣ · 隣村 と⁠な⁠り⁠む⁠ら⁠￣ · 左手 ひ⁠だ⁠り⁠て⁠￣ · 向こう側 む⁠こ⁠う⁠が⁠わ⁠￣
+- **Drop after its first kana** (6 of 9 common words, 67%): 汗, 雨, 糸, 笠, 傘, 粕, 黍, 雲, 声, 頃, ころ, 空, 汁, 杖, 鶴, 凧, 船 (ふね), 前, 窓, 麦, 婿<br>にわか雨 に⁠わ⁠か⁠あ⁠＼⁠め · ガラス窓 が⁠ら⁠す⁠ま⁠＼⁠ど · 笑い声 わ⁠ら⁠い⁠ご⁠＼⁠え · 屋形船 や⁠か⁠た⁠ぶ⁠＼⁠ね
 
 **Endings of Chinese origin**
 
-- **Drop right before it** (197 of 202 (98%)): 医, 下, 記, 期, 器, 機, 鬼, 魚, 区, 湖, 士, 氏, 誌, 紙 (し), 師, 址, 市 (し), 児 (じ), 車, 社, 者, 手 (しゅ), 地, 尼, 費, 比, 夫, 婦, 府, 部, 簿, 吏, 裏, 案, 庵, 員, 院, 駅, 園, 会, 界, 海, 街, 外, 閣, 学, 館, 感, 間, 観, 業, 局, 郡, 県, 券, 圏, 権, 軒, 江, 校, 港, 号, 債, 作, 山 (さん), 式, 室, 質, 州, 宗, 集, 省, 商, 抄, 賞, 城, 嬢, 色 (しょく), 職, 心, 人 (じん), 水, 生, 税, 荘, 像, 族, 団, 談, 弾, 庁, 長, 伝, 殿, 内, 熱, 班, 犯, 服, 分, 坊, 面 (めん), 門, 洋, 来, 率, 律, 料, 量, 領, 寮, 力 (りょく), 老, 楼, 録, 湾<br>For example 上野駅 う⁠え⁠の⁠＼⁠え⁠き, 埼玉県 さ⁠い⁠た⁠ま⁠＼⁠け⁠ん, 視聴者 し⁠ち⁠ょ⁠＼⁠う⁠し⁠ゃ, 飛行機 ひ⁠こ⁠＼⁠う⁠き
-- **The whole word is flat** (30 of 30 (100%)): 科, 家 (か), 課, 画, 語, 座, 派, 艦, 鏡, 教, 経, 犬 (けん), 産, 中, 上, 状, 場 (じょう), 性, 制, 製, 船 (せん), 線, 銭, 隊, 鳥, 帳, 調, 朝, 亭, 邸, 展, 刀, 党, 島, 灯, 糖, 湯 (とう), 堂, 判, 版, 盤, 表, 標, 病, 別, 偏, 弁, 本, 米, 役, 用, 力 (りき), 流, 連<br>For example 日本語 に⁠ほ⁠ん⁠ご⁠￣, 政治家 せ⁠い⁠じ⁠か⁠￣, 可能性 か⁠の⁠う⁠せ⁠い⁠￣, 駐車場 ち⁠ゅ⁠う⁠し⁠ゃ⁠じ⁠ょ⁠う⁠￣
-- **Flat, or a drop right before it** (26 of 27 (96%)): 絵, 油, 家 (け), 炎, 管, 眼, 金, 計, 剤, 罪, 戦, 帯, 代, 台, 店, 人 (にん), 品, 風, 文, 法<br>For example 飲食店 い⁠ん⁠し⁠ょ⁠く⁠＼⁠て⁠ん, 時間帯 じ⁠か⁠ん⁠た⁠い⁠￣, 喫茶店 き⁠っ⁠さ⁠て⁠ん⁠￣
+- **Drop right before it** (197 of 202 common words, 98%): 医, 下, 記, 期, 器, 機, 鬼, 魚, 区, 湖, 士, 氏, 誌, 紙 (し), 師, 址, 市 (し), 児 (じ), 車, 社, 者, 手 (しゅ), 地, 尼, 費, 比, 夫, 婦, 府, 部, 簿, 吏, 裏, 案, 庵, 員, 院, 駅, 園, 会, 界, 海, 街, 外, 閣, 学, 館, 感, 間, 観, 業, 局, 郡, 県, 券, 圏, 権, 軒, 江, 校, 港, 号, 債, 作, 山 (さん), 式, 室, 質, 州, 宗, 集, 省, 商, 抄, 賞, 城, 嬢, 色 (しょく), 職, 心, 人 (じん), 水, 生, 税, 荘, 像, 族, 団, 談, 弾, 庁, 長, 伝, 殿, 内, 熱, 班, 犯, 服, 分, 坊, 面 (めん), 門, 洋, 来, 率, 律, 料, 量, 領, 寮, 力 (りょく), 老, 楼, 録, 湾<br>上野駅 う⁠え⁠の⁠＼⁠え⁠き · 埼玉県 さ⁠い⁠た⁠ま⁠＼⁠け⁠ん · 視聴者 し⁠ち⁠ょ⁠＼⁠う⁠し⁠ゃ · 飛行機 ひ⁠こ⁠＼⁠う⁠き
+- **The whole word is flat** (30 of 30 common words, 100%): 科, 家 (か), 課, 画, 語, 座, 派, 艦, 鏡, 教, 経, 犬 (けん), 産, 中, 上, 状, 場 (じょう), 性, 制, 製, 船 (せん), 線, 銭, 隊, 鳥, 帳, 調, 朝, 亭, 邸, 展, 刀, 党, 島, 灯, 糖, 湯 (とう), 堂, 判, 版, 盤, 表, 標, 病, 別, 偏, 弁, 本, 米, 役, 用, 力 (りき), 流, 連<br>日本語 に⁠ほ⁠ん⁠ご⁠￣ · 政治家 せ⁠い⁠じ⁠か⁠￣ · 可能性 か⁠の⁠う⁠せ⁠い⁠￣ · 駐車場 ち⁠ゅ⁠う⁠し⁠ゃ⁠じ⁠ょ⁠う⁠￣
+- **Flat, or a drop right before it** (26 of 27 common words, 96%): 絵, 油, 家 (け), 炎, 管, 眼, 金, 計, 剤, 罪, 戦, 帯, 代, 台, 店, 人 (にん), 品, 風, 文, 法<br>飲食店 い⁠ん⁠し⁠ょ⁠く⁠＼⁠て⁠ん · 時間帯 じ⁠か⁠ん⁠た⁠い⁠￣ · 喫茶店 き⁠っ⁠さ⁠て⁠ん⁠￣
 
 <details>
 <summary>The 12 common words that don’t follow</summary>
 
-**Drop right before it:** 日本人 に⁠ほ⁠ん⁠じ⁠＼⁠ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 自転車 じ⁠て⁠＼⁠ん⁠し⁠ゃ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / じ⁠て⁠ん⁠し⁠ゃ⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 小松菜 こ⁠ま⁠つ⁠な⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 化粧水 け⁠し⁠ょ⁠＼⁠う⁠す⁠い (NHK, 新⁠明⁠解) / け⁠し⁠ょ⁠う⁠す⁠い⁠￣ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) · 甘えん坊 あ⁠ま⁠え⁠ん⁠ぼ⁠う⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) · 赤ん坊 あ⁠か⁠ん⁠ぼ⁠う⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)
+**Drop right before it:** 日本人 に⁠ほ⁠ん⁠じ⁠＼⁠ん <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 自転車 じ⁠て⁠＼⁠ん⁠し⁠ゃ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / じ⁠て⁠ん⁠し⁠ゃ⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 小松菜 こ⁠ま⁠つ⁠な⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 化粧水 け⁠し⁠ょ⁠＼⁠う⁠す⁠い <sub>NHK, 新⁠明⁠解</sub> / け⁠し⁠ょ⁠う⁠す⁠い⁠￣ <sub>NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> · 甘えん坊 あ⁠ま⁠え⁠ん⁠ぼ⁠う⁠￣ <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> · 赤ん坊 あ⁠か⁠ん⁠ぼ⁠う⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub>
 
-**Flat:** 二つ目 ふ⁠た⁠つ⁠め⁠＼ (NHK, 新⁠明⁠解) / ふ⁠た⁠つ⁠め⁠￣ (三⁠省⁠堂) · 境目 さ⁠か⁠い⁠め⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / さ⁠か⁠い⁠め⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 涙目 な⁠み⁠だ⁠＼⁠め (三⁠省⁠堂)
+**Flat:** 二つ目 ふ⁠た⁠つ⁠め⁠＼ <sub>NHK, 新⁠明⁠解</sub> / ふ⁠た⁠つ⁠め⁠￣ <sub>三⁠省⁠堂</sub> · 境目 さ⁠か⁠い⁠め⁠＼ <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> / さ⁠か⁠い⁠め⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 涙目 な⁠み⁠だ⁠＼⁠め <sub>三⁠省⁠堂</sub>
 
-**Drop after its first kana:** 当たり前 あ⁠た⁠り⁠ま⁠え⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 男前 お⁠と⁠こ⁠ま⁠え⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 松葉杖 ま⁠つ⁠ば⁠づ⁠＼⁠え (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ま⁠つ⁠ば⁠＼⁠づ⁠え (大⁠辞⁠泉)
+**Drop after its first kana:**<br>当たり前 あ⁠た⁠り⁠ま⁠え⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 男前 お⁠と⁠こ⁠ま⁠え⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 松葉杖 ま⁠つ⁠ば⁠づ⁠＼⁠え <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ま⁠つ⁠ば⁠＼⁠づ⁠え <sub>大⁠辞⁠泉</sub>
 
 </details>
 
@@ -721,15 +742,15 @@ If the drop would land on ー, ん or っ, it moves one earlier. See [Where the 
 <details>
 <summary>The 32 common words that don’t follow</summary>
 
-**3 or more kana:** 間違い ま⁠ち⁠が⁠＼⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 支払い し⁠は⁠ら⁠い⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 人見知り ひ⁠と⁠み⁠し⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ひ⁠と⁠み⁠＼⁠し⁠り (NHK 2nd) · 水たまり み⁠ず⁠た⁠ま⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 手伝い て⁠つ⁠だ⁠＼⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 日帰り ひ⁠が⁠え⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ひ⁠が⁠え⁠り⁠＼ (NHK 2nd) · 値上がり ね⁠あ⁠が⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · は⁠ん⁠ご⁠ろ⁠し⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 暇つぶし ひ⁠ま⁠つ⁠ぶ⁠し⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ひ⁠ま⁠つ⁠＼⁠ぶ⁠し (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 身代わり み⁠が⁠わ⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / み⁠が⁠わ⁠り⁠＼ (NHK 2nd) · 人通り ひ⁠と⁠ど⁠お⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 夜更かし よ⁠ふ⁠＼⁠か⁠し (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / よ⁠ふ⁠か⁠＼⁠し (NHK 2nd, 新⁠明⁠解) · 鷲掴み わ⁠し⁠づ⁠か⁠み⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / わ⁠し⁠づ⁠＼⁠か⁠み (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 戸惑い と⁠ま⁠ど⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / と⁠ま⁠ど⁠＼⁠い (NHK 2nd) · 人殺し ひ⁠と⁠ご⁠ろ⁠し⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 小遣い こ⁠＼⁠づ⁠か⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 皆殺し み⁠な⁠ご⁠ろ⁠し⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / み⁠な⁠ご⁠ろ⁠し⁠＼ (NHK 2nd) · 居眠り い⁠ね⁠む⁠＼⁠り (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / い⁠ね⁠＼⁠む⁠り (NHK 2nd, 大⁠辞⁠泉) · 顔見知り か⁠お⁠み⁠し⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 八つ当たり や⁠つ⁠あ⁠た⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / や⁠つ⁠あ⁠＼⁠た⁠り (NHK 2nd, 新⁠明⁠解 2nd) · 雄叫び お⁠た⁠け⁠び⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / お⁠た⁠＼⁠け⁠び (NHK 2nd, 新⁠明⁠解 2nd)
+**3 or more kana:** 間違い ま⁠ち⁠が⁠＼⁠い <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 支払い し⁠は⁠ら⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 人見知り ひ⁠と⁠み⁠し⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ひ⁠と⁠み⁠＼⁠し⁠り <sub>NHK 2nd</sub> · 水たまり み⁠ず⁠た⁠ま⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 手伝い て⁠つ⁠だ⁠＼⁠い <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 日帰り ひ⁠が⁠え⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ひ⁠が⁠え⁠り⁠＼ <sub>NHK 2nd</sub> · 値上がり ね⁠あ⁠が⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · は⁠ん⁠ご⁠ろ⁠し⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 暇つぶし ひ⁠ま⁠つ⁠ぶ⁠し⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / ひ⁠ま⁠つ⁠＼⁠ぶ⁠し <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 身代わり み⁠が⁠わ⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / み⁠が⁠わ⁠り⁠＼ <sub>NHK 2nd</sub> · 人通り ひ⁠と⁠ど⁠お⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 夜更かし よ⁠ふ⁠＼⁠か⁠し <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / よ⁠ふ⁠か⁠＼⁠し <sub>NHK 2nd, 新⁠明⁠解</sub> · 鷲掴み わ⁠し⁠づ⁠か⁠み⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / わ⁠し⁠づ⁠＼⁠か⁠み <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 戸惑い と⁠ま⁠ど⁠い⁠￣ <sub>NHK, 大⁠辞⁠泉, 新⁠明⁠解</sub> / と⁠ま⁠ど⁠＼⁠い <sub>NHK 2nd</sub> · 人殺し ひ⁠と⁠ご⁠ろ⁠し⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 小遣い こ⁠＼⁠づ⁠か⁠い <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 皆殺し み⁠な⁠ご⁠ろ⁠し⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / み⁠な⁠ご⁠ろ⁠し⁠＼ <sub>NHK 2nd</sub> · 居眠り い⁠ね⁠む⁠＼⁠り <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / い⁠ね⁠＼⁠む⁠り <sub>NHK 2nd, 大⁠辞⁠泉</sub> · 顔見知り か⁠お⁠み⁠し⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 八つ当たり や⁠つ⁠あ⁠た⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / や⁠つ⁠あ⁠＼⁠た⁠り <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> · 雄叫び お⁠た⁠け⁠び⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / お⁠た⁠＼⁠け⁠び <sub>NHK 2nd, 新⁠明⁠解 2nd</sub>
 
-**1–2 kana:** 茶碗蒸し ち⁠ゃ⁠わ⁠＼⁠ん⁠む⁠し (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ち⁠ゃ⁠わ⁠ん⁠む⁠し⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) · 郵便受け ゆ⁠う⁠び⁠＼⁠ん⁠う⁠け (NHK, 新⁠明⁠解)
+**1–2 kana:** 茶碗蒸し ち⁠ゃ⁠わ⁠＼⁠ん⁠む⁠し <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ち⁠ゃ⁠わ⁠ん⁠む⁠し⁠￣ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> · 郵便受け ゆ⁠う⁠び⁠＼⁠ん⁠う⁠け <sub>NHK, 新⁠明⁠解</sub>
 
-**Verb + verb:** 付き合い つ⁠き⁠あ⁠＼⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / つ⁠き⁠あ⁠い⁠￣ (NHK 2nd) · 仕入れ し⁠い⁠れ⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / し⁠い⁠れ⁠＼ (大⁠辞⁠泉) · 寝泊まり ね⁠と⁠＼⁠ま⁠り (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 照れ隠し て⁠れ⁠か⁠＼⁠く⁠し (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 思い通り お⁠も⁠い⁠ど⁠＼⁠お⁠り (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 取引 と⁠り⁠＼⁠ひ⁠き (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 返り討ち か⁠え⁠り⁠＼⁠う⁠ち (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / か⁠え⁠り⁠う⁠ち⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) · 咳払い せ⁠き⁠ば⁠＼⁠ら⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 見張り み⁠は⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠は⁠り⁠＼ (大⁠辞⁠泉)
+**Verb + verb:** 付き合い つ⁠き⁠あ⁠＼⁠い <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / つ⁠き⁠あ⁠い⁠￣ <sub>NHK 2nd</sub> · 仕入れ し⁠い⁠れ⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解</sub> / し⁠い⁠れ⁠＼ <sub>大⁠辞⁠泉</sub> · 寝泊まり ね⁠と⁠＼⁠ま⁠り <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 照れ隠し て⁠れ⁠か⁠＼⁠く⁠し <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 思い通り お⁠も⁠い⁠ど⁠＼⁠お⁠り <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 取引 と⁠り⁠＼⁠ひ⁠き <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 返り討ち か⁠え⁠り⁠＼⁠う⁠ち <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / か⁠え⁠り⁠う⁠ち⁠￣ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> · 咳払い せ⁠き⁠ば⁠＼⁠ら⁠い <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 見張り み⁠は⁠り⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / み⁠は⁠り⁠＼ <sub>大⁠辞⁠泉</sub>
 
 </details>
 
-With 1–2 kana, 新⁠明⁠解 makes a difference by meaning:
+With 1–2 kana, 新⁠明⁠解 goes by the meaning:
 
 | The first part | The pitch | Example |
 |---|---|---|
@@ -742,7 +763,7 @@ With 1–2 kana, 新⁠明⁠解 makes a difference by meaning:
 
 ### Both parts have 1–2 kana
 
-These short words have the weakest rules. 新⁠明⁠解 says so itself. Still, one thing helps: **look at the first part alone.**
+These short words have the weakest rules, and 新⁠明⁠解 says so itself. One thing helps: **look at the first part alone.**
 
 - **It is flat:** the whole word is nearly always flat, 139 of 156 (89%) common words.
 - **It has a drop:** you can’t tell. 156 of 302 (52%) are flat.
@@ -761,11 +782,11 @@ These short words have the weakest rules. 新⁠明⁠解 says so itself. Still,
 <details>
 <summary>The 17 common words with a flat first part that are not flat</summary>
 
-出来事 で⁠き⁠＼⁠ご⁠と (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 金持ち か⁠ね⁠も⁠＼⁠ち (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / か⁠ね⁠も⁠ち⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) / か⁠ね⁠＼⁠も⁠ち (大⁠辞⁠泉 2nd) · 背筋 せ⁠＼⁠す⁠じ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / せ⁠す⁠じ⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 鳴き声 な⁠き⁠ご⁠＼⁠え (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / な⁠き⁠ご⁠え⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) · 気づき き⁠づ⁠き⁠＼ (大⁠辞⁠泉) / き⁠づ⁠き⁠￣ (三⁠省⁠堂) · 星空 ほ⁠し⁠ぞ⁠＼⁠ら (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ほ⁠し⁠ぞ⁠ら⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) · 赤身 あ⁠か⁠み⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / あ⁠か⁠み⁠＼ (大⁠辞⁠泉) · 口元 く⁠ち⁠も⁠と⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / く⁠ち⁠も⁠＼⁠と (大⁠辞⁠泉) · 灰皿 は⁠い⁠ざ⁠＼⁠ら (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / は⁠い⁠ざ⁠ら⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) · 日傘 ひ⁠が⁠＼⁠さ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ひ⁠が⁠さ⁠￣ (大⁠辞⁠泉 2nd) · 舞茸 ま⁠い⁠た⁠け⁠￣ (三⁠省⁠堂, 新⁠明⁠解 3rd) / ま⁠＼⁠い⁠た⁠け (新⁠明⁠解) / ま⁠い⁠＼⁠た⁠け (新⁠明⁠解 2nd) · 泣き虫 な⁠き⁠む⁠＼⁠し (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / な⁠き⁠＼⁠む⁠し (NHK 2nd, 大⁠辞⁠泉) · 子猫 こ⁠ね⁠＼⁠こ (NHK, 三⁠省⁠堂) · 間際 ま⁠＼⁠ぎ⁠わ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 泣き声 な⁠き⁠ご⁠＼⁠え (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / な⁠き⁠ご⁠え⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) · 竜巻 た⁠つ⁠ま⁠き⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / た⁠つ⁠＼⁠ま⁠き (大⁠辞⁠泉) · 株主 か⁠ぶ⁠＼⁠ぬ⁠し (NHK, 三⁠省⁠堂, 新⁠明⁠解) / か⁠ぶ⁠ぬ⁠し⁠￣ (NHK 2nd)
+出来事 で⁠き⁠＼⁠ご⁠と <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 金持ち か⁠ね⁠も⁠＼⁠ち <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / か⁠ね⁠も⁠ち⁠＼ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> / か⁠ね⁠＼⁠も⁠ち <sub>大⁠辞⁠泉 2nd</sub> · 背筋 せ⁠＼⁠す⁠じ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / せ⁠す⁠じ⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 鳴き声 な⁠き⁠ご⁠＼⁠え <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / な⁠き⁠ご⁠え⁠￣ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> · 気づき き⁠づ⁠き⁠＼ <sub>大⁠辞⁠泉</sub> / き⁠づ⁠き⁠￣ <sub>三⁠省⁠堂</sub> · 星空 ほ⁠し⁠ぞ⁠＼⁠ら <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / ほ⁠し⁠ぞ⁠ら⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解</sub> · 赤身 あ⁠か⁠み⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / あ⁠か⁠み⁠＼ <sub>大⁠辞⁠泉</sub> · 口元 く⁠ち⁠も⁠と⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / く⁠ち⁠も⁠＼⁠と <sub>大⁠辞⁠泉</sub> · 灰皿 は⁠い⁠ざ⁠＼⁠ら <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂</sub> / は⁠い⁠ざ⁠ら⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解</sub> · 日傘 ひ⁠が⁠＼⁠さ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ひ⁠が⁠さ⁠￣ <sub>大⁠辞⁠泉 2nd</sub> · 舞茸 ま⁠い⁠た⁠け⁠￣ <sub>三⁠省⁠堂, 新⁠明⁠解 3rd</sub> / ま⁠＼⁠い⁠た⁠け <sub>新⁠明⁠解</sub> / ま⁠い⁠＼⁠た⁠け <sub>新⁠明⁠解 2nd</sub> · 泣き虫 な⁠き⁠む⁠＼⁠し <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / な⁠き⁠＼⁠む⁠し <sub>NHK 2nd, 大⁠辞⁠泉</sub> · 子猫 こ⁠ね⁠＼⁠こ <sub>NHK, 三⁠省⁠堂</sub> · 間際 ま⁠＼⁠ぎ⁠わ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 泣き声 な⁠き⁠ご⁠＼⁠え <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / な⁠き⁠ご⁠え⁠￣ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub> · 竜巻 た⁠つ⁠ま⁠き⁠￣ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / た⁠つ⁠＼⁠ま⁠き <sub>大⁠辞⁠泉</sub> · 株主 か⁠ぶ⁠＼⁠ぬ⁠し <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> / か⁠ぶ⁠ぬ⁠し⁠￣ <sub>NHK 2nd</sub>
 
 </details>
 
-Words whose first part no dictionary prints alone, or prints with different accents, are not counted.
+Not counted: words whose first part no dictionary prints alone, or prints with different accents.
 
 <sub>Source: 新⁠明⁠解 rules 4 (pp. 14–16), 5 (pp. 16–17). The common words are counted from NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.</sub>
 
@@ -773,7 +794,7 @@ Words whose first part no dictionary prints alone, or prints with different acce
 
 ### Words that mean “A and B”
 
-手足 is “hands **and** feet”. Such words are said as one word, but here the second part does not decide.
+手足 is “hands **and** feet”. Words like this are said as one word, but here the second part doesn’t decide.
 
 **Two kanji in their Chinese reading**
 
@@ -787,7 +808,7 @@ Words whose first part no dictionary prints alone, or prints with different acce
 
 **Japanese words**
 
-The drop often comes right after the first part. For 12 of 17 common words at least one dictionary prints that first: やり取り や⁠り⁠＼⁠と⁠り (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · あ⁠ち⁠＼⁠こ⁠ち (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / あ⁠ち⁠こ⁠＼⁠ち (NHK 2nd, 新⁠明⁠解) · 寝起き ね⁠お⁠き⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ね⁠＼⁠お⁠き (NHK by use, 三⁠省⁠堂 by use, 新⁠明⁠解 by use) · 好き嫌い す⁠き⁠＼⁠き⁠ら⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / す⁠き⁠き⁠＼⁠ら⁠い (新⁠明⁠解 2nd) / す⁠き⁠き⁠ら⁠い⁠￣ (新⁠明⁠解 3rd) · 行き来 ゆ⁠き⁠＼⁠き (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ゆ⁠き⁠き⁠＼ (NHK 2nd) / ゆ⁠き⁠き⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) · 足腰 あ⁠し⁠＼⁠こ⁠し (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / あ⁠し⁠こ⁠＼⁠し (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) · 駆け引き か⁠け⁠＼⁠ひ⁠き (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 勝ち負け か⁠ち⁠＼⁠ま⁠け (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / か⁠＼⁠ち⁠ま⁠け (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) · 手足 て⁠＼⁠あ⁠し (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · あ⁠れ⁠＼⁠こ⁠れ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / あ⁠＼⁠れ⁠こ⁠れ (大⁠辞⁠泉) · 月日 つ⁠き⁠＼⁠ひ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) · 読み書き よ⁠み⁠＼⁠か⁠き (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / よ⁠＼⁠み⁠か⁠き (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)
+The drop often comes right after the first part. For 12 of 17 common words at least one dictionary prints that first:<br>やり取り や⁠り⁠＼⁠と⁠り <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · あ⁠ち⁠＼⁠こ⁠ち <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / あ⁠ち⁠こ⁠＼⁠ち <sub>NHK 2nd, 新⁠明⁠解</sub> · 寝起き ね⁠お⁠き⁠￣ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ね⁠＼⁠お⁠き <sub>NHK by use, 三⁠省⁠堂 by use, 新⁠明⁠解 by use</sub> · 好き嫌い す⁠き⁠＼⁠き⁠ら⁠い <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / す⁠き⁠き⁠＼⁠ら⁠い <sub>新⁠明⁠解 2nd</sub> / す⁠き⁠き⁠ら⁠い⁠￣ <sub>新⁠明⁠解 3rd</sub> · 行き来 ゆ⁠き⁠＼⁠き <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> / ゆ⁠き⁠き⁠＼ <sub>NHK 2nd</sub> / ゆ⁠き⁠き⁠￣ <sub>NHK 3rd, 新⁠明⁠解 2nd</sub> · 足腰 あ⁠し⁠＼⁠こ⁠し <sub>NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> / あ⁠し⁠こ⁠＼⁠し <sub>NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> · 駆け引き か⁠け⁠＼⁠ひ⁠き <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 勝ち負け か⁠ち⁠＼⁠ま⁠け <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / か⁠＼⁠ち⁠ま⁠け <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> · 手足 て⁠＼⁠あ⁠し <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · あ⁠れ⁠＼⁠こ⁠れ <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / あ⁠＼⁠れ⁠こ⁠れ <sub>大⁠辞⁠泉</sub> · 月日 つ⁠き⁠＼⁠ひ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解</sub> · 読み書き よ⁠み⁠＼⁠か⁠き <sub>NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解</sub> / よ⁠＼⁠み⁠か⁠き <sub>NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd</sub>
 
 The others: 親子 お⁠＼⁠や⁠こ · 甘辛 あ⁠ま⁠か⁠ら⁠￣ · 白黒 し⁠＼⁠ろ⁠く⁠ろ · 塩コショウ し⁠お⁠コ⁠＼⁠シ⁠ョ⁠ウ · 出入り で⁠い⁠り⁠￣
 
@@ -813,7 +834,7 @@ Some long words are said as two, each with its own accent.
 
 - **Second parts that often stay separate:** 禁止, 開始, 終了, 完成, 中止, 停止, 追加, 獲得, 成功, 失敗, 決定, 不明, 可能, 限定, 出身, 所属, 当日, 全体, 恐怖症. (NotOrange)
 - **Both ways are possible** when the second part is an action or a state. Keep the parts separate when you want to bring out what the second one means. (郡)
-- **Object + verb words usually do join:** 結果発表 け⁠っ⁠か⁠は⁠＼⁠っ⁠ぴ⁠ょ⁠う, 自動車販売 じ⁠ど⁠う⁠し⁠ゃ⁠は⁠＼⁠ん⁠ば⁠い. (Stack Exchange)
+- **Object + verb words usually do join:**<br>結果発表 け⁠っ⁠か⁠は⁠＼⁠っ⁠ぴ⁠ょ⁠う · 自動車販売 じ⁠ど⁠う⁠し⁠ゃ⁠は⁠＼⁠ん⁠ば⁠い<br>(Stack Exchange)
 
 <sub>Source: 郡 コラム11 (p. 95) · NotOrange, “Words That Don't Get A Compound Accent” · Stack Exchange: compound nouns (partly the author’s own observation) · 新⁠明⁠解 rule 19 (pp. 29–30)</sub>
 
@@ -842,7 +863,7 @@ You hear 問題解決 both ways. You used to hear 感染拡大 as one word too, 
 2. Find the accent of each piece.
 3. Go from the front, one pair at a time. Join two pieces only if the second one is not a compound itself and the first one narrows its meaning. Otherwise keep them apart.
 
-**Example:** 日本語教育｜能力｜検定試験. 能力 is no compound, so it joins 日本語教育. 検定試験 is one, so it stays apart: にほんごきょういくの⁠＼⁠うりょく・け⁠ん⁠て⁠い⁠し⁠け⁠＼⁠ん.
+**Example:** 日本語教育｜能力｜検定試験. 能力 is no compound, so it joins 日本語教育. 検定試験 is one, so it stays apart:<br>にほんごきょういくの⁠＼⁠うりょく・け⁠ん⁠て⁠い⁠し⁠け⁠＼⁠ん
 
 There is often more than one good answer.
 

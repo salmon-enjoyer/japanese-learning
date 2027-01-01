@@ -47,7 +47,7 @@ Thanks to everyone who contributed recommendations, resources and explanations.
 | Group | Names |
 |---|---|
 | **Dekinai Server Tangut Study Group** | Markas · Miek · Doomguy (JLPT buddy) · Amy · Funn · Pien · HowIsLifeBrah |
-| **Everyone else** | k3zi (kezi) · NotOrange · Kuuuube · Xyth · Darius Jahandarie · Zealous · Isaac · Avid Learner · mattuwu · kazuchin · suzu · rock |
+| **Everyone else** | k3zi (kezi) · NotOrange · Kuuuube · Xyth · Darius Jahandarie · Zealous · Isaac · mattuwu · kazuchin · suzu · rock |
 | **Inspiration** | Thank you to the Usagi Chan Pronunciation Guide for being an inspiration. |
 
 ---

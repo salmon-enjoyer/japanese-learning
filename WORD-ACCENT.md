@@ -6,13 +6,26 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-**The main rule:** every word is flat (￣) or has one drop (＼). The pitch is high before ＼ and low after it, also in the particle that follows: 端が は⁠し⁠が⁠￣, but 橋が は⁠し⁠＼⁠が. (Accents: NHK)
+**The main rule:** every word is flat (￣) or has one drop (＼). The pitch is high before ＼ and low after it, also in the particle that follows. (Accents: NHK)
 
-What the drop is, the four types of words, and where a drop can’t go.
+- Flat: 端が は⁠し⁠が⁠￣
+- With a drop: 橋が は⁠し⁠＼⁠が
 
 **On this page:** [What do you want to know?](#what-do-you-want-to-know) · [The drop](#the-drop) · [The four types](#the-four-types) · [Same kana, different pitch](#same-kana-different-pitch) · [Where the drop can’t go](#where-the-drop-cant-go) · [Words that start with a long sound](#words-that-start-with-a-long-sound) · [When a word changes shape](#when-a-word-changes-shape) · [Accent and intonation](#accent-and-intonation) · [Rising, level and falling](#rising-level-and-falling)
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · — nothing in the sources. The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. · “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と) · in the tables, **bold** = an exception. “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- — nothing in the sources.
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と)
+- in the tables, **bold** = an exception.
+- “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+
+</details>
 
 ## What do you want to know?
 
@@ -40,14 +53,14 @@ What the drop is, the four types of words, and where a drop can’t go.
 
 ## The drop
 
-What matters most in Japanese accent is the **drop in pitch**: is there one, and where.
+What matters most in Japanese accent is whether the pitch **drops**, and where.
 
-- **The drop** belongs to the word. ＼ marks it. The Japanese word for it is 下がり目.
-- **The rise** is mostly automatic. Pitch goes up from the first kana to the second, unless the drop comes right after the first kana.
-- **After a drop, pitch stays low** until the end of the word and its particles.
-- **The next word can have a drop of its own.** In 橋が折れた は⁠し⁠＼⁠が・お⁠＼⁠れ⁠た the second one is much smaller. (郡, p. 9; more in [Sentence pitch](SENTENCES.md#tail-high-and-flat-words-in-a-phrase))
-- **In a sentence the rise can disappear:** 手軽な山登り is said in one stretch, with no new rise on 山. NHK leaves the rise out of its accent marks for this reason: it doesn’t belong to the word. (NHK 2016 appendix, p. 11) 郡 does count it as part of the accent. (p. 7)
-- **“High” covers two things:** the part where pitch goes up, and the part after it that stays level. The section [Rising, level and falling](#rising-level-and-falling) tells them apart.
+- The drop belongs to the word. ＼ marks it. The Japanese word for it is 下がり目.
+- The rise is mostly automatic. The pitch goes up from the first kana to the second, unless the drop comes right after the first kana.
+- After a drop, the pitch stays low until the end of the word and its particles.
+- The next word can have a drop of its own. In 橋が折れた は⁠し⁠＼⁠が・お⁠＼⁠れ⁠た the second one is much smaller. (郡, p. 9; more in [Sentence pitch](SENTENCES.md#tail-high-and-flat-words-in-a-phrase))
+- In a sentence the rise can disappear: 手軽な山登り is said in one stretch, with no new rise on 山. NHK leaves the rise out of its accent marks, because it doesn’t belong to the word. (NHK 2016 appendix, p. 11) 郡 does count it as part of the accent. (p. 7)
+- “High” covers two things: the part where the pitch goes up, and the part after it that stays level. [Rising, level and falling](#rising-level-and-falling) tells them apart.
 
 <sub>Source: 郡 §1.3 (pp. 6–7) · Vance §7.2 (pp. 143–145) · kezi, “Accent Types”</sub>
 
@@ -86,9 +99,9 @@ More pairs are in the list [Same kana, another pitch](lists/SAME-SOUND.md). Some
 |---|---|---|
 | ー, ん or っ | The drop moves one earlier | 新聞社 し⁠ん⁠ぶ⁠＼⁠ん⁠し⁠ゃ<br>三角形 さ⁠ん⁠か⁠＼⁠っ⁠け⁠い<br>飛行機 ひ⁠こ⁠＼⁠う⁠き |
 | い, う or え said together with the vowel before it (a double vowel) | The same | 経済力 け⁠い⁠ざ⁠＼⁠い⁠り⁠ょ⁠く<br>(compare 記憶力 き⁠お⁠く⁠＼⁠り⁠ょ⁠く) |
-| A whispered い or う | It can move. See [Whispered vowels and the drop](#whispered-vowels-and-the-drop). | 水族館 す⁠い⁠ぞ⁠＼⁠く⁠か⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / す⁠い⁠ぞ⁠く⁠＼⁠か⁠ん (大⁠辞⁠泉, 新⁠明⁠解, NHK 2nd) |
+| A whispered い or う | It can move. See [Whispered vowels and the drop](#whispered-vowels-and-the-drop). | 水族館 す⁠い⁠ぞ⁠＼⁠く⁠か⁠ん <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / す⁠い⁠ぞ⁠く⁠＼⁠か⁠ん <sub>大⁠辞⁠泉, 新⁠明⁠解, NHK 2nd</sub> |
 
-With double vowels in compounds, some people now rarely move the drop. NHK also leaves it after い in most names of cities: 福井市 ふ⁠く⁠い⁠＼⁠し.
+With double vowels in compounds, some people now rarely move the drop. NHK also leaves it after い in most names of cities:<br>福井市 ふ⁠く⁠い⁠＼⁠し
 
 <sub>Source: 新⁠明⁠解 音韻とアクセント a, b (p. 6) · Vance §7.2 (pp. 145–147) · NotOrange p. 1 · kezi, “Long Vowels / Nasal”</sub>
 
@@ -104,7 +117,7 @@ With double vowels in compounds, some people now rarely move the drop. NHK also 
 | 秋田市 あ⁠き⁠た⁠＼⁠し | 日光市 に⁠っ⁠こ⁠＼⁠う⁠し |
 | 熊本市 く⁠ま⁠も⁠と⁠＼⁠し | 室蘭市 む⁠ろ⁠ら⁠＼⁠ん⁠し |
 
-- **The most common place:** the syllable with the third kana from the end. エ⁠レ⁠ベ⁠＼⁠ー⁠タ⁠ー, コ⁠ン⁠プ⁠レ⁠＼⁠ッ⁠ク⁠ス, パ⁠＼⁠イ⁠ロ⁠ッ⁠ト / パ⁠イ⁠ロ⁠＼⁠ッ⁠ト.
+- **The most common place:** the syllable with the third kana from the end.<br>エ⁠レ⁠ベ⁠＼⁠ー⁠タ⁠ー · コ⁠ン⁠プ⁠レ⁠＼⁠ッ⁠ク⁠ス · パ⁠＼⁠イ⁠ロ⁠ッ⁠ト / パ⁠イ⁠ロ⁠＼⁠ッ⁠ト
 
 <sub>Source: Vance §6.4 (pp. 123–125), §3.3 (pp. 67–68) · NHK 2016 appendix (p. 14). Accents of the loanwords: NHK.</sub>
 
@@ -116,17 +129,17 @@ A whispered kana is a hard place for the drop, so the drop can move.
 
 | | Rule | Examples |
 |---|---|---|
-| Single words | The drop can move one kana later. The dictionaries don’t agree on how often. | 父 ち⁠＼⁠ち (all four) / ち⁠ち⁠＼ (NHK 2nd, 新⁠明⁠解 2nd)<br>汽車 き⁠＼⁠し⁠ゃ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / き⁠し⁠ゃ⁠＼ (新⁠明⁠解, NHK 2nd)<br>試験 し⁠け⁠＼⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解, 大⁠辞⁠泉 2nd) / し⁠＼⁠け⁠ん (大⁠辞⁠泉, 新⁠明⁠解 2nd) |
-| Compounds | If the last kana of the front part is whispered, the drop can move one earlier | 水族館 す⁠い⁠ぞ⁠＼⁠く⁠か⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / す⁠い⁠ぞ⁠く⁠＼⁠か⁠ん (大⁠辞⁠泉, 新⁠明⁠解, NHK 2nd)<br>(compare 図書館 と⁠し⁠ょ⁠＼⁠か⁠ん)<br>It stays in 長崎県 な⁠が⁠さ⁠き⁠＼⁠け⁠ん (NHK, 大⁠辞⁠泉) |
+| Single words | The drop can move one kana later. The dictionaries don’t agree on how often. | 父 ち⁠＼⁠ち <sub>all four</sub> / ち⁠ち⁠＼ <sub>NHK 2nd, 新⁠明⁠解 2nd</sub><br>汽車 き⁠＼⁠し⁠ゃ <sub>NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / き⁠し⁠ゃ⁠＼ <sub>新⁠明⁠解, NHK 2nd</sub><br>試験 し⁠け⁠＼⁠ん <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解, 大⁠辞⁠泉 2nd</sub> / し⁠＼⁠け⁠ん <sub>大⁠辞⁠泉, 新⁠明⁠解 2nd</sub> |
+| Compounds | If the last kana of the front part is whispered, the drop can move one earlier | 水族館 す⁠い⁠ぞ⁠＼⁠く⁠か⁠ん <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd</sub> / す⁠い⁠ぞ⁠く⁠＼⁠か⁠ん <sub>大⁠辞⁠泉, 新⁠明⁠解, NHK 2nd</sub><br>(compare 図書館 と⁠し⁠ょ⁠＼⁠か⁠ん)<br>It stays in 長崎県 な⁠が⁠さ⁠き⁠＼⁠け⁠ん <sub>NHK, 大⁠辞⁠泉</sub> |
 
-- **Younger speakers** around Tokyo may not move it.
-- **Both can exist:** 優越感 ゆ⁠う⁠え⁠＼⁠つ⁠か⁠ん or ゆ⁠う⁠え⁠つ⁠＼⁠か⁠ん. (kezi)
+- Younger speakers around Tokyo may not move it.
+- **Both can exist:**<br>優越感 ゆ⁠う⁠え⁠＼⁠つ⁠か⁠ん or ゆ⁠う⁠え⁠つ⁠＼⁠か⁠ん<br>(kezi)
 
 <sub>Source: Vance §8.1 (pp. 206–214) · 新⁠明⁠解 音韻とアクセント c (p. 8) · kezi, “Devoiced Vowels (無声化母音)”</sub>
 
 ## Words that start with a long sound
 
-When the first two kana are one long syllable, the word often starts high instead of rising. The drop does not change.
+When the first two kana are one long syllable, the word often starts high instead of rising. The drop doesn’t change.
 
 | Starts with | Examples |
 |---|---|
@@ -175,10 +188,10 @@ What you hear is both added together. See [Sentence intonation](SENTENCES.md#sen
 | **AP** (accent phrase) | One or more nF kana, then the F kana, if there are any. A new nF after an F means that a new AP has started. |
 | **IP** (intonation phrase) | One or more APs. Only its beginning has R. |
 
-- **R covers the first two kana** of an IP. If the first two kana are one long syllable, or if the drop comes after the first kana, only the first kana rises.
+- R covers the first two kana of an IP. If the first two kana are one long syllable, or if the drop comes after the first kana, only the first kana rises.
 - **Try it:** 帰る か⁠＼⁠え⁠る is R-F-F and 変える か⁠え⁠る⁠￣ is R-R-Lv.
 - **The four types with が, at the start of a sentence:** の⁠り⁠も⁠の⁠が⁠￣ R-R-Lv-Lv-Lv, は⁠＼⁠し⁠が R-F-F, や⁠ま⁠の⁠＼⁠ぼ⁠り⁠が R-R-Lv-F-F-F, い⁠も⁠う⁠と⁠＼⁠が R-R-Lv-Lv-F. (No source prints these four. They follow from the rules here.)
-- **Same idea in other sources:** Vance and J_ToBI also describe the rise as part of the phrase, not of the word.
+- Vance and J_ToBI also describe the rise as part of the phrase, not of the word.
 
 How R is used in a sentence is in [Where the rises go](SENTENCES.md#where-the-rises-go).
 

@@ -92,11 +92,11 @@ Look for the thing to find its counter and the pitch. This table shows the first
 
 ## The trends
 
-Each trend is counted twice: with the common number words (the ones among the first 20,000), and with every number word in NHK’s tables (1 to 10 and 何). ～⁠日 and ～⁠月 are left out; they have [tables of their own](#日-days).
+Each trend is counted twice: with the common number words (the ones among the first 20,000), and with every number word in NHK’s tables (1 to 10 and 何). ～⁠日 and ～⁠月 are left out. They have [their own tables](#日-days).
 
 | What happens | Common words | All number words | Examples |
 |---|---|---|---|
-| **Counter of 1 or 2 kana** (～枚, ～キロ): the drop comes right before it, or one kana earlier if っ or ん stands there | 98 of 127 (77%) | 1,227 of 1,553 (79%) | 一人 ひ⁠と⁠＼⁠り <sub>all four</sub><br>一枚 い⁠ち⁠＼⁠ま⁠い <sub>all four</sub><br>一個 い⁠＼⁠っ⁠こ <sub>all four</sub> |
+| **Counter of 1 or 2 kana** (～枚, ～キロ): the drop comes right before it, or one kana earlier if っ or ん is there | 98 of 127 (77%) | 1,227 of 1,553 (79%) | 一人 ひ⁠と⁠＼⁠り <sub>all four</sub><br>一枚 い⁠ち⁠＼⁠ま⁠い <sub>all four</sub><br>一個 い⁠＼⁠っ⁠こ <sub>all four</sub> |
 | **Counter of 3 or more kana** (～時間, ～ヶ月): the drop comes after its first kana | 9 of 9 | 730 of 1,036 (70%) | 一時間 い⁠ち⁠じ⁠＼⁠か⁠ん <sub>NHK</sub><br>一か月 い⁠っ⁠か⁠＼⁠げ⁠つ <sub>NHK, 新⁠明⁠解</sub><br>何時間 な⁠ん⁠じ⁠＼⁠か⁠ん <sub>NHK</sub> |
 | **Number word with っ that ends in く, つ, き or ち** (～匹, ～冊): the drop comes at the end | 10 of 10 (100%) | 51 of 64 (80%) | 一発 い⁠っ⁠ぱ⁠つ⁠＼ <sub>all four</sub><br>一匹 い⁠っ⁠ぴ⁠き⁠＼ <sub>all four</sub><br>一泊 い⁠っ⁠ぱ⁠く⁠＼ <sub>NHK, 大⁠辞⁠泉, 新⁠明⁠解</sub> |
 | **～目** (the 1st, the 2nd …): the drop comes at the end | 5 of 5 | 77 of 77 (100%) | 一日目 い⁠ち⁠に⁠ち⁠め⁠＼ <sub>NHK</sub><br>二番目 に⁠ば⁠ん⁠め⁠＼ <sub>NHK</sub><br>二度目 に⁠ど⁠め⁠＼ <sub>NHK</sub> |
@@ -208,7 +208,7 @@ What happens depends on the first kana of the counter. The numbers in brackets s
 
 352 counters, the most spoken first. 198 are among the first 20,000, the other 154 are on Tofugu’s list.
 
-**The numbers** under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)). A counter counts with all its number words together: ～⁠回 = 一回, ３回, 何回 and the others. A number word that mostly means something else counts only with a digit: １杯, not 一杯 (“full”). “Tofugu: must-know” under a word = its group on Tofugu’s list. All other counters are in the [full list](lists/COUNTERS-LIST.md).
+**The numbers** under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)). A counter counts with all its number words together: ～⁠回 = 一回, ３回, 何回 and the others. A number word that mostly means something else counts only with a digit: １杯, not 一杯 (“full”). “Tofugu: must-know” under a word = its group on Tofugu’s list. All other counters are in the [full list](lists/COUNTERS-LIST.md).
 
 **The accent** is the one that most numbers have. **The examples** are three common number words, and then every sound change and every number (1 to 10, 何) that breaks the accent. A number that isn’t there follows the accent. “NHK also” = NHK accepts it but prefers the form before it.
 
@@ -596,7 +596,7 @@ These are among the first 20,000 of Jiten, but not of 日常.
 
 ### Number of the word alone (23)
 
-Neither list has these counters after a number (no 三樽, no 三籠). So the numbers are the ones of the word alone: 樽, “barrel”, is 日⁠常 11,268, Jiten 19,184.
+Neither list has these counters after a number (no 三樽, no 三籠). So the numbers are for the word alone: 樽, “barrel”, is 日⁠常 11,268, Jiten 19,184.
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
@@ -1035,7 +1035,7 @@ These patterns work with many counters. When a dictionary prints the word, its a
 | 何 + one-kanji counter | Mostly a drop after the first kana (122 of 139 in NHK’s tables) | 何点 な⁠＼⁠ん⁠て⁠ん, 何個 な⁠＼⁠ん⁠こ |
 | 何 + 階, 級, 倍, 段 (ranks), 勝, 敗 … | Flat (15 counters in NHK’s tables) | 何階 な⁠ん⁠が⁠い⁠￣, 何級 な⁠ん⁠き⁠ゅ⁠う⁠￣ |
 | ～付, ～分, ～前 (portions) | Usually flat | 二日付 ふ⁠つ⁠か⁠づ⁠け⁠￣, 五人前 ご⁠に⁠ん⁠ま⁠え⁠￣, 五人分 ご⁠に⁠ん⁠ぶ⁠ん⁠￣ |
-| ～前 (ago, before) | Always a drop after ま, whatever stands before it | 一年前 い⁠ち⁠ね⁠ん⁠ま⁠＼⁠え, 数年前 す⁠う⁠ね⁠ん⁠ま⁠＼⁠え |
+| ～前 (ago, before) | Always a drop after ま, whatever comes before it | 一年前 い⁠ち⁠ね⁠ん⁠ま⁠＼⁠え, 数年前 す⁠う⁠ね⁠ん⁠ま⁠＼⁠え |
 | ～半, ～以下 and similar | Drop after the ending’s first kana | 五時半 ご⁠じ⁠は⁠＼⁠ん, 千円以下 せ⁠ん⁠え⁠ん⁠い⁠＼⁠か, but 四畳半 よ⁠じ⁠ょ⁠＼⁠う⁠は⁠ん |
 | Two numbers in a row + one-kanji counter | Often flat. With 日, a drop after the first kana (newer: flat, or a drop after the second) | 四五歳 し⁠ご⁠さ⁠い⁠￣, 二三回 に⁠さ⁠ん⁠か⁠い⁠￣, 二三日 に⁠＼⁠さ⁠ん⁠に⁠ち |
 
@@ -1043,7 +1043,7 @@ These patterns work with many counters. When a dictionary prints the word, its a
 
 ### Long numbers
 
-Numbers of two or more parts that stand alone (51, 150, 1,500). With a counter behind them: [11 and up](#11-and-up).
+Numbers of two or more parts that stand alone (51, 150, 1,500). With a counter after them: [11 and up](#11-and-up).
 
 - **After 50, 60, 80, 200, 500, 600 and 800:** one word with the accent of its last part:<br>五十一 ご⁠じ⁠ゅ⁠う⁠い⁠ち⁠＼ · 八十八 は⁠ち⁠じ⁠ゅ⁠う⁠は⁠ち⁠＼ · 二百三 に⁠ひ⁠ゃ⁠く⁠さ⁠ん⁠￣ · 五百一 ご⁠ひ⁠ゃ⁠く⁠い⁠ち⁠＼ · 二百五十 に⁠ひ⁠ゃ⁠く⁠ご⁠じ⁠ゅ⁠＼⁠う · 五百十一 ご⁠ひ⁠ゃ⁠く⁠じ⁠ゅ⁠う⁠い⁠ち⁠＼<br>100 does the same:<br>百十一 ひ⁠ゃ⁠く⁠じ⁠ゅ⁠う⁠い⁠ち⁠＼ · 百五十 ひ⁠ゃ⁠く⁠ご⁠じ⁠ゅ⁠＼⁠う
 - **After a number that drops right after its first kana, such as 30 and 300:** two words, each with its own accent, or one word that stays low:<br>三十一 さ⁠＼⁠ん⁠じ⁠ゅ⁠う い⁠ち⁠＼ / さ⁠＼⁠ん⁠じ⁠ゅ⁠う⁠い⁠ち · 三十三 さ⁠＼⁠ん⁠じ⁠ゅ⁠う さ⁠ん⁠￣ / さ⁠＼⁠ん⁠じ⁠ゅ⁠う⁠さ⁠ん · 三百一 さ⁠＼⁠ん⁠び⁠ゃ⁠く い⁠ち⁠＼ / さ⁠＼⁠ん⁠び⁠ゃ⁠く⁠い⁠ち · 三百十一 さ⁠＼⁠ん⁠び⁠ゃ⁠く じ⁠ゅ⁠う⁠い⁠ち⁠＼ / さ⁠＼⁠ん⁠び⁠ゃ⁠く⁠じ⁠ゅ⁠う⁠い⁠ち<br>1,000 does the same:<br>千五百 せ⁠＼⁠ん ご⁠ひ⁠ゃ⁠く⁠＼ / せ⁠＼⁠ん⁠ご⁠ひ⁠ゃ⁠く (in sports also せ⁠ん⁠ご⁠ひ⁠ゃ⁠く⁠＼)

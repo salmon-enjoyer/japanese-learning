@@ -52,7 +52,7 @@ What matters most is whether the **first** one has a drop.
 
 This works the same way for:
 
-- この, その, あの + noun: these words are flat, so the two join:<br>この男の子 こ⁠の⁠お⁠と⁠こ⁠＼⁠の⁠こ<br>この店 works the same way. どの has a drop (ど⁠＼⁠の). この人, その人 and あの人 are words of their own:<br>こ⁠の⁠＼⁠ひ⁠と · そ⁠の⁠＼⁠ひ⁠と · あ⁠の⁠＼⁠ひ⁠と
+- この, その, あの + noun: these words are flat, so the two join:<br>この男の子 こ⁠の⁠お⁠と⁠こ⁠＼⁠の⁠こ<br>この店 works the same way. どの has a drop (ど⁠＼⁠の). この人, その人 and あの人 are separate words:<br>こ⁠の⁠＼⁠ひ⁠と · そ⁠の⁠＼⁠ひ⁠と · あ⁠の⁠＼⁠ひ⁠と
 - adjective + noun: 重いおもちゃも joins (お⁠も⁠い⁠お⁠も⁠＼⁠ち⁠ゃ⁠も), 高いおもちゃも does not (た⁠か⁠＼⁠い・お⁠も⁠＼⁠ち⁠ゃ⁠も). 好きな has a drop too (す⁠き⁠＼⁠な), so 好きな動物 is like 高いおもちゃも.
 - ～⁠く + ない: 遅くない joins (お⁠そ⁠く⁠な⁠＼⁠い), 広くない does not (ひ⁠＼⁠ろ⁠く・な⁠＼⁠い or ひ⁠ろ⁠＼⁠く・な⁠＼⁠い).
 - noun + verb: かまぼこも食べる joins (か⁠ま⁠ぼ⁠こ⁠も⁠た⁠べ⁠＼⁠る), 果物も食べる does not (く⁠だ⁠＼⁠も⁠の⁠も・た⁠べ⁠＼⁠る).
@@ -257,7 +257,7 @@ Focus is the part you most want to get across.
 | “Is it really not lonely?” | ない keeps its accent, only smaller: さ⁠び⁠し⁠＼⁠く・な⁠＼⁠い↗ |
 | “It’s lonely, don’t you think?” | ない loses its accent and just goes up: さ⁠び⁠し⁠＼⁠く⁠な↗い |
 
-The second way also works for かわいくない？, 高くない？, 隠してない？, 涼しい？ and あったかい？. The pitch before ない is the one of the ～⁠く form:<br>かわいい → か⁠わ⁠い⁠＼⁠く <sub>NHK</sub><br>For other words, see the [forms of common adjectives](lists/ADJECTIVE-FORMS.md#the-forms-of-common-adjectives-one-by-one).
+The second way also works for かわいくない？, 高くない？, 隠してない？, 涼しい？ and あったかい？. The pitch before ない is that of the ～⁠く form:<br>かわいい → か⁠わ⁠い⁠＼⁠く <sub>NHK</sub><br>For other words, see the [forms of common adjectives](lists/ADJECTIVE-FORMS.md#the-forms-of-common-adjectives-one-by-one).
 
 **じゃない has two meanings too**
 
@@ -285,7 +285,7 @@ The second way also works for かわいくない？, 高くない？, 隠して�
 
 ### ね, よ, か, の and な
 
-↗ keeps going up · ↑ jumps up one step · ↷ goes up one step, then straight down · ↓ falls from a high ending ([more about these tones](#tones-at-the-end-of-a-sentence)). The sign stands before the particle:<br>い⁠き⁠た⁠＼⁠い↷ね
+↗ keeps going up · ↑ jumps up one step · ↷ goes up one step, then straight down · ↓ falls from a high ending ([more about these tones](#tones-at-the-end-of-a-sentence)). The sign comes before the particle:<br>い⁠き⁠た⁠＼⁠い↷ね
 
 | Particle | You want to… | Typical tone |
 |---|---|---|
@@ -345,7 +345,7 @@ R, Lv, F, AP and IP are explained in [Rising, level and falling](WORD-ACCENT.md#
 
 - **Words that belong together:** if the last part of such a group gets its own rise, the part before it has to rise too. Small words like たぶん and ちょっと don’t have to follow this when they only fill a pause. (Kyouro PDF pp. 25–26)
 - An AP starts with a noun, verb, adverb or similar. Particles such as が, を, に and は join the word before them. (Kyouro PDF pp. 29–30)
-- Long particles like まで can get a phrase of their own after an accented noun. だけ and ばかり often carry the focus. (Vance p. 186) In にだけ, a new phrase also starts, right after the first kana. (Kyouro PDF pp. 110–111)
+- Long particles like まで can get their own phrase after an accented noun. だけ and ばかり often carry the focus. (Vance p. 186) In にだけ, a new phrase also starts, right after the first kana. (Kyouro PDF pp. 110–111)
 - A break is not a pause: a new phrase can start without any silence. (J_ToBI pp. 185–188)
 - The high point can come late. In a flat phrase it is often on the third kana or later. (J_ToBI pp. 180–181)
 
@@ -359,9 +359,9 @@ A **tail-high** word has its drop at the very end, so on its own it sounds flat.
 | 鼻見た | は⁠な⁠￣ | No boundary fall: R-R-Lv-F |
 
 - It shows up where を or に is dropped after a tail-high word, not after a flat one.
-- What exactly happens in the voice there hasn’t been described yet, as the author of Kyouro says (PDF p. 15).
+- The author of Kyouro says that nobody has described yet what exactly happens in the voice there (PDF p. 15).
 
-<sub>Source: Kyouro, PDF pp. 15–16, 117–118. The two examples are the rule applied, with NHK’s accents.</sub>
+<sub>Source: Kyouro, PDF pp. 15–16, 117–118. The two examples apply the rule to NHK’s accents.</sub>
 
 ### Sentence endings, kana by kana
 

@@ -9,7 +9,7 @@
 > [!WARNING]
 > 🚧 **The prefixes still have to be looked at.** This may be the section with the most mistakes. If you notice one, please DM or ping me on Discord.
 
-**The main rule:** learn the accent of the whole word, not of the prefix. What the dictionaries print for a prefix is its accent when it’s said alone, as a word of its own.
+**The main rule:** learn the accent of the whole word, not of the prefix. What the dictionaries print for a prefix is its accent when it’s said alone, as a separate word.
 
 - A word made with the prefix often has another accent.<br>新 し⁠＼⁠ん → 新型 し⁠ん⁠が⁠た⁠￣ <sub>all four</sub>
 - Before a word of three kana or more, the pitch usually drops after the first kana of that word. This pattern helps the most.<br>大成功 だ⁠い⁠せ⁠＼⁠い⁠こ⁠う <sub>NHK</sub>
@@ -23,7 +23,7 @@ This page has 463 colloquial prefixes. “Colloquial” = among the 20,000 most 
 
 Each trend is counted twice: with the common words (the ones among the first 20,000), and with all words that the dictionaries print. A word follows a trend only if every dictionary that prints it has the accent of the trend first.
 
-**What counts here:** only words that are made of the prefix and a whole word: 小学校 (小 + 学校), but not 最高, 会社 or 大学生 (大学 + 生). Units of time (翌日) and short names of countries (対米) count too. A prefix that has no such word shows its two-kanji words (亡父). One word counts once.
+**What counts here:** only words that are made of the prefix and a whole word: 小学校 (小 + 学校), but not 最高, 会社 or 大学生 (大学 + 生). Units of time (翌日) and short names of countries (対米) count too. A prefix that has no such word shows its two-kanji words (亡父). Each word counts once.
 
 | What happens | Common words | All printed words | Examples |
 |---|---|---|---|
@@ -46,12 +46,12 @@ Each trend is counted twice: with the common words (the ones among the first 20,
 
 ## Colloquial words
 
-463 prefixes, the most spoken first. The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)). A prefix counts with all its words together: 大⁠～ = 大好き, 大人気, 大成功 and the others.
+463 prefixes, the most spoken first. The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)). A prefix counts with all its words together: 大⁠～ = 大好き, 大人気, 大成功 and the others.
 
 **The examples** are common words that follow the trends of the prefix, at least one for each trend, and then the words that break them. If there are more than five of those, the row shows the five most common ones and a link to all of them.
 
 - “The dictionaries differ” = one dictionary follows the trend and another one doesn’t.
-- “Alone” = the accent of the prefix when it’s said as a word of its own. A word made with it can have another one:<br>当 と⁠＼⁠う, but 当日 と⁠う⁠じ⁠つ⁠￣ <sub>all four</sub>
+- “Alone” = the accent of the prefix when it’s said as a separate word. A word made with it can have another one:<br>当 と⁠＼⁠う, but 当日 と⁠う⁠じ⁠つ⁠￣ <sub>all four</sub>
 - ⚠ = no source prints an accent for the prefix itself; look at the words.
 
 For お and ご, see [Honorifics](HONORIFICS.md).

@@ -24,7 +24,7 @@ This page has 563 colloquial words in seven groups: the ones among the 20,000 mo
 
 - ⚠ no source prints an accent
 - — nothing in the sources
-- 「 」 = an example of the dictionary that stands after it; a longer word in an example (鬼退治) can have another accent
+- 「 」 = an example from the dictionary shown after it; a longer word in an example (鬼退治) can have another accent
 - 🚩 with (大⁠辞⁠林) = this note comes from 大⁠辞⁠林, so it still has to be checked.
 - The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
 - “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
@@ -84,12 +84,12 @@ These common words have a drop as an adverb and are flat in another use. [Sound 
 
 ## Colloquial words
 
-563 words, the most spoken first in each group. The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)). In brackets: the reading the numbers belong to, such as あした for 明日 read あす.
+563 words, the most spoken first in each group. The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)). In brackets: the reading the numbers belong to, such as あした for 明日 read あす.
 
 - A word is here only if a dictionary says which accent goes with which use. Verbs are not in this list.
 - There is one row for each meaning, with every accent that the dictionaries print for it.
 - “For every use” = dictionaries that print one accent for all uses. A word in front of a meaning (“男一匹 (おとこいっぴき): shining example of a man”) is the word that the dictionary uses in its example or explanation; the English is the meaning of that word.
-- “Set phrases” = phrases that have an entry of their own with another accent.
+- “Set phrases” = phrases that have their own entry with another accent.
 - An empty first cell = still the same word. An empty cell under “Meaning” = the same meaning as above.
 - — = JMdict has no English for this use.
 - 「 」 = a printed example.
@@ -1213,7 +1213,7 @@ The accent tells you which meaning is meant. 203 words, the most common first.
 
 ### Two words with one spelling
 
-They are written the same, but each word has its own accent. The number is the one of the more common word. 35 words, the most common first.
+They are written the same, but each word has its own accent. The number belongs to the more common word. 35 words, the most common first.
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|

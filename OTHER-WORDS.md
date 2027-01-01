@@ -6,7 +6,7 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-**The main rule:** most words on this page are flat or drop inside the word. They almost never drop at the end. Little words like へえ are a case of their own. (新⁠明⁠解 rule 60, p. 73)
+**The main rule:** most words on this page are flat or drop inside the word. They almost never drop at the end. Little words like へえ are a separate case. (新⁠明⁠解 rule 60, p. 73)
 
 **On this page:** [Adverbs (副詞)](#adverbs-副詞) · [Nouns that go flat as adverbs](#nouns-that-go-flat-as-adverbs) · [Onomatopoeia (擬声・擬態語)](#onomatopoeia-擬声擬態語) · [Pointing and question words](#pointing-and-question-words) · [Auxiliaries after other words](#auxiliaries-after-other-words) · [Conjunctions (接続詞)](#conjunctions-接続詞) · [Little words: うん, はい, へえ (感動詞)](#little-words-うん-はい-へえ-感動詞)
 

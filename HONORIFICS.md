@@ -59,7 +59,7 @@ Each cell gives the common words / all words. The first row, for example, is abo
 
 ## Colloquial words
 
-453 words, the most spoken first. The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)).
+453 words, the most spoken first. The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 after the number = probably less common than 日常 says, because every other list has it much further back ([more](SOURCES.md#the-numbers)).
 
 - A word in brackets is the one the numbers belong to. 160 words have only such a number, because both lists cut them in two: お元気 = お + 元気, “日⁠常 736 (元⁠気)”.
 - For 59 of the 453 words no dictionary here prints an accent (⚠). The next columns then show the word without お or ご and its accent.
@@ -606,7 +606,7 @@ Their meanings are in the table above. The less common ones are in the [full lis
 | お before a word that is cut short | A drop after the first kana of the word | おでん お⁠で⁠＼⁠ん · おこた お⁠こ⁠＼⁠た · お化け お⁠ば⁠＼⁠け<br>From 田楽, こたつ and 化け物 |
 | お before a word for a time or a number | The word keeps its drop | お一人 お⁠ひ⁠と⁠＼⁠り · お正月 お⁠し⁠ょ⁠う⁠が⁠つ⁠＼ |
 | お before an adjective | Flat as a rule | お優しい お⁠や⁠さ⁠し⁠い⁠￣ · お高く お⁠た⁠か⁠く⁠￣ · おめでたい お⁠め⁠で⁠た⁠い⁠￣ |
-| ご | A flat word stays flat, another one keeps its drop | ご無事 ご⁠ぶ⁠じ⁠￣ · ご両親 ご⁠り⁠ょ⁠＼⁠う⁠し⁠ん · ご冗談 ご⁠じ⁠ょ⁠う⁠だ⁠＼⁠ん |
+| ご | A flat word stays flat, and a word with a drop keeps it | ご無事 ご⁠ぶ⁠じ⁠￣ · ご両親 ご⁠り⁠ょ⁠＼⁠う⁠し⁠ん · ご冗談 ご⁠じ⁠ょ⁠う⁠だ⁠＼⁠ん |
 | み | Mostly flat | み心 み⁠こ⁠こ⁠ろ⁠￣ · 帝 み⁠か⁠ど⁠￣ |
 | おん | Mostly a drop after お | 御身 お⁠＼⁠ん⁠み · 御地 お⁠＼⁠ん⁠ち |
 
@@ -619,7 +619,7 @@ Their meanings are in the table above. The less common ones are in the [full lis
 - For a word that isn’t in the table (店員さん, 運転手さん), the accent book has a rule: the word before ～⁠さん, ～⁠ちゃん, ～⁠くん or ～⁠様 keeps its accent (新⁠明⁠解 rule 94).
 - “honorific” = respect for the other person, “humble” = modest words for your own side (JMdict).
 
-**🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. The accent of the word inside it is then beside it.
+**🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it is shown next to it.
 
 | Word |         Accent         | Without the ending |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|

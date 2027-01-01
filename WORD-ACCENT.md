@@ -6,7 +6,7 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-**The main rule:** every word is flat (￣) or has one drop (＼). The pitch is high before ＼ and low after it, also in the particle that follows. (Accents: NHK)
+**The main rule:** every word is flat (￣) or has one drop (＼). The pitch is high before ＼ and low after it, even in the particle that follows. (Accents: NHK)
 
 - Flat: 端が は⁠し⁠が⁠￣
 - With a drop: 橋が は⁠し⁠＼⁠が
@@ -43,7 +43,7 @@
 | What does an ending like ～的 change? | Every ending has its own pitch, and most words follow it. | [Suffixes](SUFFIXES.md) |
 | What does a beginning like 不～ change? | Before a word of three kana or more, the drop usually comes after the first kana of that word. | [Prefixes](PREFIXES.md) |
 | How do I say hello, thank you or sorry? | Each phrase has its own pitch: ありがとう あ⁠り⁠＼⁠が⁠と⁠う. | [Little words](OTHER-WORDS.md#little-words-うん-はい-へえ-感動詞), [Polite phrases](HONORIFICS.md#polite-phrases) |
-| How do I say a name? | Names have rules of their own. The most common family names are in a list. | [Names](NAMES.md) |
+| How do I say a name? | Names have their own rules. The most common family names are in a list. | [Names](NAMES.md) |
 | Which words differ only in pitch? | 橋 は⁠し⁠＼ is a bridge, 箸 は⁠＼⁠し are chopsticks. | [Same kana](lists/SAME-SOUND.md) |
 | Why does a word have two accents? | Sometimes both are right. Sometimes the meaning or the place in the sentence decides. | [Accent by use](ACCENT-BY-USE.md) |
 | Why does a word sound different inside a longer word? | A longer word gets one new accent, and its last part decides. | [When a word changes shape](#when-a-word-changes-shape) |
@@ -58,7 +58,7 @@ What matters most in Japanese accent is whether the pitch **drops**, and where.
 - The drop belongs to the word. ＼ marks it. The Japanese word for it is 下がり目.
 - The rise is mostly automatic. The pitch goes up from the first kana to the second, unless the drop comes right after the first kana.
 - After a drop, the pitch stays low until the end of the word and its particles.
-- The next word can have a drop of its own. In 橋が折れた は⁠し⁠＼⁠が・お⁠＼⁠れ⁠た the second one is much smaller. (郡, p. 9; more in [Sentence pitch](SENTENCES.md#tail-high-and-flat-words-in-a-phrase))
+- The next word can have its own drop. In 橋が折れた は⁠し⁠＼⁠が・お⁠＼⁠れ⁠た the second one is much smaller. (郡, p. 9; more in [Sentence pitch](SENTENCES.md#tail-high-and-flat-words-in-a-phrase))
 - In a sentence the rise can disappear: 手軽な山登り is said in one stretch, with no new rise on 山. NHK leaves the rise out of its accent marks, because it doesn’t belong to the word. (NHK 2016 appendix, p. 11) 郡 does count it as part of the accent. (p. 7)
 - “High” covers two things: the part where the pitch goes up, and the part after it that stays level. [Rising, level and falling](#rising-level-and-falling) tells them apart.
 
@@ -123,7 +123,7 @@ With double vowels in compounds, some people now rarely move the drop. NHK also 
 
 ### Whispered vowels and the drop
 
-い and う are usually whispered (devoiced, 無声化) when they stand between two of the sounds k, s, t, h and p: the **つ** of 月 つき, the **く** of 臭い くさい. You hear almost no vowel, but the beat is still there.
+い and う are usually whispered (devoiced, 無声化) when they are between two of the sounds k, s, t, h and p: the **つ** of 月 つき, the **く** of 臭い くさい. You hear almost no vowel, but the beat is still there.
 
 A whispered kana is a hard place for the drop, so the drop can move.
 

@@ -8,7 +8,7 @@
 
 **The main rules** (accents: NHK):
 
-- An い-adjective drops right before its last い, or it is flat. Four of five common ones have the drop.<br>高い た⁠か⁠＼⁠い · 重い お⁠も⁠い⁠￣
+- An い-adjective either drops right before its last い or is flat. Four of five common ones have the drop.<br>高い た⁠か⁠＼⁠い · 重い お⁠も⁠い⁠￣
 - な-adjectives follow the rules for nouns.
 
 **On this page:**
@@ -80,7 +80,7 @@ A word is “common” here if it is among the 20,000 most common words of our t
 
 ## Auxiliaries
 
-Everything that can follow an adjective is here: ～⁠かった and ～⁠くて, particles like から, and ～⁠すぎる. Only the endings よ, ね, よね, か and な are on the page [Sentence pitch](SENTENCES.md#ね-よ-か-の-and-な), because their pitch depends on what you want to say. NHK sorts them by what they do. The examples are NHK’s:<br>甘い あ⁠ま⁠い⁠￣ (flat) and うまい う⁠ま⁠＼⁠い (with a drop)<br>After an adjective with a drop, everything is low.
+Everything that can follow an adjective is here: ～⁠かった and ～⁠くて, particles like から, and ～⁠すぎる. Only the endings よ, ね, よね, か and な are on the page [Sentence pitch](SENTENCES.md#ね-よ-か-の-and-な), because their pitch depends on what you want to say. NHK sorts the endings by what they do. The examples are NHK’s:<br>甘い あ⁠ま⁠い⁠￣ (flat) and うまい う⁠ま⁠＼⁠い (with a drop)<br>After an adjective with a drop, everything is low.
 
 ### The most common ones with six adjectives
 
@@ -97,7 +97,7 @@ So 高かった is た⁠＼⁠か⁠か⁠っ⁠た or た⁠か⁠＼⁠か⁠
 
 <sub>Source: NHK. More tables: 新⁠明⁠解 rule 52, 表4 (p. 67).</sub>
 
-The forms of 163 common adjectives, like 忙しくて and 寒かった, are in a [list of their own](lists/ADJECTIVE-FORMS.md#the-forms-of-common-adjectives-one-by-one). [Every auxiliary after an adjective](lists/ADJECTIVE-FORMS.md) shows all endings with 8 example adjectives. For more words with ～⁠さ, see [Japanese-origin nouns](NOUNS.md#japanese-origin-nouns-和語).
+The forms of 163 common adjectives, like 忙しくて and 寒かった, are in [their own list](lists/ADJECTIVE-FORMS.md#the-forms-of-common-adjectives-one-by-one). [Every auxiliary after an adjective](lists/ADJECTIVE-FORMS.md) shows all endings with 8 example adjectives. For more words with ～⁠さ, see [Japanese-origin nouns](NOUNS.md#japanese-origin-nouns-和語).
 
 ### ～だけ: nothing changes
 
@@ -111,7 +111,7 @@ If だ or の follows, it gets a drop before it:<br>甘いだけだ あ⁠ま⁠
 
 ### ～から, ～です, ～かった: a flat adjective gets a drop
 
-The drop stands right behind the adjective (あ⁠ま⁠い⁠＼⁠か⁠ら) or one kana earlier (あ⁠ま⁠＼⁠い⁠か⁠ら). People say both. With です, the earlier one is more common:<br>あ⁠ま⁠＼⁠い⁠で⁠す
+The drop comes right after the adjective (あ⁠ま⁠い⁠＼⁠か⁠ら) or one kana earlier (あ⁠ま⁠＼⁠い⁠か⁠ら). People say both. With です, the earlier one is more common:<br>あ⁠ま⁠＼⁠い⁠で⁠す
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -163,7 +163,7 @@ After a flat adjective you hear this drop. After an adjective with a drop it is 
 | <a name="a28"></a>～くなければ | く⁠な⁠＼⁠け⁠れ⁠ば | if not ...; unless ... | 甘くなければ あ⁠ま⁠く⁠な⁠＼⁠け⁠れ⁠ば<br>う⁠＼⁠ま⁠く・な⁠＼⁠け⁠れ⁠ば / う⁠ま⁠＼⁠く・な⁠＼⁠け⁠れ⁠ば |
 | <a name="a29"></a>～くなる | く⁠な⁠＼⁠る | to become; to get; to grow; to turn; to reach | 甘くなる あ⁠ま⁠く⁠な⁠＼⁠る<br>う⁠＼⁠ま⁠く・な⁠＼⁠る / う⁠ま⁠＼⁠く・な⁠＼⁠る |
 
-だろう and でしょう also have a drop of their own, but a flat adjective usually gets a second one before them:
+だろう and でしょう also have their own drop, but a flat adjective usually gets a second one before them:
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -198,7 +198,7 @@ Flat or not, every adjective has its drop at the same place.
 The examples are 赤い (flat) and 白い (with a drop).
 
 - **ほど** changes nothing: 赤いほど あ⁠か⁠い⁠ほ⁠ど⁠￣.
-- **まで and ね** have a drop of their own after a flat adjective:<br>赤いまで あ⁠か⁠い⁠ま⁠＼⁠で · 赤いね あ⁠か⁠い⁠ね⁠＼
+- **まで and ね** have their own drop after a flat adjective:<br>赤いまで あ⁠か⁠い⁠ま⁠＼⁠で · 赤いね あ⁠か⁠い⁠ね⁠＼
 - **か** gives a flat adjective a drop, like から:<br>赤いか あ⁠か⁠＼⁠い⁠か
 - **だけ after an adjective with a drop:** the whole phrase can also go flat:<br>白いだけ し⁠ろ⁠＼⁠い⁠だ⁠け or し⁠ろ⁠い⁠だ⁠け⁠￣
 - **らしい** can also take the drop of the adjective away:<br>白いらしい し⁠ろ⁠い⁠ら⁠し⁠＼⁠い

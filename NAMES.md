@@ -83,7 +83,7 @@ Names with ～⁠本 and 4 kana mostly drop after the second kana, but the most 
 
 ### The common family names
 
-844 names, in the order of the kana.
+844 names, in kana order.
 
 **あ** 相川 あ⁠＼⁠い⁠か⁠わ · 相澤 あ⁠い⁠ざ⁠わ⁠￣ · 相原 あ⁠＼⁠い⁠は⁠ら / あ⁠い⁠＼⁠は⁠ら · 蒼井 あ⁠お⁠い⁠￣ · 青木 あ⁠お⁠き⁠￣ · 青柳 あ⁠お⁠や⁠ぎ⁠￣ · 青山 あ⁠お⁠＼⁠や⁠ま · 赤川 あ⁠か⁠が⁠わ⁠￣ · 赤松 あ⁠か⁠＼⁠ま⁠つ · 阿川 あ⁠＼⁠が⁠わ · 秋川 あ⁠き⁠＼⁠か⁠わ / あ⁠き⁠か⁠わ⁠￣ · 秋田 あ⁠＼⁠き⁠た · 秋元 あ⁠き⁠＼⁠も⁠と · 秋山 あ⁠き⁠＼⁠や⁠ま · 芥川 あ⁠く⁠た⁠＼⁠が⁠わ · 浅井 あ⁠さ⁠い⁠￣ · 浅川 あ⁠さ⁠＼⁠か⁠わ / あ⁠さ⁠か⁠わ⁠￣ · 朝倉 あ⁠さ⁠く⁠ら⁠￣ / あ⁠さ⁠＼⁠く⁠ら · 浅田 あ⁠さ⁠だ⁠￣ · 浅野 あ⁠さ⁠の⁠￣ · 浅見 あ⁠さ⁠み⁠￣ · 芦田 あ⁠し⁠だ⁠￣ · 蘆田 あ⁠し⁠だ⁠￣ · 東 あ⁠＼⁠ず⁠ま · 麻生 あ⁠＼⁠そ⁠う · 安達 あ⁠だ⁠ち⁠￣ · 足立 あ⁠だ⁠ち⁠￣ · 安部 あ⁠べ⁠￣ · 阿部 あ⁠べ⁠￣ · 天野 あ⁠＼⁠ま⁠の · 新井 あ⁠ら⁠い⁠￣ · 荒井 あ⁠ら⁠い⁠￣ · 荒川 あ⁠ら⁠か⁠わ⁠￣ · 荒木 あ⁠＼⁠ら⁠き · 荒木田 あ⁠ら⁠＼⁠き⁠だ · 有田 あ⁠＼⁠り⁠た · 有馬 あ⁠＼⁠り⁠ま · 有吉 あ⁠り⁠＼⁠よ⁠し · 安藤 あ⁠＼⁠ん⁠ど⁠う
 
@@ -183,7 +183,7 @@ The pitch of a first name depends on its last kanji, its length, or the word it 
 
 | The first name | The pitch | Printed examples |
 |---|---|---|
-| 1 or 2 kana<br>(愛, 翔, 舞) | Drop after the first kana, also when the word has another pitch: 花 は⁠な⁠＼ (flower), but the name 花 は⁠＼⁠な | 文 あ⁠＼⁠や<br>妙 た⁠＼⁠え<br>花 は⁠＼⁠な<br>文 ふ⁠＼⁠み<br>桃 も⁠＼⁠も |
+| 1 or 2 kana<br>(愛, 翔, 舞) | Drop after the first kana, even when the word has another pitch: 花 は⁠な⁠＼ (flower), but the name 花 は⁠＼⁠な | 文 あ⁠＼⁠や<br>妙 た⁠＼⁠え<br>花 は⁠＼⁠な<br>文 ふ⁠＼⁠み<br>桃 も⁠＼⁠も |
 | ～子, ～香 with 3 kana<br>(恵子, 陽子, 裕子) | Drop after the first kana | 花子 は⁠＼⁠な⁠こ<br>道子 み⁠＼⁠ち⁠こ<br>彩香 あ⁠＼⁠や⁠か<br>文香 ふ⁠＼⁠み⁠か |
 | ～子 with 4 kana | Drop right before 子 | 桜子 さ⁠く⁠ら⁠＼⁠こ |
 | ～太, ～二, ～次, ～治, ～吾 with 3 kana<br>(健太, 亮太, 英二) | Drop after the first kana | 浩二 こ⁠＼⁠う⁠じ<br>賢治 け⁠＼⁠ん⁠じ<br>夢二 ゆ⁠＼⁠め⁠じ<br>三太 さ⁠＼⁠ん⁠た<br>源吾 げ⁠＼⁠ん⁠ご |
@@ -233,7 +233,7 @@ The pitch of a first name depends on its last kanji, its length, or the word it 
 
 ### The common first names
 
-573 first names, in the order of the kana. “新⁠明⁠解 rules” stands behind an accent that the 新⁠明⁠解 accent dictionary prints too. It has 66 of them, and all have the same accent there.
+573 first names, in kana order. “新⁠明⁠解 rules” comes after an accent that the 新⁠明⁠解 accent dictionary prints too. It has 66 of them, and all have the same accent there.
 
 <details>
 <summary><b>あ, い, う, え, お</b> (65 names)</summary>
@@ -907,7 +907,7 @@ If the name has a drop, the drop stays, and the ending is low. If the name is fl
 | Ending | After a flat name | After a name with a drop |
 |---|---|---|
 | **さん, ちゃん, 様** | Flat:<br>山田様 や⁠ま⁠だ⁠さ⁠ま⁠￣<br>正男ちゃん ま⁠さ⁠お⁠ち⁠ゃ⁠ん⁠￣ | 佐藤様 さ⁠＼⁠と⁠う⁠さ⁠ま<br>徳川様 と⁠く⁠＼⁠が⁠わ⁠さ⁠ま<br>花子ちゃん は⁠＼⁠な⁠こ⁠ち⁠ゃ⁠ん |
-| **くん** | Flat, after a family name also with a drop before くん:<br>正男君 ま⁠さ⁠お⁠く⁠ん⁠￣<br>山田君 や⁠ま⁠だ⁠く⁠ん⁠￣ / や⁠ま⁠だ⁠＼⁠く⁠ん | 佐藤君 さ⁠＼⁠と⁠う⁠く⁠ん<br>中川君 な⁠か⁠＼⁠が⁠わ⁠く⁠ん |
+| **くん** | Flat. After a family name it can also drop before くん:<br>正男君 ま⁠さ⁠お⁠く⁠ん⁠￣<br>山田君 や⁠ま⁠だ⁠く⁠ん⁠￣ / や⁠ま⁠だ⁠＼⁠く⁠ん | 佐藤君 さ⁠＼⁠と⁠う⁠く⁠ん<br>中川君 な⁠か⁠＼⁠が⁠わ⁠く⁠ん |
 | **氏** <sub>し</sub> | Drop before 氏:<br>山田氏 や⁠ま⁠だ⁠＼⁠し | 佐藤氏 さ⁠＼⁠と⁠う⁠し<br>中川氏 な⁠か⁠＼⁠が⁠わ⁠し |
 | **先生, 大臣, 大使** and other titles with a drop | The title keeps its drop:<br>山田先生 や⁠ま⁠だ⁠せ⁠ん⁠せ⁠＼⁠い | 佐藤先生 さ⁠＼⁠と⁠う⁠せ⁠ん⁠せ⁠い<br>中川先生 な⁠か⁠＼⁠が⁠わ⁠せ⁠ん⁠せ⁠い<br>Younger people also:<br>さ⁠と⁠う⁠せ⁠ん⁠せ⁠＼⁠い |
 | **課長, 部長, 校長** and other flat titles | Flat:<br>山田課長 や⁠ま⁠だ⁠か⁠ち⁠ょ⁠う⁠￣ | 佐藤課長 さ⁠＼⁠と⁠う⁠か⁠ち⁠ょ⁠う<br>中川課長 な⁠か⁠＼⁠が⁠わ⁠か⁠ち⁠ょ⁠う |
@@ -996,7 +996,7 @@ Most names in katakana follow the rules for [loanwords](NOUNS.md#loanwords-外�
 
 <sub>Accents: UniDic, and the same in NHK. Only in UniDic: リオ, ユーコン, チェルシー, 蔚山, ロッキー, 台北, プロヴァンス, コッツウォルズ.</sub>
 
-<sub>“新⁠明⁠解 rules” beside a place: 新⁠明⁠解 rules 20 and 21 (pp. 30–33).</sub>
+<sub>“新⁠明⁠解 rules” next to a place: 新⁠明⁠解 rules 20 and 21 (pp. 30–33).</sub>
 
 ## Companies and short names
 

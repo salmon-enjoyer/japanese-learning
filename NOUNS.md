@@ -75,9 +75,9 @@ Said alone, these nouns sound flat. You hear the drop when a particle follows:<b
 
 ## Auxiliaries
 
-**After a noun with a drop, everything is low:**<br>みそが み⁠＼⁠そ⁠が · みそから み⁠＼⁠そ⁠か⁠ら · 米が こ⁠め⁠＼⁠が<br>**After a flat noun, the word behind it decides:**<br>魚が さ⁠か⁠な⁠が⁠￣, but 魚です さ⁠か⁠な⁠で⁠＼⁠す<br>(NHK 2016 appendix, pp. 55–57)
+**After a noun with a drop, everything is low:**<br>みそが み⁠＼⁠そ⁠が · みそから み⁠＼⁠そ⁠か⁠ら · 米が こ⁠め⁠＼⁠が<br>**After a flat noun, the next word decides:**<br>魚が さ⁠か⁠な⁠が⁠￣, but 魚です さ⁠か⁠な⁠で⁠＼⁠す<br>(NHK 2016 appendix, pp. 55–57)
 
-NHK sorts these little words into three groups, and の is a case of its own. The examples are NHK’s:<br>魚 さ⁠か⁠な⁠￣ (flat) · みそ み⁠＼⁠そ (a drop inside the word) and 米 こ⁠め⁠＼ (a drop at the end, which you hear only when something follows)<br>More nouns are in the list [Every auxiliary after a noun](lists/PARTICLE-FORMS.md).
+NHK sorts these little words into three groups, and の is a separate case. The examples are NHK’s:<br>魚 さ⁠か⁠な⁠￣ (flat) · みそ み⁠＼⁠そ (a drop inside the word) and 米 こ⁠め⁠＼ (a drop at the end, which you hear only when something follows)<br>More nouns are in the list [Every auxiliary after a noun](lists/PARTICLE-FORMS.md).
 
 ### が, は, に, から: no drop of their own
 
@@ -204,7 +204,7 @@ The second one is usually low:<br>こ⁠れ⁠に⁠＼⁠は<br>(新⁠明⁠�
 
 ### Joined particles: ～について, ～として, ～という
 
-NHK’s tables have only として of these words. The dictionaries print the accent of the word inside, and the brackets say which word that is: に つ⁠＼⁠い⁠て (ついて: 三⁠省⁠堂, 新⁠明⁠解) = both print つ⁠＼⁠い⁠て for ついて. The particle before it (に, と, を …) has no drop of its own.
+Of these words, NHK’s tables have only として. The dictionaries print the accent of the word inside, and the brackets say which word that is: に つ⁠＼⁠い⁠て (ついて: 三⁠省⁠堂, 新⁠明⁠解) = both print つ⁠＼⁠い⁠て for ついて. The particle before it (に, と, を …) has no drop of its own.
 
 The 51 common ones, the most spoken first. All 98 are in the list [Every auxiliary after a noun](lists/PARTICLE-FORMS.md#joined-particles-all-98).
 
@@ -272,8 +272,8 @@ The 51 common ones, the most spoken first. All 98 are in the list [Every auxilia
 - **しか after a flat noun:** 三⁠省⁠堂 has う⁠し⁠し⁠＼⁠か (牛しか) like NHK, 新⁠明⁠解 has う⁠し⁠し⁠か⁠￣ or う⁠し⁠＼⁠し⁠か.
 - **だけ after a noun with a drop:** the whole phrase can also go flat. (新⁠明⁠解 rule 71)
 - **ばかり:** the noun can lose its drop, as with ぐらい:<br>男ばかり お⁠と⁠こ⁠ば⁠＼⁠か⁠り<br>(新⁠明⁠解 rule 71)
-- **ね** has a drop of its own after a flat noun:<br>牛ね う⁠し⁠ね⁠＼<br>After a noun with a drop it is low. (新⁠明⁠解 表5)
-- **より** is also a word of its own that means “more”, as in より早く. That word is flat:<br>よ⁠り⁠￣ <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> / よ⁠＼⁠り <sub>新⁠明⁠解 2nd</sub>
+- **ね** has its own drop after a flat noun:<br>牛ね う⁠し⁠ね⁠＼<br>After a noun with a drop it is low. (新⁠明⁠解 表5)
+- **より** is also a separate word that means “more”, as in より早く. That word is flat:<br>よ⁠り⁠￣ <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub> / よ⁠＼⁠り <sub>新⁠明⁠解 2nd</sub>
 
 <sub>Source: 新⁠明⁠解 rule 71, 表5 (pp. 78–81) · Vance §7.3 (p. 154)</sub>
 
@@ -537,7 +537,7 @@ A flat verb nearly always gives a flat noun:<br>遊ぶ あ⁠そ⁠ぶ⁠￣ →
 - **Verb with a drop:**<br>思い お⁠も⁠＼⁠い · 楽しみ た⁠の⁠し⁠＼⁠み · 喜び よ⁠ろ⁠こ⁠び⁠￣ · 払い は⁠ら⁠＼⁠い · 集まり あ⁠つ⁠ま⁠＼⁠り · 流し な⁠＼⁠が⁠し · 答え こ⁠た⁠＼⁠え · 味わい あ⁠じ⁠わ⁠い⁠￣ · 断り こ⁠と⁠わ⁠り⁠￣ · 驚き お⁠ど⁠ろ⁠き⁠￣ · 願い ね⁠が⁠＼⁠い · 誇り ほ⁠こ⁠り⁠￣ · 構え か⁠ま⁠＼⁠え · 関わり か⁠か⁠わ⁠り⁠￣ · 頼り た⁠＼⁠よ⁠り · 癒やし い⁠や⁠し⁠￣ · 匂い に⁠お⁠＼⁠い · 騒ぎ さ⁠＼⁠わ⁠ぎ · 悲しみ か⁠な⁠し⁠み⁠￣ · 苦しみ く⁠る⁠し⁠み⁠￣ · 心がけ こ⁠こ⁠ろ⁠が⁠け⁠￣ · 呟き つ⁠ぶ⁠や⁠き⁠￣ · 占い う⁠ら⁠な⁠い⁠￣ · 争い あ⁠ら⁠そ⁠い⁠￣ · 引きこもり ひ⁠き⁠こ⁠も⁠り⁠￣ · 問い と⁠い⁠￣ · 好み こ⁠＼⁠の⁠み · 親しみ し⁠た⁠し⁠み⁠￣ · 彩り い⁠ろ⁠ど⁠り⁠￣ · 帯 お⁠＼⁠び · 思いやり お⁠も⁠い⁠や⁠り⁠￣ · 実り み⁠の⁠り⁠￣ · 偽り い⁠つ⁠わ⁠り⁠￣ · 住まい す⁠＼⁠ま⁠い · 誤り あ⁠や⁠ま⁠＼⁠り · さ⁠さ⁠や⁠き⁠￣ · 試み こ⁠こ⁠ろ⁠み⁠￣ · 悔い く⁠＼⁠い · 企み た⁠く⁠ら⁠み⁠￣ · 富 と⁠＼⁠み · 裁き さ⁠＼⁠ば⁠き · 哀れみ あ⁠わ⁠れ⁠み⁠￣
 - **Made of two verbs:**<br>付き合い つ⁠き⁠あ⁠＼⁠い
 
-Nouns from a verb with another word in front of it (手伝う → 手伝い) have no clear pattern; 7 of 15 (47%) are flat. Flat:<br>引っ越し ひ⁠っ⁠こ⁠し⁠￣ · 裏切り う⁠ら⁠ぎ⁠り⁠￣ · 支払い し⁠は⁠ら⁠い⁠￣ · 戸惑い と⁠ま⁠ど⁠い⁠￣ · 振る舞い ふ⁠る⁠ま⁠い⁠￣ · 微笑み ほ⁠ほ⁠え⁠み⁠￣ · 真似 ま⁠ね⁠￣<br>Not flat:<br>手放し て⁠ば⁠＼⁠な⁠し · 手伝い て⁠つ⁠だ⁠＼⁠い · 流行り は⁠や⁠り⁠＼ · 間違い ま⁠ち⁠が⁠＼⁠い · な⁠じ⁠み⁠＼ · 気遣い き⁠づ⁠＼⁠か⁠い · 物語 も⁠の⁠が⁠＼⁠た⁠り · 区切り く⁠ぎ⁠り⁠＼
+Nouns from a verb with another word in front of it (手伝う → 手伝い) have no clear pattern. 7 of 15 (47%) are flat. Flat:<br>引っ越し ひ⁠っ⁠こ⁠し⁠￣ · 裏切り う⁠ら⁠ぎ⁠り⁠￣ · 支払い し⁠は⁠ら⁠い⁠￣ · 戸惑い と⁠ま⁠ど⁠い⁠￣ · 振る舞い ふ⁠る⁠ま⁠い⁠￣ · 微笑み ほ⁠ほ⁠え⁠み⁠￣ · 真似 ま⁠ね⁠￣<br>Not flat:<br>手放し て⁠ば⁠＼⁠な⁠し · 手伝い て⁠つ⁠だ⁠＼⁠い · 流行り は⁠や⁠り⁠＼ · 間違い ま⁠ち⁠が⁠＼⁠い · な⁠じ⁠み⁠＼ · 気遣い き⁠づ⁠＼⁠か⁠い · 物語 も⁠の⁠が⁠＼⁠た⁠り · 区切り く⁠ぎ⁠り⁠＼
 
 **Nouns made from adjectives**
 

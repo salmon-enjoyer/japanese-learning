@@ -8,7 +8,7 @@
 
 **The main rules** (accents: NHK):
 
-- A verb drops right before its last kana, or it is flat, and its endings follow from that.<br>食べる た⁠べ⁠＼⁠る · す⁠る⁠￣
+- A verb either drops right before its last kana or is flat. Its endings follow from that.<br>食べる た⁠べ⁠＼⁠る · す⁠る⁠￣
 - A flat verb stays flat in ～⁠ない, ～⁠て and ～⁠た.<br>し⁠た⁠￣
 - It gets a drop in ～⁠ます, ～⁠ば, ～⁠たら and ～⁠たり.<br>し⁠ま⁠＼⁠す
 
@@ -114,7 +114,7 @@ The dictionaries disagree about most of the others. All common flat verbs are li
 
 ## Auxiliaries
 
-Everything that can follow a verb is here: ～⁠ない, ～⁠ます and ～⁠て, particles like から, and verbs like ～⁠出す. Only the endings よ, ね, よね, か and な are on the page [Sentence pitch](SENTENCES.md#ね-よ-か-の-and-な), because their pitch depends on what you want to say. NHK sorts them by what they do. The examples are NHK’s:<br>す⁠る⁠￣ (flat) and 食べる た⁠べ⁠＼⁠る (with a drop)<br>Learn them in this order: the table first, then the first two groups after it.
+Everything that can follow a verb is here: ～⁠ない, ～⁠ます and ～⁠て, particles like から, and verbs like ～⁠出す. Only the endings よ, ね, よね, か and な are on the page [Sentence pitch](SENTENCES.md#ね-よ-か-の-and-な), because their pitch depends on what you want to say. NHK sorts the endings by what they do. The examples are NHK’s:<br>す⁠る⁠￣ (flat) and 食べる た⁠べ⁠＼⁠る (with a drop)<br>Learn them in this order: the table first, then the first two groups after it.
 
 ### The most common ones with six verbs
 
@@ -135,11 +135,11 @@ Everything that can follow a verb is here: ～⁠ない, ～⁠ます and ～⁠
 - **So 食べました is た⁠べ⁠ま⁠＼⁠し⁠た, 食べたい is た⁠べ⁠た⁠＼⁠い and 食べた is た⁠＼⁠べ⁠た.** 行く goes like 買う:<br>い⁠き⁠ま⁠＼⁠し⁠た · い⁠っ⁠た⁠￣ · い⁠き⁠た⁠い⁠￣ or い⁠き⁠た⁠＼⁠い<br>行った and 言った sound the same.
 - **～⁠て and ～⁠た, accented verbs:** 一段 verbs (ru-verbs, like 食べる) drop one kana earlier than the dictionary form:<br>た⁠べ⁠＼⁠る → た⁠＼⁠べ⁠て<br>五段 verbs (u-verbs, like 書く) keep the drop in the same place:<br>か⁠＼⁠く → か⁠＼⁠い⁠て
 - **つけて and たすけて:** NHK gives つ⁠＼⁠け⁠て and た⁠す⁠＼⁠け⁠て. kezi gives つ⁠け⁠＼⁠て and た⁠す⁠け⁠＼⁠て, because the drop doesn’t move onto a whispered vowel.
-- **来て, 来た, 降って and 切って** have a whispered first kana too. 着て き°て⁠￣ is flat, 来て is not: see [Forms that differ only in pitch](lists/SAME-SOUND.md#forms-that-differ-only-in-pitch-着て-and-来て). 新⁠明⁠解 has き⁠て⁠＼ and き⁠た⁠＼ first, then き⁠＼⁠て and き⁠＼⁠た. Beside ふ⁠＼⁠っ⁠て and き⁠＼⁠っ⁠て it also has ふ⁠っ⁠て⁠＼ and き⁠っ⁠て⁠＼.
+- **来て, 来た, 降って and 切って** have a whispered first kana too. 着て き°て⁠￣ is flat, 来て is not: see [Forms that differ only in pitch](lists/SAME-SOUND.md#forms-that-differ-only-in-pitch-着て-and-来て). 新⁠明⁠解 has き⁠て⁠＼ and き⁠た⁠＼ first, then き⁠＼⁠て and き⁠＼⁠た. Besides ふ⁠＼⁠っ⁠て and き⁠＼⁠っ⁠て, it also has ふ⁠っ⁠て⁠＼ and き⁠っ⁠て⁠＼.
 
 <sub>Source: NHK 2016 appendix, pp. 72–103. Its tables have する, 食べる and 来る. For 買う, 開ける and 書く, NHK prints most forms in the dictionary itself. Their ～⁠ました, ～⁠た and ～⁠たい follow the verbs of the same group in the tables. Notes: Vance §7.4 (pp. 167–172) · kezi, “Verbs 動詞”. More tables: 新⁠明⁠解 rule 41, 表1 (pp. 56–57), and rule 83, 表11, 12 (pp. 94–95). 来て, 来た, 降って and 切って: 新⁠明⁠解 表7, note 4 (pp. 84–85), and 表12 (p. 95).</sub>
 
-The forms of 826 common verbs, like 知らない and 待って, are in a [list of their own](lists/VERB-FORMS.md#the-forms-of-common-verbs-one-by-one). [Every auxiliary after a verb](lists/VERB-FORMS.md) shows every form of 17 example verbs.
+The forms of 826 common verbs, like 知らない and 待って, are in [their own list](lists/VERB-FORMS.md#the-forms-of-common-verbs-one-by-one). [Every auxiliary after a verb](lists/VERB-FORMS.md) shows every form of 17 example verbs.
 
 ### ～て, ～た, ～だけ: no drop of their own
 
@@ -195,7 +195,7 @@ After a flat verb you hear this drop. After a verb with a drop it is only a smal
 | <a name="v28"></a>～ようだ | よ⁠＼⁠う⁠だ | it seems that ...; it appears that ... / is like ...; is similar to ... | す⁠る⁠よ⁠＼⁠う⁠だ<br>食べるようだ た⁠べ⁠＼⁠る・よ⁠＼⁠う⁠だ |
 | <a name="v29"></a>～そうだ | そ⁠＼⁠う⁠だ | people say that; it is said that; I hear that | す⁠る⁠そ⁠＼⁠う⁠だ<br>食べるそうだ た⁠べ⁠＼⁠る・そ⁠＼⁠う⁠だ |
 
-だろう and でしょう also have a drop of their own, but a flat verb usually gets a second one right before them:
+だろう and でしょう also have their own drop, but a flat verb usually gets a second one right before them:
 
 | Word |         Accent         |                     Meaning                     | Examples |
 |---|---|---|---|
@@ -260,7 +260,7 @@ Flat or not, every verb has its drop at the same place:<br>し⁠ま⁠＼⁠す
 - **だけ after a verb with a drop:** the whole phrase can also go flat:<br>読むだけ よ⁠＼⁠む⁠だ⁠け or よ⁠む⁠だ⁠け⁠￣<br>(新⁠明⁠解 表6–8)
 - **After ～⁠ない and ～⁠たい,** a particle does the same as [after an adjective](ADJECTIVES.md#auxiliaries):<br>泣きたいか な⁠き⁠た⁠＼⁠い⁠か · 読みたいか よ⁠み⁠た⁠＼⁠い⁠か<br>(新⁠明⁠解 rule 78)
 - **か, の, のは, のが and のか** give a flat verb a drop, like から:<br>泣くか な⁠く⁠＼⁠か · 上がるの あ⁠が⁠る⁠＼⁠の<br>A verb with a drop keeps it:<br>読むか よ⁠＼⁠む⁠か · 落ちるの お⁠ち⁠＼⁠る⁠の<br>(新⁠明⁠解 表6–8; Vance p. 164)
-- **ね** has a drop of its own after a flat verb:<br>泣くね な⁠く⁠ね⁠＼, but 読むね よ⁠＼⁠む⁠ね<br>(新⁠明⁠解 表6–8)
+- **ね** has its own drop after a flat verb:<br>泣くね な⁠く⁠ね⁠＼, but 読むね よ⁠＼⁠む⁠ね<br>(新⁠明⁠解 表6–8)
 - **らしい** can also take the drop of the verb away:<br>読むらしい よ⁠む⁠ら⁠し⁠＼⁠い<br>(新⁠明⁠解 rules 80–84)
 
 <sub>Source: 新⁠明⁠解 rules 72 (p. 79), 73, 74 (p. 88), 78 (p. 90), 80–84 (pp. 90–97), 表6–8 (pp. 82–87), 表14 (p. 100) · Vance §7.3</sub>
@@ -390,7 +390,7 @@ These are the 88 common ones, the most spoken first. The accent is the one that 
 | <a name="s1306"></a>～ことなく・～事無く<br><sub>Jiten 3,728</sub> | 🚩 ことなく (REVIEW ACCENT) | without ... | 休むことなく<br>諦めることなく |
 | <a name="s2094"></a>～伏せる<br><sub>Jiten 5,931</sub> | ふ⁠せ⁠＼⁠る (NHK: 6 of 6 words) | to bring (someone) down; to kill / to place in hiding (e.g. troops for an ambush) | ねじ伏せる ね⁠じ⁠ふ⁠せ⁠＼⁠る / ね⁠じ⁠ふ⁠せ⁠る⁠￣<br>組み伏せる く⁠み⁠ふ⁠せ⁠＼⁠る / く⁠み⁠ふ⁠せ⁠る⁠￣<br>説き伏せる と⁠き⁠ふ⁠せ⁠＼⁠る / と⁠き⁠ふ⁠せ⁠る⁠￣<br>[all words](lists/VERB-FORMS.md#s2094) |
 
-<sub>Accents: NHK 2016, and its appendix, p. 34. Meanings: JMdict. ～⁠にくい, ～⁠やすい, ～⁠ながら and ～⁠ない stand in NHK’s tables above.</sub>
+<sub>Accents: NHK 2016, and its appendix, p. 34. Meanings: JMdict. ～⁠にくい, ～⁠やすい, ～⁠ながら and ～⁠ない are in NHK’s tables above.</sub>
 
 ### More grammar points: ～かもしれない, ～ことができる, ～てから
 
@@ -400,7 +400,7 @@ The tables above don’t have these.
 - 🚩 = no source prints it, so the accent still has to be checked. The small line below it is the accent of one word in the phrase, not of the whole phrase.
 - A word in front of the English = only this word means that: ～⁠ばいい “いい: good”.
 
-The common ones, the most spoken first. The [full list](lists/VERB-FORMS.md#more-grammar-points-after-a-verb-the-full-list) has all 386. Particles like にもかかわらず and かどうか also stand behind verbs. They have a [table on the page Nouns](NOUNS.md#joined-particles-について-として-という).
+The common ones, the most spoken first. The [full list](lists/VERB-FORMS.md#more-grammar-points-after-a-verb-the-full-list) has all 386. Particles like にもかかわらず and かどうか also come after verbs. They have a [table on the page Nouns](NOUNS.md#joined-particles-について-として-という).
 
 #### Behind ～て: ～てもいい, ～てください, ～てしまう
 
@@ -745,7 +745,7 @@ Two verbs with the same kanji and kana are listed once.
 
 ## Compound verbs
 
-For a verb with ～⁠出す, ～⁠始める or ～⁠続ける behind it, see [Auxiliary verbs and adjectives](#auxiliary-verbs-and-adjectives-出す-始める-づらい).
+For a verb with ～⁠出す, ～⁠始める or ～⁠続ける after it, see [Auxiliary verbs and adjectives](#auxiliary-verbs-and-adjectives-出す-始める-づらい).
 
 In the traditional rule, the first verb decides the accent. Today most compound verbs drop before the last kana, whatever the first verb is.
 

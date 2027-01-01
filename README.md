@@ -27,7 +27,7 @@ Pronunciation, vocabulary and grammar in one place.
 
 A short guide to speaking Japanese with the right pitch, and a page for every topic.
 
-If you’re new here, start with [the short guide](#the-short-guide) below, then see [what to read next](#what-to-read-next). Everything else is there to look things up.
+If you’re new here, start with [the short guide](#the-short-guide) below, then see [what to read next](#what-to-read-next). Everything else is for looking things up.
 
 ## The pages
 
@@ -60,14 +60,14 @@ If you don’t know which page you need, see [What do you want to know?](WORD-AC
 **To find one word,** use the word index. It has 17,616 words with their pitch and meaning, and 1,902 marked **🚩 REVIEW ACCENT**, because no dictionary here prints their pitch. Open the page for the row of its first kana and press Ctrl+F (⌘F on a Mac): [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
 - **What to type:** the dictionary form, in kanji or kana: 食べる for 食べました and 食べたい, 高い for 高くない. The link **Forms** in its row shows them. Numbers in kanji: 三匹, not 3匹.
-- **For an auxiliary itself** (～ます, から, ～⁠かもしれない), see [Verbs](VERBS.md#auxiliaries), [Adjectives](ADJECTIVES.md#auxiliaries) and [Nouns](NOUNS.md#auxiliaries). Endings like ～⁠的 are on [Suffixes](SUFFIXES.md), names on [Names](NAMES.md), also with an ending: [田中さん](NAMES.md#さん-くん-先生), [横浜市](NAMES.md#with-an-ending).
+- **For an auxiliary itself** (～ます, から, ～⁠かもしれない), see [Verbs](VERBS.md#auxiliaries), [Adjectives](ADJECTIVES.md#auxiliaries) and [Nouns](NOUNS.md#auxiliaries). Endings like ～⁠的 are on [Suffixes](SUFFIXES.md), names on [Names](NAMES.md), even with an ending: [田中さん](NAMES.md#さん-くん-先生), [横浜市](NAMES.md#with-an-ending).
 - **If the word is not in the index,** use an [online pitch dictionary](RESOURCES-TOKYO-BEN.md#online-pitch-dictionaries).
 
 ## The short guide
 
 The only thing you need to know about a word is where the pitch drops. **＼** means that it drops right after this kana. **￣** means that the word is flat: it has no drop. Sometimes the pitch is the only difference: 雨 あ⁠＼⁠め is rain, 飴 あ⁠め⁠￣ is candy.
 
-The rules here help with the words people say most. A word is “common” here if it is among the 20,000 most common words of our two [frequency lists](SOURCES.md#the-numbers). The percentage behind a rule says how many common words follow it.
+The rules here help with the words people say most. A word is “common” here if it is among the 20,000 most common words of our two [frequency lists](SOURCES.md#the-numbers). The percentage after a rule says how many common words follow it.
 
 The accents come from four dictionaries: NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. The small line at the end of each part says which of them print its accents.
 
@@ -111,7 +111,7 @@ Most other words have no rule, so learn them one by one. The most common ones:
 - **After the first kana:**<br>で⁠＼⁠も · 今 い⁠＼⁠ま · 僕 ぼ⁠＼⁠く · だ⁠＼⁠か⁠ら · 今日 き⁠ょ⁠＼⁠う · ま⁠＼⁠あ · や⁠＼⁠つ · 全部 ぜ⁠＼⁠ん⁠ぶ · ま⁠＼⁠だ · 今回 こ⁠＼⁠ん⁠か⁠い · 目 め⁠＼ · だ⁠＼⁠っ⁠て · 店長 て⁠＼⁠ん⁠ち⁠ょ⁠う · 最後 さ⁠＼⁠い⁠ご · ま⁠＼⁠ず · さ⁠＼⁠っ⁠き · も⁠＼⁠っ⁠と · た⁠＼⁠だ
 - **Later:**<br>こ⁠と⁠＼ · 時 と⁠き⁠＼ · 大丈夫 だ⁠い⁠じ⁠ょ⁠＼⁠う⁠ぶ · や⁠っ⁠ぱ⁠＼⁠り · 服 ふ⁠く⁠＼ · ダ⁠メ⁠＼ · 次 つ⁠ぎ⁠＼ · 皆さん み⁠な⁠＼⁠さ⁠ん · 話 は⁠な⁠し⁠＼ · 部屋 へ⁠や⁠＼ · 方 か⁠た⁠＼ · 初めて は⁠じ⁠＼⁠め⁠て · 一人 ひ⁠と⁠＼⁠り · と⁠り⁠あ⁠＼⁠え⁠ず · 日本 に⁠ほ⁠＼⁠ん · し⁠か⁠＼⁠も · 男 お⁠と⁠こ⁠＼ · お父さん お⁠と⁠＼⁠う⁠さ⁠ん
 
-Not in these lists: common words like 一番, 前 and みんな. Their pitch depends on their use, see [Accent by use](ACCENT-BY-USE.md).
+Common words like 一番, 前 and みんな are not in these lists. Their pitch depends on their use. See [Accent by use](ACCENT-BY-USE.md).
 
 More: [Pointing and question words](OTHER-WORDS.md#pointing-and-question-words) · [The word index](lists/README.md)<br><sub>Accents: all four dictionaries, but 誰 in NHK, 三⁠省⁠堂, 新⁠明⁠解; 本当に, ほんま in 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解.</sub>
 
@@ -132,7 +132,7 @@ If a verb is not in the [list of the common flat ones](VERBS.md#the-common-flat-
 
 ～⁠ます always drops after ま, whatever the verb is.
 
-- **A verb with another verb behind it** (～出す, ～⁠込む): the drop comes before the last kana.<br>付き合う つ⁠き⁠あ⁠＼⁠う (87%)
+- **A verb followed by another verb** (～出す, ～⁠込む): the drop comes before the last kana.<br>付き合う つ⁠き⁠あ⁠＼⁠う (87%)
 
 More: [Verbs](VERBS.md) · [what follows a verb](VERBS.md#auxiliaries)<br><sub>Accents: all four dictionaries, but 頑張る in NHK, 三⁠省⁠堂, 新⁠明⁠解. Forms: NHK, entries 買う and 食べる, and its tables of verb forms (appendix, pp. 72–103).</sub>
 
@@ -140,14 +140,14 @@ More: [Verbs](VERBS.md) · [what follows a verb](VERBS.md#auxiliaries)<br><sub>A
 
 - **With a drop** (81%): す⁠ご⁠＼⁠い · 怖い こ⁠わ⁠＼⁠い · ヤ⁠バ⁠＼⁠い · 楽しい た⁠の⁠し⁠＼⁠い · 面白い お⁠も⁠し⁠ろ⁠＼⁠い · 高い た⁠か⁠＼⁠い · か⁠わ⁠い⁠＼⁠い · 強い つ⁠よ⁠＼⁠い
 - **Flat:** only 35 common ones, so learn them. The first 14:<br>お⁠い⁠し⁠い⁠￣ · 危ない あ⁠ぶ⁠な⁠い⁠￣ · い⁠け⁠な⁠い⁠￣ · 優しい や⁠さ⁠し⁠い⁠￣ · 甘い あ⁠ま⁠い⁠￣ · 遅い お⁠そ⁠い⁠￣ · 軽い か⁠る⁠い⁠￣ · 重い お⁠も⁠い⁠￣ · 赤い あ⁠か⁠い⁠￣ · 明るい あ⁠か⁠る⁠い⁠￣ · き⁠つ⁠い⁠￣ · 遠い と⁠お⁠い⁠￣ · 悲しい か⁠な⁠し⁠い⁠￣ · 怪しい あ⁠や⁠し⁠い⁠￣<br>Younger speakers often give flat adjectives a drop too, but not in front of a noun.
-- **～⁠かった and ～⁠くて** have a drop with every い-adjective, also with the flat ones:<br>重い お⁠も⁠＼⁠か⁠っ⁠た · お⁠も⁠＼⁠く⁠て · 高い た⁠＼⁠か⁠か⁠っ⁠た or た⁠か⁠＼⁠か⁠っ⁠た · た⁠＼⁠か⁠く⁠て or た⁠か⁠＼⁠く⁠て (NHK)
+- **～⁠かった and ～⁠くて** have a drop with every い-adjective, even with the flat ones:<br>重い お⁠も⁠＼⁠か⁠っ⁠た · お⁠も⁠＼⁠く⁠て · 高い た⁠＼⁠か⁠か⁠っ⁠た or た⁠か⁠＼⁠か⁠っ⁠た · た⁠＼⁠か⁠く⁠て or た⁠か⁠＼⁠く⁠て (NHK)
 
 More: [Adjectives](ADJECTIVES.md)<br><sub>Accents: all four dictionaries. ～⁠かった and ～⁠くて: NHK, entries 重い and 高い.</sub>
 
 ### 6. What follows a word: が, は, の, です
 
 - **After a drop** everything stays low:<br>みそが み⁠＼⁠そ⁠が · みその み⁠＼⁠そ⁠の<br>です, より and まで add a second, smaller one:<br>みそです み⁠＼⁠そ・で⁠＼⁠す · 米です こ⁠め⁠＼・で⁠＼⁠す or こ⁠め⁠＼⁠で⁠す
-- **After a flat word** が, は, を, に, で, と, も and の stay high:<br>魚が さ⁠か⁠な⁠が⁠￣ · 魚の さ⁠か⁠な⁠の⁠￣<br>But です, より and まで bring a drop:<br>魚です さ⁠か⁠な⁠で⁠＼⁠す · 魚より さ⁠か⁠な⁠よ⁠＼⁠り · 魚まで さ⁠か⁠な⁠ま⁠＼⁠で
+- **After a flat word** が, は, を, に, で, と, も and の stay high:<br>魚が さ⁠か⁠な⁠が⁠￣ · 魚の さ⁠か⁠な⁠の⁠￣<br>But です, より and まで add a drop:<br>魚です さ⁠か⁠な⁠で⁠＼⁠す · 魚より さ⁠か⁠な⁠よ⁠＼⁠り · 魚まで さ⁠か⁠な⁠ま⁠＼⁠で
 - **If a word drops at its end,** の usually makes it flat:<br>米が こ⁠め⁠＼⁠が, but 米の こ⁠め⁠の⁠￣<br>日本 に⁠ほ⁠＼⁠ん does this too:<br>に⁠ほ⁠ん⁠の⁠￣
 
 More: [what follows a noun](NOUNS.md#auxiliaries), [a verb](VERBS.md#auxiliaries), [an adjective](ADJECTIVES.md#auxiliaries)<br><sub>Accents: all four dictionaries. NHK 2016 appendix, pp. 54–71.</sub>
@@ -155,9 +155,9 @@ More: [what follows a noun](NOUNS.md#auxiliaries), [a verb](VERBS.md#auxiliaries
 ### 7. Long words: the last part decides
 
 - **A last part of 3 or more kana** (～休み, ～⁠学校): the drop comes after the first kana of that part, or where the part drops alone.<br>夏休み な⁠つ⁠や⁠＼⁠す⁠み · 小学校 し⁠ょ⁠う⁠が⁠＼⁠っ⁠こ⁠う (85%)
-- **Word endings** have an accent of their own. ～⁠機 makes the pitch drop right before it:<br>飛行機 ひ⁠こ⁠＼⁠う⁠き<br>～⁠的 makes the word flat:<br>積極的 せ⁠っ⁠き⁠ょ⁠く⁠て⁠き⁠￣<br>Most words do what their ending says (90%)
+- **Word endings** have their own accent. ～⁠機 makes the pitch drop right before it:<br>飛行機 ひ⁠こ⁠＼⁠う⁠き<br>～⁠的 makes the word flat:<br>積極的 せ⁠っ⁠き⁠ょ⁠く⁠て⁠き⁠￣<br>Most words follow their ending (90%)
 - **Prefix + a word of 3 or more kana:** the drop comes after the first kana of that word, or where that word drops alone.<br>不自然 ふ⁠し⁠＼⁠ぜ⁠ん (85%)<br>But 大好き だ⁠＼⁠い⁠す⁠き and 大嫌い だ⁠＼⁠い⁠き⁠ら⁠い.
-- **The drop can’t stand on ん, っ, ー or a long vowel.** It moves one kana earlier:<br>ひ⁠こ⁠＼⁠う⁠き, not ひ⁠こ⁠う⁠＼⁠き
+- **The drop can’t come right after ん, っ, ー or a long vowel.** It moves one kana earlier:<br>ひ⁠こ⁠＼⁠う⁠き, not ひ⁠こ⁠う⁠＼⁠き
 
 More: [Compound nouns](NOUNS.md#compound-nouns) · [Suffixes](SUFFIXES.md) · [Prefixes](PREFIXES.md)<br><sub>Accents: all four dictionaries.</sub>
 
@@ -193,7 +193,7 @@ Most of these rules have exceptions. They are on the page of the topic.
 Read these pages in this order:
 
 1. [The basics](WORD-ACCENT.md): tell 橋 は⁠し⁠＼ from 箸 は⁠＼⁠し.
-2. [What follows a noun](NOUNS.md#auxiliaries): put が, は, の and です behind any word.
+2. [What follows a noun](NOUNS.md#auxiliaries): put が, は, の and です after any word.
 3. [Verbs](VERBS.md): say 食べます, 食べて and 食べたい.
 4. [Adjectives](ADJECTIVES.md): say 高い, 高くて and 高かった.
 5. [Counters](COUNTERS.md#how-do-i-count-this): say 一つ, 二人 and 三匹.
@@ -214,7 +214,7 @@ Read these pages in this order:
 | — | Nothing in the sources. |
 | 🚩 REVIEW ACCENT | No source prints this accent, so it still has to be checked. |
 | 🚩 with (大⁠辞⁠林) | Only this dictionary has the accent, so it still has to be checked. |
-| 🚩 behind a number | This word is probably less common than its number says: [the numbers](SOURCES.md#the-numbers). |
+| 🚩 after a number | This word is probably less common than its number says: [the numbers](SOURCES.md#the-numbers). |
 
 The dictionaries after an accent are the ones that print it. If you see two accents, both are right, so use the first one, unless a note says when each is used. Everything is standard (Tokyo) Japanese.
 
@@ -240,4 +240,4 @@ You can copy, change and share this guide under the licence [CC BY-SA 4.0](LICEN
 
 The licence covers the text and the tables that were written for this guide. The English meanings from JMdict and the numbers from Jiten already have the same licence. It doesn’t cover what comes from the dictionaries, books and guides in [Sources](SOURCES.md), such as their accents, rules and example sentences. Those belong to their publishers and authors.
 
-**Last updated:** December 31st, 2026
+**Last updated:** January 1st, 2027

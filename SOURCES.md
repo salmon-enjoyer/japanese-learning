@@ -6,7 +6,7 @@
 
 🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
 
-Every accent, reading, meaning and example in this guide comes from one of these sources. The source stands next to it, under its table or at the end of the page. If no source prints an accent, the page says **🚩 REVIEW ACCENT** and shows none.
+Every accent, reading, meaning and example in this guide comes from one of these sources. The source is next to it, under its table or at the end of the page. If no source prints an accent, the page says **🚩 REVIEW ACCENT** and shows none.
 
 ## Books, guides and papers
 
@@ -55,7 +55,7 @@ Every accent, reading, meaning and example in this guide comes from one of these
 
 ## JMdict acknowledgement
 
-This guide uses the [JMdict/EDICT](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) dictionary file. The file is the property of the [Electronic Dictionary Research and Development Group](https://www.edrdg.org/) and is used in conformance with the Group’s [licence](https://www.edrdg.org/edrdg/licence.html) (Creative Commons Attribution-ShareAlike 4.0). The English meanings are copied from it. A meaning that JMdict marks as dated, archaic, obsolete or historical stands here only if the word has no other one (江戸). The first three kinds then have a label: *(archaic)*.
+This guide uses the [JMdict/EDICT](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) dictionary file. The file is the property of the [Electronic Dictionary Research and Development Group](https://www.edrdg.org/) and is used in conformance with the Group’s [licence](https://www.edrdg.org/edrdg/licence.html) (Creative Commons Attribution-ShareAlike 4.0). The English meanings are copied from it. A meaning that JMdict marks as dated, archaic, obsolete or historical is shown only if the word has no other one (江戸). The first three kinds then get a label: *(archaic)*.
 
 ## What was checked, and what wasn’t
 
@@ -63,7 +63,7 @@ This guide uses the [JMdict/EDICT](https://www.edrdg.org/wiki/index.php/JMdict-E
 - Rows were also picked at random and read by hand, 40 at a time, until each list had a full set without a mistake.
 - **The accent book** 新⁠明⁠解日本語アクセント辞典: rules 0–29, 31–41, 43–48, 52–57, 60–66, 70–74, 77, 80–84 and 86–99 were read again in the book. The other rules and page numbers are as they were first noted.
 - **The intonation book** 日本語のイントネーション (郡): every rule, page number and accent that comes from it was read in the book.
-- **The pages with rules** ([The basics](WORD-ACCENT.md), [Nouns](NOUNS.md), [Adjectives](ADJECTIVES.md), [Verbs](VERBS.md), [Adverbs and other words](OTHER-WORDS.md) and [Sentence pitch](SENTENCES.md)): a program looked up every accent that stands next to a word. If no dictionary has it, it comes from the source under that section.
+- **The pages with rules** ([The basics](WORD-ACCENT.md), [Nouns](NOUNS.md), [Adjectives](ADJECTIVES.md), [Verbs](VERBS.md), [Adverbs and other words](OTHER-WORDS.md) and [Sentence pitch](SENTENCES.md)): a program looked up every accent next to a word. If no dictionary has it, it comes from the source under that section.
 
 **To see how many mistakes are left,** 300 rows were picked at random, and an AI compared each one with the text of the four dictionaries. It saw only the row and the dictionaries, not how the guide was made. This is how many rows had a mistake:
 
@@ -75,9 +75,9 @@ This guide uses the [JMdict/EDICT](https://www.edrdg.org/wiki/index.php/JMdict-E
 | The full lists | 50 | 10 | 3 | 2 |
 | **All** | **300** | **26** | **14** | **13** |
 
-All of them were corrected, and the same kind of mistake was looked for on every page before new rows were picked. Most often a dictionary was named for a use it doesn’t print, “2nd” or “by use” was missing, or an example or a meaning stood beside the wrong accent. Rows that only lack another dictionary or another meaning aren’t counted, and neither is ～⁠匹, where the mistake is in JMdict’s own English (“two han”, not “two tan”).
+All of these mistakes were corrected, and every page was searched for the same kind of mistake before new rows were picked. Most often a dictionary was named for a use it doesn’t print, “2nd” or “by use” was missing, or an example or a meaning was next to the wrong accent. Rows that only lack another dictionary or another meaning aren’t counted. ～⁠匹 isn’t counted either, because the mistake is in JMdict’s own English (“two han”, not “two tan”).
 
-In the NHK file used here, 2,393 entries were completed by the maker of the file. An accent that only NHK prints is therefore a little less certain than one that several dictionaries print.
+In the NHK file used here, 2,393 entries were completed by the maker of the file. So an accent that only NHK prints is a little less certain than one that several dictionaries print.
 
 ## The numbers
 
@@ -86,16 +86,16 @@ The numbers under an entry show how common it is: a small number is a common wor
 - **“日常 264”** = place 264 in everyday talk. **“Jiten 32,220”** = place 32,220 in the list of all texts (相席). If one of the two lines is missing, that list doesn’t have the entry.
 - **“Common only in Jiten”** = among the first 20,000 of Jiten, but not of 日常: 年頃 is 日常 20,241, Jiten 3,963. These entries come after the others.
 - **“Common” and “colloquial”** = among the first 20,000 of one of the two lists. For suffixes it is the first 10,000, because GitHub can’t show a longer table. All counters on Tofugu’s list are there too, whatever their number.
-- **A counter, prefix or suffix counts with all its words together.** ～⁠回 is 日常 141, Jiten 432: people say 一回, ３回, 何回 and the others, added up, as often as the word at that place. Sometimes the lists cut a word, and then they have the ending by itself (本 from 二本). How much of that is the ending and not another word (本, “book”) was counted in a third list, BCCWJ.
-- **A word has the numbers of its most common spelling.** すぐ, 直ぐ and スグ are one word. Only 166 spellings with another meaning or feeling count alone: 聞く is 日常 176, Jiten 63, and 聴く is 日常 2,245, Jiten 2,715. An entry with two of them shows the numbers of both.
-- **A word in brackets** is the reading the numbers belong to. 明日 has its numbers as あした. If another reading is common too, it shows the same numbers with あした in brackets (明日: あす). A rare reading has numbers of its own (明日: みょうにち).
-- **🚩 behind the number of 日常** = probably less common than it says. Some words stand high in 日常 only because one show or channel says them all the time. A word gets the flag if every other list has it at least three times further back: Jiten, YouTube, TUBELEX, CC100 and BCCWJ. If the others have it only in pieces (高 + 評価), Jiten decides alone, and then it must be seven times. 相席 is 264 in 日常, and the others would put it at about 52,000. 1,042 of the first 20,000 words have the flag. An ending gets it if it is common only because of such words: ～⁠席 (相席). The flag changes no number and no order.
+- **A counter, prefix or suffix counts with all its words together.** ～⁠回 is 日常 141, Jiten 432: together, 一回, ３回, 何回 and the others are as common as the word at that place. Sometimes the lists split a word, and then they have the ending by itself (本 from 二本). A third list, BCCWJ, was used to count how much of that is the ending and not another word (本, “book”).
+- **A word has the numbers of its most common spelling.** すぐ, 直ぐ and スグ are one word. Only 166 spellings with another meaning or feeling count separately: 聞く is 日常 176, Jiten 63, and 聴く is 日常 2,245, Jiten 2,715. An entry with two of them shows the numbers of both.
+- **A word in brackets** is the reading the numbers belong to. 明日 has its numbers as あした. If another reading is common too, it shows the same numbers with あした in brackets (明日: あす). A rare reading has its own numbers (明日: みょうにち).
+- **🚩 after the number of 日常** = probably less common than it says. Some words are high in 日常 only because one show or channel says them all the time. A word gets the flag if every other list has it at least three times further back: Jiten, YouTube, TUBELEX, CC100 and BCCWJ. If the others have it only in pieces (高 + 評価), only Jiten counts, and it must have the word seven times further back. 相席 is 264 in 日常, and the others would put it at about 52,000. 1,042 of the first 20,000 words have the flag. An ending gets it if it is common only because of such words: ～⁠席 (相席). The flag doesn’t change the number or the order.
 - **No number** means that neither list has the word.
 - A number counts a word with all its meanings: 一番 is “number one”, but also “most”. A number never decides which accent is right.
 
 ## The word index
 
-The word index has a fixed list of 17,928 common words, and 166 spellings that count alone. They were chosen on 29 December 2026: the most common words of the two lists, words of news, work and daily life (行政, 薬局), and small grammar words such as けど.
+The word index has a fixed list of 17,928 common words, and 166 spellings that count separately. They were chosen on 29 December 2026: the most common words of the two lists, words of news, work and daily life (行政, 薬局), and small grammar words such as けど.
 
 ## How the lists were made
 
@@ -104,7 +104,7 @@ The word index has a fixed list of 17,928 common words, and 166 spellings that c
 - **The colloquial words** on the topic pages are the ones that are common in one of the two lists ([the numbers](#the-numbers)). The page Counters also has all counters of Tofugu’s list.
 - **The examples of a prefix or suffix** are the three most common words that follow its accent, and every word that breaks it. A word counts only if the rest of it is a whole word: 最先端, not 最高. Units of time (翌日) and short names of countries (対米) count too, and so do the two-kanji words of a prefix that has no longer ones (亡父). For counters: three common number words, and every sound change and exception.
 - **The trends** are counted twice, with the common words and with all printed words. The words were read by eye before they were counted.
-- **Tofugu’s list** = the first four groups of [Tofugu’s counter page](https://www.tofugu.com/japanese/japanese-counters-list/). All 271 of them stand on the page [Counters](COUNTERS.md), also the less common ones. 23 of them have no number word in the two lists; their numbers are the ones of the word alone, as in 樽 (日常 11,268, Jiten 19,184).
+- **Tofugu’s list** = the first four groups of [Tofugu’s counter page](https://www.tofugu.com/japanese/japanese-counters-list/). All 271 of them are on the page [Counters](COUNTERS.md), even the less common ones. 23 of them have no number word in the two lists. They have the numbers of the word alone, as in 樽 (日常 11,268, Jiten 19,184).
 - **“26 of 30 printed words are flat”** under 🚩 REVIEW ACCENT is only a count: no source prints the accent of the suffix itself. Such a count needs at least 10 printed words, and at least 80% must agree. A word agrees only if every dictionary that prints it has this accent first.
 
 ## Accents from the accent book
@@ -112,7 +112,7 @@ The word index has a fixed list of 17,928 common words, and 166 spellings that c
 416 suffixes have an accent with a rule number, such as “新⁠明⁠解 rule 45”. It comes from the appendix of 新⁠明⁠解日本語アクセント辞典, which has rules for words made of two parts. An ending gets its accent from there in two cases:
 
 - **The book names the ending,** in the text of the rule, in its list or among its examples.
-- **The rule is for every ending of this kind** (verb + verb, loanwords, two kanji), and the words in the four dictionaries agree: at least two words, and nine in ten of them. For verb + verb one word is enough.
+- **The rule is for every ending of this kind** (verb + verb, loanwords, two kanji), and the words in the four dictionaries agree: at least two words, and nine in ten of them. For verb + verb, one word is enough.
 
 All other endings without a printed accent say 🚩 REVIEW ACCENT. Endings of one kanji with a Chinese reading (～庫, ～⁠民) get an accent only if the book names them, because each of them has its own.
 

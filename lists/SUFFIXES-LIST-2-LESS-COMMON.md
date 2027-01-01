@@ -6,17 +6,33 @@
 
 🔎 **Look up a word:** [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · [や](WORDS-YA.md) · [ら](WORDS-RA.md) · [わ](WORDS-WA.md)
 
-701 suffixes: the less common ones, among the first 40,000 of one of the two lists. The most common come first. **Looking for one suffix?** Press Ctrl+F (⌘F on a Mac) and type it with ～: ～⁠堂. **Your suffix isn’t here?** [Look it up by kana](README.md#suffixes-by-kana).
+706 suffixes: the less common ones, among the first 40,000 of one of the two lists. The most common come first. **To find one suffix,** press Ctrl+F (⌘F on a Mac) and type it with ～: ～⁠堂. If your suffix isn’t here, [look it up by kana](README.md#suffixes-by-kana).
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). Under a word stands its place in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”): a small number is common. The order follows 日常. 🚩 behind the number = probably less common than 日常 says: every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
-**The examples:** three common words that follow the accent of the suffix, then every word that breaks it, then common words on which the dictionaries differ. Where short words go another way than long ones (～屋), each length has its own rule, with its words and its exceptions under it. “89 of 93 printed words follow” = 93 words with this suffix are in the dictionaries, and in 89 of them every dictionary agrees with the accent. ＼ at the start = the pitch drops right before the suffix.
+**The examples:** three common words that follow the accent of the suffix, then every word that breaks it, then common words on which the dictionaries differ. Where short words go another way than long ones (～屋), each length has its own rule, with its words and its exceptions under it.
 
-**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · — nothing in the sources · “in some words” = other words with this suffix have this accent; with “2nd”, the same word can have both · “新⁠明⁠解 rule 45” = rule 45 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book)) · a word in front of a meaning (“星 (ほし): star”) = the English is that of this word (the part comes from it, stands for it or is used in it). The dictionaries after an accent are the ones that print it. “～⁠分: NotOrange” = NotOrange prints this accent for ～⁠分, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+“89 of 93 printed words follow” = 93 words with this suffix are in the dictionaries, and in 89 of them every dictionary agrees with the accent. ＼ at the start = the pitch drops right before the suffix.
 
-**Jump to:** [Less common: up to 40,000](#less-common-up-to-40000-701) (701)
+**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
 
-## Less common: up to 40,000 (701)
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- — nothing in the sources
+- “in some words” = other words with this suffix have this accent; with “2nd”, the same word can have both
+- “新⁠明⁠解 rule 45” = rule 45 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book))
+- a word in front of a meaning (“星 (ほし): star”) = the English is that of this word (the part comes from it, stands for it or is used in it).
+- The dictionaries after an accent are the ones that print it.
+- “～⁠分: NotOrange” = NotOrange prints this accent for ～⁠分, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+
+</details>
+
+**Jump to:** [Less common: up to 40,000](#less-common-up-to-40000-706) (706)
+
+## Less common: up to 40,000 (706)
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
@@ -93,6 +109,7 @@
 | <a name="s1840"></a>～テール<br><sub>日⁠常 13,438</sub><br><sub>Jiten 11,049</sub> | テ⁠＼⁠ー⁠ル (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 rule 16) | tail | ツインテール ツ⁠イ⁠ン⁠テ⁠＼⁠ー⁠ル (大⁠辞⁠泉, 三⁠省⁠堂)<br>ポニーテール ポ⁠ニ⁠ー⁠テ⁠＼⁠ー⁠ル (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ロングテール ロ⁠ン⁠グ⁠テ⁠＼⁠ー⁠ル (三⁠省⁠堂)<br>All 5 printed words follow |
 | <a name="s0416"></a>～師匠<br><sub>日⁠常 13,439</sub><br><sub>Jiten 49,574</sub> | し⁠＼⁠し⁠ょ⁠う (三⁠省⁠堂) | master; teacher | — |
 | <a name="s1872"></a>～飛び<br>～跳び<br><sub>日⁠常 13,465</sub><br><sub>Jiten 18,702</sub> | the word alone: と⁠び⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | flying; leaping; flight; leap / jump | 縄跳び な⁠わ⁠と⁠＼⁠び (all four) / な⁠わ⁠と⁠び⁠＼ (NHK 2nd, 新⁠明⁠解 2nd)<br>一足飛び い⁠っ⁠そ⁠く⁠＼⁠と⁠び (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / い⁠っ⁠そ⁠＼⁠く⁠と⁠び (NHK 2nd) / い⁠っ⁠そ⁠く⁠と⁠び⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>馬とび う⁠ま⁠と⁠＼⁠び (all four) / う⁠ま⁠と⁠び⁠＼ (NHK 2nd)<br>かえる跳び か⁠え⁠る⁠と⁠び⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / か⁠え⁠る⁠＼⁠と⁠び (NHK 2nd, 新⁠明⁠解 2nd) |
+| <a name="s2410"></a>～寺・でら<br><sub>日⁠常 13,546</sub><br><sub>Jiten 19,755</sub> | で⁠ら⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 rule 12) | temple (Buddhist) | 清水寺 き⁠よ⁠み⁠ず⁠で⁠ら⁠￣ (NHK)<br>禅寺 ぜ⁠ん⁠で⁠ら⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>駆け込み寺 か⁠け⁠こ⁠み⁠で⁠ら⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>Exception: 山寺 や⁠ま⁠＼⁠で⁠ら (all four)<br>Exception: 尼寺 あ⁠ま⁠＼⁠で⁠ら (all four) / あ⁠ま⁠で⁠ら⁠￣ (NHK 2nd)<br>After 3 or more kana: all 5 printed words follow<br>After 1–2 kana: 5 of 7 follow |
 | <a name="s0310"></a>～銀行<br><sub>日⁠常 13,598</sub><br><sub>Jiten 16,612</sub> | ぎ⁠＼⁠ん⁠こ⁠う (NHK, 大⁠辞⁠泉) | bank; banking institution | 日本銀行 に⁠っ⁠ぽ⁠ん⁠ぎ⁠＼⁠ん⁠こ⁠う (all four)<br>中央銀行 ち⁠ゅ⁠う⁠お⁠う⁠ぎ⁠＼⁠ん⁠こ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>世界銀行 せ⁠か⁠い⁠ぎ⁠＼⁠ん⁠こ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>All 17 printed words follow |
 | <a name="s0510"></a>～制作<br><sub>日⁠常 13,765</sub><br><sub>Jiten 22,562</sub> | せ⁠＼⁠い⁠さ⁠く (NHK) | work (film, book) / production; creation; turning (something) out; development | 卒業制作 そ⁠つ⁠ぎ⁠ょ⁠う⁠せ⁠＼⁠い⁠さ⁠く (NHK)<br>自主制作 じ⁠し⁠ゅ⁠せ⁠＼⁠い⁠さ⁠く (NHK)<br>共同制作 き⁠ょ⁠う⁠ど⁠う⁠せ⁠＼⁠い⁠さ⁠く (NHK)<br>All 4 printed words follow |
 | <a name="s1560"></a>～スパ<br><sub>日⁠常 13,789</sub><br><sub>Jiten 60,729</sub> | the word alone: ス⁠＼⁠パ (NHK, 新⁠明⁠解) / ス⁠パ⁠＼ (三⁠省⁠堂, 新⁠明⁠解 2nd) | spa (establishment with facilities for beauty treatment, weight loss, relaxation, etc.); health spa / spaghetti | ヘッドスパ ヘ⁠ッ⁠ド⁠ス⁠＼⁠パ (三⁠省⁠堂) |
@@ -123,6 +140,7 @@
 | <a name="s0862"></a>～寄せ<br><sub>日⁠常 14,974</sub><br><sub>Jiten 15,093</sub> | after a verb: よ⁠せ⁠￣ (新⁠明⁠解 rule 13) | gathering; collecting; coming together | 吹き寄せ ふ⁠き⁠よ⁠せ⁠￣ (all four)<br>取り寄せ と⁠り⁠よ⁠せ⁠￣ (三⁠省⁠堂, 新⁠明⁠解) |
 | <a name="s0444"></a>～諸島<br><sub>日⁠常 15,036</sub><br><sub>Jiten 28,706</sub> | し⁠ょ⁠＼⁠と⁠う (NHK in place names) | archipelago; group of islands | 伊豆諸島 い⁠ず⁠し⁠ょ⁠＼⁠と⁠う (NHK, 大⁠辞⁠泉)<br>小笠原諸島 お⁠が⁠さ⁠わ⁠ら⁠し⁠ょ⁠＼⁠と⁠う (NHK, 大⁠辞⁠泉)<br>ガラパゴス諸島 ガ⁠ラ⁠パ⁠ゴ⁠ス⁠し⁠ょ⁠＼⁠と⁠う (NHK, 大⁠辞⁠泉)<br>All 10 printed words follow |
 | <a name="s2128"></a>～ヘッド<br><sub>日⁠常 15,103</sub><br><sub>Jiten 29,322</sub> | ヘ⁠＼⁠ッ⁠ド (大⁠辞⁠泉, 新⁠明⁠解 rule 16) | head (of the body) | スキンヘッド ス⁠キ⁠ン⁠ヘ⁠＼⁠ッ⁠ド (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ボンヘッド ボ⁠ン⁠ヘ⁠＼⁠ッ⁠ド (新⁠明⁠解) |
+| <a name="s2404"></a>～釣り・つり<br><sub>日⁠常 15,217</sub><br><sub>Jiten 42,364</sub> | ＼⁠つ⁠り (大⁠辞⁠泉, 新⁠明⁠解 rule 13) | fishing; angling | 魚釣り さ⁠か⁠な⁠＼⁠つ⁠り (NHK)<br>蜻蛉釣り と⁠ん⁠ぼ⁠＼⁠つ⁠り (NHK, 新⁠明⁠解)<br>あゆ釣り あ⁠ゆ⁠＼⁠つ⁠り (NHK)<br>Exception: いか釣り い⁠か⁠つ⁠り⁠￣ (NHK)<br>Exception: ふかせ釣り ふ⁠か⁠せ⁠つ⁠り⁠￣ (新⁠明⁠解) / ふ⁠か⁠せ⁠＼⁠つ⁠り (新⁠明⁠解 2nd)<br>3 of 5 printed words follow |
 | <a name="s1040"></a>～階<br><sub>日⁠常 15,287</sub><br><sub>Jiten 10,241</sub> | か⁠い⁠￣ (大⁠辞⁠泉) | storey; story; floor / stage (in chronostratigraphy) | Exception: 最上階 さ⁠い⁠じ⁠ょ⁠＼⁠う⁠か⁠い (新⁠明⁠解) |
 | <a name="s1261"></a>～劇場<br><sub>日⁠常 15,301</sub><br><sub>Jiten 26,646</sub> | げ⁠＼⁠き⁠じ⁠ょ⁠う (大⁠辞⁠泉, 三⁠省⁠堂) | theatre; theater; playhouse | 小劇場 し⁠ょ⁠う⁠げ⁠＼⁠き⁠じ⁠ょ⁠う (NHK)<br>円形劇場 え⁠ん⁠け⁠い⁠げ⁠＼⁠き⁠じ⁠ょ⁠う (新⁠明⁠解)<br>国立劇場 こ⁠く⁠り⁠つ⁠げ⁠＼⁠き⁠じ⁠ょ⁠う (NHK, 新⁠明⁠解)<br>All 6 printed words follow |
 | <a name="s1394"></a>～山・ざん<br><sub>日⁠常 15,351</sub><br><sub>Jiten 19,269</sub> | ＼⁠ざ⁠ん (NHK in place names) | Mt.; Mount / temple | 恐山 お⁠そ⁠れ⁠＼⁠ざ⁠ん (NHK)<br>比叡山 ひ⁠え⁠＼⁠い⁠ざ⁠ん (NHK, 大⁠辞⁠泉)<br>有珠山 う⁠す⁠＼⁠ざ⁠ん (NHK)<br>All 16 printed words follow |
@@ -206,7 +224,7 @@
 | <a name="s0568"></a>～大臣<br><sub>日⁠常 18,558</sub><br><sub>Jiten 11,014</sub> | だ⁠＼⁠い⁠じ⁠ん (NHK) | cabinet minister | 総理大臣 そ⁠う⁠り⁠だ⁠＼⁠い⁠じ⁠ん (all four)<br>右大臣 う⁠だ⁠＼⁠い⁠じ⁠ん (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br>厚生労働大臣 こうせいろうどうだ⁠＼⁠いじん (NHK, 新⁠明⁠解)<br>All 19 printed words follow |
 | <a name="s2332"></a>～漁<br><sub>日⁠常 18,593</sub><br><sub>Jiten 77,035</sub> | ＼⁠り⁠ょ⁠う (NHK, 大⁠辞⁠泉, NotOrange) | fishing; gathering seafood (e.g. clams, seaweed) | さんま漁 さ⁠ん⁠ま⁠＼⁠り⁠ょ⁠う (NHK)<br>たい網漁 た⁠い⁠あ⁠み⁠＼⁠り⁠ょ⁠う (NHK)<br>まぐろ漁 ま⁠ぐ⁠ろ⁠＼⁠り⁠ょ⁠う (NHK)<br>All 10 printed words follow |
 | <a name="s2045"></a>～皮<br><sub>日⁠常 18,652</sub><br><sub>Jiten 14,191</sub> | ⚠ ひ<br>words with it: ＼⁠ひ | 皮 (かわ): skin; hide; pelt; fur / rind; peel; husk; bark | 頭皮 と⁠＼⁠う⁠ひ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>表皮 ひ⁠ょ⁠＼⁠う⁠ひ (all four)<br>樹皮 じ⁠ゅ⁠＼⁠ひ (all four) |
-| <a name="s0242"></a>～がかり<br><sub>日⁠常 18,660</sub><br><sub>Jiten 12,338</sub> | が⁠＼⁠か⁠り (NHK, 三⁠省⁠堂)<br>が⁠か⁠り⁠￣ (NHK in some words) | taking a quantity (of time, people, etc.) / similar to ... / dependent on ...; reliant on ... / while ...; when ...; in the midst of ... | 大がかり お⁠お⁠が⁠＼⁠か⁠り (all four)<br>通りがかり と⁠お⁠り⁠が⁠か⁠り⁠￣ (all four)<br>親がかり お⁠や⁠が⁠＼⁠か⁠り (all four)<br>All 17 printed words follow |
+| <a name="s0242"></a>～がかり・～掛かり<br><sub>日⁠常 18,660</sub><br><sub>Jiten 12,267</sub> | が⁠＼⁠か⁠り (NHK, 三⁠省⁠堂)<br>が⁠か⁠り⁠￣ (NHK in some words) | taking a quantity (of time, people, etc.) / similar to ... / dependent on ...; reliant on ... / while ...; when ...; in the midst of ... | 大がかり お⁠お⁠が⁠＼⁠か⁠り (all four)<br>通りがかり と⁠お⁠り⁠が⁠か⁠り⁠￣ (all four)<br>親がかり お⁠や⁠が⁠＼⁠か⁠り (all four)<br>All 17 printed words follow |
 | <a name="s0622"></a>～電車<br><sub>日⁠常 18,726</sub><br><sub>Jiten 16,616</sub> | で⁠＼⁠ん⁠し⁠ゃ (NHK, 大⁠辞⁠泉) | train; electric train | 終電車 し⁠ゅ⁠う⁠で⁠＼⁠ん⁠し⁠ゃ (all four)<br>登山電車 と⁠ざ⁠ん⁠で⁠＼⁠ん⁠し⁠ゃ (NHK)<br>特急電車 と⁠っ⁠き⁠ゅ⁠う⁠で⁠＼⁠ん⁠し⁠ゃ (NHK)<br>All 12 printed words follow |
 | <a name="s1419"></a>～色<br><sub>日⁠常 18,891</sub><br><sub>Jiten 49,450</sub> | ⚠ しき | 色 (いろ): colour; color; hue; tint; tinge; shade | 五色 ご⁠＼⁠し⁠き (all four) / ご⁠し⁠き⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) |
 | <a name="s1839"></a>～転<br><sub>日⁠常 18,932</sub><br><sub>Jiten 44,025</sub> | ⚠ てん | バク転 (バクてん): backward somersault; back handspring; backflip | バク転 バ⁠ク⁠て⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) |
@@ -279,6 +297,7 @@
 | <a name="s1232"></a>～群<br><sub>日⁠常 22,870</sub><br><sub>Jiten 10,310</sub> | the word alone: ぐ⁠＼⁠ん (all four)<br>words with it: ＼⁠ぐ⁠ん | group; bunch; crowd; throng; swarm; band; herd; school (of fish) | 症候群 し⁠ょ⁠う⁠こ⁠＼⁠う⁠ぐ⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>個体群 こ⁠た⁠＼⁠い⁠ぐ⁠ん (新⁠明⁠解)<br>予備群 よ⁠び⁠＼⁠ぐ⁠ん (三⁠省⁠堂) |
 | <a name="s0619"></a>～点数<br><sub>日⁠常 22,951</sub><br><sub>Jiten 39,070</sub> | て⁠ん⁠す⁠＼⁠う (NHK)<br>て⁠＼⁠ん⁠す⁠う (NHK 2nd) | number of items; number of articles | 応募点数 お⁠う⁠ぼ⁠て⁠ん⁠す⁠＼⁠う (NHK) / お⁠う⁠ぼ⁠て⁠＼⁠ん⁠す⁠う (NHK 2nd)<br>出版点数 し⁠ゅ⁠っ⁠ぱ⁠ん⁠て⁠ん⁠す⁠＼⁠う (NHK) / し⁠ゅ⁠っ⁠ぱ⁠ん⁠て⁠＼⁠ん⁠す⁠う (NHK 2nd)<br>出品点数 し⁠ゅ⁠っ⁠ぴ⁠ん⁠て⁠ん⁠す⁠＼⁠う (NHK) / し⁠ゅ⁠っ⁠ぴ⁠ん⁠て⁠＼⁠ん⁠す⁠う (NHK 2nd)<br>総点数 そ⁠う⁠て⁠＼⁠ん⁠す⁠う (NHK) / そ⁠う⁠て⁠ん⁠す⁠＼⁠う (NHK 2nd)<br>All 4 printed words follow |
 | <a name="s1154"></a>～給<br><sub>日⁠常 22,958</sub><br><sub>Jiten 26,659</sub> | 🚩 きゅう (REVIEW ACCENT)<br><sub>12 of 13 printed words drop right before it</sub> | wage; recompense | 基本給 き⁠ほ⁠＼⁠ん⁠き⁠ゅ⁠う (NHK) / き⁠ほ⁠ん⁠き⁠ゅ⁠う⁠￣ (NHK 2nd)<br>職能給 し⁠ょ⁠く⁠の⁠＼⁠う⁠き⁠ゅ⁠う (三⁠省⁠堂, 新⁠明⁠解)<br>請負給 う⁠け⁠お⁠＼⁠い⁠き⁠ゅ⁠う (NHK) / う⁠け⁠お⁠い⁠＼⁠き⁠ゅ⁠う (NHK 2nd) / う⁠け⁠お⁠い⁠き⁠ゅ⁠う⁠￣ (NHK 3rd)<br>Exception: 歩合給 ぶ⁠あ⁠い⁠き⁠ゅ⁠う⁠￣ (NHK, 三⁠省⁠堂) / ぶ⁠あ⁠＼⁠い⁠き⁠ゅ⁠う (NHK 2nd) |
+| <a name="s2413"></a>～目線・めせん<br><sub>日⁠常 22,967</sub><br><sub>Jiten 11,932</sub> | め⁠＼⁠せ⁠ん (大⁠辞⁠泉) | point of view; standpoint / (one's) gaze; line of sight; direction in which one is looking | 上から目線 う⁠え⁠か⁠ら⁠め⁠＼⁠せ⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) |
 | <a name="s1824"></a>～堤<br><sub>日⁠常 22,971</sub><br><sub>Jiten 27,580</sub> | ⚠ てい<br>words with it: て⁠い⁠￣ | 堤 (つつみ): bank; embankment; dike | 防波堤 ぼ⁠う⁠は⁠て⁠い⁠￣ (all four)<br>防潮堤 ぼ⁠う⁠ち⁠ょ⁠う⁠て⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br>防砂堤 ぼ⁠う⁠さ⁠て⁠い⁠￣ (NHK, 新⁠明⁠解) |
 | <a name="s1100"></a>～潟<br><sub>日⁠常 23,007</sub><br><sub>Jiten 134,733</sub> | ＼⁠が⁠た (NHK in place names) | lagoon | 河北潟 か⁠ほ⁠く⁠＼⁠が⁠た (NHK)<br>八郎潟 は⁠ち⁠ろ⁠＼⁠う⁠が⁠た (NHK, 大⁠辞⁠泉)<br>福島潟 ふ⁠く⁠し⁠ま⁠＼⁠が⁠た (NHK)<br>All 3 printed words follow |
 | <a name="s0569"></a>～倒れ<br><sub>日⁠常 23,018</sub><br><sub>Jiten 27,458</sub> | だ⁠＼⁠お⁠れ (大⁠辞⁠泉) / だ⁠お⁠れ⁠￣ (大⁠辞⁠泉 2nd) | doing ... until one goes bankrupt; doing ... until one goes broke / falling short of (one's reputation); failing to live up to (one's appearance); falling through (e.g. of a plan) | After 3 or more kana: all 3 printed words drop after だ<br>看板倒れ か⁠ん⁠ば⁠ん⁠だ⁠＼⁠お⁠れ (all four)<br>位倒れ く⁠ら⁠い⁠だ⁠＼⁠お⁠れ (三⁠省⁠堂, 新⁠明⁠解)<br>評判倒れ ひ⁠ょ⁠う⁠ば⁠ん⁠だ⁠＼⁠お⁠れ (大⁠辞⁠泉)<br>After 1–2 kana: all 8 are flat<br>食い倒れ く⁠い⁠だ⁠お⁠れ⁠￣ (all four)<br>行き倒れ い⁠き⁠だ⁠お⁠れ⁠￣ (all four)<br>貸し倒れ か⁠し⁠だ⁠お⁠れ⁠￣ (all four) |
@@ -395,6 +414,7 @@
 | <a name="s0738"></a>～吹き<br><sub>日⁠常 31,172</sub><br><sub>Jiten 37,694</sub> | ⚠ ふき | blowing (e.g. of the wind) / playing (a wind instrument); player (e.g. clarinet) | 笛吹き ふ⁠え⁠ふ⁠き⁠＼ (NHK, 新⁠明⁠解) / ふ⁠え⁠ふ⁠＼⁠き (NHK 2nd, 新⁠明⁠解 2nd)<br>霧吹き き⁠り⁠＼⁠ふ⁠き (all four) / き⁠り⁠ふ⁠＼⁠き (NHK 2nd) / き⁠り⁠ふ⁠き⁠＼ (NHK 3rd) |
 | <a name="s1651"></a>～村・そん<br><sub>日⁠常 31,359</sub><br><sub>Jiten 37,801</sub> | ＼⁠そ⁠ん (NHK in place names, 大⁠辞⁠泉) | village | 無医村 む⁠い⁠＼⁠そ⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>恩納村 お⁠ん⁠な⁠＼⁠そ⁠ん (NHK)<br>自然休養村 し⁠ぜ⁠ん⁠き⁠ゅ⁠う⁠よ⁠＼⁠う⁠そ⁠ん (NHK)<br>All 5 printed words follow |
 | <a name="s0575"></a>～頼み<br><sub>日⁠常 31,503</sub><br><sub>Jiten 14,114</sub> | だ⁠＼⁠の⁠み (新⁠明⁠解 rule 13) | depending on; dependent upon; relying on | 神頼み か⁠み⁠だ⁠＼⁠の⁠み (all four)<br>空頼み そ⁠ら⁠だ⁠＼⁠の⁠み (all four)<br>心頼み こ⁠こ⁠ろ⁠だ⁠＼⁠の⁠み (all four)<br>All 6 printed words follow |
+| <a name="s2412"></a>～年代・ねんだい<br><sub>日⁠常 31,577</sub><br><sub>Jiten 10,244</sub> | ね⁠＼⁠ん⁠だ⁠い (大⁠辞⁠泉) | age; era; period; date / age group; generation | 同年代 ど⁠う⁠ね⁠＼⁠ん⁠だ⁠い (NHK) |
 | <a name="s1162"></a>～橋・きょう<br><sub>日⁠常 31,648</sub><br><sub>Jiten 24,070</sub> | き⁠ょ⁠う⁠￣ (NHK in place names) | 橋 (はし): bridge | 歩道橋 ほ⁠ど⁠う⁠き⁠ょ⁠う⁠￣ (all four)<br>鉄道橋 て⁠つ⁠ど⁠う⁠き⁠ょ⁠う⁠￣ (NHK)<br>可動橋 か⁠ど⁠う⁠き⁠ょ⁠う⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>All 10 printed words follow |
 | <a name="s1150"></a>～休<br><sub>日⁠常 31,732</sub><br><sub>Jiten 65,817</sub> | ⚠ きゅう | 休み (やすみ): vacation; holiday; absence; suspension | 三連休 さ⁠ん⁠れ⁠＼⁠ん⁠き⁠ゅ⁠う (大⁠辞⁠泉) |
 | <a name="s0900"></a>～開け<br><sub>日⁠常 31,770</sub><br><sub>Jiten 18,326</sub> | ⚠ あけ<br>words with it: あ⁠け⁠￣ | newly commenced ...; just started ... / 開ける (あける): to open (a door, etc.); to unwrap (e.g. parcel, package); to unlock | 幕開け ま⁠く⁠あ⁠け⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / ま⁠く⁠あ⁠け⁠＼ (NHK 2nd)<br>口開け く⁠ち⁠あ⁠け⁠￣ (all four) / く⁠ち⁠あ⁠け⁠＼ (NHK 2nd)<br>蓋開け ふ⁠た⁠あ⁠け⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
@@ -428,6 +448,7 @@
 | <a name="s1821"></a>～ティーン<br><sub>日⁠常 34,155</sub><br><sub>Jiten 47,567</sub> | テ⁠ィ⁠＼⁠ー⁠ン (新⁠明⁠解 rule 16) | teen; teenager | ローティーン ロ⁠ー⁠テ⁠ィ⁠＼⁠ー⁠ン (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>ハイティーン ハ⁠イ⁠テ⁠ィ⁠＼⁠ー⁠ン (all four)<br>ミドルティーン ミ⁠ド⁠ル⁠テ⁠ィ⁠＼⁠ー⁠ン (新⁠明⁠解)<br>All 3 printed words follow |
 | <a name="s0705"></a>～羽織<br><sub>日⁠常 34,226</sub><br><sub>Jiten 43,230</sub> | ば⁠＼⁠お⁠り (NHK, 大⁠辞⁠泉) | haori (Japanese formal coat) | 二人羽織 に⁠に⁠ん⁠ば⁠＼⁠お⁠り (NHK, 三⁠省⁠堂)<br>夏羽織 な⁠つ⁠ば⁠＼⁠お⁠り (NHK, 新⁠明⁠解)<br>あわせ羽織 あ⁠わ⁠せ⁠ば⁠＼⁠お⁠り (NHK)<br>All 7 printed words follow |
 | <a name="s1006"></a>～納め<br><sub>日⁠常 34,268</sub><br><sub>Jiten 22,661</sub> | after a noun: お⁠＼⁠さ⁠め (新⁠明⁠解 rule 13)<br>after a verb: お⁠さ⁠め⁠￣ (新⁠明⁠解 rule 13) | the end (of); last time (doing); finishing up; closing | 見納め み⁠お⁠さ⁠め⁠￣ (all four)<br>仕事納め し⁠ご⁠と⁠お⁠＼⁠さ⁠め (all four)<br>御用納め ご⁠よ⁠う⁠お⁠＼⁠さ⁠め (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>7 of 8 printed words follow; for 1 the dictionaries differ |
+| <a name="s2427"></a>～ラーメン<br><sub>日⁠常 34,331</sub><br><sub>Jiten 42,035</sub> | ラ⁠＼⁠ー⁠メ⁠ン (新⁠明⁠解 rule 16) | ramen; Chinese-style noodles | インスタントラーメン イ⁠ン⁠ス⁠タ⁠ン⁠ト⁠ラ⁠＼⁠ー⁠メ⁠ン (大⁠辞⁠泉, 新⁠明⁠解)<br>即席ラーメン そ⁠く⁠せ⁠き⁠ラ⁠＼⁠ー⁠メ⁠ン (新⁠明⁠解)<br>手揉みラーメン て⁠も⁠み⁠ラ⁠＼⁠ー⁠メ⁠ン (新⁠明⁠解)<br>All 4 printed words follow |
 | <a name="s0133"></a>～意地<br><sub>日⁠常 34,469</sub><br><sub>Jiten 18,344</sub> | い⁠じ⁠￣ (NHK, 大⁠辞⁠泉) | stubbornness; obstinacy; willpower; pride / disposition; nature / appetite; desire; greed | 食い意地 く⁠い⁠い⁠じ⁠￣ (all four) / く⁠い⁠い⁠じ⁠＼ (NHK 2nd)<br>底意地 そ⁠こ⁠い⁠じ⁠￣ (all four)<br>片意地 か⁠た⁠い⁠じ⁠￣ (all four) / か⁠た⁠い⁠じ⁠＼ (NHK 2nd)<br>All 5 printed words follow |
 | <a name="s0843"></a>～役者<br><sub>日⁠常 34,488</sub><br><sub>Jiten 15,543</sub> | や⁠＼⁠く⁠し⁠ゃ (NHK, 大⁠辞⁠泉) | actor; actress | 立役者 た⁠て⁠や⁠＼⁠く⁠し⁠ゃ (all four)<br>千両役者 せ⁠ん⁠り⁠ょ⁠う⁠や⁠＼⁠く⁠し⁠ゃ (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br>花形役者 は⁠な⁠が⁠た⁠や⁠＼⁠く⁠し⁠ゃ (NHK)<br>All 9 printed words follow |
 | <a name="s2146"></a>～ペンシル<br><sub>日⁠常 34,582</sub><br><sub>Jiten 53,008</sub> | the word alone: ペ⁠＼⁠ン⁠シ⁠ル (大⁠辞⁠泉, 三⁠省⁠堂) | pencil | シャープペンシル シ⁠ャ⁠ー⁠プ⁠ペ⁠＼⁠ン⁠シ⁠ル (all four) |

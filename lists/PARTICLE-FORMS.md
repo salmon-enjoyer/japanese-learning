@@ -10,7 +10,22 @@ The accent of every particle after nouns of each type, joined particles, like �
 
 **On this page:** [Words that end in a particle: the full list](#words-that-end-in-a-particle-the-full-list) · [Joined particles: all 98](#joined-particles-all-98) · [More grammar points after a noun: the full list](#more-grammar-points-after-a-noun-the-full-list)
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · “新⁠明⁠解 rule 96” = rule 96 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book)) · — nothing in the sources. The dictionaries after an accent are the ones that print it. “言う: all four” = all four print this accent for 言う, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. · “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と) · in the tables, **bold** = an exception. “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- “新⁠明⁠解 rule 96” = rule 96 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book))
+- — nothing in the sources.
+- The dictionaries after an accent are the ones that print it.
+- “言う: all four” = all four print this accent for 言う, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と)
+- in the tables, **bold** = an exception.
+- “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+
+</details>
 
 **How to use the tables:** find a noun of the same type as yours (flat, head-high, middle-high or tail-high), then copy its pattern. If a cell has more than one line, NHK gives more than one accent. Learn the first one first (NHK appendix, p. 11). ＼ is the drop and ￣ means no drop. A ° after a kana means that its vowel is usually [whispered](../WORD-ACCENT.md#whispered-vowels-and-the-drop). A dot in the middle of a form shows where a second part with its own accent starts. You don’t have to pause there.
 

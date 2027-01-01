@@ -8,9 +8,21 @@
 
 905 words, the most common first. These words are in the sources as honorifics, but **no source prints an accent for them**, except 大⁠辞⁠林 for 95 of them (🚩). They are here so that nobody has to look for them twice. If you find a printed accent, please tell me on Discord.
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked · — nothing in the sources · 🔄 the word has a new meaning · a word in front of a meaning (“お茶 (おちゃ): tea break”) = the English is that of this word (the part comes from it, stands for it or is used in it). The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). Under a word stands its place in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”): a small number is common. The order follows 日常. 🚩 behind the number = probably less common than 日常 says: every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked
+- — nothing in the sources
+- 🔄 the word has a new meaning
+- a word in front of a meaning (“お茶 (おちゃ): tea break”) = the English is that of this word (the part comes from it, stands for it or is used in it).
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+
+</details>
+
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
 **Jump to:** [日常 1,001 to 3,000](#日常-1001-to-3000-2) (2) · [日常 3,001 to 6,000](#日常-3001-to-6000-1) (1) · [日常 6,001 and up](#日常-6001-and-up-24) (24) · [Common only in Jiten](#common-only-in-jiten-9) (9) · [Less common: up to 40,000](#less-common-up-to-40000-23) (23) · [Rare: 40,001 and up](#rare-40001-and-up-99) (99) · [Without a number](#without-a-number-747) (747)
 

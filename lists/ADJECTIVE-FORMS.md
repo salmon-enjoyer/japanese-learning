@@ -8,7 +8,21 @@
 
 The accent of every form of an い-adjective, with example words of each type, and more grammar points, like ～⁠かもしれない. The rules are on the page [Adjectives](../ADJECTIVES.md).
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · — nothing in the sources. The dictionaries after an accent are the ones that print it. “物: 三⁠省⁠堂” = 三⁠省⁠堂 prints this accent for 物, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. · “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と) · in the tables, **bold** = an exception. “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- — nothing in the sources.
+- The dictionaries after an accent are the ones that print it.
+- “物: 三⁠省⁠堂” = 三⁠省⁠堂 prints this accent for 物, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “・” inside an accent: a new phrase starts there, and the pitch goes up again (お⁠か⁠＼⁠や⁠ま⁠の・た⁠ま⁠＼⁠ご⁠と)
+- in the tables, **bold** = an exception.
+- “Kana” means one beat: a small ゃ, ゅ or ょ counts together with the kana before it, and ー, っ and ん count as one each.
+
+</details>
 
 **How to use the tables:** find an adjective of the same type as yours (flat or accented, short or long), then copy its pattern. If a cell has more than one line, NHK gives more than one accent. Learn the first one first (NHK appendix, p. 11). ＼ is the drop and ￣ means no drop. A ° after a kana means that its vowel is usually [whispered](../WORD-ACCENT.md#whispered-vowels-and-the-drop). A dot in the middle of a form shows where a second part with its own accent starts. You don’t have to pause there.
 

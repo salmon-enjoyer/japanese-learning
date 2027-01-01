@@ -6,13 +6,28 @@
 
 🔎 **Look up a word:** [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · [や](WORDS-YA.md) · [ら](WORDS-RA.md) · [わ](WORDS-WA.md)
 
-435 suffixes: the ones with a bigger number than 40,000 or without a number. The most common come first. **Looking for one suffix?** Press Ctrl+F (⌘F on a Mac) and type it with ～: ～⁠堂. **Your suffix isn’t here?** [Look it up by kana](README.md#suffixes-by-kana).
+435 suffixes: the ones with a bigger number than 40,000 or without a number. The most common come first. **To find one suffix,** press Ctrl+F (⌘F on a Mac) and type it with ～: ～⁠堂. If your suffix isn’t here, [look it up by kana](README.md#suffixes-by-kana).
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). Under a word stands its place in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”): a small number is common. The order follows 日常. 🚩 behind the number = probably less common than 日常 says: every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
-**The examples:** three common words that follow the accent of the suffix, then every word that breaks it, then common words on which the dictionaries differ. Where short words go another way than long ones (～屋), each length has its own rule, with its words and its exceptions under it. “89 of 93 printed words follow” = 93 words with this suffix are in the dictionaries, and in 89 of them every dictionary agrees with the accent. ＼ at the start = the pitch drops right before the suffix.
+**The examples:** three common words that follow the accent of the suffix, then every word that breaks it, then common words on which the dictionaries differ. Where short words go another way than long ones (～屋), each length has its own rule, with its words and its exceptions under it.
 
-**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop · ⚠ no source prints an accent · — nothing in the sources · “in some words” = other words with this suffix have this accent; with “2nd”, the same word can have both · “新⁠明⁠解 rule 45” = rule 45 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book)) · a word in front of a meaning (“演奏 (えんそう): musical performance”) = the English is that of this word (the part comes from it, stands for it or is used in it). The dictionaries after an accent are the ones that print it. “～⁠目: NotOrange” = NotOrange prints this accent for ～⁠目, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+“89 of 93 printed words follow” = 93 words with this suffix are in the dictionaries, and in 89 of them every dictionary agrees with the accent. ＼ at the start = the pitch drops right before the suffix.
+
+**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- — nothing in the sources
+- “in some words” = other words with this suffix have this accent; with “2nd”, the same word can have both
+- “新⁠明⁠解 rule 45” = rule 45 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book))
+- a word in front of a meaning (“演奏 (えんそう): musical performance”) = the English is that of this word (the part comes from it, stands for it or is used in it).
+- The dictionaries after an accent are the ones that print it.
+- “～⁠目: NotOrange” = NotOrange prints this accent for ～⁠目, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+
+</details>
 
 **Jump to:** [Rare: 40,001 and up](#rare-40001-and-up-366) (366) · [Without a number](#without-a-number-69) (69)
 

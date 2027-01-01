@@ -6,18 +6,31 @@
 
 🔎 **Look up a word:** [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · [や](WORDS-YA.md) · [ら](WORDS-RA.md) · [わ](WORDS-WA.md)
 
-503 counters and units with an accent, the most common first, and all number words. **Looking for one counter?** Press Ctrl+F (⌘F on a Mac) and type it with ～: ～⁠匹.
+503 counters and units with an accent, the most common first, and all number words. **To find one counter,** press Ctrl+F (⌘F on a Mac) and type it with ～: ～⁠匹.
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). Under a word stands its place in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”): a small number is common. The order follows 日常. 🚩 behind the number = probably less common than 日常 says: every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
 - **The accent** is the one that most numbers from 2 to 10 have: ＼⁠ひ⁠き = drop right before ひき. “NHK table” = read from NHK’s counting tables.
 - **The examples** are three common number words, and then every sound change and every number (1 to 10, 何) that breaks the accent. A number that isn’t there follows the accent. “NHK also” = NHK accepts it but prefers the form before it.
 - If NHK has no table, you see the number words that the dictionaries print, such as 一案. **⚠** = no source prints a general accent.
-- A colon in the brackets, as in “～⁠万: NotOrange”, means that this source prints the accent of ～⁠万 for every number, not of this word by itself.
+- “～⁠万: NotOrange” in the brackets = this source prints the accent of ～⁠万 for every number, not of this word by itself.
 - “counts: …” in the meaning is Tofugu’s description; “5 people” and “the 3rd; 3 days” only repeat the number; everything else is from JMdict. “Tofugu: common” under a counter = its group on [Tofugu’s list](https://www.tofugu.com/japanese/japanese-counters-list/).
 - **～⁠層, ～⁠通り, ～⁠目, ～⁠連, ～⁠脚, ～⁠人前, ～⁠段落:** the most common number word of these counters mostly means something else: 一層 is usually “even more”, 一通り is usually “generally”, 一目 is usually “glance”. So the lists don’t show how often people count with them. The number here is the one of all other number words.
 
-**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked · “新⁠明⁠解 rule 31” = rule 31 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book)) · — nothing in the sources · a word in front of a meaning (“人 (ひと): person”) = the English is that of this word (the part comes from it, stands for it or is used in it). The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked
+- “新⁠明⁠解 rule 31” = rule 31 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book))
+- — nothing in the sources
+- a word in front of a meaning (“人 (ひと): person”) = the English is that of this word (the part comes from it, stands for it or is used in it).
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+
+</details>
 
 **Jump to:** [日常 1 to 1,000](#日常-1-to-1000-24) (24) · [日常 1,001 to 3,000](#日常-1001-to-3000-21) (21) · [日常 3,001 to 6,000](#日常-3001-to-6000-26) (26) · [日常 6,001 and up](#日常-6001-and-up-102) (102) · [Common only in Jiten](#common-only-in-jiten-23) (23) · [Less common: up to 40,000](#less-common-up-to-40000-89) (89) · [Rare: 40,001 and up](#rare-40001-and-up-166) (166) · [Number of the word alone](#number-of-the-word-alone-9) (9) · [Without a number](#without-a-number-43) (43)
 
@@ -399,7 +412,7 @@ These are among the first 20,000 of Jiten, but not of 日常.
 | <a name="c0610"></a>～元<br><sub>Jiten 48,212</sub> | ＼⁠げ⁠ん (NHK table) | yuan (monetary unit of China) | 二元 に⁠＼⁠げ⁠ん (NHK) · 一元 い⁠ち⁠＼⁠げ⁠ん (NHK) · 三元 さ⁠＼⁠ん⁠げ⁠ん (NHK) |
 | ～馬身<br><sub>Jiten 49,357</sub><br><sub>Tofugu: somewhat common</sub> | ば⁠＼⁠し⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | horse's length<br>counts: horse lengths in racing (Tofugu) | — |
 | ～句・く<br><sub>Jiten 50,010</sub><br><sub>Tofugu: somewhat common</sub> | ＼⁠く (NHK table, 大⁠辞⁠泉) | haiku; first 17 morae of a renga, etc. | 二句 に⁠＼⁠く (NHK) · 三句 さ⁠＼⁠ん⁠く (NHK) · 四句 よ⁠＼⁠ん⁠く (NHK)<br>Sound changes and exceptions: 一句 い⁠＼⁠っ⁠く (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) · 六句 ろ⁠＼⁠っ⁠く (NHK) · 八句 は⁠＼⁠っ⁠く (NHK) / は⁠ち⁠＼⁠く (NHK also) · 十句 じ⁠＼⁠っ⁠く (NHK) / じ⁠ゅ⁠＼⁠っ⁠く (NHK) |
-| ～齣<br><sub>Jiten 50,739</sub><br><sub>Tofugu: somewhat common</sub> | 一齣 ひ⁠と⁠＼⁠こ⁠ま (all four) | frame (e.g. of film, panel in a comic, etc.) / scene / time block (e.g. of a class schedule)<br>counts: scenes; classes, lectures (Tofugu) | — |
+| ～齣・～コマ<br><sub>Jiten 50,739</sub><br><sub>Tofugu: somewhat common</sub> | 一齣 ひ⁠と⁠＼⁠こ⁠ま (all four) | frame (e.g. of film, panel in a comic, etc.) / scene / time block (e.g. of a class schedule)<br>counts: scenes; classes, lectures (Tofugu) | — |
 | <a name="c0137"></a>～腰・こし<br><sub>Jiten 54,208</sub> | 一腰 ひ⁠と⁠＼⁠こ⁠し (大⁠辞⁠泉, 新⁠明⁠解) | counter for swords, hakama, obi, etc. worn around the waist *(archaic)* | — |
 | <a name="c0575"></a>～センチメートル<br><sub>Jiten 55,035</sub><br><sub>Tofugu: new loanword</sub> | セ⁠ン⁠チ⁠メ⁠＼⁠ー⁠ト⁠ル (NHK table) | centimeter; centimetre | 二センチメートル に⁠セ⁠ン⁠チ⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) · 三センチメートル さ⁠ん⁠セ⁠ン⁠チ⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) · 四センチメートル よ⁠ん⁠セ⁠ン⁠チ⁠メ⁠＼⁠ー⁠ト⁠ル (NHK)<br>Sound changes and exceptions: 一センチメートル い⁠っ⁠セ⁠ン⁠チ⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) · 八センチメートル は⁠っ⁠セ⁠ン⁠チ⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) · 十センチメートル じ⁠っ⁠セ⁠ン⁠チ⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) / じ⁠ゅ⁠っ⁠セ⁠ン⁠チ⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) |
 | ～束・たば<br><sub>Jiten 58,452</sub><br><sub>Tofugu: common</sub> | ＼⁠た⁠ば (NHK table) | bundle; bunch; sheaf | 五束 ご⁠＼⁠た⁠ば (NHK) · 六束 ろ⁠く⁠＼⁠た⁠ば (NHK) · 七束 な⁠な⁠＼⁠た⁠ば (NHK)<br>Sound changes and exceptions: 一束 ひ⁠と⁠＼⁠た⁠ば (NHK) · 二束 ふ⁠た⁠＼⁠た⁠ば (NHK) · 三束 さ⁠＼⁠ん⁠た⁠ば (NHK) / み⁠＼⁠た⁠ば (NHK also) · 四束 よ⁠＼⁠ん⁠た⁠ば (NHK) / よ⁠＼⁠た⁠ば (NHK also) · 十束 じ⁠＼⁠っ⁠た⁠ば (NHK) / じ⁠ゅ⁠＼⁠っ⁠た⁠ば (NHK) |
@@ -762,8 +775,6 @@ Neither list has these counters after a number (no 三樽, no 三籠). So the nu
 
 First 0 to 20, the tens, the hundreds, 1,000 and 10,000 in counting order, then the other common numbers. The hundreds drop at the end, except 300, 400, 700 and 900, which drop early.
 
-A colon in the brackets, as in “～⁠万: NotOrange”, means that this source prints the accent of ～⁠万 for every number, not of this word by itself.
-
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
 | 0・零<br><sub>Jiten 16,428</sub> | れ⁠＼⁠い (all four) | zero; nought | — |
@@ -837,9 +848,10 @@ A colon in the brackets, as in “～⁠万: NotOrange”, means that this sourc
 
 ### 第～ (first, second)
 
-第 makes a number into “first, second, third”. The pitch drops after だ. Then the number either goes on low (だ⁠＼⁠い⁠に, 三⁠省⁠堂) or starts again with its own accent (だ⁠＼⁠い に⁠＼, 大⁠辞⁠泉 and 新⁠明⁠解).
+第 makes a number into “first, second, third”. The pitch drops after だ. Then the number does one of two things:
 
-A colon in the brackets, as in “～⁠万: NotOrange”, means that this source prints the accent of ～⁠万 for every number, not of this word by itself.
+- It goes on low: だ⁠＼⁠い⁠に (三⁠省⁠堂)
+- It starts again with its own accent: だ⁠＼⁠い に⁠＼ (大⁠辞⁠泉, 新⁠明⁠解)
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
@@ -881,8 +893,6 @@ All seven drop after よ, with and without 日. For the short form, NHK also has
 
 Common number words that the counters above don’t show: money, ages, groups, and endings such as ～⁠前 (ago), ～⁠後 (later) and ～⁠半 (and a half).
 
-A colon in the brackets, as in “～⁠万: NotOrange”, means that this source prints the accent of ～⁠万 for every number, not of this word by itself.
-
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
 | 時半<br><sub>日⁠常 1,750</sub><br><sub>Jiten 5,626</sub> | じ⁠は⁠＼⁠ん (～半: NotOrange, 新⁠明⁠解 rule 38) | half past (the hour) | ～⁠半: は⁠＼⁠ん (NotOrange, 新⁠明⁠解 rule 38) |
@@ -890,6 +900,7 @@ A colon in the brackets, as in “～⁠万: NotOrange”, means that this sourc
 | 球<br><sub>日⁠常 3,069</sub><br><sub>Jiten 12,283</sub> | き⁠ゅ⁠＼⁠う (all four) | sphere; globe; ball / counter for pitches | The counter ～⁠球 is flat: 二球 に⁠き⁠ゅ⁠う⁠￣ (NHK) |
 | ｋｇ<br><sub>日⁠常 3,083 🚩</sub><br><sub>Jiten 32,121</sub> | キ⁠＼⁠ロ (all four) | kilogram; kilogramme | read キロ, short for キログラム |
 | 年ぶり<br><sub>日⁠常 3,688</sub><br><sub>Jiten 5,581</sub> | ね⁠ん⁠ぶ⁠り⁠￣ (NotOrange, 新⁠明⁠解 rule 38)<br>ね⁠ん⁠ぶ⁠り⁠＼ (新⁠明⁠解 rule 38) | after an interval of ... years | 一年ぶり い⁠ち⁠ね⁠ん⁠ぶ⁠り⁠￣ / い⁠ち⁠ね⁠ん⁠ぶ⁠り⁠＼ (新⁠明⁠解 rule 38)<br>22年ぶり に⁠＼⁠じ⁠ゅ⁠う に⁠ね⁠ん⁠ぶ⁠り⁠￣ (NotOrange) |
+| 一対一<br><sub>日⁠常 4,509</sub><br><sub>Jiten 11,735</sub> | い⁠ち⁠た⁠＼⁠い い⁠ち⁠＼ (三⁠省⁠堂, 新⁠明⁠解) | one-to-one; one-on-one | — |
 | 年後<br><sub>日⁠常 5,168</sub><br><sub>Jiten 4,281</sub> | ね⁠ん⁠ご⁠＼ (～後: NotOrange) | years later | ～⁠後: ご⁠＼ (NotOrange) |
 | ワット<br><sub>日⁠常 5,900</sub><br><sub>Jiten 38,214</sub> | ワ⁠＼⁠ッ⁠ト (all four) | watt | — |
 | 一年前<br><sub>日⁠常 7,646</sub><br><sub>Jiten 12,041</sub> | い⁠ち⁠ね⁠ん⁠ま⁠＼⁠え (～前: NHK, NotOrange) | one year ago | ～⁠前: ま⁠＼⁠え (NHK, NotOrange) |
@@ -908,21 +919,26 @@ A colon in the brackets, as in “～⁠万: NotOrange”, means that this sourc
 | インチ<br><sub>日⁠常 11,113</sub><br><sub>Jiten 33,700</sub> | イ⁠＼⁠ン⁠チ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | inch | — |
 | 数年前<br><sub>日⁠常 11,838</sub><br><sub>Jiten 7,045</sub> | す⁠う⁠ね⁠ん⁠ま⁠＼⁠え (～前: NHK, NotOrange) | a few years ago; some years back | ～⁠前: ま⁠＼⁠え (NHK, NotOrange) |
 | 回分<br><sub>日⁠常 12,492</sub><br><sub>Jiten 24,696</sub> | か⁠い⁠ぶ⁠ん⁠￣ (～分: 大⁠辞⁠泉, NotOrange) | batch / times worth of; multiplier | ～⁠分 “amount, worth”: flat (大⁠辞⁠泉, NotOrange) |
+| 百円玉<br><sub>日⁠常 12,525</sub><br><sub>Jiten 44,646</sub> | ひ⁠ゃ⁠く⁠え⁠ん⁠だ⁠ま⁠￣ (新⁠明⁠解) | 100 yen coin | — |
 | ｃｍ<br><sub>日⁠常 12,544</sub><br><sub>Jiten 21,918</sub> | セ⁠＼⁠ン⁠チ (all four) | centimetre; centimeter | read センチ, short for センチメートル |
 | 二つとも<br><sub>日⁠常 12,600</sub><br><sub>Jiten 32,841</sub> | 🚩 ふたつとも (REVIEW ACCENT) | both | — |
 | 三割<br><sub>日⁠常 12,933</sub><br><sub>Jiten 25,531</sub> | さ⁠＼⁠ん⁠わ⁠り (NHK) | thirty percent; 30 percent | — |
+| 三角形<br><sub>日⁠常 13,263</sub><br><sub>Jiten 17,617</sub> | さ⁠ん⁠か⁠＼⁠く⁠け⁠い (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>さ⁠ん⁠か⁠く⁠＼⁠け⁠い (NHK 2nd, 新⁠明⁠解 2nd) | triangle | — |
 | 〇歳<br><sub>日⁠常 13,484</sub><br><sub>Jiten 81,661</sub> | ぜ⁠ろ⁠＼⁠さ⁠い (NHK, 三⁠省⁠堂) | under 1 year old (of a baby); 0 years old | — |
 | 九分<br><sub>日⁠常 13,920</sub><br><sub>Jiten 44,418</sub> | き⁠ゅ⁠＼⁠う⁠ふ⁠ん (NHK) | nine minutes | — |
 | パーセント<br><sub>日⁠常 14,311</sub><br><sub>Jiten 7,136</sub> | パ⁠ー⁠セ⁠＼⁠ン⁠ト (all four) | percent; per cent; percentage | — |
 | 何年生<br><sub>日⁠常 14,637</sub><br><sub>Jiten 37,662</sub> | な⁠ん⁠ね⁠＼⁠ん⁠せ⁠い (NHK) | what grade (in school) | — |
 | 数分<br><sub>日⁠常 15,603</sub><br><sub>Jiten 5,391</sub> | す⁠う⁠ふ⁠ん⁠￣ (NHK) | several minutes; a few minutes | — |
 | 100倍・百倍<br><sub>日⁠常 15,612</sub><br><sub>Jiten 19,977</sub> | ひ⁠ゃ⁠く⁠ば⁠い⁠￣ (～倍: 大⁠辞⁠泉, NotOrange) | hundredfold; hundred times as much / much more (than previously) | ～⁠倍: flat with every number (大⁠辞⁠泉, NotOrange), so also 二倍 に⁠ば⁠い⁠￣ (NHK) |
+| 一万円札<br><sub>日⁠常 15,753</sub><br><sub>Jiten 39,355</sub> | い⁠ち⁠ま⁠ん⁠え⁠＼⁠ん⁠さ⁠つ (NHK) | 10,000 yen bill | — |
+| 二人組<br><sub>日⁠常 15,808</sub><br><sub>Jiten 12,917</sub> | ふ⁠た⁠り⁠ぐ⁠み⁠￣ (NHK) | twosome; duo; pair | — |
 | 60代・六十代<br><sub>日⁠常 16,733</sub><br><sub>Jiten 57,093</sub> | ろ⁠く⁠じ⁠ゅ⁠＼⁠う⁠だ⁠い (NHK) | (one's) 60s; sixties | — |
 | 一人分<br><sub>日⁠常 17,019</sub><br><sub>Jiten 17,725</sub> | ひ⁠と⁠り⁠ぶ⁠ん⁠￣ (～分: 大⁠辞⁠泉, NotOrange) | one person's portion | ～⁠分 “amount, worth”: flat (大⁠辞⁠泉, NotOrange) |
 | 号室<br><sub>日⁠常 17,168</sub><br><sub>Jiten 11,306</sub> | 🚩 ごうしつ (REVIEW ACCENT) | suffix for room numbers; suffix for apartment numbers | — |
 | 3分の1・三分の一<br><sub>日⁠常 17,575</sub><br><sub>Jiten 17,088</sub> | 🚩 さんぶんのいち (REVIEW ACCENT) | one third; a third part | — |
 | 500円玉・五百円玉<br><sub>日⁠常 18,721</sub><br><sub>Jiten 55,182</sub> | 🚩 ごひゃくえんだま (REVIEW ACCENT) | 500 yen coin | — |
 | ポンド<br><sub>日⁠常 18,973</sub><br><sub>Jiten 39,033</sub> | ポ⁠＼⁠ン⁠ド (all four) | pound (unit of weight) / pound (currency); pound sterling | — |
+| 二人きり<br><sub>日⁠常 19,158</sub><br><sub>Jiten 4,615</sub> | 🚩 ふたりきり (REVIEW ACCENT) | just the two of them | — |
 | 数秒<br><sub>日⁠常 20,061</sub><br><sub>Jiten 5,072</sub> | 🚩 すうびょう (REVIEW ACCENT) | a few seconds; several seconds | — |
 | 階建て<br><sub>日⁠常 20,386</sub><br><sub>Jiten 14,326</sub> | か⁠い⁠だ⁠て⁠￣ (～建て: 新⁠明⁠解 rule 13) | n-storied building | 二階建て に⁠か⁠い⁠だ⁠て⁠￣ (NHK, 新⁠明⁠解)<br>三階建て さ⁠ん⁠が⁠い⁠だ⁠て⁠￣ (郡) |
 | 数日間<br><sub>日⁠常 28,134</sub><br><sub>Jiten 11,055</sub> | す⁠う⁠じ⁠つ⁠＼⁠か⁠ん (～間: 大⁠辞⁠泉, NotOrange) | several day period | ～⁠間: drop right before かん (大⁠辞⁠泉, NotOrange) |

@@ -9,13 +9,24 @@
 > [!WARNING]
 > 🚧 **The prefixes still have to be looked at.** This may be the section with the most mistakes. If you notice one, please DM or ping me on Discord.
 
-992 prefixes, the most common first. **Looking for one prefix?** Press Ctrl+F (⌘F on a Mac) and type it with ～: 新⁠～.
+992 prefixes, the most common first. **To find one prefix,** press Ctrl+F (⌘F on a Mac) and type it with ～: 新⁠～.
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). Under a word stands its place in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”): a small number is common. The order follows 日常. 🚩 behind the number = probably less common than 日常 says: every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
-**Dictionaries rarely print an accent for a prefix alone, and that is fine: the accent of the whole word is what matters.** Where they do, the row says “alone”: 当 と⁠＼⁠う, but 当日 と⁠う⁠じ⁠つ⁠￣ (all four). So look at the words: the three most common ones that follow the trend of the prefix, and then every word that breaks it. A word counts only if it is made of the prefix and a whole word (最先端, not 最高), a unit of time (翌日) or the short name of a country (対米). A prefix that has no such word shows its two-kanji words (亡父).
+Dictionaries rarely print an accent for a prefix alone. Where they do, the row says “alone”: 当 と⁠＼⁠う, but 当日 と⁠う⁠じ⁠つ⁠￣ (all four). What matters is the accent of the whole word, so each row shows words: the three most common ones that follow the trend of the prefix, and then every word that breaks it. A word counts only if it is made of the prefix and a whole word (最先端, not 最高), a unit of time (翌日) or the short name of a country (対米). A prefix that has no such word shows its two-kanji words (亡父).
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · — nothing in the sources · a word in front of a meaning (“取る (とる): to take”) = the English is that of this word (the part comes from it, stands for it or is used in it). The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- — nothing in the sources
+- a word in front of a meaning (“取る (とる): to take”) = the English is that of this word (the part comes from it, stands for it or is used in it).
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+
+</details>
 
 **Jump to:** [日常 1 to 1,000](#日常-1-to-1000-28) (28) · [日常 1,001 to 3,000](#日常-1001-to-3000-59) (59) · [日常 3,001 to 6,000](#日常-3001-to-6000-70) (70) · [日常 6,001 and up](#日常-6001-and-up-220) (220) · [Common only in Jiten](#common-only-in-jiten-83) (83) · [Less common: up to 40,000](#less-common-up-to-40000-187) (187) · [Rare: 40,001 and up](#rare-40001-and-up-298) (298) · [Without a number](#without-a-number-47) (47)
 

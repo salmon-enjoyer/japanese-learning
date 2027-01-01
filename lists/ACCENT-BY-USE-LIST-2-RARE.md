@@ -6,13 +6,23 @@
 
 🔎 **Look up a word:** [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · [や](WORDS-YA.md) · [ら](WORDS-RA.md) · [わ](WORDS-WA.md)
 
-372 words: the less common ones. The most common come first. **Looking for one word?** Press Ctrl+F (⌘F on a Mac) and type it the way it’s written.
+372 words: the less common ones. The most common come first. **To find one word,** press Ctrl+F (⌘F on a Mac) and type it the way it’s written.
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). Under a word stands its place in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”): a small number is common. The order follows 日常. 🚩 behind the number = probably less common than 日常 says: every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
 
 Each row is one accent: the use it belongs to, and what each dictionary says. An empty first cell = still the same word. “other meaning:” = JMdict has no English for this use. 「 」 is a printed example, ～ stands for the word; a longer word in an example (鬼退治) can have another accent. “ / ” = both are fine; the dictionary prints the one on the left first. “For every use:” = dictionaries that print the same accent for all uses. “Set phrases:” = phrases that have an entry of their own with another accent. A word in front of a meaning (“茶屋 (ちゃや): tea house”) is the word that the dictionary uses in its example or explanation; the English is the meaning of that word.
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · — nothing in the sources · 🚩 with (大⁠辞⁠林) = this note comes from 大⁠辞⁠林, so it still has to be checked. The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- — nothing in the sources
+- 🚩 with (大⁠辞⁠林) = this note comes from 大⁠辞⁠林, so it still has to be checked.
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+
+</details>
 
 **Jump to:** [Less common: up to 40,000](#less-common-up-to-40000-142) (142) · [Rare: 40,001 and up](#rare-40001-and-up-189) (189) · [Without a number](#without-a-number-41) (41)
 

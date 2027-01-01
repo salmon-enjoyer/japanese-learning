@@ -4,11 +4,38 @@
 
 [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · [や](WORDS-YA.md) · **ら** · [わ](WORDS-WA.md) · [⬅ Back to the front page](../README.md) · ❤️ [Support me](https://www.patreon.com/cw/salmon_enjoyer)
 
-598 words that begin with ら, り, る, れ, ろ: the pitch, the meaning, and the page of this guide where the word or its rule stands. Words with the same kana stand together. **Looking for one word?** Press Ctrl+F (⌘F on a Mac) and type it in kanji or in kana (numbers in kanji too: 四月, not 4月). For a form such as 行かない, 選べる, 高くて or 最高だった, look up 行く, 選ぶ, 高い or 最高. The link **Forms** in the last column shows the forms of the word. **like 飲む** shows the forms of a word that drops in the same places. **Forms of 飛ぶ** stands at words and phrases that end in a form of 飛ぶ. In the small line under a word, ～⁠屋 や⁠￣ says: words that end in ～⁠屋 are flat, and ～⁠時間 じ⁠＼⁠か⁠ん: words that end in ～⁠時間 drop after じ. All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives](../ADJECTIVES.md#auxiliaries) and [Nouns](../NOUNS.md#auxiliaries), and ね, よ, か, の and な at the end of a sentence on [Sentence pitch](../SENTENCES.md#ね-よ-か-の-and-な). Family names have [lists of their own](../NAMES.md#family-names). Endings, particles, counters and other word parts with these kana are [at the end of this page](#word-parts).
+598 words that begin with ら, り, る, れ, ろ: the pitch, the meaning, and the page of this guide where the word or its rule is. Words with the same kana are together.
+
+**To find one word,** press Ctrl+F (⌘F on a Mac) and type it in kanji or in kana (numbers in kanji too: 四月, not 4月). For a form such as 行かない, 選べる, 高くて or 最高だった, look up 行く, 選ぶ, 高い or 最高.
+
+- The link **Forms** in the last column shows the forms of the word.
+- **like 飲む** shows the forms of a word that drops in the same places.
+- **Forms of 飛ぶ** is the link for words and phrases that end in a form of 飛ぶ.
+- In the small line under a word, ～⁠屋 や⁠￣ says that words ending in ～⁠屋 are flat, and ～⁠時間 じ⁠＼⁠か⁠ん that words ending in ～⁠時間 drop after じ.
+
+All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives](../ADJECTIVES.md#auxiliaries) and [Nouns](../NOUNS.md#auxiliaries), and ね, よ, か, の and な at the end of a sentence on [Sentence pitch](../SENTENCES.md#ね-よ-か-の-and-な). Family names are on the page [Names](../NAMES.md#the-common-family-names). Endings, particles, counters and other word parts with these kana are [at the end of this page](#word-parts).
 
 **Jump to:** [ら](#ら-95) · [り](#り-157) · [る](#る-21) · [れ](#れ-116) · [ろ](#ろ-209) · [word parts](#word-parts)
 
-**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked; the small line under it shows the words that it is made of or comes from, each with its own accent; **+** between them: together they are one word (勉強 + ～⁠中), which mostly has only one drop ([Compound nouns](../NOUNS.md#compound-nouns)); **·** between them: words that stay apart ([When two phrases meet](../SENTENCES.md#when-two-phrases-meet)) · 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked · 🚩 with (UniDic) = the accent of this name comes only from UniDic, a dictionary made for computer programs, so it still has to be checked · — nothing in the sources · **/** between two accents: both are right, so use the first one, unless a note says when each is used · “8: page” = the number and what it counts (八ページ) · “as an adverb” = only when the word stands alone before a verb: 明日行く, not 明日は. The dictionaries after an accent are the ones that print it. “～⁠半: NotOrange” = NotOrange prints this accent for ～⁠半, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. “新⁠明⁠解 rule 38” = a rule in the accent dictionary 新⁠明⁠解日本語アクセント辞典. NotOrange = other books and guides, see [Sources](../SOURCES.md).
+**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked; the small line under it shows the words that it is made of or comes from, each with its own accent; **+** between them: together they are one word (勉強 + ～⁠中), which mostly has only one drop ([Compound nouns](../NOUNS.md#compound-nouns)); **·** between them: words that stay apart ([When two phrases meet](../SENTENCES.md#when-two-phrases-meet))
+- 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked
+- (UniDic) = the accent of a name, from UniDic, a dictionary made for computer programs
+- — nothing in the sources
+- **/** between two accents: both are right, so use the first one, unless a note says when each is used
+- “8: page” = the number and what it counts (八ページ)
+- “as an adverb” = only when the word stands alone before a verb: 明日行く, not 明日は.
+- The dictionaries after an accent are the ones that print it.
+- “～⁠半: NotOrange” = NotOrange prints this accent for ～⁠半, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “新⁠明⁠解 rule 38” = a rule in the accent dictionary 新⁠明⁠解日本語アクセント辞典.
+- NotOrange, UniDic = other books and guides, see [Sources](../SOURCES.md).
+
+</details>
 
 ## ら (95)
 
@@ -21,7 +48,7 @@
 | 来週 | らいしゅう￣ (all four) | next week | [Prefixes](../PREFIXES.md#p0475) |
 | 来場 | らいじょう￣ (all four) | attendance | - |
 | ライス | ラ＼イス (all four) | rice (esp. when served on a plate) | - |
-| ライター | ラ＼イター (all four) / ラ⁠イ⁠タ⁠ー⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | ラ＼イター: lighter / writer<br>ライター￣: writer | - |
+| ライター | ラ＼イター (all four) / ラ⁠イ⁠タ⁠ー⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | ラ＼イター: lighter / writer<br>ライター￣: writer | [Accent by use](../ACCENT-BY-USE.md#u0922) |
 | ライダー | ラ＼イダー (all four) | rider (of a motorcycle, horse, etc.) | - |
 | ライト | ラ＼イト (all four) | light / light (colour, food, comedy, etc.) / right / right field; right fielder | - |
 | ライトアップ | ライトア＼ップ (all four) | lighting up; illumination; floodlighting | [Suffixes](../SUFFIXES.md#s0119) |
@@ -41,7 +68,7 @@
 | ラインナップ | ラインナ＼ップ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | line-up (of players, products, etc.) | - |
 | ラウンジ | ラ＼ウンジ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ラ⁠ウ⁠ン⁠ジ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | lounge / hostess club | [Several are right](DICTIONARIES-DISAGREE.md#d22) |
 | ラウンド | ラウンド￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ラ⁠＼⁠ウ⁠ン⁠ド (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | round (table, collar, etc.) / round | [Several are right](DICTIONARIES-DISAGREE.md#d55) |
-| 楽 | らく＼ (all four) / ら⁠＼⁠く (all four) | らく＼: comfort; ease; relief / easy; simple; without trouble<br>ら＼く: final day (of a tournament) / raku pottery | [Accent by use](../ACCENT-BY-USE.md#u0262) |
+| 楽 | らく＼ (all four) / ら⁠＼⁠く (all four) | らく＼: comfort; ease; relief / easy; simple; without trouble<br>ら＼く: final day (of a tournament) / raku pottery | [Honorifics](../HONORIFICS.md#h0122) · [Accent by use](../ACCENT-BY-USE.md#u0262) |
 | 楽園 | らくえん￣ (all four) | paradise; Eden | - |
 | 落書き | らくがき￣ (all four) | scrawl; scribble; graffiti | [Suffixes](../SUFFIXES.md#s0243) |
 | 落語 | らくご￣ (all four) | rakugo; traditional Japanese comic storytelling | [Nouns](../NOUNS.md#c) |
@@ -53,7 +80,7 @@
 | 楽ちん | らくちん￣ (三⁠省⁠堂, 新⁠明⁠解) | easy-peasy; easy; simple / pleasant; comfortable; comfy | - |
 | 楽天 | 🚩 らくてん (REVIEW ACCENT) | Rakuten (Japanese Internet and information conglomerate) | [Names](../NAMES.md#co) |
 | 楽にする | 🚩 らくにする (REVIEW ACCENT)<br><sub>楽 ら⁠く⁠＼ (all four) · する す⁠る⁠￣ (all four)</sub> | to relax; to make oneself comfortable | [Forms of する](VERB-FORMS.md#f1) |
-| 楽々 | らくら＼く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ら⁠く⁠ら⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | comfortably; easily | [Several are right](DICTIONARIES-DISAGREE.md#d405) |
+| 楽々 | らくら＼く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ら⁠く⁠ら⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | comfortably; easily | [Several are right](DICTIONARIES-DISAGREE.md#d403) |
 | ラグビー | ラ＼グビー (all four) | rugby | - |
 | ラケット | ラケ＼ット (all four) / ラ⁠＼⁠ケ⁠ッ⁠ト (大⁠辞⁠泉 2nd) | racket; paddle (in table-tennis) | - |
 | らしき | 🚩 らしき (REVIEW ACCENT)<br><sub>form of らしい ら⁠し⁠＼⁠い (NHK)</sub> | -ish; -like; resembling | [Nouns](../NOUNS.md#n29) |
@@ -83,8 +110,8 @@
 | ラブライブ | 🚩 ラブライブ (REVIEW ACCENT) | Love Live! (TV program) | - |
 | ラブラブ | ラブラブ￣ (三⁠省⁠堂) / ラ⁠＼⁠ブ⁠ラ⁠ブ (三⁠省⁠堂) | lovey-dovey; head-over-heels in love<br>ラブラブ￣: as a noun, or with だ or な<br>ラ＼ブラブ: with する | [Accent by use](../ACCENT-BY-USE.md#u0199) |
 | ラブリー | ラ＼ブリー (三⁠省⁠堂) | lovely | - |
-| ラブレター | ラブレ＼ター (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ラ⁠ブ⁠＼⁠レ⁠タ⁠ー (大⁠辞⁠泉) | love letter | [Several are right](DICTIONARIES-DISAGREE.md#d421) |
-| ラベル | ラ＼ベル (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ラ⁠ベ⁠ル⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | label | [Several are right](DICTIONARIES-DISAGREE.md#d419) |
+| ラブレター | ラブレ＼ター (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ラ⁠ブ⁠＼⁠レ⁠タ⁠ー (大⁠辞⁠泉) | love letter | [Several are right](DICTIONARIES-DISAGREE.md#d419) |
+| ラベル | ラ＼ベル (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ラ⁠ベ⁠ル⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | label | [Several are right](DICTIONARIES-DISAGREE.md#d417) |
 | ラム | ラ＼ム (all four) | lamb / lamb (meat) / rum | - |
 | ラムネ | ラムネ￣ (all four) | ramune; type of lemon soda sold in a Codd-neck bottle / compressed tablet candy; glucose tablet | - |
 | ラメ | ラ＼メ (all four) / ラ⁠メ⁠￣ (大⁠辞⁠泉 2nd) | lamé (cloth made from gold or silver thread) | - |
@@ -99,13 +126,13 @@
 | ランダム | ラ＼ンダム (all four) | random / random sampling | - |
 | ランチ | ラ＼ンチ (all four) | lunch / (Western-style) single-plate lunch set | - |
 | ランド | 🚩 ラ＼ンド (大⁠辞⁠林) | land | - |
-| ランドセル | ランド＼セル (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ラ⁠ン⁠ド⁠セ⁠＼⁠ル (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | randoseru; firm-sided leather (or synthetic leather) backpack used by elementary school children | [Several are right](DICTIONARIES-DISAGREE.md#d221) |
+| ランドセル | ランド＼セル (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ラ⁠ン⁠ド⁠セ⁠＼⁠ル (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | randoseru; firm-sided leather (or synthetic leather) backpack used by elementary school children | [Several are right](DICTIONARIES-DISAGREE.md#d220) |
 | ランナー | ラ＼ンナー (all four) | runner | - |
 | 乱入 | らんにゅう￣ (all four) | intrusion; bursting into; barging into | - |
 | ランニング | ランニング￣ (all four) | running / tank top (worn as an undergarment or sportswear) | - |
 | ランプ <sub>also written 洋灯, 洋燈</sub> | ラ＼ンプ (all four) | lamp; light | - |
 | 乱暴 | らんぼう￣ (all four) | violence; assault; rowdiness / rough (handling, language, etc.) | - |
-| ランボルギーニ | 🚩 ラ⁠ン⁠ボ⁠ル⁠ギ⁠＼⁠ー⁠ニ (UniDic) | Lamborghini (car company) | [Names](../NAMES.md#co) |
+| ランボルギーニ | ラ⁠ン⁠ボ⁠ル⁠ギ⁠＼⁠ー⁠ニ (UniDic) | Lamborghini (car company) | [Names](../NAMES.md#co) |
 | ランボー | 🚩 ランボー (REVIEW ACCENT) | title of a film or series | - |
 | ラーメン | ラ＼ーメン (all four) | ramen; Chinese-style noodles | - |
 | ラーメン屋 | 🚩 ラーメンや (REVIEW ACCENT)<br><sub>ラーメン ラ⁠＼⁠ー⁠メ⁠ン (all four) + ～⁠屋 や⁠￣ (NHK, NotOrange)</sub> | ramen restaurant; noodle restaurant | [Suffixes](../SUFFIXES.md#s0002) |
@@ -123,7 +150,7 @@
 | リアル | リ＼アル (all four) | real; realistic; true to life / serious; non-joking; earnest | - |
 | リアルタイム | リアルタ＼イム (all four) | real time | - |
 | 利益 <sub>りえき</sub> | り＼えき (all four) | profit; gains / benefit; advantage; good | - |
-| リオ | 🚩 リ＼オ (UniDic) | place name | [Names](../NAMES.md#c) |
+| リオ | リ＼オ (UniDic) | place name | [Names](../NAMES.md#b) |
 | 理科 <sub>りか</sub> | り＼か (all four) | science (natural sciences and related fields, incl. mathematics, engineering, medicine, etc.) / faculties of science, engineering, medicine, etc. (at a university) | - |
 | 理解 <sub>りかい</sub> | り＼かい (all four) | understanding; comprehension / sympathy | - |
 | 利害 <sub>りがい</sub> | り＼がい (all four) | advantages and disadvantages | [Nouns](../NOUNS.md#d) |
@@ -139,7 +166,7 @@
 | 離婚 | りこん￣ (all four) | divorce | - |
 | リコーダー | リコーダー￣ (all four) / リ⁠コ⁠＼⁠ー⁠ダ⁠ー (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | recorder (musical instrument) | - |
 | リサイクル | リサ＼イクル (all four) | recycling | - |
-| リサイクルショップ | リ⁠サ⁠イ⁠ク⁠ル⁠シ⁠ョ⁠＼⁠ッ⁠プ (三⁠省⁠堂) | second-hand shop; recycle shop | - |
+| リサイクルショップ | リ⁠サ⁠イ⁠ク⁠ル⁠シ⁠ョ⁠＼⁠ッ⁠プ (三⁠省⁠堂) | second-hand shop; recycle shop | [Suffixes](../SUFFIXES.md#s2425) |
 | リサーチ | リサ＼ーチ (all four) | research | - |
 | 利子 <sub>りし</sub> | り＼し (all four) | interest (on a deposit, loan, etc.) | - |
 | 理事 <sub>りじ</sub> | り＼じ (all four) | director; trustee | - |
@@ -161,7 +188,7 @@
 | 立候補 <sub>りっこうほ</sub> | りっこ＼うほ (all four) | candidacy; standing as a candidate | - |
 | 立体 | りったい￣ (all four) | solid body; three-dimensional object / multi-storey car park | - |
 | リッチ | リ＼ッチ (all four) | rich; wealthy; affluent / rich (flavour) | - |
-| 立地 | りっち￣ (all four) | choosing a site (e.g. for industry) / standpoint; position | - |
+| 立地 | りっち￣ (all four) | choosing a site (e.g. for industry) / standpoint; position | [Same kana](SAME-SOUND.md#k135) |
 | リットル | リットル￣ (all four) | litre; liter | [Counters](../COUNTERS.md#c0583) |
 | 立派 | りっぱ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | splendid; fine; handsome / praiseworthy; creditable; worthy | [Honorifics](../HONORIFICS.md#h1795) |
 | リップ | リ＼ップ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | lip / lip balm; lip salve; chapstick | - |
@@ -188,7 +215,7 @@
 | リポーター | リポーター￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / リ⁠ポ⁠＼⁠ー⁠タ⁠ー (NHK 2nd, 新⁠明⁠解 2nd) | reporter | - |
 | リポート | リポ＼ート (NHK, 三⁠省⁠堂, 新⁠明⁠解) / リ⁠ポ⁠ー⁠ト⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | report; paper / reportage | - |
 | リメイク | リメ＼イク (三⁠省⁠堂, 新⁠明⁠解)<br>people also say リ⁠メ⁠＼⁠ー⁠ク (NHK) | remake | - |
-| 裏面 | りめん￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / り⁠＼⁠め⁠ん (NHK 2nd, 新⁠明⁠解) | back (side); reverse / the inside; background | [Several are right](DICTIONARIES-DISAGREE.md#d224) |
+| 裏面 | りめん￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / り⁠＼⁠め⁠ん (NHK 2nd, 新⁠明⁠解) | back (side); reverse / the inside; background | [Several are right](DICTIONARIES-DISAGREE.md#d223) |
 | リモコン | リモコン￣ (all four) | remote control; remote operation / remote control (device); remote | [Suffixes](../SUFFIXES.md#s1310) |
 | リモート | リモート￣ (三⁠省⁠堂) | remote (work, device, etc.) | - |
 | 略 | りゃく＼ (all four) / り⁠ゃ⁠＼⁠く (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | abbreviation; omission / outline; gist | [Nouns](../NOUNS.md#a) |
@@ -197,7 +224,7 @@
 | 留意 | りゅ＼うい (all four) / り⁠ゅ⁠う⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | heeding; paying attention | - |
 | 竜王 <sub>りゅうおう</sub> | りゅうお＼う (all four) | Dragon King / promoted rook | [Nouns](../NOUNS.md#c) |
 | 留学 | りゅうがく￣ (all four) | studying abroad / (temporarily) studying at another school (to learn a specific skill) | - |
-| 留学生 <sub>りゅうがくせい</sub> | り⁠ゅ⁠う⁠が⁠く⁠＼⁠せ⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / り⁠ゅ⁠う⁠が⁠＼⁠く⁠せ⁠い (NHK, 新⁠明⁠解 2nd) | overseas student; exchange student | [Several are right](DICTIONARIES-DISAGREE.md#d624) |
+| 留学生 <sub>りゅうがくせい</sub> | り⁠ゅ⁠う⁠が⁠く⁠＼⁠せ⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / り⁠ゅ⁠う⁠が⁠＼⁠く⁠せ⁠い (NHK, 新⁠明⁠解 2nd) | overseas student; exchange student | [Several are right](DICTIONARIES-DISAGREE.md#d622) |
 | 流血 | りゅうけつ￣ (all four) | bloodshed | - |
 | 流行 | りゅうこう￣ (all four) | fashion; trend; vogue / prevalence (of a disease); epidemic | - |
 | 粒子 <sub>りゅうし</sub> | りゅ＼うし (all four) | particle; grain | - |
@@ -223,7 +250,7 @@
 | 漁師 <sub>りょうし</sub> | りょ＼うし (all four) | fisherman | - |
 | 両者 <sub>りょうしゃ</sub> | りょ＼うしゃ (all four) | pair; the two; both persons | [Counters](../COUNTERS.md#c0185) |
 | 領収書 | り⁠ょ⁠う⁠し⁠ゅ⁠う⁠し⁠ょ⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / り⁠ょ⁠う⁠し⁠ゅ⁠う⁠し⁠ょ⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | formal receipt (of payment; oft. hand-written) | [Suffixes](../SUFFIXES.md#s1458) · [Several are right](DICTIONARIES-DISAGREE.md#d167) |
-| 了承 | りょうしょう￣ (all four) | acknowledgement; acknowledgment | [Honorifics](../HONORIFICS.md#q137) |
+| 了承 | りょうしょう￣ (all four) | acknowledgement; acknowledgment | [Honorifics](../HONORIFICS.md#q140) |
 | 両親 <sub>りょうしん</sub> | りょ＼うしん (all four) | parents; both parents | [Honorifics](../HONORIFICS.md#h1801) |
 | 良心 <sub>りょうしん</sub> | りょ＼うしん (all four) | conscience | - |
 | 良心的 | り⁠ょ⁠う⁠し⁠ん⁠て⁠き⁠￣ (all four) | conscientious; reasonable (e.g. price) | - |
@@ -232,7 +259,7 @@
 | 領土 <sub>りょうど</sub> | りょ＼うど (all four) | territory; domain; dominion | - |
 | 両方 | りょうほ＼う (all four) / り⁠ょ⁠う⁠ほ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | both; both sides; both parties | - |
 | 両方とも | 🚩 りょうほうとも (REVIEW ACCENT)<br><sub>両方 り⁠ょ⁠う⁠ほ⁠＼⁠う (all four); とも stays low after the drop</sub> | the two; both | [Nouns](../NOUNS.md#k) |
-| 両面 | りょうめん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / り⁠ょ⁠う⁠め⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | both sides; two sides; double-sided | [Counters](../COUNTERS.md#c0465) · [Several are right](DICTIONARIES-DISAGREE.md#d625) |
+| 両面 | りょうめん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / り⁠ょ⁠う⁠め⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | both sides; two sides; double-sided | [Counters](../COUNTERS.md#c0465) · [Several are right](DICTIONARIES-DISAGREE.md#d623) |
 | 療養 | りょうよう￣ (all four) | recuperation; medical treatment | - |
 | 料理 <sub>りょうり</sub> | りょ＼うり (all four) | cooking; cookery; cuisine / dealing with (skillfully) | [Nouns](../NOUNS.md#i) |
 | 両立 | りょうりつ￣ (all four) | compatibility; coexistence | - |
@@ -245,12 +272,12 @@
 | 利用 | りよう￣ (all four) | use; utilization; utilisation | - |
 | 利用者 <sub>りようしゃ</sub> | りよ＼うしゃ (NHK, 新⁠明⁠解) | user; end-user; consumer | - |
 | リラックス | リラ＼ックス (all four) | relaxing; relaxation | - |
-| リラックマ | 🚩 リラ＼ックマ (UniDic) | Rilakkuma | [Names](../NAMES.md#ch) |
+| リラックマ | リラ＼ックマ (UniDic) | Rilakkuma | [Names](../NAMES.md#ch) |
 | 離陸 | りりく￣ (all four) | takeoff | - |
 | 凛々しい <sub>りりしい</sub> | りりし＼い (all four) | gallant; manly; brave | [like うまい](ADJECTIVE-FORMS.md#m1) |
 | リリース | リリ＼ース (NHK, 三⁠省⁠堂, 新⁠明⁠解) | release (of a film, product, etc.) / release; liberation; setting free | - |
 | 履歴 | りれき￣ (all four) | personal history; background; career / log; record; history | - |
-| 履歴書 | りれきしょ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / り⁠れ⁠き⁠し⁠ょ⁠＼ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) | personal history document | [Several are right](DICTIONARIES-DISAGREE.md#d362) |
+| 履歴書 | りれきしょ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / り⁠れ⁠き⁠し⁠ょ⁠＼ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) | personal history document | [Several are right](DICTIONARIES-DISAGREE.md#d360) |
 | 理論 | り＼ろん (all four) / り⁠ろ⁠ん⁠￣ (大⁠辞⁠泉 2nd) | theory | - |
 | リン・りん <sub>also written 燐</sub> | リ＼ン (all four)<br>🚩 リン (REVIEW ACCENT) | リ＼ン: phosphorus (P)<br>リン: ring (sound); ding | - |
 | 凛・凜 | り＼ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / り⁠ん⁠￣ (大⁠辞⁠泉 2nd) | cold; frigid; bracing / dignified; distinguished; refined | - |
@@ -286,11 +313,11 @@
 | 類似 | るいじ￣ (all four) | resemblance; similarity; likeness | - |
 | ルイボス | ルイボス￣ (大⁠辞⁠泉) / ル⁠＼⁠イ⁠ボ⁠ス (大⁠辞⁠泉 2nd) | rooibos (Aspalathus linearis); redbush | - |
 | ルクセンブルク | ル⁠ク⁠セ⁠ン⁠ブ⁠＼⁠ル⁠ク (NHK, 大⁠辞⁠泉) | Luxembourg | - |
-| 留守 <sub>るす</sub> | る＼す (all four) | absence; being away from home / house-sitting; house-sitter | - |
+| 留守 <sub>るす</sub> | る＼す (all four) | absence; being away from home / house-sitting; house-sitter | [Honorifics](../HONORIFICS.md#h0895) |
 | 留守電 | るすでん￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | answering machine; answerphone | - |
-| 留守番 | るすばん￣ (all four) | care-taking; house-sitting / caretaker; house-sitter | [Suffixes](../SUFFIXES.md#s2031) |
+| 留守番 | るすばん￣ (all four) | care-taking; house-sitting / caretaker; house-sitter | [Honorifics](../HONORIFICS.md#h0897) · [Suffixes](../SUFFIXES.md#s2031) |
 | ルックス | ルックス￣ (all four) / ル⁠＼⁠ッ⁠ク⁠ス (新⁠明⁠解 2nd) | looks | - |
-| ルミネ | 🚩 ル＼ミネ (UniDic) | name of a shop | [Names](../NAMES.md#co) |
+| ルミネ | ル＼ミネ (UniDic) | name of a shop | [Names](../NAMES.md#co) |
 | ルンバ | ル＼ンバ (all four) | rumba | - |
 | ルー | ル＼ー (all four) | roux / (Japanese) curry sauce | - |
 | ルーチン | ル＼ーチン (all four) | routine; routine duties; routine work | - |
@@ -343,11 +370,11 @@
 | 歴史的 | れきしてき￣ (all four) | historical; traditional / historic | - |
 | 歴代 | れき＼だい (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / れ⁠き⁠だ⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | successive generations | [Several are right](DICTIONARIES-DISAGREE.md#d130) |
 | レギュラー | レ＼ギュラー (all four) / レ⁠ギ⁠ュ⁠ラ⁠ー⁠￣ (大⁠辞⁠泉 2nd) | regular; standard / regular player (on a team) | - |
-| レクサス | 🚩 レ＼クサス (UniDic) | Lexus | [Names](../NAMES.md#co) |
+| レクサス | レ＼クサス (UniDic) | Lexus | [Names](../NAMES.md#co) |
 | レゲエ | レゲエ￣ (all four) / レ⁠＼⁠ゲ⁠エ (NHK 2nd, 新⁠明⁠解 2nd) | reggae *(music)* | - |
-| レコーダー | レコ＼ーダー (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / レ⁠コ⁠ー⁠ダ⁠ー⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | recorder (e.g. tape recorder, time recorder) / recorder (musical instrument) | [Several are right](DICTIONARIES-DISAGREE.md#d379) |
+| レコーダー | レコ＼ーダー (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / レ⁠コ⁠ー⁠ダ⁠ー⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | recorder (e.g. tape recorder, time recorder) / recorder (musical instrument) | [Several are right](DICTIONARIES-DISAGREE.md#d377) |
 | レコード | レコ＼ード (all four) / レ⁠＼⁠コ⁠ー⁠ド (NHK 2nd, 大⁠辞⁠泉 2nd) | (phonograph) record / record (esp. in sports) | - |
-| レゴ | 🚩 レ＼ゴ (UniDic) | Lego | [Names](../NAMES.md#co) |
+| レゴ | レ＼ゴ (UniDic) | Lego | [Names](../NAMES.md#co) |
 | レザー | レ＼ザー (all four) | leather / leathercloth | - |
 | レシピ | レ＼シピ (all four) | recipe / (medical) prescription | - |
 | レシート | レシ＼ート (all four) / レ⁠シ⁠ー⁠ト⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | receipt; cash-register slip | - |
@@ -445,7 +472,7 @@
 | 浪費 | ろうひ￣ (all four) / ろ⁠＼⁠う⁠ひ (新⁠明⁠解 2nd) | waste; extravagance | - |
 | 労力 <sub>ろうりょく</sub> | ろ＼うりょく (all four) | labour; labor; effort | - |
 | ろく <sub>also written 碌, 陸</sub> | ろく￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | satisfactory; decent; good | - |
-| 六 | ろく＼ (all four) | six; 6 | [Counters](../COUNTERS.md#q26) |
+| 六 | ろく＼ (all four) | six; 6 | [Counters](../COUNTERS.md#q26) · [Same kana](SAME-SOUND.md#k90) |
 | 六位 <sub>ろくい</sub> | ろく＼い (NHK) | 6: rank; place (e.g. first place) / decimal place | [Counters (～位)](../COUNTERS.md#c0012) |
 | 六ウォン <sub>ろくウォン</sub> | ろくウォ＼ン (NHK) | 6: won (currency of North Korea and South Korea) | [Counters (～ウォン)](../COUNTERS.md#c0587) |
 | 六円 | ろくえん￣ (NHK) / ろ⁠く⁠＼⁠え⁠ん (NHK 2nd) | 6: yen (currency of Japan) | [Counters (～円)](../COUNTERS.md#c0548) |
@@ -556,7 +583,7 @@
 | 露骨 | ろこつ￣ (all four) | open; unconcealed; undisguised / broad; lewd; indecent | - |
 | ロゴ | ロ＼ゴ (all four) / ロ⁠ゴ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | logo / Logo (programming language) | - |
 | ロサンゼルス <sub>also written 羅府</sub> | ロサンゼ＼ルス (NHK, 大⁠辞⁠泉) | Los Angeles | - |
-| ロシア | ロ＼シア (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | Russia | [Names](../NAMES.md#c) |
+| ロシア | ロ＼シア (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | Russia | [Names](../NAMES.md#b) |
 | ロシア人 <sub>ロシアじん</sub> | ロシア＼じん (NHK) | Russian person | - |
 | 露出 | ろしゅつ￣ (all four) | exposure; laying bare / (media) exposure | - |
 | 路地 <sub>ろじ</sub> | ろ＼じ (all four) | alley; alleyway; lane / path through a gate or garden | - |
@@ -580,7 +607,7 @@
 | 六曲 | ろっきょく＼ (NHK) / ろ⁠＼⁠っ⁠き⁠ょ⁠く (NHK 2nd) | 6: composition; piece of music; song | [Counters](../COUNTERS.md#c0088) |
 | 六切れ <sub>ろっきれ</sub> | ろ＼っきれ (NHK) | 6: counter for scraps, pieces, etc. | [Counters](../COUNTERS.md#c0091) |
 | 六キロ <sub>ろっキロ</sub> | ろ＼っキロ (NHK) | 6: kilogram; kilogramme / kilometre; kilometer | [Counters](../COUNTERS.md#c0562) |
-| ロッキー | 🚩 ロ＼ッキー (UniDic) | place name | [Names](../NAMES.md#c) |
+| ロッキー | ロ＼ッキー (UniDic) | place name | [Names](../NAMES.md#b) |
 | ロック | ロ＼ック (all four) | lock / lock (in rugby); lock forward / rock (music) / rock; boulder; stone | - |
 | ロックオン | ロックオ＼ン (三⁠省⁠堂) | locking on (to a target, esp. by radar) | - |
 | 六口 | ろっくち＼ (NHK) / ろ⁠＼⁠っ⁠く⁠ち (NHK 2nd) | 6: counter for mouthfuls, shares (of money) and stove burners | [Counters](../COUNTERS.md#c0106) |
@@ -591,7 +618,7 @@
 | 六個 <sub>ろっこ</sub> | ろ＼っこ (NHK) | 6: counter for (small) things or pieces / counter for years (of age difference) | [Counters](../COUNTERS.md#c0127) |
 | 六校 <sub>ろっこう</sub> | ろ＼っこう (NHK) | 6: school | [Counters](../COUNTERS.md#c0129) |
 | 肋骨 | ろっこつ￣ (all four) | rib / frame (of a ship) | - |
-| ロッテ | 🚩 ロ＼ッテ (UniDic) | Lotte (Japanese-Korean confection company) | [Names](../NAMES.md#co) |
+| ロッテ | ロ＼ッテ (UniDic) | Lotte (Japanese-Korean confection company) | [Names](../NAMES.md#co) |
 | 六敗 | ろっぱい￣ (NHK) / ろ⁠く⁠は⁠い⁠￣ (NHK also) | 6: counter for losses | [Counters](../COUNTERS.md#c0362) |
 | 六杯 <sub>ろっぱい</sub> | ろ＼っぱい (NHK) / ろ⁠く⁠＼⁠は⁠い (NHK also) | 6: counter for cupfuls, bowlfuls, spoonfuls, etc. / counter for octopuses and squid | [Counters](../COUNTERS.md#c0361) |
 | 六拍 | ろっぱく＼ (NHK) / ろ⁠く⁠＼⁠は⁠く (NHK also) | 6: beat / mora | [Counters](../COUNTERS.md#c0365) |
@@ -605,7 +632,7 @@
 | 六歩 <sub>ろっぽ</sub> | ろ＼っぽ (NHK) | 6: counter for steps | [Counters](../COUNTERS.md#c0441) |
 | 六本 <sub>ろっぽん</sub> | ろ＼っぽん (NHK) / ろ⁠く⁠＼⁠ほ⁠ん (NHK also) | six (long cylindrical things) | [Counters](../COUNTERS.md#c0446) |
 | 六本木 | ろっぽんぎ￣ (NHK) | place name | [Names](../NAMES.md#a) |
-| 露天風呂 | ろてんぶ＼ろ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ろ⁠て⁠ん⁠ぶ⁠ろ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | open-air bath; rotenburo; rotemburo | - |
+| 露天風呂 | ろてんぶ＼ろ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ろ⁠て⁠ん⁠ぶ⁠ろ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | open-air bath; rotenburo; rotemburo | [Suffixes](../SUFFIXES.md#s2438) |
 | ロト | 🚩 ロト (REVIEW ACCENT) | lottery; lotto | - |
 | ロビー | ロ＼ビー (all four) | lobby; lounge | - |
 | ロフト | ロフト￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ロ⁠＼⁠フ⁠ト (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | loft | [Several are right](DICTIONARIES-DISAGREE.md#d152) |
@@ -614,15 +641,15 @@
 | ロマン <sub>also written 浪漫</sub> | ロ＼マン (all four) | (nigh) impossible dream / romance (e.g. Arthurian romances) | - |
 | ロマンチック | ロマンチ＼ック (all four) | romantic | [Suffixes](../SUFFIXES.md#s1755) |
 | ロリコン | ロリコン￣ (三⁠省⁠堂, 新⁠明⁠解) | lolicon | - |
-| ロレックス | 🚩 ロレ＼ックス (UniDic) | Rolex | [Names](../NAMES.md#co) |
+| ロレックス | ロレ＼ックス (UniDic) | Rolex | [Names](../NAMES.md#co) |
 | ロン | ロ＼ン (大⁠辞⁠泉) | winning by picking up a discarded tile | - |
 | 論 <sub>ろん</sub> | ろ＼ん (all four) | argument; discussion; dispute / theory (e.g. of evolution); doctrine | - |
 | ロング | ロ＼ング (all four) | long | - |
 | ロングコート | 🚩 ロングコート (REVIEW ACCENT)<br><sub>ロング ロ⁠＼⁠ン⁠グ (all four) + コート コ⁠＼⁠ー⁠ト (all four)</sub> | long coat; full-length coat | - |
-| ロン毛 | ロンげ￣ (三⁠省⁠堂) | long hair (usu. of a man) | - |
-| 論じる | ろんじる￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ろ⁠ん⁠じ⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | to discuss; to talk about / to argue; to dispute | [like 漬ける](VERB-FORMS.md#m1) / [信じる](VERB-FORMS.md#f184) · [Several are right](DICTIONARIES-DISAGREE.md#d644) |
+| ロン毛 | ロンげ￣ (三⁠省⁠堂) | long hair (usu. of a man) | [Suffixes](../SUFFIXES.md#s2435) |
+| 論じる | ろんじる￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ろ⁠ん⁠じ⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | to discuss; to talk about / to argue; to dispute | [like 漬ける](VERB-FORMS.md#m1) / [信じる](VERB-FORMS.md#f184) · [Several are right](DICTIONARIES-DISAGREE.md#d642) |
 | 論争 | ろんそう￣ (all four) | dispute; controversy; debate | - |
-| ロンドン | ロ＼ンドン (NHK, 大⁠辞⁠泉) | London (UK) | [Names](../NAMES.md#c) |
+| ロンドン | ロ＼ンドン (NHK, 大⁠辞⁠泉) | London (UK) | [Names](../NAMES.md#b) |
 | 論文 | ろんぶん￣ (all four) | thesis; essay; treatise | - |
 | 論理 <sub>ろんり</sub> | ろ＼んり (all four) | logic | - |
 | 論理的 | ろんりてき￣ (all four) | logical | - |
@@ -631,11 +658,11 @@
 | ローション | ロ＼ーション (all four) | lotion / sexual lubricant | - |
 | ローストビーフ | ロ⁠ー⁠ス⁠ト⁠ビ⁠＼⁠ー⁠フ (all four) | roast beef | - |
 | ローズ | ロ＼ーズ (all four) | rose | - |
-| ローソン | 🚩 ロ＼ーソン (UniDic) | Lawson (convenience store) | [Names](../NAMES.md#co) |
+| ローソン | ロ＼ーソン (UniDic) | Lawson (convenience store) | [Names](../NAMES.md#co) |
 | ロード | ロ＼ード (NHK, 三⁠省⁠堂) | road / load / loading (a program or data into memory) | - |
 | ロープ | ロ＼ープ (all four) | rope | - |
 | ロープウェイ | ロープウェ＼イ (三⁠省⁠堂)<br>people also say ロ⁠ー⁠プ⁠ウ⁠エ⁠＼⁠ー (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | ropeway; cableway; aerial lift | - |
-| ローマ | ロ＼ーマ (all four) | Rome | [Names](../NAMES.md#c) |
+| ローマ | ロ＼ーマ (all four) | Rome | [Names](../NAMES.md#b) |
 | ローラー | ロ＼ーラー (all four) / ロ⁠ー⁠ラ⁠ー⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | roller | - |
 | ローリング | ローリング￣ (all four) | rolling (of a ship, etc.) / rolling (start, plan, etc.) | - |
 | ロール | ロ＼ール (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ロ⁠ー⁠ル⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) | ロ＼ール: roll; rolling up / (bread) roll / role<br>ロール￣: roll; rolling up / (bread) roll | [Accent by use](../ACCENT-BY-USE.md#u0909) |
@@ -656,4 +683,4 @@ Endings, particles, counters and other parts that begin with ら, り, る, れ,
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-<sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典; number words: NHK’s counting tables; family names: namegen. Meanings: JMdict; what a counter counts: JMdict and Tofugu.</sub>
+<sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典; number words: NHK’s counting tables; names: UniDic. Meanings: JMdict; what a counter counts: JMdict and Tofugu.</sub>

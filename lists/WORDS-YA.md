@@ -4,11 +4,40 @@
 
 [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · **や** · [ら](WORDS-RA.md) · [わ](WORDS-WA.md) · [⬅ Back to the front page](../README.md) · ❤️ [Support me](https://www.patreon.com/cw/salmon_enjoyer)
 
-818 words that begin with や, ゆ, よ: the pitch, the meaning, and the page of this guide where the word or its rule stands. Words with the same kana stand together. **Looking for one word?** Press Ctrl+F (⌘F on a Mac) and type it in kanji or in kana (numbers in kanji too: 四月, not 4月). For a form such as 行かない, 選べる, 高くて or 最高だった, look up 行く, 選ぶ, 高い or 最高. The link **Forms** in the last column shows the forms of the word. **like 飲む** shows the forms of a word that drops in the same places. **Forms of 飛ぶ** stands at words and phrases that end in a form of 飛ぶ. In the small line under a word, ～⁠屋 や⁠￣ says: words that end in ～⁠屋 are flat, and ～⁠時間 じ⁠＼⁠か⁠ん: words that end in ～⁠時間 drop after じ. All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives](../ADJECTIVES.md#auxiliaries) and [Nouns](../NOUNS.md#auxiliaries), and ね, よ, か, の and な at the end of a sentence on [Sentence pitch](../SENTENCES.md#ね-よ-か-の-and-な). Family names have [lists of their own](../NAMES.md#family-names). Endings, particles, counters and other word parts with these kana are [at the end of this page](#word-parts).
+818 words that begin with や, ゆ, よ: the pitch, the meaning, and the page of this guide where the word or its rule is. Words with the same kana are together.
+
+**To find one word,** press Ctrl+F (⌘F on a Mac) and type it in kanji or in kana (numbers in kanji too: 四月, not 4月). For a form such as 行かない, 選べる, 高くて or 最高だった, look up 行く, 選ぶ, 高い or 最高.
+
+- The link **Forms** in the last column shows the forms of the word.
+- **like 飲む** shows the forms of a word that drops in the same places.
+- **Forms of 飛ぶ** is the link for words and phrases that end in a form of 飛ぶ.
+- In the small line under a word, ～⁠屋 や⁠￣ says that words ending in ～⁠屋 are flat, and ～⁠時間 じ⁠＼⁠か⁠ん that words ending in ～⁠時間 drop after じ.
+
+All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives](../ADJECTIVES.md#auxiliaries) and [Nouns](../NOUNS.md#auxiliaries), and ね, よ, か, の and な at the end of a sentence on [Sentence pitch](../SENTENCES.md#ね-よ-か-の-and-な). Family names are on the page [Names](../NAMES.md#the-common-family-names). Endings, particles, counters and other word parts with these kana are [at the end of this page](#word-parts).
 
 **Jump to:** [や](#や-237) · [ゆ](#ゆ-160) · [よ](#よ-421) · [word parts](#word-parts)
 
-**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked; the small line under it shows the words that it is made of or comes from, each with its own accent; **+** between them: together they are one word (勉強 + ～⁠中), which mostly has only one drop ([Compound nouns](../NOUNS.md#compound-nouns)); **·** between them: words that stay apart ([When two phrases meet](../SENTENCES.md#when-two-phrases-meet)) · 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked · 🚩 with (UniDic) = the accent of this name comes only from UniDic, a dictionary made for computer programs, so it still has to be checked · — nothing in the sources · **/** between two accents: both are right, so use the first one, unless a note says when each is used · “8: page” = the number and what it counts (八ページ) · two ＼ in one accent (ゆ⁠め⁠＼⁠み⁠＼⁠る) = two parts, each with its own drop · — (…) in the meaning = JMdict has no English for this use of the word; the brackets say what the use is, mostly in the words of the dictionary · “as an adverb” = only when the word stands alone before a verb: 明日行く, not 明日は. The dictionaries after an accent are the ones that print it. “否や: all four” = all four print this accent for 否や, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. “新⁠明⁠解 rule 49” = a rule in the accent dictionary 新⁠明⁠解日本語アクセント辞典. NotOrange, namegen, kezi = other books and guides, see [Sources](../SOURCES.md).
+**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked; the small line under it shows the words that it is made of or comes from, each with its own accent; **+** between them: together they are one word (勉強 + ～⁠中), which mostly has only one drop ([Compound nouns](../NOUNS.md#compound-nouns)); **·** between them: words that stay apart ([When two phrases meet](../SENTENCES.md#when-two-phrases-meet))
+- 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked
+- (UniDic) = the accent of a name, from UniDic, a dictionary made for computer programs
+- — nothing in the sources
+- **/** between two accents: both are right, so use the first one, unless a note says when each is used
+- “8: page” = the number and what it counts (八ページ)
+- two ＼ in one accent (ゆ⁠め⁠＼⁠み⁠＼⁠る) = two parts, each with its own drop
+- — (…) in the meaning = JMdict has no English for this use of the word; the brackets say what the use is, mostly in the words of the dictionary
+- “as an adverb” = only when the word stands alone before a verb: 明日行く, not 明日は.
+- The dictionaries after an accent are the ones that print it.
+- “否や: all four” = all four print this accent for 否や, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “新⁠明⁠解 rule 49” = a rule in the accent dictionary 新⁠明⁠解日本語アクセント辞典.
+- NotOrange, UniDic, kezi = other books and guides, see [Sources](../SOURCES.md).
+
+</details>
 
 ## や (237)
 
@@ -22,7 +51,7 @@
 | 館 <sub>やかた; also read かん</sub> | やかた￣ (all four) | mansion; palace; manor house | - |
 | 屋形船 <sub>やかたぶね</sub> | やかたぶ＼ね (all four) | houseboat; pleasure boat (large, roofed) | [Nouns](../NOUNS.md#h) |
 | やかましい <sub>also written 喧しい</sub> | やかまし＼い (all four) | noisy; loud; clamorous / particular; fussy; fastidious | [Forms](ADJECTIVE-FORMS.md#f114) |
-| 輩 | やから￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠か⁠ら⁠＼ (NHK 2nd, 大⁠辞⁠泉) / や⁠＼⁠か⁠ら (NHK 3rd) | group; bunch; lot *(derogatory)* | [Several are right](DICTIONARIES-DISAGREE.md#d477) |
+| 輩 | やから￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠か⁠ら⁠＼ (NHK 2nd, 大⁠辞⁠泉) / や⁠＼⁠か⁠ら (NHK 3rd) | group; bunch; lot *(derogatory)* | [Several are right](DICTIONARIES-DISAGREE.md#d475) |
 | 夜間 <sub>やかん</sub> | や＼かん (all four) | night; nighttime | - |
 | 野外 | や＼がい (all four) / や⁠が⁠い⁠￣ (NHK 2nd) | outdoors; outside; open air / fields; outskirts; suburbs | - |
 | やがて | やがて￣ (all four) | before long; soon; shortly / almost; nearly | - |
@@ -41,16 +70,16 @@
 | 野球チーム | 🚩 やきゅうチーム (REVIEW ACCENT)<br><sub>野球 や⁠き⁠ゅ⁠う⁠￣ (all four) + チーム チ⁠＼⁠ー⁠ム (all four)</sub> | baseball team | - |
 | 野球部 | 🚩 やきゅうぶ (REVIEW ACCENT)<br><sub>野球 や⁠き⁠ゅ⁠う⁠￣ (all four) + ～⁠部 ＼⁠ぶ (NHK, 大⁠辞⁠泉, NotOrange)</sub> | baseball club (at a university, corporation, etc.) | [Suffixes](../SUFFIXES.md#s0087) |
 | ヤギ <sub>also written 山羊</sub> | ヤ＼ギ (all four) | goat | - |
-| 八木 | やぎ￣ (大⁠辞⁠泉, namegen) | family name | [Names](../NAMES.md#f) |
-| 役 | やく＼ (all four) | role; assignment; responsibility / position (of responsibility); post | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k14) |
-| 焼く | やく￣ (all four) | to burn / to roast; to broil; to grill | [Forms](VERB-FORMS.md#f159) · [Same kana](SAME-SOUND.md#k14) |
-| 約 <sub>やく</sub> | や＼く (all four) | approximately; about / promise; appointment; engagement | [Same kana](SAME-SOUND.md#k14) |
+| 八木 | やぎ￣ (UniDic, 大⁠辞⁠泉) | family name | [Names](../NAMES.md#f) |
+| 役 | やく＼ (all four) | role; assignment; responsibility / position (of responsibility); post | [Nouns](../NOUNS.md#a) · [Honorifics](../HONORIFICS.md#h0107) · [Same kana](SAME-SOUND.md#k17) |
+| 焼く | やく￣ (all four) | to burn / to roast; to broil; to grill | [Forms](VERB-FORMS.md#f159) · [Same kana](SAME-SOUND.md#k17) |
+| 約 <sub>やく</sub> | や＼く (all four) | approximately; about / promise; appointment; engagement | [Same kana](SAME-SOUND.md#k17) |
 | 役員 <sub>やくいん</sub> | やく＼いん (all four) | director; executive / officer; official; person in charge | - |
 | ヤクザ | ヤ＼クザ (all four) | (member of the) yakuza; gangster / hoodlum; racketeer; gambler | - |
 | 薬剤 | やく＼ざい (all four) / や⁠く⁠ざ⁠い⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | medicine; drug / chemical agent (e.g. pesticide, bleach, lubricant) | - |
 | 薬剤師 <sub>やくざいし</sub> | やくざ＼いし (all four) | pharmacist; chemist | - |
 | 役者 | やくしゃ￣ (all four) | actor; actress / man of wits; clever person | - |
-| 役所 | やくしょ＼ (all four) | government office; public office | [Nouns](../NOUNS.md#a) |
+| 役所 | やくしょ＼ (all four) | government office; public office | [Nouns](../NOUNS.md#a) · [Honorifics](../HONORIFICS.md#h0870) |
 | 薬草 | やくそう￣ (all four) | medicinal herb | - |
 | 約束 | やくそく￣ (all four) | promise; agreement; arrangement / appointment; engagement; date | [Honorifics](../HONORIFICS.md#h0872) |
 | 約束通り | 🚩 やくそくどおり (REVIEW ACCENT)<br><sub>約束 や⁠く⁠そ⁠く⁠￣ (all four) + ～⁠通り ど⁠＼⁠お⁠り (大⁠辞⁠泉, 三⁠省⁠堂)</sub> | as promised | [Suffixes](../SUFFIXES.md#s0648) |
@@ -65,9 +94,9 @@
 | 役場 | やくば＼ (all four) / や⁠く⁠ば⁠￣ (大⁠辞⁠泉 2nd) | town hall | [Nouns](../NOUNS.md#a) |
 | 薬品 | やくひん￣ (all four) | medicine; drug / chemical (agent); chemicals | - |
 | 薬物 | やく＼ぶつ (all four) / や⁠く⁠ぶ⁠つ⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | drug; medicine | - |
-| 薬味 | やくみ＼ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / や⁠く⁠み⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | condiment (e.g. grated or chopped topping such as daikon, wasabi, ginger, green onion, red pepper) | [Several are right](DICTIONARIES-DISAGREE.md#d260) |
+| 薬味 | やくみ＼ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / や⁠く⁠み⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | condiment (e.g. grated or chopped topping such as daikon, wasabi, ginger, green onion, red pepper) | [Several are right](DICTIONARIES-DISAGREE.md#d259) |
 | 役目 | やくめ＼ (all four) | duty; role; function | [Nouns](../NOUNS.md#a) · [Honorifics](../HONORIFICS.md#h0873) |
-| ヤクルト | 🚩 ヤク＼ルト (UniDic) | Yakult (probiotic drink) | [Names](../NAMES.md#co) |
+| ヤクルト | ヤク＼ルト (UniDic) | Yakult (probiotic drink) | [Names](../NAMES.md#co) |
 | 役割 | やくわり￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / や⁠く⁠わ⁠＼⁠り (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / や⁠く⁠わ⁠り⁠＼ (NHK 3rd, 新⁠明⁠解 3rd) | part; assigning (allotment of) parts | [Suffixes](../SUFFIXES.md#s0887) · [Several are right](DICTIONARIES-DISAGREE.md#d177) |
 | やけ <sub>also written 自棄</sub> | や＼け (all four) | desperation; despair; self-abandonment | - |
 | 夜景 | やけい￣ (all four) | night view; night skyline; nightscape | - |
@@ -76,27 +105,27 @@
 | やけに | や＼けに (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | awfully; frightfully; desperately / unusually; strangely; unaccountably | - |
 | 焼ける | やける￣ (all four) | to burn; to burn down / to be roasted; to be thoroughly cooked | [Forms](VERB-FORMS.md#f354) |
 | 夜行バス <sub>やこうバス</sub> | やこうバ＼ス (新⁠明⁠解) | overnight bus; night bus | [Prefixes](../PREFIXES.md#p0790) · [Suffixes](../SUFFIXES.md#s2018) |
-| 野菜 | やさい￣ (all four) | vegetable / marijuana; cannabis | - |
-| 矢先 | やさき￣ (NHK, 大⁠辞⁠泉 3rd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠＼⁠さ⁠き (大⁠辞⁠泉) / や⁠さ⁠き⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | arrowhead / target of a flying arrow | [Several are right](DICTIONARIES-DISAGREE.md#d513) |
-| 優しい | やさしい￣ (all four) / や⁠さ⁠し⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | tender; kind; gentle / not harmful; supportive | [Forms](ADJECTIVE-FORMS.md#f26) |
+| 野菜 | やさい￣ (all four) | vegetable / marijuana; cannabis | [Honorifics](../HONORIFICS.md#h0111) |
+| 矢先 | やさき￣ (NHK, 大⁠辞⁠泉 3rd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠＼⁠さ⁠き (大⁠辞⁠泉) / や⁠さ⁠き⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | arrowhead / target of a flying arrow | [Several are right](DICTIONARIES-DISAGREE.md#d511) |
+| 優しい | やさしい￣ (all four) / や⁠さ⁠し⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | tender; kind; gentle / not harmful; supportive | [Forms](ADJECTIVE-FORMS.md#f26) · [Honorifics](../HONORIFICS.md#h2172) |
 | 易しい | やさしい￣ (all four) / や⁠さ⁠し⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | easy; plain; simple | [like 甘い, うまい](ADJECTIVE-FORMS.md#m1) |
 | 優しくする | 🚩 やさしくする (REVIEW ACCENT)<br><sub>優しい や⁠さ⁠し⁠い⁠￣ (all four) · する す⁠る⁠￣ (all four)</sub> | to be kind to; to treat kindly | [Forms of する](VERB-FORMS.md#f1) |
 | 椰子・ヤシ | ヤ＼シ (all four) | palm tree (any tree of family Arecaceae) | - |
 | ヤシガニ <sub>also written 椰子蟹</sub> | ヤシガニ￣ (NHK) / ヤ⁠シ⁠＼⁠ガ⁠ニ (NHK 2nd) | coconut crab (Birgus latro) / horribly drawn animated TV-show | - |
-| 屋敷 | やしき＼ (all four) | residence; estate; grounds | [Nouns](../NOUNS.md#a) · [Prefixes](../PREFIXES.md#p0461) |
+| 屋敷 | やしき＼ (all four) | residence; estate; grounds | [Nouns](../NOUNS.md#a) · [Honorifics](../HONORIFICS.md#h0874) · [Prefixes](../PREFIXES.md#p0461) |
 | 養う | やしな＼う (all four) / や⁠し⁠な⁠う⁠￣ (NHK 2nd) | to support; to maintain; to provide for / to bring up; to raise; to rear | [Forms](VERB-FORMS.md#f714) |
 | ヤシの木 | 🚩 ヤシノキ (REVIEW ACCENT)<br><sub>ヤシ ヤ⁠＼⁠シ (all four) · 木 き⁠＼ (all four)</sub> | palm tree (any tree of family Arecaceae) | - |
-| 夜食 | やしょく￣ (all four) | supper; night meal; late-night snack | - |
+| 夜食 | やしょく￣ (all four) | supper; night meal; late-night snack | [Honorifics](../HONORIFICS.md#h0875) |
 | 社 <sub>やしろ; also read しゃ</sub> | や＼しろ (all four) / や⁠し⁠ろ⁠￣ (NHK 2nd) | (Shinto) shrine | - |
 | 野心 <sub>やしん</sub> | や＼しん (all four) | ambition; aspiration / sinister designs; treachery | - |
 | 野次馬 | やじうま￣ (all four) | curious onlookers; rubbernecks | - |
-| 矢島 | やじま￣ (namegen) | family name | [Names](../NAMES.md#f) |
+| 矢島 | やじま￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 矢印 <sub>やじるし</sub> | やじ＼るし (all four) | arrow (symbol) / (romantic) interest (for a certain person) | [Suffixes](../SUFFIXES.md#s1536) |
 | 野人 | やじん￣ (all four) | rustic; country bumpkin; countryfolk / ruffian; unrefined person | - |
 | やすい・易い | やす＼い (all four) | easy / likely to ...; have a tendency to ... | [Forms](ADJECTIVE-FORMS.md#f24) |
 | 安い <sub>やすい</sub> | やす＼い (all four) | cheap; inexpensive / calm; peaceful; quiet | [Forms](ADJECTIVE-FORMS.md#f24) |
-| 安井 | やすい￣ (大⁠辞⁠泉, namegen) | family name | [Names](../NAMES.md#f) |
-| 安田 | やすだ￣ (namegen) | family name | [Names](../NAMES.md#f) |
+| 安井 | やすい￣ (UniDic, 大⁠辞⁠泉) | family name | [Names](../NAMES.md#f) |
+| 安田 | やすだ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 安っぽい <sub>やすっぽい</sub> | やすっぽ＼い (all four) | cheap-looking; tawdry; insignificant | [Forms](ADJECTIVE-FORMS.md#f119) · [Suffixes](../SUFFIXES.md#s1796) |
 | ヤスデ・やすで <sub>also written 馬陸</sub> | ヤスデ￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | millipede | - |
 | 安値 | やす＼ね (all four) / や⁠す⁠ね⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / や⁠す⁠ね⁠＼ (新⁠明⁠解 3rd) | low price | - |
@@ -106,7 +135,7 @@
 | 休む <sub>やすむ</sub> | やす＼む (all four) | to be absent; to take a day off / to rest; to have a break | [Forms](VERB-FORMS.md#f259) |
 | 休める <sub>やすめる</sub> | やすめ＼る (all four) | to rest; to suspend; to give relief | [Forms](VERB-FORMS.md#f640) |
 | 安物 | やすもの￣ (all four) | cheap article; poor-quality article | [Prefixes](../PREFIXES.md#p0463) |
-| やすやす・易々 | やすや＼す (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠す⁠＼⁠や⁠す (大⁠辞⁠泉) | easily; readily; with ease | [Several are right](DICTIONARIES-DISAGREE.md#d514) |
+| やすやす・易々 | やすや＼す (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠す⁠＼⁠や⁠す (大⁠辞⁠泉) | easily; readily; with ease | [Several are right](DICTIONARIES-DISAGREE.md#d512) |
 | 安らか <sub>やすらか</sub> | やす＼らか (all four) | peaceful; tranquil; calm | - |
 | 安らぐ <sub>やすらぐ</sub> | やすら＼ぐ (all four) | to feel at ease | [like 飲む](VERB-FORMS.md#m1) |
 | 野性 | やせい￣ (all four) | wildness; wild nature; untamed nature | - |
@@ -119,7 +148,7 @@
 | 家賃 <sub>やちん</sub> | や＼ちん (all four) | rent (house, apartment, etc.) | - |
 | 厄介 <sub>やっかい</sub> | や＼っかい (all four) | trouble; burden; nuisance / care; dependence; support | - |
 | 薬局 | やっきょく￣ (all four) | pharmacy; drugstore; chemist's (shop) / hospital pharmacy; dispensary | - |
-| 奴さん | やっこさん￣ (大⁠辞⁠泉, 新⁠明⁠解) | he; she; him / samurai's attendant (in a var. of origami) | [Honorifics](../HONORIFICS.md#q45) |
+| 奴さん | やっこさん￣ (大⁠辞⁠泉, 新⁠明⁠解) | he; she; him / samurai's attendant (in a var. of origami) | [Honorifics](../HONORIFICS.md#q47) |
 | やった | やった￣ (三⁠省⁠堂) | hooray; yay; whee | [Other words](../OTHER-WORDS.md#q74) |
 | やったら | 🚩 やったら (REVIEW ACCENT) | if that's the case *(Kansai-ben)* | - |
 | やったー・ヤッター・やったあ | 🚩 やったー (REVIEW ACCENT)<br><sub>longer form of やった や⁠っ⁠た⁠￣ (三⁠省⁠堂)</sub> | hooray; yay; whee | - |
@@ -137,16 +166,16 @@
 | やつ・奴・ヤツ | や＼つ (all four) | fellow; guy; chap / thing; object | [Sentence pitch](../SENTENCES.md#a) |
 | 八つ当たり | やつあたり￣ (all four) / や⁠つ⁠あ⁠＼⁠た⁠り (NHK 2nd, 新⁠明⁠解 2nd) | venting one's anger (on someone or something) | [Nouns](../NOUNS.md#f) · [Prefixes](../PREFIXES.md#p0791) |
 | 奴ら <sub>やつら</sub> | や＼つら (NHK, 三⁠省⁠堂, 新⁠明⁠解) | they; those guys *(derogatory)* | [Suffixes](../SUFFIXES.md#s0065) |
-| 野党 <sub>やとう</sub> | や＼とう (all four) | opposition party; the opposition | [Same kana](SAME-SOUND.md#k219) |
-| 雇う <sub>やとう</sub> | やと＼う (all four) | to employ; to hire; to take on / to charter (a car, boat, etc.); to hire | [Forms](VERB-FORMS.md#f608) · [Same kana](SAME-SOUND.md#k219) |
-| 宿 <sub>やど</sub> | や＼ど (all four) | lodging; inn; hotel / house; home; dwelling | - |
+| 野党 <sub>やとう</sub> | や＼とう (all four) | opposition party; the opposition | [Same kana](SAME-SOUND.md#k242) |
+| 雇う <sub>やとう</sub> | やと＼う (all four) | to employ; to hire; to take on / to charter (a car, boat, etc.); to hire | [Forms](VERB-FORMS.md#f608) · [Same kana](SAME-SOUND.md#k242) |
+| 宿 <sub>やど</sub> | や＼ど (all four) | lodging; inn; hotel / house; home; dwelling | [Honorifics](../HONORIFICS.md#h0881) |
 | 宿す <sub>やどす</sub> | やど＼す (all four) | to house; to contain / to carry (a baby); to be pregnant | [like 飲む](VERB-FORMS.md#m1) |
 | 宿る <sub>やどる</sub> | やど＼る (all four) | to dwell (in); to exist (within) / to stay (at); to stop (at) | [like 飲む](VERB-FORMS.md#m1) |
 | やない・や無い | 🚩 やない (REVIEW ACCENT)<br><sub>ない な⁠＼⁠い (all four)</sub> | is not; am not; are not *(Kansai-ben)* / isn't it? *(Kansai-ben)* | - |
-| 柳 | やなぎ￣ (all four)<br>や＼なぎ (大⁠辞⁠泉, namegen) | やなぎ￣: willow (any tree of genus Salix) / weeping willow (Salix babylonica)<br>や＼なぎ: family name | [Names](../NAMES.md#f) |
-| 柳澤 <sub>やなぎさわ</sub> | やなぎ＼さわ (namegen) | family name | [Names](../NAMES.md#f) |
+| 柳 | やなぎ￣ (all four)<br>や＼なぎ (UniDic, 大⁠辞⁠泉) | やなぎ￣: willow (any tree of genus Salix) / weeping willow (Salix babylonica)<br>や＼なぎ: family name | [Names](../NAMES.md#f) |
+| 柳澤 | やなぎ＼さわ (UniDic) / や⁠な⁠ぎ⁠さ⁠わ⁠￣ (UniDic 2nd) | family name | [Names](../NAMES.md#f) |
 | 屋根 <sub>やね</sub> | や＼ね (all four) | roof | [Prefixes](../PREFIXES.md#p0461) |
-| 矢野 | やの￣ (namegen) | family name | [Names](../NAMES.md#f) |
+| 矢野 | やの￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | やのに | 🚩 やのに (REVIEW ACCENT) | and yet; despite this; but even so *(Kansai-ben)* | - |
 | やはり | やは＼り (all four) | as expected; sure enough / after all (is said and done); in the end | - |
 | ヤバい・やばい・ヤバイ | ヤバ＼い (all four) | dangerous; risky / terrific; amazing; cool | [like うまい](ADJECTIVE-FORMS.md#m1) |
@@ -154,48 +183,48 @@
 | 破る <sub>やぶる</sub> | やぶ＼る (all four) | to tear; to rip; to break / to break (e.g. promise) | [Forms](VERB-FORMS.md#f574) |
 | 敗れる <sub>やぶれる</sub> | やぶれ＼る (all four) | to be defeated; to be beaten | [Forms](VERB-FORMS.md#f564) |
 | 破れる <sub>やぶれる</sub> | やぶれ＼る (all four) | to get torn; to tear; to rip / to be broken off (of negotiations, etc.) | [Forms](VERB-FORMS.md#f564) |
-| 矢部 | やべ￣ (namegen) | family name | [Names](../NAMES.md#f) |
+| 矢部 | やべ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | やべえ・やべー | 🚩 やべえ (REVIEW ACCENT)<br><sub>spoken form of やばい ヤ⁠バ⁠＼⁠い (all four)</sub> | dangerous; risky | - |
 | 野暮 <sub>やぼ</sub> | や＼ぼ (all four) | boorish; unsophisticated; unrefined | - |
 | 野望 | やぼう￣ (all four) | ambition; aspiration | - |
 | 山 | やま＼ (all four) | mountain; hill / mine | [Nouns](../NOUNS.md#a) · [Counters](../COUNTERS.md#c0474) |
 | 病 <sub>やまい</sub> | や＼まい (all four) | illness; disease / bad habit; weakness; fault | - |
-| 山内 <sub>やまうち</sub> | やま＼うち (namegen) | family name | [Names](../NAMES.md#f) |
-| 山岡 | やまおか￣ (namegen) | family name | [Names](../NAMES.md#f) |
+| 山内 <sub>やまうち</sub> | やま＼うち (UniDic) | family name | [Names](../NAMES.md#f) |
+| 山岡 | やまおか￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 山奥 <sub>やまおく</sub> | やまお＼く (all four) | deep in the mountains; mountain recesses | [Prefixes](../PREFIXES.md#p0464) |
-| 山川 <sub>やまかわ</sub> | やま＼かわ (namegen) | family name | [Names](../NAMES.md#f) |
-| 山形 | やま＼がた (NHK, 大⁠辞⁠泉)<br>やまがた￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | やま＼がた: Yamagata (city, prefecture)<br>やまがた￣: mountain shape; chevron; cone | [Names](../NAMES.md#b) |
+| 山川 <sub>やまかわ</sub> | やま＼かわ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 山形 | やま＼がた (NHK, 大⁠辞⁠泉)<br>やまがた￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | やま＼がた: Yamagata (city, prefecture)<br>やまがた￣: mountain shape; chevron; cone | [Names](../NAMES.md#c) |
 | 山形県 <sub>やまがたけん</sub> | やまがた＼けん (大⁠辞⁠泉) | Yamagata Prefecture (Tōhoku area) | - |
-| 山岸 <sub>やまぎし</sub> | やま＼ぎし (namegen) | family name | [Names](../NAMES.md#f) |
-| 山口 <sub>やまぐち</sub> | やま＼ぐち (NHK, 大⁠辞⁠泉, namegen) | family name / place name | [Names](../NAMES.md#d) |
+| 山岸 <sub>やまぎし</sub> | やま＼ぎし (UniDic) | family name | [Names](../NAMES.md#f) |
+| 山口 <sub>やまぐち</sub> | やま＼ぐち (UniDic, NHK, 大⁠辞⁠泉) | family name / place name | [Names](../NAMES.md#f) |
 | 山口県 <sub>やまぐちけん</sub> | やまぐち＼けん (NHK, 大⁠辞⁠泉) | Yamaguchi Prefecture (Chūgoku area) | - |
-| 山崎 <sub>やまさき</sub> | やま＼さき (namegen) | family name | [Names](../NAMES.md#f) |
-| 山崎 <sub>やまざき</sub> | やま＼ざき (namegen) | family name | [Names](../NAMES.md#d) |
+| 山崎 | 🚩 やまさき (REVIEW ACCENT) | family name | [Names](../NAMES.md#f) |
+| 山崎 <sub>やまざき</sub> | やま＼ざき (UniDic) | family name | [Names](../NAMES.md#f) |
 | 山里 | やまざと￣ (all four) / や⁠ま⁠＼⁠ざ⁠と (大⁠辞⁠泉 2nd) | mountain hamlet; mountain village | - |
 | やましい <sub>also written 疚しい</sub> | やまし＼い (all four) | feeling guilty | [like うまい](ADJECTIVE-FORMS.md#m1) |
-| 山下 <sub>やました</sub> | やま＼した (namegen) | family name | [Names](../NAMES.md#f) |
-| 山城 | やましろ￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, namegen) / や⁠ま⁠＼⁠し⁠ろ (NHK 2nd) | やましろ￣: family name<br>やましろ￣ / や⁠ま⁠＼⁠し⁠ろ: place name | [Names](../NAMES.md#f) |
-| 山田 | やまだ￣ (NHK, 大⁠辞⁠泉, namegen) | family name / place name | [Names](../NAMES.md#f) |
+| 山下 <sub>やました</sub> | やま＼した (UniDic) | family name | [Names](../NAMES.md#f) |
+| 山城 | やましろ￣ (UniDic, NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / や⁠ま⁠＼⁠し⁠ろ (NHK 2nd) | やましろ￣: family name<br>やましろ￣ / や⁠ま⁠＼⁠し⁠ろ: place name | [Names](../NAMES.md#f) |
+| 山田 | やまだ￣ (UniDic, NHK, 大⁠辞⁠泉) | family name / place name | [Names](../NAMES.md#f) |
 | 山積み | やまづみ￣ (all four) | huge mound; heap; pile | - |
 | やまない <sub>also written 止まない</sub> | やまない￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / や⁠ま⁠な⁠＼⁠い (新⁠明⁠解 2nd) | always; forever / very | [like 甘い, うまい](ADJECTIVE-FORMS.md#m1) |
-| 山中 | やまなか￣ (namegen) | family name | [Names](../NAMES.md#f) |
-| 山梨 | やま＼なし (NHK, 大⁠辞⁠泉) / や⁠ま⁠な⁠し⁠￣ (大⁠辞⁠泉 2nd) | やま＼なし: Yamanashi (city, prefecture)<br>やま＼なし / や⁠ま⁠な⁠し⁠￣: wild nashi (Pyrus pyrifolia var. pyrifolia) | [Names](../NAMES.md#b) |
+| 山中 | やまなか￣ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 山梨 | やま＼なし (NHK, 大⁠辞⁠泉) / や⁠ま⁠な⁠し⁠￣ (大⁠辞⁠泉 2nd) | やま＼なし: Yamanashi (city, prefecture)<br>やま＼なし / や⁠ま⁠な⁠し⁠￣: wild nashi (Pyrus pyrifolia var. pyrifolia) | [Names](../NAMES.md#c) |
 | 山梨県 <sub>やまなしけん</sub> | やまなし＼けん (NHK, 大⁠辞⁠泉) | Yamanashi Prefecture (Chūbu area) | - |
-| 山根 | やまね￣ (namegen) | family name | [Names](../NAMES.md#f) |
-| 山野 <sub>やまの</sub> | や＼まの (namegen) | family name | [Names](../NAMES.md#f) |
+| 山根 | やまね￣ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 山野 <sub>やまの</sub> | や＼まの (UniDic) | family name | [Names](../NAMES.md#f) |
 | 山登り <sub>やまのぼり</sub> | やまの＼ぼり (all four) | mountain climbing; mountaineering | [The basics](../WORD-ACCENT.md#the-four-types) · [Prefixes](../PREFIXES.md#p0464) |
-| ヤマハ | 🚩 ヤマハ￣ (UniDic) | Yamaha | [Names](../NAMES.md#co) |
+| ヤマハ | ヤマハ￣ (UniDic) | Yamaha | [Names](../NAMES.md#co) |
 | 山ほど <sub>やまほど</sub> | やま＼ほど (大⁠辞⁠泉, 三⁠省⁠堂) | lots of; a ton of; a mountain of | - |
 | 山道 <sub>やまみち</sub> | やま＼みち (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | mountain road; mountain trail | [Prefixes](../PREFIXES.md#p0464) · [Suffixes](../SUFFIXES.md#s0021) |
-| 山村 | やまむら￣ (namegen) | family name | [Names](../NAMES.md#f) |
-| 山本 | やまもと￣ (NHK, namegen) | family name / place name | [Names](../NAMES.md#d) |
+| 山村 | やまむら￣ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 山本 | やまもと￣ (UniDic, NHK) | family name / place name | [Names](../NAMES.md#f) |
 | 山桃 | やまもも￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / や⁠ま⁠＼⁠も⁠も (NHK 2nd) | wax myrtle (Myrica rubra) | - |
 | 山盛り | やまもり￣ (all four) | heap; pile; stack | [Prefixes](../PREFIXES.md#p0464) · [Suffixes](../SUFFIXES.md#s2260) |
 | 山々 | やま＼やま (all four) / や⁠ま⁠や⁠ま⁠￣ (NHK, 三⁠省⁠堂 as an adverb, 新⁠明⁠解 as an adverb) | やま＼やま: (many) mountains<br>やまやま￣: very much (wanting to do something one cannot) / so many; a lot of | [Accent by use](../ACCENT-BY-USE.md#u0066) |
 | 闇 | やみ＼ (all four) | darkness; the dark / black market; shady trading | [Nouns](../NOUNS.md#a) |
 | 闇雲 | やみくも￣ (all four) | reckless; (at) random; haphazard | - |
-| 止む | やむ￣ (all four) | to cease; to stop; to be over | [Forms](VERB-FORMS.md#f511) · [Same kana](SAME-SOUND.md#k113) |
-| 病む <sub>やむ</sub> | や＼む (all four) | to fall ill / to suffer from (e.g. a disease) | [like 飲む](VERB-FORMS.md#m1) · [Same kana](SAME-SOUND.md#k113) |
+| 止む | やむ￣ (all four) | to cease; to stop; to be over | [Forms](VERB-FORMS.md#f511) · [Same kana](SAME-SOUND.md#k127) |
+| 病む <sub>やむ</sub> | や＼む (all four) | to fall ill / to suffer from (e.g. a disease) | [like 飲む](VERB-FORMS.md#m1) · [Same kana](SAME-SOUND.md#k127) |
 | やむを得ない <sub>やむをえない</sub> | やむをえ＼ない (all four) | cannot be helped; unavoidable | [like つまらない](ADJECTIVE-FORMS.md#f120) |
 | やめとき <sub>also written 止めとき</sub> | 🚩 やめとき (REVIEW ACCENT)<br><sub>やめる や⁠め⁠る⁠￣ (all four) · 置く お⁠く⁠￣ (all four)</sub> | (please) don't; you had better not *(Kansai-ben)* | - |
 | やめる <sub>also written 止める, 已める</sub> | やめる￣ (all four) | to stop (an activity); to cease / to cancel; to abandon; to give up | [Forms](VERB-FORMS.md#f37) |
@@ -224,7 +253,7 @@
 | やりづらい <sub>also written やり辛い</sub> | 🚩 やりづらい (REVIEW ACCENT)<br><sub>やる や⁠る⁠￣ (all four) + ～⁠づらい づ⁠ら⁠＼⁠い (NHK: 2 of 2 words)</sub> | hard-to-do; difficult; tough | [Verbs](../VERBS.md#s0610) |
 | やり遂げる <sub>やりとげる</sub> | やりとげ＼る (all four) | to accomplish; to finish | [like 食べる](VERB-FORMS.md#m1) |
 | やり取り <sub>やりとり</sub> | やり＼とり (all four) | giving and taking; exchange (of letters) | [Nouns](../NOUNS.md#d) · [Suffixes](../SUFFIXES.md#s0636) |
-| やり直し | やりなおし￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | redoing; doing over again | - |
+| やり直し | やりなおし￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | redoing; doing over again | [Suffixes](../SUFFIXES.md#s2432) |
 | やり直す <sub>やりなおす</sub> | やりなお＼す (all four) | to do over again; to redo; to start over | [Forms](VERB-FORMS.md#f546) · [Verbs](../VERBS.md#s0656) |
 | やりにくい <sub>also written やり難い</sub> | やりにく＼い (三⁠省⁠堂) | hard-to-do; difficult; tough | [like うまい](ADJECTIVE-FORMS.md#m1) |
 | やり残す <sub>やりのこす</sub> | やりのこ＼す (三⁠省⁠堂, 新⁠明⁠解) | to leave undone | [like 飲む](VERB-FORMS.md#m1) |
@@ -238,7 +267,7 @@
 | やれやれ | や＼れやれ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / や⁠＼⁠れ や⁠＼⁠れ (NHK 2nd, 大⁠辞⁠泉) | oh!; ah!; oh dear! | [Other words](../OTHER-WORDS.md#q94) |
 | やろ・やろう | 🚩 やろ (REVIEW ACCENT) | seems; I think; I guess *(Kansai-ben)* / right?; don't you agree? *(Kansai-ben)* | - |
 | 野郎 | やろう￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / や⁠ろ⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | guy; fellow; chap / bastard; asshole; arsehole *(derogatory)* | [Several are right](DICTIONARIES-DISAGREE.md#d108) |
-| 柔らか <sub>やわらか</sub> | やわら＼か (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠わ⁠＼⁠ら⁠か (NHK 2nd, 大⁠辞⁠泉) | soft; tender; pliant / soft (colour, light, etc.); subdued | [Other words](../OTHER-WORDS.md#onomatopoeia-擬声擬態語) · [Several are right](DICTIONARIES-DISAGREE.md#d438) |
+| 柔らか <sub>やわらか</sub> | やわら＼か (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠わ⁠＼⁠ら⁠か (NHK 2nd, 大⁠辞⁠泉) | soft; tender; pliant / soft (colour, light, etc.); subdued | [Other words](../OTHER-WORDS.md#onomatopoeia-擬声擬態語) · [Several are right](DICTIONARIES-DISAGREE.md#d436) |
 | 柔らかい・軟らかい <sub>やわらかい</sub> | やわらか＼い (all four) | soft; tender; supple / gentle; mild; soft | [Forms](ADJECTIVE-FORMS.md#f84) · [Adjectives](../ADJECTIVES.md#adjectives-made-from-other-words) |
 | 柔らかさ <sub>やわらかさ</sub> | やわらか＼さ (新⁠明⁠解) | softness; tenderness | [Nouns](../NOUNS.md#b) |
 | 和らぐ <sub>やわらぐ</sub> | やわら＼ぐ (all four) | to soften; to calm down; to be eased | [like 飲む](VERB-FORMS.md#m1) |
@@ -250,7 +279,7 @@
 | ヤング | ヤ＼ング (all four) | young / youth; young person | - |
 | やんちゃ | やんちゃ￣ (all four) | naughty; mischievous; unruly / rascal; naughty kid | - |
 | やんのか | 🚩 やんのか (REVIEW ACCENT)<br><sub>やる や⁠る⁠￣ (all four)</sub> | do you want to make something of it? | - |
-| ヤンマー | 🚩 ヤ＼ンマー (UniDic) | Yanmar (Japanese heavy equipment maker) | [Names](../NAMES.md#co) |
+| ヤンマー | ヤ＼ンマー (UniDic) | Yanmar (Japanese heavy equipment maker) | [Names](../NAMES.md#co) |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -259,11 +288,11 @@
 | Word |         Accent         |                     Meaning                     | Page |
 |---|---|---|---|
 | 湯 | ゆ＼ (all four) | hot water / hot bath; hot spring | [Honorifics](../HONORIFICS.md#h0108) |
-| 湯浅 <sub>ゆあさ</sub> | ゆ＼あさ (namegen) | family name | [Names](../NAMES.md#f) |
+| 湯浅 <sub>ゆあさ</sub> | ゆ＼あさ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 唯一 <sub>ゆいいつ</sub> | ゆ＼いいつ (all four)<br>people also say ゆ⁠＼⁠い⁠つ (三⁠省⁠堂, 新⁠明⁠解) | only; sole; unique | - |
 | 唯一無二 <sub>ゆいいつむに</sub> | ゆ＼いいつ む⁠＼⁠に (大⁠辞⁠泉) | one and only; unique | - |
 | 遺言 | ゆいごん￣ (all four) | will; testament; one's dying wish | - |
-| 結う | ゆう￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / ゆ⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | to do up (hair); to dress; to arrange / to tie; to bind; to fasten | [like 盛る, 飲む](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d535) |
+| 結う | ゆう￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / ゆ⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | to do up (hair); to dress; to arrange / to tie; to bind; to fasten | [like 盛る, 飲む](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d533) |
 | 言う <sub>ゆう; how いう is spoken (大⁠辞⁠泉, 新⁠明⁠解)</sub> | ゆう￣ (all four) | to say; to utter; to declare / to name; to call | [like 盛る](VERB-FORMS.md#m1) |
 | 有意義 <sub>ゆういぎ</sub> | ゆうい＼ぎ (all four) | significant; useful; meaningful | [Prefixes](../PREFIXES.md#p0467) |
 | 憂鬱 | ゆううつ￣ (all four) | depression; melancholy; dejection | - |
@@ -275,10 +304,10 @@
 | 有害 | ゆうがい￣ (all four) | harmful; hazardous | - |
 | 夕方 | ゆうがた￣ (all four) | early evening (usu. from 3pm to 6pm) | [Suffixes](../SUFFIXES.md#s1099) |
 | 勇気 <sub>ゆうき</sub> | ゆ＼うき (all four) | courage; bravery; valour | - |
-| 結城 | ゆうき￣ (NHK, 大⁠辞⁠泉, namegen) | family name / place name | [Names](../NAMES.md#f) |
+| 結城 | ゆうき￣ (UniDic, NHK, 大⁠辞⁠泉) / ゆ⁠＼⁠う⁠き (UniDic 2nd) | ゆうき￣ / ゆ⁠＼⁠う⁠き: family name<br>ゆうき￣: place name | [Names](../NAMES.md#f) |
 | 有給 | ゆうきゅう￣ (all four) | salaried; paid; with pay / paid vacation; paid holiday; paid leave | - |
 | 勇気を出す | 🚩 ゆうきをだす (REVIEW ACCENT)<br><sub>勇気 ゆ⁠＼⁠う⁠き (all four) · 出す だ⁠＼⁠す (all four)</sub> | to summon courage; to be brave | [Forms of 出す](VERB-FORMS.md#f20) |
-| 遊戯 <sub>ゆうぎ</sub> | ゆ＼うぎ (all four) | play; playing; game / play and dance (at a kindergarten or elementary school) | - |
+| 遊戯 <sub>ゆうぎ</sub> | ゆ＼うぎ (all four) | play; playing; game / play and dance (at a kindergarten or elementary school) | [Honorifics](../HONORIFICS.md#h0884) |
 | 遊戯王 | 🚩 ゆうぎおう (REVIEW ACCENT)<br><sub>遊戯 ゆ⁠＼⁠う⁠ぎ (all four) + ～⁠王 ＼⁠お⁠う (大⁠辞⁠泉)</sub> | Yu-Gi-Oh! (manga series and media franchise) | - |
 | 夕暮れ | ゆうぐれ￣ (all four) | evening; dusk; twilight | [Suffixes](../SUFFIXES.md#s0321) |
 | 有権者 <sub>ゆうけんしゃ</sub> | ゆうけ＼んしゃ (all four) | (eligible) voter; elector; constituent / holder of a right; rightsholder | - |
@@ -314,8 +343,8 @@
 | 優等生 <sub>ゆうとうせい</sub> | ゆうと＼うせい (all four) | honor student; honours student | - |
 | 誘導 | ゆうどう￣ (all four) | guidance; leading; induction | - |
 | 有能 | ゆうのう￣ (all four) | able; capable; competent | - |
-| 夕飯 | ゆうはん￣ (all four) | evening meal; dinner; supper | - |
-| 夕張 | ゆ＼うばり (NHK) / ゆ⁠う⁠ば⁠り⁠￣ (NHK 2nd) | place name | [Names](../NAMES.md#a) |
+| 夕飯 | ゆうはん￣ (all four) | evening meal; dinner; supper | [Honorifics](../HONORIFICS.md#h0885) |
+| 夕張 | ゆうばり￣ (UniDic, NHK 2nd) / ゆ⁠＼⁠う⁠ば⁠り (NHK) | place name | [Names](../NAMES.md#a) |
 | 夕日・夕陽 | ゆうひ￣ (all four) | evening sun; setting sun | - |
 | 郵便 | ゆうびん￣ (all four) | mail service; postal service; mail / mail; postal matter; postal items | - |
 | 郵便受け <sub>ゆうびんうけ</sub> | ゆうび＼んうけ (NHK, 新⁠明⁠解) | mailbox; letter box; letterbox | [Nouns](../NOUNS.md#f) |
@@ -341,12 +370,12 @@
 | 浴衣 | ゆかた￣ (all four) | yukata; light cotton kimono worn in the summer or used as a bathrobe | - |
 | ゆかり <sub>also written 縁</sub> | ゆかり￣ (all four) | connection (to a person, place, etc.) | - |
 | 湯がく <sub>ゆがく</sub> | ゆが＼く (all four) | to parboil; to scald | [like 飲む](VERB-FORMS.md#m1) |
-| 歪み | ゆがみ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ゆ⁠が⁠み⁠＼ (NHK 2nd, 新⁠明⁠解) | contortion; distortion; warp / kink (in one's character); twist | [Several are right](DICTIONARIES-DISAGREE.md#d599) |
+| 歪み | ゆがみ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ゆ⁠が⁠み⁠＼ (NHK 2nd, 新⁠明⁠解) | contortion; distortion; warp / kink (in one's character); twist | [Several are right](DICTIONARIES-DISAGREE.md#d597) |
 | 歪む | ゆがむ￣ (all four) / ゆ⁠が⁠＼⁠む (NHK 2nd) | to warp; to bend; to contort / to be perverted | [Forms](VERB-FORMS.md#f762) |
 | 歪める | ゆがめる￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ゆ⁠が⁠め⁠＼⁠る (NHK 2nd, 新⁠明⁠解 2nd) | to bend; to curve; to warp / to bend (the truth); to falsify | [like 漬ける, 食べる](VERB-FORMS.md#m1) |
 | 行き <sub>ゆき; also read いき</sub> | ゆき￣ (all four) | the way there; outbound leg / bound for ... | - |
 | 雪 | ゆき＼ (all four) | snow; snowfall | [Nouns](../NOUNS.md#a) |
-| ゆきおとこ・雪男 | ゆきお＼とこ (all four) | abominable snowman; yeti | - |
+| ゆきおとこ・雪男 | ゆきお＼とこ (all four) | abominable snowman; yeti | [Suffixes](../SUFFIXES.md#s2400) |
 | 行き交う <sub>ゆきかう; also read いきかう</sub> | ゆきか＼う (all four) / ゆ⁠き⁠か⁠う⁠￣ (大⁠辞⁠泉 2nd) | to come and go; to go back and forth | [like 飲む, 盛る](VERB-FORMS.md#m1) · [Verbs](../VERBS.md#s1046) |
 | 行き来 <sub>ゆきき; also read いきき</sub> | ゆき＼き (all four) / ゆ⁠き⁠き⁠＼ (NHK 2nd) / ゆ⁠き⁠き⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) | coming and going; keeping in touch / street traffic; highway | [Nouns](../NOUNS.md#d) |
 | 雪だるま <sub>ゆきだるま</sub> | ゆきだ＼るま (all four) | snowman | - |
@@ -374,7 +403,7 @@
 | ゆで卵 <sub>ゆでたまご</sub> | ゆでた＼まご (all four) / ゆ⁠で⁠た⁠ま⁠＼⁠ご (NHK 2nd) | boiled egg | [Nouns](../NOUNS.md#g) · [Prefixes](../PREFIXES.md#p0797) · [Suffixes](../SUFFIXES.md#s1691) |
 | ゆでる・茹でる | ゆで＼る (all four) | to boil (something in hot water) / to treat with medicinal steam (a swelling, etc.) | [Forms](VERB-FORMS.md#f461) |
 | ゆとり | ゆとり￣ (all four) | elbowroom; leeway; room | - |
-| ユニクロ | 🚩 ユニクロ￣ (UniDic) | UNIQLO (Japanese clothing retailer) | [Names](../NAMES.md#co) |
+| ユニクロ | ユニクロ￣ (UniDic) | UNIQLO (Japanese clothing retailer) | [Names](../NAMES.md#co) |
 | ユニコーン | ユニコ＼ーン (三⁠省⁠堂, 新⁠明⁠解 2nd) / ユ⁠＼⁠ニ⁠コ⁠ー⁠ン (新⁠明⁠解) | unicorn | - |
 | ユニット | ユ＼ニット (all four) / ユ⁠ニ⁠＼⁠ッ⁠ト (NHK 2nd) / ユ⁠ニ⁠ッ⁠ト⁠￣ (大⁠辞⁠泉 2nd) | unit / (small) group (esp. in music or entertainment) | - |
 | ユニバ | 🚩 ユニバ (REVIEW ACCENT) | place name | - |
@@ -390,17 +419,17 @@
 | 湯船 <sub>ゆぶね</sub> | ゆ＼ぶね (all four) | bathtub | - |
 | 弓 | ゆみ＼ (all four) | bow (weapon) / archery | [Nouns](../NOUNS.md#a) |
 | 夢 | ゆめ＼ (all four) | dream / dream; hope; wish | [Nouns](../NOUNS.md#a) |
-| 夢見る・夢みる <sub>ゆめみる</sub> | ゆめ＼みる (NHK, 三⁠省⁠堂, 新⁠明⁠解) / ゆ⁠め⁠＼⁠み⁠＼⁠る (大⁠辞⁠泉) / ゆ⁠め⁠み⁠＼⁠る (NHK 2nd, 新⁠明⁠解 2nd) | to dream (of) | [like 食べる](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d207) |
+| 夢見る・夢みる <sub>ゆめみる</sub> | ゆめ＼みる (NHK, 三⁠省⁠堂, 新⁠明⁠解) / ゆ⁠め⁠＼⁠み⁠＼⁠る (大⁠辞⁠泉) / ゆ⁠め⁠み⁠＼⁠る (NHK 2nd, 新⁠明⁠解 2nd) | to dream (of) | [like 食べる](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d206) |
 | 夢を見る | 🚩 ゆめをみる (REVIEW ACCENT)<br><sub>夢 ゆ⁠め⁠＼ (all four) · 見る み⁠＼⁠る (all four)</sub> | to dream (i.e. while asleep) / to dream (of the future) | [Forms of 見る](VERB-FORMS.md#f8) |
 | 由来 | ゆらい￣ (all four) / ゆ⁠＼⁠ら⁠い (all four) | ゆらい￣: origin; source; history<br>ゆ＼らい: originally; from the start; by nature | [Accent by use](../ACCENT-BY-USE.md#u0058) |
-| 揺らぐ | ゆらぐ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ゆ⁠ら⁠＼⁠ぐ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | to swing; to sway; to shake / to waver; to feel shaken | [like 盛る, 飲む](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d367) |
+| 揺らぐ | ゆらぐ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ゆ⁠ら⁠＼⁠ぐ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | to swing; to sway; to shake / to waver; to feel shaken | [like 盛る, 飲む](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d365) |
 | 揺らす | ゆらす￣ (all four) | to rock; to shake; to swing | [like 盛る](VERB-FORMS.md#m1) |
 | 揺らめく <sub>ゆらめく</sub> | ゆらめ＼く (all four) | to flicker; to quiver; to waver | [like 飲む](VERB-FORMS.md#m1) |
 | ゆらゆら <sub>also written 揺ら揺ら</sub> | ゆ＼らゆら (all four) | swaying; swinging; rocking | - |
 | 百合 | ゆり￣ (all four) | lily (Lilium spp.) / yuri; genre of comics and novels about female homosexuality | - |
 | 揺る | ゆる￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | to shake; to jolt; to rock (cradle) | [like 盛る](VERB-FORMS.md#m1) |
 | 緩い <sub>ゆるい</sub> | ゆる＼い (all four) | loose / lenient; lax | [Forms](ADJECTIVE-FORMS.md#f111) |
-| 許し | ゆるし＼ (all four) | pardon; forgiveness; exemption | [Nouns](../NOUNS.md#a) |
+| 許し | ゆるし＼ (all four) | pardon; forgiveness; exemption | [Nouns](../NOUNS.md#a) · [Honorifics](../HONORIFICS.md#h0888) |
 | 許す <sub>ゆるす</sub> | ゆる＼す (all four) | to permit; to allow; to approve / to forgive; to pardon; to excuse | [Forms](VERB-FORMS.md#f210) |
 | 緩む <sub>ゆるむ</sub> | ゆる＼む (all four) | to become loose; to slacken (e.g. rope) / to become less tense; to relax | [Forms](VERB-FORMS.md#f674) |
 | 緩める <sub>ゆるめる</sub> | ゆるめ＼る (all four) | to loosen; to slacken / to relax (attention, efforts, etc.) | [Forms](VERB-FORMS.md#f671) |
@@ -410,14 +439,14 @@
 | ユンボ | ユ＼ンボ (三⁠省⁠堂) | backhoe; power shovel | - |
 | ユー | ユ＼ー (NHK, 新⁠明⁠解) | you | - |
 | ＵＫ | 🚩 ユーケー (REVIEW ACCENT) | United Kingdom; UK | - |
-| ユーコン | 🚩 ユ＼ーコン (UniDic) | place name | [Names](../NAMES.md#c) |
+| ユーコン | ユ＼ーコン (UniDic) | place name | [Names](../NAMES.md#b) |
 | ユーコン川 <sub>ゆーこんがわ</sub> | ゆーこ＼んがわ (NHK) | place name | [Suffixes](../SUFFIXES.md#s0031) · [Names](../NAMES.md#a) |
-| ユーザー | ユ＼ーザー (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ユ⁠ー⁠ザ⁠ー⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | user | [Several are right](DICTIONARIES-DISAGREE.md#d232) |
+| ユーザー | ユ＼ーザー (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ユ⁠ー⁠ザ⁠ー⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | user | [Several are right](DICTIONARIES-DISAGREE.md#d231) |
 | ユーチューバー | ユ⁠ー⁠チ⁠ュ⁠＼⁠ー⁠バ⁠ー (三⁠省⁠堂) | YouTuber; YouTube celebrity | - |
 | ユーチューブ | ユーチュ＼ーブ (大⁠辞⁠泉, 三⁠省⁠堂) | YouTube | [Names](../NAMES.md#co) |
 | ＵＦＯ <sub>ユーフォー</sub> | ユ＼ーフォー (all four) | unidentified flying object; UFO | - |
 | ユーマ | ユ＼ーマ (三⁠省⁠堂) | cryptid (animal whose existence is unsubstantiated, e.g. the yeti) | - |
-| ユーロ | ユ＼ーロ (all four) | euro (currency) / Euro-; European | [Counters](../COUNTERS.md#q188) |
+| ユーロ | ユ＼ーロ (all four) | euro (currency) / Euro-; European | [Counters](../COUNTERS.md#q189) |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -429,7 +458,7 @@
 | 余 | よ＼ (all four) / よ⁠￣ (NHK 2nd) | よ＼: other; another; remaining / I; me; (royal) we<br>よ￣: other; another; remaining | [Accent by use](../ACCENT-BY-USE.md#u0175) |
 | 夜明け | よあけ＼ (all four) | dawn; daybreak | [Nouns](../NOUNS.md#a) · [Suffixes](../SUFFIXES.md#s0115) |
 | よい・良い・好い | よ＼い (all four) | good; excellent; fine / sufficient; enough; ready | [Forms](ADJECTIVE-FORMS.md#f4) |
-| 酔い | よい＼ (all four) / よ⁠い⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | drunkenness; intoxication / motion sickness; travel sickness | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k62) |
+| 酔い | よい＼ (all four) / よ⁠い⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | drunkenness; intoxication / motion sickness; travel sickness | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k71) |
 | 良いこと・良い事 | 🚩 よいこと (REVIEW ACCENT)<br><sub>よい よ⁠＼⁠い (all four) · 事 こ⁠と⁠＼ (all four)</sub> | good thing; nice thing / good excuse; good grounds | [Sentence pitch](../SENTENCES.md#a) |
 | よいしょ | よ＼いしょ (all four) | huff!; yo-heave-ho!; heigh-ho / yoisho! (word shouted by the spectators during a yokozuna's ritual stomps) *(sumo)* | [Other words](../OTHER-WORDS.md#q79) |
 | 酔い止め | よいどめ￣ (NHK, 三⁠省⁠堂) | anti-travel sickness (medicine) | [Suffixes](../SUFFIXES.md#s0651) |
@@ -439,8 +468,8 @@
 | 洋 <sub>よう</sub> | よ＼う (all four) | Occident and Orient (esp. the Occident) / ocean; sea | - |
 | 用 <sub>よう</sub> | よ＼う (all four) | business; task; errand / use; purpose | [Honorifics](../HONORIFICS.md#h0085) |
 | 酔う <sub>よう</sub> | よ＼う (all four) | to get drunk; to become intoxicated / to feel sick (e.g. in a vehicle) | [Forms](VERB-FORMS.md#f223) |
-| 容易 | ようい￣ (all four) | easy; simple; plain | [Same kana](SAME-SOUND.md#k182) |
-| 用意 <sub>ようい</sub> | よ＼うい (all four) | preparation; arrangements; provision | [Same kana](SAME-SOUND.md#k182) |
+| 容易 | ようい￣ (all four) | easy; simple; plain | [Same kana](SAME-SOUND.md#k205) |
+| 用意 <sub>ようい</sub> | よ＼うい (all four) | preparation; arrangements; provision | [Same kana](SAME-SOUND.md#k205) |
 | 要因 | よういん￣ (all four) | main cause; primary factor | - |
 | 八日 | ようか￣ (all four) | 8th day of the month / eight days | [Counters](../COUNTERS.md#q110) |
 | 妖怪 | ようかい￣ (all four) | ghost; apparition; phantom | - |
@@ -457,21 +486,21 @@
 | 用件 | ようけ＼ん (all four) / よ⁠う⁠け⁠ん⁠￣ (NHK 2nd) | business; thing to be done | - |
 | 要件 <sub>ようけん</sub> | ようけ＼ん (all four) | important matter / requirement; requisite | - |
 | ようこそ | よ＼うこそ (all four) | welcome | [Other words](../OTHER-WORDS.md#q22) |
-| 擁護 <sub>ようご</sub> | よ＼うご (all four) | protection; defence; support | [Same kana](SAME-SOUND.md#k186) |
-| 用語 | ようご￣ (all four) | term; terminology / wording; choice of words; phraseology | [Nouns](../NOUNS.md#c) · [Same kana](SAME-SOUND.md#k186) |
-| 養護 <sub>ようご</sub> | よ＼うご (all four) | nursing; (protective) care | [Same kana](SAME-SOUND.md#k186) |
+| 擁護 <sub>ようご</sub> | よ＼うご (all four) | protection; defence; support | [Same kana](SAME-SOUND.md#k210) |
+| 用語 | ようご￣ (all four) | term; terminology / wording; choice of words; phraseology | [Nouns](../NOUNS.md#c) · [Same kana](SAME-SOUND.md#k210) |
+| 養護 <sub>ようご</sub> | よ＼うご (all four) | nursing; (protective) care | [Same kana](SAME-SOUND.md#k210) |
 | 要塞 | ようさい￣ (all four) | fort; stronghold; fortification | - |
 | ようさん | 🚩 ようさん (REVIEW ACCENT) | many; a lot; much *(Kansai-ben)* | - |
-| 容姿 <sub>ようし</sub> | よ＼うし (all four) | (physical) appearance (of a person) | [Same kana](SAME-SOUND.md#k188) |
-| 用紙 | よ＼うし (NHK, 三⁠省⁠堂) / よ⁠う⁠し⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | blank form / sheets of paper; sheet of paper | [Several are right](DICTIONARIES-DISAGREE.md#d422) |
-| 養子 | ようし￣ (all four) | adopted child (usu. male); son-in-law | [Same kana](SAME-SOUND.md#k188) |
+| 容姿 <sub>ようし</sub> | よ＼うし (all four) | (physical) appearance (of a person) | [Same kana](SAME-SOUND.md#k212) |
+| 用紙 | よ＼うし (NHK, 三⁠省⁠堂) / よ⁠う⁠し⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | blank form / sheets of paper; sheet of paper | [Several are right](DICTIONARIES-DISAGREE.md#d420) |
+| 養子 | ようし￣ (all four) | adopted child (usu. male); son-in-law | [Same kana](SAME-SOUND.md#k212) |
 | 様式 | ようしき￣ (all four) | style; form; pattern | - |
 | 容赦 <sub>ようしゃ</sub> | よ＼うしゃ (all four) | pardon; forgiveness; tolerance / leniency; mercy; going easy (on someone) | - |
 | 幼少期 | 🚩 ようしょうき (REVIEW ACCENT)<br><sub>幼少 よ⁠う⁠し⁠ょ⁠う⁠￣ (all four) + ～⁠期 ＼⁠き (NHK, 大⁠辞⁠泉, NotOrange)</sub> | (early) childhood | [Suffixes](../SUFFIXES.md#s0107) |
 | 洋食 | ようしょく￣ (all four) | Western food; Western dish / Japanized Western cuisine | - |
 | 養殖 | ようしょく￣ (all four) | aquaculture; culture; cultivation | - |
-| 幼児 <sub>ようじ</sub> | よ＼うじ (all four) | young child; toddler / child over 1 but not yet of school age | [Same kana](SAME-SOUND.md#k164) |
-| 用事 | ようじ￣ (all four) | business; things to do; engagement | [Same kana](SAME-SOUND.md#k164) |
+| 幼児 <sub>ようじ</sub> | よ＼うじ (all four) | young child; toddler / child over 1 but not yet of school age | [Same kana](SAME-SOUND.md#k187) |
+| 用事 | ようじ￣ (all four) | business; things to do; engagement | [Same kana](SAME-SOUND.md#k187) |
 | 用心 <sub>ようじん</sub> | よ＼うじん (all four) | care; precaution; guarding | - |
 | 様子 | ようす￣ (all four) | state (of affairs); situation / appearance; look(s); air | - |
 | 様子見 | 🚩 ようすみ￣ (大⁠辞⁠林)<br><sub>様子 よ⁠う⁠す⁠￣ (all four) · 見る み⁠＼⁠る (all four)</sub> | wait-and-see (situation, stance, etc.) / probe; probing move | - |
@@ -517,14 +546,14 @@
 | 預金 | よきん￣ (all four) | deposit; bank account | - |
 | よぎる <sub>also written 過ぎる</sub> | よぎ＼る (all four) | to go by; to cross; to pass by | [like 飲む](VERB-FORMS.md#m1) |
 | よく・良く | よ＼く (all four) | nicely; properly; well / frequently; often | [Forms of 良い](ADJECTIVE-FORMS.md#f4) |
-| 欲 | よく＼ (all four) | greed; craving; desire | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k67) |
+| 欲 | よく＼ (all four) | greed; craving; desire | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k78) |
 | 翌朝 | よくあさ￣ (all four) | next morning | [Prefixes](../PREFIXES.md#p0472) |
 | 抑圧 | よくあつ￣ (all four) | check; restraint; oppression / repression | - |
 | よくある <sub>also written 良くある</sub> | 🚩 よくある (REVIEW ACCENT)<br><sub>よく よ⁠＼⁠く (all four) · ある あ⁠＼⁠る (all four)</sub> | to often be the case | [Forms of ある](VERB-FORMS.md#f2) |
 | よくあること <sub>also written よくある事</sub> | 🚩 よくあること (REVIEW ACCENT)<br><sub>よく よ⁠＼⁠く (all four) · ある あ⁠＼⁠る (all four) · こと こ⁠と⁠＼ (all four)</sub> | common occurrence; everyday occurrence | - |
 | よく言う | 🚩 よくいう (REVIEW ACCENT)<br><sub>よく よ⁠＼⁠く (all four) · 言う い⁠う⁠￣ (all four)</sub> | to say enough (as much as required) / to say well; to say cleverly | [Forms of 言う](VERB-FORMS.md#f5) |
 | よく考えたら | 🚩 よくかんがえたら (REVIEW ACCENT)<br><sub>よく よ⁠＼⁠く (all four) · 考える か⁠ん⁠が⁠＼⁠え⁠る (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)</sub> | on closer reflection; on second thought | - |
-| 抑止 | よくし￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / よ⁠＼⁠く⁠し (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) | keeping in check; holding back | [Several are right](DICTIONARIES-DISAGREE.md#d650) |
+| 抑止 | よくし￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / よ⁠＼⁠く⁠し (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) | keeping in check; holding back | [Several are right](DICTIONARIES-DISAGREE.md#d648) |
 | 浴室 | よくしつ￣ (all four) | bathroom | - |
 | 翌日 | よくじつ￣ (all four) | next day | [Prefixes](../PREFIXES.md#p0472) |
 | よくする・良くする <sub>also written 善くする</sub> | よ＼くする (all four) | to make good; to improve / to do often | - |
@@ -532,7 +561,7 @@
 | よくぞ | よ＼くぞ (大⁠辞⁠泉, 三⁠省⁠堂) | how admirably; how wonderfully | - |
 | 四口 <sub>よくち</sub> | よ＼くち (NHK) / よ⁠＼⁠ん⁠く⁠ち (NHK) | 4: counter for mouthfuls, shares (of money) and stove burners | [Counters](../COUNTERS.md#c0106) |
 | 翌朝 | よくちょう￣ (all four) | next morning | - |
-| よくできました <sub>also written よく出来ました, 良くできました</sub> | 🚩 よくできました (REVIEW ACCENT)<br><sub>よく よ⁠＼⁠く (all four) · 出来る で⁠き⁠＼⁠る (all four)</sub> | well done; good job | [Honorifics](../HONORIFICS.md#q155) |
+| よくできました <sub>also written よく出来ました, 良くできました</sub> | 🚩 よくできました (REVIEW ACCENT)<br><sub>よく よ⁠＼⁠く (all four) · 出来る で⁠き⁠＼⁠る (all four)</sub> | well done; good job | [Honorifics](../HONORIFICS.md#q158) |
 | よくなる・良くなる | よ＼くなる (新⁠明⁠解 rule 49) | to become better; to improve | - |
 | 翌年 | よくねん￣ (all four) | following year | [Prefixes](../PREFIXES.md#p0472) |
 | 欲張り | よくば＼り (all four) / よ⁠く⁠ば⁠り⁠＼ (NHK 2nd) | greed; avarice; covetousness | - |
@@ -548,7 +577,7 @@
 | よければ・良ければ | よ＼ければ (新⁠明⁠解 rule 74) | if it is good | [Forms of 良い](ADJECTIVE-FORMS.md#f4) |
 | 予言 | よげん￣ (all four) | prediction; prophecy; prognostication / (religious) prophecy | - |
 | 横 | よこ￣ (all four) | horizontal (as opposed to vertical) / beside; aside; next to | - |
-| 横井 <sub>よこい</sub> | よ＼こい (namegen) | family name | [Names](../NAMES.md#f) |
+| 横井 | よ＼こい (UniDic) / よ⁠こ⁠い⁠￣ (UniDic 2nd) | family name | [Names](../NAMES.md#f) |
 | 横から | 🚩 よこから (REVIEW ACCENT)<br><sub>横 よ⁠こ⁠￣ (all four); から stays high after a flat word</sub> | from one's side / from someone unconnected | [Nouns](../NOUNS.md#n8) |
 | 横顔 | よこがお￣ (all four) | profile; face in profile / (personal) profile | [Suffixes](../SUFFIXES.md#s1089) |
 | 横切る <sub>よこぎる</sub> | よこぎ＼る (all four) | to cross (e.g. road); to traverse | [Forms](VERB-FORMS.md#f756) · [Verbs](../VERBS.md#compound-verbs) |
@@ -557,7 +586,7 @@
 | 邪 | よこしま￣ (all four) | wicked; evil; wrong | - |
 | よこす・寄越す | よこ＼す (all four) | to send; to forward / to hand over (e.g. money) | [Forms](VERB-FORMS.md#f632) |
 | 横須賀 | よこすか￣ (NHK) | place name | [Names](../NAMES.md#a) |
-| 横田 <sub>よこた</sub> | よ＼こた (NHK, namegen) | family name / place name | [Names](../NAMES.md#f) |
+| 横田 <sub>よこた</sub> | よ＼こた (UniDic, NHK) | family name / place name | [Names](../NAMES.md#f) |
 | 横たわる <sub>よこたわる</sub> | よこたわ＼る (all four) | to lie down; to stretch out / to lie ahead (of danger, difficulty, etc.) | [like 飲む](VERB-FORMS.md#m1) |
 | 横綱 | よこづな￣ (all four) | yokozuna (highest rank in sumo) / best in its field; crème de la crème | - |
 | 横取り | よこどり￣ (all four) | snatching; stealing; seizure | - |
@@ -566,7 +595,7 @@
 | 横浜 | よこはま￣ (NHK) | Yokohama (city) | [Names](../NAMES.md#a) |
 | 横浜駅 | 🚩 よこはまえき (REVIEW ACCENT)<br><sub>横浜 よ⁠こ⁠は⁠ま⁠￣ (NHK) + ～⁠駅 ＼⁠え⁠き (NHK in place names, 大⁠辞⁠泉, NotOrange)</sub> | train station | [Suffixes](../SUFFIXES.md#s0023) |
 | 横目 | よこめ￣ (all four) / よ⁠こ⁠＼⁠め (大⁠辞⁠泉 2nd) | sidelong glance / short grain (paper) | - |
-| 横山 <sub>よこやま</sub> | よこ＼やま (namegen) | family name | [Names](../NAMES.md#f) |
+| 横山 <sub>よこやま</sub> | よこ＼やま (UniDic) | family name | [Names](../NAMES.md#f) |
 | 汚す | よごす￣ (all four) | to pollute; to contaminate; to soil / to disgrace; to dishonour; to dishonor | [Forms](VERB-FORMS.md#f627) |
 | 汚れ | よごれ￣ (all four) / よ⁠＼⁠ご⁠れ (三⁠省⁠堂) | よごれ￣: dirt; filth; stain<br>よ＼ごれ: — (下ネタなどで必死に笑わせようとする、つまらない芸人) | [Accent by use](../ACCENT-BY-USE.md#u0125) |
 | 汚れる | よごれる￣ (all four) | to get dirty; to become dirty / to become sullied; to become corrupted | [Forms](VERB-FORMS.md#f258) |
@@ -575,17 +604,17 @@
 | 予算 | よさん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / よ⁠＼⁠さ⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | estimate (of costs); budget | [Several are right](DICTIONARIES-DISAGREE.md#d41) |
 | よし | よ＼し (NHK, 三⁠省⁠堂, 新⁠明⁠解) | alright; all right; right on | [Other words](../OTHER-WORDS.md#q82) |
 | 良し <sub>よし</sub> | よ＼し (NHK, 三⁠省⁠堂, 新⁠明⁠解) | good; excellent; fine | - |
-| 吉井 | よしい￣ (NHK, namegen) | family name / place name | [Names](../NAMES.md#f) |
-| 吉岡 <sub>よしおか</sub> | よし＼おか (namegen) | family name | [Names](../NAMES.md#f) |
-| 吉川 <sub>よしかわ</sub> | よし＼かわ (NHK, namegen) | family name / place name | [Names](../NAMES.md#f) |
-| 吉澤 | よしざわ￣ (namegen) | family name | [Names](../NAMES.md#f) |
-| 吉田 | よしだ￣ (NHK, namegen) | family name / place name | [Names](../NAMES.md#f) |
+| 吉井 | よしい￣ (UniDic, NHK) | family name / place name | [Names](../NAMES.md#f) |
+| 吉岡 <sub>よしおか</sub> | よし＼おか (UniDic) | family name | [Names](../NAMES.md#f) |
+| 吉川 <sub>よしかわ</sub> | よし＼かわ (UniDic, NHK) | family name / place name | [Names](../NAMES.md#f) |
+| 吉澤 | よしざわ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 吉田 | よしだ￣ (UniDic, NHK) | family name / place name | [Names](../NAMES.md#f) |
 | 良しとする | 🚩 よしとする (REVIEW ACCENT)<br><sub>良し よ⁠＼⁠し (NHK, 三⁠省⁠堂, 新⁠明⁠解) · する す⁠る⁠￣ (all four)</sub> | to deem acceptable; to approve of | [Forms of する](VERB-FORMS.md#f1) |
-| 吉永 <sub>よしなが</sub> | よし＼なが (namegen) | family name | [Names](../NAMES.md#f) |
-| 吉野 <sub>よしの</sub> | よ＼しの (NHK, namegen) | family name / place name | [Names](../NAMES.md#f) |
-| 吉原 <sub>よしはら</sub> | よし＼はら (namegen) | family name | [Names](../NAMES.md#f) |
-| 吉村 <sub>よしむら</sub> | よし＼むら (namegen) | family name | [Names](../NAMES.md#f) |
-| 吉本 <sub>よしもと</sub> | よし＼もと (namegen) | family name | [Names](../NAMES.md#f) |
+| 吉永 <sub>よしなが</sub> | よし＼なが (UniDic) | family name | [Names](../NAMES.md#f) |
+| 吉野 <sub>よしの</sub> | よ＼しの (UniDic, NHK) | family name / place name | [Names](../NAMES.md#f) |
+| 吉原 <sub>よしはら</sub> | よし＼はら (UniDic) | family name | [Names](../NAMES.md#f) |
+| 吉村 <sub>よしむら</sub> | よし＼むら (UniDic) | family name | [Names](../NAMES.md#f) |
+| 吉本 <sub>よしもと</sub> | よし＼もと (UniDic) | family name | [Names](../NAMES.md#f) |
 | 予習 | よしゅう￣ (all four) | preparation for a lesson | - |
 | よしよし | よ＼しよし (三⁠省⁠堂) | all right; very well; fine / there, there | [Other words](../OTHER-WORDS.md#q83) |
 | 四児 <sub>よじ</sub> | よ＼じ (NHK) / よ⁠＼⁠ん⁠じ (NHK also) | 4: child; boy | [Counters](../COUNTERS.md#c0212) |
@@ -638,8 +667,8 @@
 | 四人 <sub>よにん</sub> | よに＼ん (NHK) | four people | [Counters](../COUNTERS.md#q80) |
 | 四人前 | よにんまえ￣ (NHK) | 4: portion of food | [Counters (～人前)](COUNTERS-LIST.md#c0355) |
 | よね・よな | 🚩 よね (REVIEW ACCENT) | isn't that right? | [Sentence pitch](../SENTENCES.md#b) |
-| 米田 <sub>よねだ</sub> | よ＼ねだ (namegen) | family name | [Names](../NAMES.md#f) |
-| 米山 | よねやま￣ (namegen) | family name | [Names](../NAMES.md#f) |
+| 米田 <sub>よねだ</sub> | よ＼ねだ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 米山 | よねやま￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 四年 | よねん￣ (NHK) | four years | [Counters](../COUNTERS.md#年-years) |
 | 四年生 <sub>よねんせい</sub> | よね＼んせい (NHK) | fourth-year student | [Counters](../COUNTERS.md#c0357) |
 | 世の中 <sub>よのなか</sub> | よの＼なか (all four) | society; the world; the times | - |
@@ -659,7 +688,7 @@
 | 呼び名 | よびな￣ (all four) | popular name; common name; given name | - |
 | 呼び戻す <sub>よびもどす</sub> | よびもど＼す (all four) | to call (someone) back; to recall / to bring back (memories, etc.) | [like 飲む](VERB-FORMS.md#m1) |
 | 呼び寄せる | よびよせ＼る (all four) / よ⁠び⁠よ⁠せ⁠る⁠￣ (大⁠辞⁠泉 2nd) | to call; to summon; to send for | [like 食べる, 漬ける](VERB-FORMS.md#m1) |
-| 夜更かし <sub>よふかし</sub> | よふ＼かし (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / よ⁠ふ⁠か⁠＼⁠し (NHK 2nd, 新⁠明⁠解) | staying up late | [Nouns](../NOUNS.md#f) · [Several are right](DICTIONARIES-DISAGREE.md#d468) |
+| 夜更かし <sub>よふかし</sub> | よふ＼かし (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / よ⁠ふ⁠か⁠＼⁠し (NHK 2nd, 新⁠明⁠解) | staying up late | [Nouns](../NOUNS.md#f) · [Several are right](DICTIONARIES-DISAGREE.md#d466) |
 | 呼ぶ | よぶ￣ (all four) | to call out (to); to call; to invoke / to summon (a doctor, etc.) | [Forms](VERB-FORMS.md#f75) |
 | 余分 | よぶん￣ (all four) | extra; excess; surplus | - |
 | 予報 | よほう￣ (all four) | forecast; prediction | - |
@@ -670,13 +699,13 @@
 | 読み上げる | よみあげ＼る (all four) / よ⁠み⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | to read out; to read aloud; to call out / to finish reading; to read through | [like 食べる, 漬ける](VERB-FORMS.md#m1) · [Verbs](../VERBS.md#compound-verbs) |
 | 読売 | よみうり￣ (新⁠明⁠解) | Yomiuri (newspaper, etc. group) | - |
 | 読み返す | よみか＼えす (all four) / よ⁠み⁠か⁠え⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉 3rd) / よ⁠み⁠か⁠え⁠＼⁠す (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | to reread; to read again | [like 入る](VERB-FORMS.md#f12) / [盛る, 飲む](VERB-FORMS.md#m1) · [Verbs](../VERBS.md#s0198) |
-| 読み書き <sub>よみかき</sub> | よみ＼かき (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / よ⁠＼⁠み⁠か⁠き (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | reading and writing | [Nouns](../NOUNS.md#d) · [Several are right](DICTIONARIES-DISAGREE.md#d632) |
+| 読み書き <sub>よみかき</sub> | よみ＼かき (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / よ⁠＼⁠み⁠か⁠き (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | reading and writing | [Nouns](../NOUNS.md#d) · [Several are right](DICTIONARIES-DISAGREE.md#d630) |
 | 蘇る・甦る | よみが＼える (all four) / よ⁠み⁠が⁠え⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 3rd) / よ⁠み⁠が⁠え⁠＼⁠る (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | to be resurrected; to be resuscitated / to be recalled (e.g. memories) | [Forms](VERB-FORMS.md#f677) · [Verbs](../VERBS.md#c) |
 | 読み込む | よみこ＼む (NHK, 三⁠省⁠堂, 新⁠明⁠解) / よ⁠み⁠こ⁠む⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | to read thoroughly; to read repeatedly / to read (extra meaning) into (something) | [like 飲む, 盛る](VERB-FORMS.md#m1) |
 | 読み取る | よみと＼る (all four) / よ⁠み⁠と⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | to read and understand; to take in / to sense from external cues | [like 飲む, 盛る](VERB-FORMS.md#m1) |
 | 読む <sub>よむ</sub> | よ＼む (all four) | to read / to recite (e.g. a sutra); to chant | [Forms](VERB-FORMS.md#f106) · [Suffixes](../SUFFIXES.md#after-verbs-and-adjectives) |
-| 嫁 | よめ￣ (all four) | wife *(Kansai-ben)* / (one's) daughter-in-law | [Honorifics](../HONORIFICS.md#h0892) |
-| 嫁さん | 🚩 よめさん (REVIEW ACCENT)<br><sub>嫁 よ⁠め⁠￣ (all four)</sub> | wife | [Honorifics](../HONORIFICS.md#q36) |
+| 嫁 | よめ￣ (all four) | wife *(Kansai-ben)* / (one's) daughter-in-law | [Honorifics](../HONORIFICS.md#h2143) |
+| 嫁さん | 🚩 よめさん (REVIEW ACCENT)<br><sub>嫁 よ⁠め⁠￣ (all four)</sub> | wife | [Honorifics](../HONORIFICS.md#q38) |
 | 読める <sub>よめる</sub> | よめ＼る (大⁠辞⁠泉, 三⁠省⁠堂) | to be able to read; to be legible / to be readable (text, etc.) | [like 食べる](VERB-FORMS.md#m1) |
 | よもぎ <sub>also written 蓬, 艾</sub> | よもぎ￣ (all four) | Japanese mugwort (Artemisia princeps) / mugwort (any plant of genus Artemisia) | - |
 | 予約 | よやく￣ (all four) | reservation; appointment; booking / contract; subscription; pledge | - |
@@ -703,11 +732,11 @@
 | 喜び・悦び | よろこび￣ (all four) / よ⁠ろ⁠こ⁠び⁠＼ (NHK 2nd) / よ⁠ろ⁠こ⁠＼⁠び (NHK 3rd) | joy; delight; rapture | [Nouns](../NOUNS.md#b) |
 | 喜ぶ・悦ぶ <sub>よろこぶ</sub> | よろこ＼ぶ (all four) | to be delighted; to be glad / to congratulate | [Forms](VERB-FORMS.md#f138) |
 | 喜んで <sub>よろこんで</sub> | よろこ＼んで (NHK, 新⁠明⁠解 rule 73, kezi) | with pleasure; gladly; willingly | [Forms of 喜ぶ](VERB-FORMS.md#f138) |
-| よろしい・宜しい | よろし＼い (all four) | good; OK; all right | [Forms](ADJECTIVE-FORMS.md#f58) · [Honorifics](../HONORIFICS.md#q105) |
+| よろしい・宜しい | よろし＼い (all four) | good; OK; all right | [Forms](ADJECTIVE-FORMS.md#f58) · [Honorifics](../HONORIFICS.md#q108) |
 | よろしく・宜しく <sub>also written 夜露四苦</sub> | よろしく￣ (all four) | best regards; please remember me / well; properly; suitably | [Other words](../OTHER-WORDS.md#q46) |
-| よろしくお願いいたします | 🚩 よろしくおねがいいたします (REVIEW ACCENT)<br><sub>よろしく よ⁠ろ⁠し⁠く⁠￣ (all four) · お願い お⁠ね⁠が⁠い⁠￣ (all four) · 致す い⁠た⁠＼⁠す (all four) + ～⁠ます ま⁠＼⁠す (NHK)</sub> | please remember me; please help me / please do; please take care of | [Honorifics](../HONORIFICS.md#q114) |
-| よろしくお願いします・宜しくお願いします <sub>よろしくおねがいします</sub> | よろしくおねがいしま⁠＼⁠す (三⁠省⁠堂) | please remember me; please help me / please do; please take care of | [Other words](../OTHER-WORDS.md#q47) · [Honorifics](../HONORIFICS.md#q98) |
-| よろしければ <sub>also written 宜しければ</sub> | よろし＼ければ (NHK) / よ⁠ろ⁠＼⁠し⁠け⁠れ⁠ば (NHK 2nd) | if you please; if you don't mind; when you're ready | [Honorifics](../HONORIFICS.md#q142) |
+| よろしくお願いいたします | 🚩 よろしくおねがいいたします (REVIEW ACCENT)<br><sub>よろしく よ⁠ろ⁠し⁠く⁠￣ (all four) · お願い お⁠ね⁠が⁠い⁠￣ (all four) · 致す い⁠た⁠＼⁠す (all four) + ～⁠ます ま⁠＼⁠す (NHK)</sub> | please remember me; please help me / please do; please take care of | [Honorifics](../HONORIFICS.md#q117) |
+| よろしくお願いします・宜しくお願いします <sub>よろしくおねがいします</sub> | よろしくおねがいしま⁠＼⁠す (三⁠省⁠堂) | please remember me; please help me / please do; please take care of | [Other words](../OTHER-WORDS.md#q47) · [Honorifics](../HONORIFICS.md#q101) |
+| よろしければ <sub>also written 宜しければ</sub> | よろし＼ければ (NHK) / よ⁠ろ⁠＼⁠し⁠け⁠れ⁠ば (NHK 2nd) | if you please; if you don't mind; when you're ready | [Honorifics](../HONORIFICS.md#q145) |
 | よろず・万 | よろず￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / よ⁠＼⁠ろ⁠ず (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | everything; all / myriad | - |
 | よろめく | よろめ＼く (all four) | to stagger; to stumble; to totter / to waver; to be in two minds | [like 飲む](VERB-FORMS.md#m1) |
 | 世論 <sub>よろん; also read せろん</sub> | よ＼ろん (all four) | public opinion; popular voice | - |
@@ -750,7 +779,7 @@
 | 四語 <sub>よんご</sub> | よ＼んご (NHK) | 4: word; term | [Counters (～語)](../COUNTERS.md#c0145) |
 | 四号 <sub>よんごう</sub> | よ＼んごう (NHK) | 4: number; edition; make / size (of printing types, canvases, knitting needles, etc.) | [Counters (～号)](../COUNTERS.md#c0147) |
 | 四合 <sub>よんごう</sub> | よ＼んごう (NHK) | 4: gō; traditional unit of volume, approx. 180 ml / one-tenth of the distance from the base to the summit of a mountain | [Counters](../COUNTERS.md#c0566) |
-| 四歳 <sub>よんさい</sub> | よ＼んさい (NHK) | four-year-old; four year old | [Counters](../COUNTERS.md#q187) |
+| 四歳 <sub>よんさい</sub> | よ＼んさい (NHK) | four-year-old; four year old | [Counters](../COUNTERS.md#q188) |
 | 四冊 <sub>よんさつ</sub> | よ＼んさつ (NHK) | 4: counter for books | [Counters](../COUNTERS.md#c0161) |
 | 四皿 <sub>よんさら</sub> | よ＼んさら (NHK) | 4: serving; helping; course | [Counters](../COUNTERS.md#c0165) |
 | 四試合 <sub>よんしあい</sub> | よんし＼あい (NHK) | 4: match; game; bout | [Counters](../COUNTERS.md#c0177) |
@@ -845,7 +874,7 @@
 | ヨーガ | ヨ＼ーガ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | yoga | - |
 | ヨーグルト | ヨーグ＼ルト (all four) | yogurt; yoghurt | - |
 | よーし | 🚩 よーし (REVIEW ACCENT)<br><sub>longer form of よし よ⁠＼⁠し (NHK, 三⁠省⁠堂, 新⁠明⁠解)</sub> | alright; all right; right on | - |
-| ヨーロッパ | ヨーロ＼ッパ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | Europe | [Names](../NAMES.md#c) |
+| ヨーロッパ | ヨーロ＼ッパ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | Europe | [Names](../NAMES.md#b) |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -861,9 +890,9 @@ Endings, particles, counters and other parts that begin with や, ゆ, よ. A li
 - **[Auxiliary verbs](../VERBS.md#auxiliary-verbs-and-adjectives-出す-始める-づらい):** [～⁠やる・～⁠遣る](../VERBS.md#s2278) · [～⁠ゆく・～⁠行く](../VERBS.md#s2289)
 - **[Counters](../COUNTERS.md):** [～⁠夜](../COUNTERS.md#c0472) や · [～⁠山](../COUNTERS.md#c0474) やま · [～⁠湯](../COUNTERS.md#c0476) ゆ · [～⁠夜](../COUNTERS.md#c0479) よ · [～⁠翼](../COUNTERS.md#c0481) よく · [～⁠装い](../COUNTERS.md#c0482) よそい
 - **[Prefixes](../PREFIXES.md):** [屋⁠～](../PREFIXES.md#p0461) や · [焼き～](../PREFIXES.md#p0789) やき · [夜行⁠～](../PREFIXES.md#p0790) やこう · [安⁠～](../PREFIXES.md#p0463) やす · [八つ～](../PREFIXES.md#p0791) やつ · [雇い～](../PREFIXES.md#p0792) やとい · [山⁠～](../PREFIXES.md#p0464) やま · [闇⁠～](../PREFIXES.md#p0465) やみ · [ヤング～](../PREFIXES.md#p1165) · [有⁠～](../PREFIXES.md#p0467) ゆう · [有機⁠～](../PREFIXES.md#p0795) ゆうき · [譲り～](../PREFIXES.md#p0796) ゆずり · [ゆで～・茹で～](../PREFIXES.md#p0797) · [洋⁠～](../PREFIXES.md#p0469) よう · [要⁠～](../PREFIXES.md#p0470) よう · [翌⁠～](../PREFIXES.md#p0472) よく
-- **[Suffixes](../SUFFIXES.md):** [～⁠屋](../SUFFIXES.md#s0002) や · [～⁠やか](../SUFFIXES.md#s2267) · [～⁠焼き](../SUFFIXES.md#s0841) やき · [～⁠野球](../SUFFIXES.md#s0842) やきゅう · [～⁠やく](../SUFFIXES.md#s2268) · [～⁠役](../SUFFIXES.md#s0074) やく · [～⁠薬](../SUFFIXES.md#s0045) やく · [～⁠焼け](../SUFFIXES.md#s2271) やけ · [～⁠屋敷](../SUFFIXES.md#s0844) やしき · [～⁠休め](../SUFFIXES.md#s2273) やすめ · [～⁠山](../SUFFIXES.md#s0033) やま · [～⁠野郎](../SUFFIXES.md#s0053) やろう · [～⁠良い](../SUFFIXES.md#s2295) よい · [～⁠曜](../SUFFIXES.md#s2296) よう · [～⁠様](../SUFFIXES.md#s2297) よう · [～⁠洋](../SUFFIXES.md#s2298) よう · [～⁠用](../SUFFIXES.md#s2299) よう · [～⁠除け](../SUFFIXES.md#s0860) よけ · [～⁠呼ばわり](../SUFFIXES.md#s0863) よばわり · [～⁠読み](../SUFFIXES.md#s0864) よみ · [～⁠寄り](../SUFFIXES.md#s0865) より
+- **[Suffixes](../SUFFIXES.md):** [～⁠屋](../SUFFIXES.md#s0002) や · [～⁠やか](../SUFFIXES.md#s2267) · [～⁠焼き](../SUFFIXES.md#s0841) やき · [～⁠野球](../SUFFIXES.md#s0842) やきゅう · [～⁠やく](../SUFFIXES.md#s2268) · [～⁠役](../SUFFIXES.md#s0074) やく · [～⁠薬](../SUFFIXES.md#s0045) やく · [～⁠焼け](../SUFFIXES.md#s2271) やけ · [～⁠屋敷](../SUFFIXES.md#s0844) やしき · [～⁠休み](../SUFFIXES.md#s2394) やすみ · [～⁠休め](../SUFFIXES.md#s2273) やすめ · [～⁠山](../SUFFIXES.md#s0033) やま · [～⁠野郎](../SUFFIXES.md#s0053) やろう · [～⁠指](../SUFFIXES.md#s2399) ゆび · [～⁠良い](../SUFFIXES.md#s2295) よい · [～⁠曜](../SUFFIXES.md#s2296) よう · [～⁠様](../SUFFIXES.md#s2297) よう · [～⁠洋](../SUFFIXES.md#s2298) よう · [～⁠用](../SUFFIXES.md#s2299) よう · [～⁠曜日](../SUFFIXES.md#s2392) ようび · [～⁠除け](../SUFFIXES.md#s0860) よけ · [～⁠呼ばわり](../SUFFIXES.md#s0863) よばわり · [～⁠読み](../SUFFIXES.md#s0864) よみ · [～⁠寄り](../SUFFIXES.md#s0865) より
 - **More grammar points:** [～⁠や](../VERBS.md#g255) · [～⁠やら～⁠やら](../VERBS.md#g336) · [～⁠ようが](VERB-FORMS.md#g133) · [～⁠ようがない](../VERBS.md#g140) · [～⁠ようじゃ](VERB-FORMS.md#g277) · [～⁠ようじゃないか](VERB-FORMS.md#g137) · [～⁠ようでは](VERB-FORMS.md#g277) · [～⁠ようと](VERB-FORMS.md#g134) · [～⁠ようと思う](../VERBS.md#g132) · [～⁠ようとしている](VERB-FORMS.md#g131) · [～⁠ようとしない](../VERBS.md#g130) · [～⁠ようとする](../VERBS.md#g129) · [～⁠ように祈る](../VERBS.md#g207) · [～⁠ようにしている](../VERBS.md#g205) · [～⁠ように頼む](../VERBS.md#g92) · [～⁠ようにも](VERB-FORMS.md#g135) · [～⁠ようによっては](VERB-FORMS.md#g142) · [～⁠ようもない](VERB-FORMS.md#g141) · [～⁠ようものなら](../VERBS.md#g136) · [～⁠予定だ](../VERBS.md#g209) · [～⁠より仕方がない](VERB-FORMS.md#g225) · [～⁠よりほかない](../VERBS.md#g224)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-<sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典; number words: NHK’s counting tables; family names: namegen. Meanings: JMdict; what a counter counts: JMdict and Tofugu.</sub>
+<sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典; number words: NHK’s counting tables; names: UniDic. Meanings: JMdict; what a counter counts: JMdict and Tofugu.</sub>

@@ -4,11 +4,38 @@
 
 [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · [や](WORDS-YA.md) · [ら](WORDS-RA.md) · **わ** · [⬅ Back to the front page](../README.md) · ❤️ [Support me](https://www.patreon.com/cw/salmon_enjoyer)
 
-212 words that begin with わ, を, ん: the pitch, the meaning, and the page of this guide where the word or its rule stands. Words with the same kana stand together. **Looking for one word?** Press Ctrl+F (⌘F on a Mac) and type it in kanji or in kana (numbers in kanji too: 四月, not 4月). For a form such as 行かない, 選べる, 高くて or 最高だった, look up 行く, 選ぶ, 高い or 最高. The link **Forms** in the last column shows the forms of the word. **like 飲む** shows the forms of a word that drops in the same places. **Forms of 飛ぶ** stands at words and phrases that end in a form of 飛ぶ. In the small line under a word, ～⁠屋 や⁠￣ says: words that end in ～⁠屋 are flat, and ～⁠時間 じ⁠＼⁠か⁠ん: words that end in ～⁠時間 drop after じ. All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives](../ADJECTIVES.md#auxiliaries) and [Nouns](../NOUNS.md#auxiliaries), and ね, よ, か, の and な at the end of a sentence on [Sentence pitch](../SENTENCES.md#ね-よ-か-の-and-な). Family names have [lists of their own](../NAMES.md#family-names). Endings, particles, counters and other word parts with these kana are [at the end of this page](#word-parts).
+212 words that begin with わ, を, ん: the pitch, the meaning, and the page of this guide where the word or its rule is. Words with the same kana are together.
+
+**To find one word,** press Ctrl+F (⌘F on a Mac) and type it in kanji or in kana (numbers in kanji too: 四月, not 4月). For a form such as 行かない, 選べる, 高くて or 最高だった, look up 行く, 選ぶ, 高い or 最高.
+
+- The link **Forms** in the last column shows the forms of the word.
+- **like 飲む** shows the forms of a word that drops in the same places.
+- **Forms of 飛ぶ** is the link for words and phrases that end in a form of 飛ぶ.
+- In the small line under a word, ～⁠屋 や⁠￣ says that words ending in ～⁠屋 are flat, and ～⁠時間 じ⁠＼⁠か⁠ん that words ending in ～⁠時間 drop after じ.
+
+All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives](../ADJECTIVES.md#auxiliaries) and [Nouns](../NOUNS.md#auxiliaries), and ね, よ, か, の and な at the end of a sentence on [Sentence pitch](../SENTENCES.md#ね-よ-か-の-and-な). Family names are on the page [Names](../NAMES.md#the-common-family-names). Endings, particles, counters and other word parts with these kana are [at the end of this page](#word-parts).
 
 **Jump to:** [わ](#わ-199) · [を](#を-5) · [ん](#ん-8) · [word parts](#word-parts)
 
-**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked; the small line under it shows the words that it is made of or comes from, each with its own accent; **+** between them: together they are one word (勉強 + ～⁠中), which mostly has only one drop ([Compound nouns](../NOUNS.md#compound-nouns)); **·** between them: words that stay apart ([When two phrases meet](../SENTENCES.md#when-two-phrases-meet)) · 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked · — nothing in the sources · **/** between two accents: both are right, so use the first one, unless a note says when each is used · “8: page” = the number and what it counts (八ページ) · two ＼ in one accent (わ⁠＼⁠れ⁠に⁠か⁠＼⁠え⁠る) = two parts, each with its own drop. The dictionaries after an accent are the ones that print it. “おいて: NHK” = NHK prints this accent for おいて, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. “新⁠明⁠解 rule 94” = a rule in the accent dictionary 新⁠明⁠解日本語アクセント辞典. NotOrange, namegen, 郡 = other books and guides, see [Sources](../SOURCES.md).
+**How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked; the small line under it shows the words that it is made of or comes from, each with its own accent; **+** between them: together they are one word (勉強 + ～⁠中), which mostly has only one drop ([Compound nouns](../NOUNS.md#compound-nouns)); **·** between them: words that stay apart ([When two phrases meet](../SENTENCES.md#when-two-phrases-meet))
+- 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked
+- (UniDic) = the accent of a name, from UniDic, a dictionary made for computer programs
+- — nothing in the sources
+- **/** between two accents: both are right, so use the first one, unless a note says when each is used
+- “8: page” = the number and what it counts (八ページ)
+- two ＼ in one accent (わ⁠＼⁠れ⁠に⁠か⁠＼⁠え⁠る) = two parts, each with its own drop.
+- The dictionaries after an accent are the ones that print it.
+- “おいて: NHK” = NHK prints this accent for おいて, not for the whole word; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “新⁠明⁠解 rule 94” = a rule in the accent dictionary 新⁠明⁠解日本語アクセント辞典.
+- NotOrange, UniDic, 郡 = other books and guides, see [Sources](../SOURCES.md).
+
+</details>
 
 ## わ (199)
 
@@ -30,8 +57,8 @@
 | ワイン | ワ＼イン (all four) | wine | - |
 | ワオ | ワ＼オ (三⁠省⁠堂) | wow | - |
 | 和歌 <sub>わか</sub> | わ＼か (all four) | waka; classic Japanese poem, esp. a tanka, often 31 morae | - |
-| 和解 | わかい￣ (all four) | reconciliation; amicable settlement / court-mediated settlement | [Same kana](SAME-SOUND.md#k152) |
-| 若い <sub>わかい</sub> | わか＼い (all four) | young; youthful / immature; green | [Forms](ADJECTIVE-FORMS.md#f35) · [Same kana](SAME-SOUND.md#k152) |
+| 和解 | わかい￣ (all four) | reconciliation; amicable settlement / court-mediated settlement | [Same kana](SAME-SOUND.md#k174) |
+| 若い <sub>わかい</sub> | わか＼い (all four) | young; youthful / immature; green | [Forms](ADJECTIVE-FORMS.md#f35) · [Same kana](SAME-SOUND.md#k174) |
 | 若いうち | 🚩 わかいうち (REVIEW ACCENT)<br><sub>若い わ⁠か⁠＼⁠い (all four) · うち う⁠ち⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)</sub> | period of youth; while young | - |
 | 若い子 | 🚩 わかいこ (REVIEW ACCENT)<br><sub>若い わ⁠か⁠＼⁠い (all four) · 子 こ⁠￣ (all four)</sub> | young person (esp. young woman) | - |
 | 若い頃 | 🚩 わかいころ (REVIEW ACCENT)<br><sub>若い わ⁠か⁠＼⁠い (all four) · 頃 こ⁠＼⁠ろ (all four)</sub> | one's youth; early life | - |
@@ -41,11 +68,11 @@
 | 若造 | わかぞう￣ (all four) / わ⁠か⁠ぞ⁠＼⁠う (NHK 2nd) | youngster; neophyte; greenhorn *(derogatory)* | - |
 | 分かち合う | わかちあ＼う (all four) / わ⁠か⁠ち⁠あ⁠う⁠￣ (大⁠辞⁠泉 2nd) | to share | [like 飲む, 盛る](VERB-FORMS.md#m1) |
 | 若手 | わかて￣ (all four) | young person | [Nouns](../NOUNS.md#e) · [Prefixes](../PREFIXES.md#p0488) · [Suffixes](../SUFFIXES.md#s1820) |
-| 若林 <sub>わかばやし</sub> | わかば＼やし (NHK, namegen) | family name / place name | [Names](../NAMES.md#d) |
-| 若松 <sub>わかまつ</sub> | わか＼まつ (NHK, 大⁠辞⁠泉, namegen) | family name / place name | [Names](../NAMES.md#f) |
+| 若林 <sub>わかばやし</sub> | わかば＼やし (UniDic, NHK) | family name / place name | [Names](../NAMES.md#f) |
+| 若松 <sub>わかまつ</sub> | わか＼まつ (UniDic, NHK, 大⁠辞⁠泉) | family name / place name | [Names](../NAMES.md#f) |
 | ワカメ・わかめ <sub>also written 若布</sub> | ワ＼カメ (all four) / ワ⁠カ⁠＼⁠メ (NHK 2nd) | wakame (species of edible brown seaweed, Undaria pinnatifida) | - |
 | 若者 | わかもの￣ (all four) | young person; youngster; young people | [Prefixes](../PREFIXES.md#p0488) · [Suffixes](../SUFFIXES.md#s0068) |
-| 和歌山 <sub>わかやま</sub> | わか＼やま (NHK, 大⁠辞⁠泉) | Wakayama (city, prefecture) | [Names](../NAMES.md#b) |
+| 和歌山 <sub>わかやま</sub> | わか＼やま (NHK, 大⁠辞⁠泉) | Wakayama (city, prefecture) | [Names](../NAMES.md#c) |
 | 和歌山県 <sub>わかやまけん</sub> | わかやま＼けん (大⁠辞⁠泉) | Wakayama Prefecture (Kinki area) | - |
 | 分からん | 🚩 わからん (REVIEW ACCENT)<br><sub>分かる わ⁠か⁠＼⁠る (all four)</sub> | I don't know; I don't understand | - |
 | 分かり合う | 🚩 わかりあう (REVIEW ACCENT)<br><sub>分かる わ⁠か⁠＼⁠る (all four) + ～⁠合う あ⁠＼⁠う (NHK: 76 of 77 words)</sub> | to understand each other | [Verbs](../VERBS.md#s0894) |
@@ -63,7 +90,7 @@
 | 我が子 <sub>わがこ</sub> | わ＼がこ (NHK, 新⁠明⁠解) | one's own child; one's own children | - |
 | わがまま <sub>also written 我儘, 我侭</sub> | わがま＼ま (all four) / わ⁠が⁠ま⁠ま⁠＼ (NHK 2nd) | selfish; egoist | - |
 | わがままを言う | 🚩 わがままをいう (REVIEW ACCENT)<br><sub>わがまま わ⁠が⁠ま⁠＼⁠ま (all four) · 言う い⁠う⁠￣ (all four)</sub> | to be unreasonable; to whine | [Forms of 言う](VERB-FORMS.md#f5) |
-| 我が身 <sub>わがみ</sub> | わ＼がみ (all four) | myself; oneself | - |
+| 我が身 <sub>わがみ</sub> | わ＼がみ (all four) | myself; oneself | [Suffixes](../SUFFIXES.md#s2433) |
 | 我が家 <sub>わがや</sub> | わ＼がや (all four) | one's house; one's home; one's family | - |
 | 脇 | わき＼ (all four) | armpit; under one's arm; side / beside; close to; near | [Nouns](../NOUNS.md#a) |
 | 湧き上がる <sub>わきあがる</sub> | わきあが＼る (all four) | to arise; to break out / to get excited; to be in uproar | [like 飲む](VERB-FORMS.md#m1) |
@@ -71,11 +98,11 @@
 | 湧き出る <sub>わきでる</sub> | わきで＼る (all four) | to gush forth (e.g. water from a spring) / to well up (of tears, emotions, etc.) | [like 食べる](VERB-FORMS.md#m1) |
 | 脇に置く | 🚩 わきにおく (REVIEW ACCENT)<br><sub>脇 わ⁠き⁠＼ (all four) · 置く お⁠く⁠￣ (all four)</sub> | to lay aside; to set aside | [Forms of 置く](VERB-FORMS.md#f30) |
 | 脇腹 | わきばら￣ (all four) / わ⁠き⁠ば⁠ら⁠＼ (NHK 2nd) | side (of the torso); flank / illegitimate child | - |
-| わきまえる・弁える | わきまえ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / わ⁠き⁠ま⁠＼⁠え⁠る (NHK 2nd, 大⁠辞⁠泉) | to discern (e.g. right from wrong) / to know (manners, one's place, etc.) | [like 食べる](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d460) |
+| わきまえる・弁える | わきまえ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / わ⁠き⁠ま⁠＼⁠え⁠る (NHK 2nd, 大⁠辞⁠泉) | to discern (e.g. right from wrong) / to know (manners, one's place, etc.) | [like 食べる](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d458) |
 | 和牛 | わぎゅう￣ (all four) | Wagyu (any of four breeds of Japanese cattle) | - |
-| 枠 | わく＼ (all four) | frame; framework / border; box | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k49) · [Counters](../COUNTERS.md#c0511) |
-| 沸く | わく￣ (all four) | to grow hot (e.g. water); to boil / to get excited (at) | [Forms](VERB-FORMS.md#f426) · [Same kana](SAME-SOUND.md#k49) |
-| 湧く | わく￣ (all four) | to well (up); to gush out (of water) / to appear (esp. suddenly) (sweat, tears, etc.) | [Forms](VERB-FORMS.md#f426) · [Same kana](SAME-SOUND.md#k49) |
+| 枠 | わく＼ (all four) | frame; framework / border; box | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k57) · [Counters](../COUNTERS.md#c0511) |
+| 沸く | わく￣ (all four) | to grow hot (e.g. water); to boil / to get excited (at) | [Forms](VERB-FORMS.md#f426) · [Same kana](SAME-SOUND.md#k57) |
+| 湧く | わく￣ (all four) | to well (up); to gush out (of water) / to appear (esp. suddenly) (sweat, tears, etc.) | [Forms](VERB-FORMS.md#f426) · [Same kana](SAME-SOUND.md#k57) |
 | 惑星 | わくせい￣ (all four) | planet / dark horse; surprise contender | - |
 | ワクワク・わくわく | ワ＼クワク (all four) | to be excited; to be nervous | - |
 | わけ・訳 <sub>also written 理由</sub> | わ＼け (all four) | reason; cause; grounds / meaning; sense | [Sentence pitch](../SENTENCES.md#a) |
@@ -102,9 +129,9 @@
 | わざわざ | わ＼ざわざ (all four) | expressly; especially; specially / intentionally; deliberately; on purpose | - |
 | わし <sub>also written 儂</sub> | わし￣ (all four) | I; me | - |
 | ワシ <sub>also written 鷲</sub> | ワシ￣ (all four) | eagle (Accipitridae family) | - |
-| 和紙 <sub>わし</sub> | わ＼し (all four) | washi; Japanese paper | [Same kana](SAME-SOUND.md#k131) |
+| 和紙 <sub>わし</sub> | わ＼し (all four) | washi; Japanese paper | [Same kana](SAME-SOUND.md#k151) |
 | 和室 | わしつ￣ (all four) | Japanese-style room | - |
-| 鷲掴み | わしづかみ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / わ⁠し⁠づ⁠＼⁠か⁠み (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | grabbing hold; eagle grip; tight hold | [Nouns](../NOUNS.md#f) · [Several are right](DICTIONARIES-DISAGREE.md#d480) |
+| 鷲掴み | わしづかみ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / わ⁠し⁠づ⁠＼⁠か⁠み (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | grabbing hold; eagle grip; tight hold | [Nouns](../NOUNS.md#f) · [Several are right](DICTIONARIES-DISAGREE.md#d478) |
 | 和食 | わしょく￣ (all four) | Japanese food; Japanese dish | - |
 | わしら <sub>also written 私等, 儂等</sub> | 🚩 わしら (REVIEW ACCENT)<br><sub>わし わ⁠し⁠￣ (all four) + ～⁠等 ＼⁠ら (NotOrange, 新⁠明⁠解 rule 94)</sub> | we; us | [Suffixes](../SUFFIXES.md#s0065) |
 | 勿忘草 <sub>わすれなぐさ</sub> | わすれな＼ぐさ (all four) | forget-me-not (esp. the water forget-me-not, Myosotis scorpioides) | - |
@@ -113,23 +140,23 @@
 | 忘れる | わすれる￣ (all four) | to forget; to leave carelessly | [Forms](VERB-FORMS.md#f83) |
 | わずか・僅か | わ＼ずか (all four) | a little; a few; small / only; just; merely | - |
 | わずかに <sub>also written 僅かに</sub> | わ＼ずかに (三⁠省⁠堂) | slightly; a little / barely; narrowly | - |
-| 患う | わずらう￣ (NHK, 三⁠省⁠堂) / わ⁠ず⁠ら⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | to be ill; to suffer from | [like 盛る, 飲む](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d569) |
+| 患う | わずらう￣ (NHK, 三⁠省⁠堂) / わ⁠ず⁠ら⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | to be ill; to suffer from | [like 盛る, 飲む](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d567) |
 | 早稲田 | わ＼せだ (NHK) / わ⁠せ⁠だ⁠￣ (NHK 2nd) | わ＼せだ / わ⁠せ⁠だ⁠￣: field of early-blooming (or ripening) rice<br>わ＼せだ: place name | [Names](../NAMES.md#a) |
 | わたくし <sub>also written 私</sub> | わたくし￣ (all four) | I; me / personal (affairs, etc.); private | - |
-| 私ども <sub>わたくしども</sub> | わたくしど＼も (NHK) | we; us / I; me; my store (business, etc.) | [Honorifics](../HONORIFICS.md#q76) · [Suffixes](../SUFFIXES.md#s1893) |
+| 私ども <sub>わたくしども</sub> | わたくしど＼も (NHK) | we; us / I; me; my store (business, etc.) | [Honorifics](../HONORIFICS.md#q79) · [Suffixes](../SUFFIXES.md#s1893) |
 | 渡し | わたし￣ (all four) | handing over; delivery / ferryboat; ferry | - |
 | 私 | わたし￣ (all four) | I; me | [Other words](../OTHER-WORDS.md#a) |
 | 私自身 | 🚩 わたしじしん (REVIEW ACCENT)<br><sub>私 わ⁠た⁠し⁠￣ (all four) · 自身 じ⁠＼⁠し⁠ん (all four)</sub> | myself | - |
 | 私たち・私達 <sub>わたしたち</sub> | わたし＼たち (NHK) | we; us | [Suffixes](../SUFFIXES.md#s0064) |
 | 私なり | 🚩 わたしなり (REVIEW ACCENT)<br><sub>私 わ⁠た⁠し⁠￣ (all four) + ～⁠なり な⁠り⁠￣ (NotOrange, 新⁠明⁠解 rule 95)</sub> | (in) my own way | [Suffixes](../SUFFIXES.md#s1924) |
 | 渡す | わたす￣ (all four) | to hand over; to hand in; to pass / to ferry across (e.g. a river) | [Forms](VERB-FORMS.md#f149) |
-| 渡辺 | わたなべ￣ (namegen) | family name | [Names](../NAMES.md#d) |
-| 渡邉 | わたなべ￣ (namegen) | family name | [Names](../NAMES.md#f) |
-| 渡邊 | わたなべ￣ (namegen) | family name | [Names](../NAMES.md#f) |
-| 渡部 | わたなべ￣ (namegen) | family name | [Names](../NAMES.md#f) |
-| 渡部 <sub>わたべ</sub> | わ＼たべ (namegen) | family name | [Names](../NAMES.md#f) |
+| 渡辺 | わたなべ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 渡邉 | わたなべ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 渡邊 | わたなべ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 渡部 | わたなべ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
+| 渡部 <sub>わたべ</sub> | わ＼たべ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 渡る | わたる￣ (all four) / ～わ⁠た⁠＼⁠る (三⁠省⁠堂) | to cross over; to go across / to extend; to cover; to range | [Forms](VERB-FORMS.md#f276) |
-| 和田 | わだ￣ (namegen) | family name | [Names](../NAMES.md#d) |
+| 和田 | わだ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 話題 | わだい￣ (all four) | topic; subject / much talked about; topical; in the news | - |
 | 話題になる | 🚩 わだいになる (REVIEW ACCENT)<br><sub>話題 わ⁠だ⁠い⁠￣ (all four) · なる な⁠＼⁠る (all four)</sub> | to be in the news; to be talked about | [Forms of なる](VERB-FORMS.md#f4) |
 | わっ | 🚩 わ＼っ (大⁠辞⁠林) | boo! (sound used to scare someone) / ugh (dissatisfaction, aggravation) | - |
@@ -137,7 +164,7 @@
 | ワックス | ワ＼ックス (all four) | wax (esp. for polishing) | - |
 | わっしょい | わ＼っしょい (all four) | heave-ho!; heave! | - |
 | 割って入る <sub>わってはいる</sub> | わっては＼いる (三⁠省⁠堂) | to wedge one's way in | [like 入る](VERB-FORMS.md#f12) · [Verbs](../VERBS.md#c) |
-| ワット | ワ＼ット (all four) | watt | [Counters](../COUNTERS.md#q175) |
+| ワット | ワ＼ット (all four) | watt | [Counters](../COUNTERS.md#q176) |
 | わて <sub>also written 私</sub> | わて￣ (三⁠省⁠堂, 新⁠明⁠解) | I; me *(Kansai-ben)* | - |
 | 罠 <sub>わな</sub> | わ＼な (all four) | trap (for catching animals); snare / trap; trick; ruse | - |
 | ワニ <sub>also written 鰐</sub> | ワ＼ニ (all four) | crocodile; alligator | - |
@@ -173,8 +200,8 @@
 | 割に・割りに | わりに￣ (all four)<br>🚩 わりに (REVIEW ACCENT) | わりに￣: comparatively; relatively; fairly<br>わりに: considering ...; for ...; despite ... | [Verbs](../VERBS.md#g275) |
 | 割り箸 | わりばし￣ (all four) / わ⁠り⁠ば⁠＼⁠し (NHK 2nd) | dispensable chopsticks / chopsticks (hand game) | [Prefixes](../PREFIXES.md#p0814) |
 | 割引 | わりびき￣ (all four) | discount; reduction; rebate / tenths discounted; tenths reduced | [Suffixes](../SUFFIXES.md#s0728) |
-| 割る | わる￣ (all four) | to break; to crack; to smash / to divide | [Forms](VERB-FORMS.md#f334) · [Same kana](SAME-SOUND.md#k99) |
-| 悪 <sub>わる; also read あく</sub> | わ＼る (all four) | wicked person; evil person; scoundrel / bad child; naughty child; brat | [Same kana](SAME-SOUND.md#k99) |
+| 割る | わる￣ (all four) | to break; to crack; to smash / to divide | [Forms](VERB-FORMS.md#f334) · [Same kana](SAME-SOUND.md#k112) |
+| 悪 <sub>わる; also read あく</sub> | わ＼る (all four) | wicked person; evil person; scoundrel / bad child; naughty child; brat | [Same kana](SAME-SOUND.md#k112) |
 | 悪い <sub>わるい</sub> | わる＼い (all four) | bad; poor; undesirable / sorry; (my) bad; unforgivable | [Forms](ADJECTIVE-FORMS.md#f16) |
 | 悪い癖 | 🚩 わるいくせ (REVIEW ACCENT)<br><sub>悪い わ⁠る⁠＼⁠い (all four) · 癖 く⁠せ⁠＼ (all four)</sub> | bad habit; bad habits | - |
 | 悪気 | わるぎ￣ (all four) / わ⁠る⁠ぎ⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd) | ill will; malice; evil intent | [Prefixes](../PREFIXES.md#p0489) |
@@ -199,7 +226,7 @@
 | 湾岸 | わんがん￣ (all four) | gulf coast; bay coast | - |
 | わんこ <sub>also written ワン子</sub> | わ＼んこ (三⁠省⁠堂) | dog; doggy; bow-wow | - |
 | ワンダー | 🚩 ワンダー (REVIEW ACCENT) | wonder | - |
-| ワンちゃん | ワ＼ンちゃん (大⁠辞⁠泉, 三⁠省⁠堂) | doggie; pooch; bow-wow | [Honorifics](../HONORIFICS.md#q12) |
+| ワンちゃん | ワ＼ンちゃん (大⁠辞⁠泉, 三⁠省⁠堂) | doggie; pooch; bow-wow | [Honorifics](../HONORIFICS.md#q13) |
 | ワンチャン | ワンチャン￣ (三⁠省⁠堂) | maybe; perhaps; there is a chance that / one chance; only opportunity | - |
 | ワンツー | ワンツ＼ー (三⁠省⁠堂, 新⁠明⁠解) | one-two punch / one-two (soccer pass); wall pass | [Prefixes](../PREFIXES.md#p1197) |
 | ワンピース | ワンピ＼ース (all four) | dress / one-piece (e.g. swimsuit) | [Prefixes](../PREFIXES.md#p1197) |
@@ -209,7 +236,7 @@
 | わんわん | わ＼んわん (三⁠省⁠堂, 新⁠明⁠解) | bow-wow; woof; arf / wah-wah; bawling; wailing | - |
 | ワーオ | 🚩 ワーオ (REVIEW ACCENT)<br><sub>longer form of ワオ ワ⁠＼⁠オ (三⁠省⁠堂)</sub> | wow | - |
 | ワーク | ワ＼ーク (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | work | - |
-| ワークショップ | ワ⁠ー⁠ク⁠シ⁠ョ⁠＼⁠ッ⁠プ (all four) | workshop | - |
+| ワークショップ | ワ⁠ー⁠ク⁠シ⁠ョ⁠＼⁠ッ⁠プ (all four) | workshop | [Suffixes](../SUFFIXES.md#s2425) |
 | ワード | ワ＼ード (三⁠省⁠堂) | word | - |
 | ワールド | ワ＼ールド (大⁠辞⁠泉, 三⁠省⁠堂) | world | - |
 | ワールドカップ | ワ⁠ー⁠ル⁠ド⁠カ⁠＼⁠ッ⁠プ (all four) | World Cup (e.g. soccer) | [Prefixes](../PREFIXES.md#p1203) |
@@ -252,9 +279,9 @@ Endings, particles, counters and other parts that begin with わ, を, ん. A li
 - **[Auxiliary verbs](../VERBS.md#auxiliary-verbs-and-adjectives-出す-始める-づらい):** [～⁠渡す](../VERBS.md#s2368) わたす · [～⁠渡る](../VERBS.md#s2369) わたる
 - **[Counters](../COUNTERS.md):** [～⁠把](../COUNTERS.md#c0510) わ · [～⁠羽](../COUNTERS.md#c0001) わ · [～⁠話](../COUNTERS.md#c0509) わ · [～⁠枠](../COUNTERS.md#c0511) わく · [～⁠ワット](../COUNTERS.md#c0595) · [～⁠割](../COUNTERS.md#c0551) わり · [～⁠椀](../COUNTERS.md#c0514) わん
 - **[Prefixes](../PREFIXES.md):** [和⁠～](../PREFIXES.md#p0487) わ · [若⁠～](../PREFIXES.md#p0488) わか · [分かり～](../PREFIXES.md#p0810) わかり · [別れ～](../PREFIXES.md#p0811) わかれ · [分け～](../PREFIXES.md#p0812) わけ · [笑い～](../PREFIXES.md#p0813) わらい · [割り～](../PREFIXES.md#p0814) わり · [悪⁠～](../PREFIXES.md#p0489) わる · [ワン～](../PREFIXES.md#p1197) · [ワンポイント～](../PREFIXES.md#p1199) · [ワールド～](../PREFIXES.md#p1203)
-- **[Suffixes](../SUFFIXES.md):** [～⁠わう](../SUFFIXES.md#s2363) · [～⁠脇](../SUFFIXES.md#s2365) わき · [～⁠枠](../SUFFIXES.md#s2366) わく · [～⁠分け](../SUFFIXES.md#s0884) わけ · [～⁠技](../SUFFIXES.md#s0080) わざ · [～⁠渡し](../SUFFIXES.md#s0886) わたし · [～⁠割り](../SUFFIXES.md#s0887) わり · [～⁠割れ](../SUFFIXES.md#s2372) われ · [～⁠ワン・～１](../SUFFIXES.md#s2373) · [～⁠湾](../SUFFIXES.md#s0032) わん · [～⁠ワーク](../SUFFIXES.md#s2375) · [～⁠ワード](../SUFFIXES.md#s2377) · [～⁠んぼ](../SUFFIXES.md#s2384) · [～⁠ん坊](../SUFFIXES.md#s2385) んぼう
+- **[Suffixes](../SUFFIXES.md):** [～⁠わう](../SUFFIXES.md#s2363) · [～⁠脇](../SUFFIXES.md#s2365) わき · [～⁠枠](../SUFFIXES.md#s2366) わく · [～⁠分け](../SUFFIXES.md#s0884) わけ · [～⁠技・～⁠業](../SUFFIXES.md#s0080) わざ · [～⁠渡し](../SUFFIXES.md#s0886) わたし · [～⁠笑い](../SUFFIXES.md#s2397) わらい · [～⁠割り](../SUFFIXES.md#s0887) わり · [～⁠悪い](../SUFFIXES.md#s2419) わるい · [～⁠割れ](../SUFFIXES.md#s2372) われ · [～⁠ワン・～１](../SUFFIXES.md#s2373) · [～⁠湾](../SUFFIXES.md#s0032) わん · [～⁠ワーク](../SUFFIXES.md#s2375) · [～⁠ワード](../SUFFIXES.md#s2377) · [～⁠んぼ](../SUFFIXES.md#s2384) · [～⁠ん坊](../SUFFIXES.md#s2385) んぼう
 - **More grammar points:** [～⁠わけだ](../VERBS.md#g161) · [～⁠わけでもない](VERB-FORMS.md#g165) · [～⁠わ～⁠わ](VERB-FORMS.md#g339) · [をいいことに](../NOUNS.md#g497) · [をおいてほかに～⁠ない](PARTICLE-FORMS.md#g522) · [を押し切って](PARTICLE-FORMS.md#g510) · [を押して](../NOUNS.md#g509) · [を顧みず](PARTICLE-FORMS.md#g521) · [を限りに](PARTICLE-FORMS.md#g518) · [を兼ねて](../NOUNS.md#g505) · [を皮切りに](../NOUNS.md#g512) · [をきっかけに](PARTICLE-FORMS.md#g420) · [を機に](../NOUNS.md#g511) · [を禁じ得ない](PARTICLE-FORMS.md#g513) · [を契機に](PARTICLE-FORMS.md#g508) · [を込めて](../NOUNS.md#g516) · [を境に](../NOUNS.md#g507) · [を前提に](../NOUNS.md#g506) · [を頼りに](../NOUNS.md#g520) · [を中心に](../NOUNS.md#g502) · [を通じて](../NOUNS.md#g517) · [を除いて](../NOUNS.md#g519) · [をはじめ](../NOUNS.md#g498) · [を踏まえて](../NOUNS.md#g515) · [を経て](../NOUNS.md#g514) · [をもとに](../NOUNS.md#g499) · [をものともせず](PARTICLE-FORMS.md#g500) · [を余儀なくさせる](PARTICLE-FORMS.md#g504) · [を余儀なくされる](PARTICLE-FORMS.md#g503) · [をよそに](PARTICLE-FORMS.md#g501) · [～⁠んがために](VERB-FORMS.md#g125) · [～⁠んじゃない](../VERBS.md#g323) · [～⁠んだから](VERB-FORMS.md#g326) · [～⁠んだけど](../VERBS.md#g328) · [～⁠んだって](../VERBS.md#g330) · [～⁠んだもん](VERB-FORMS.md#g182) · [～⁠んですが](../VERBS.md#g329) · [～⁠んばかりに](VERB-FORMS.md#g126)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-<sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典; number words: NHK’s counting tables; family names: namegen. Meanings: JMdict; what a counter counts: JMdict and Tofugu.</sub>
+<sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典; number words: NHK’s counting tables; names: UniDic. Meanings: JMdict; what a counter counts: JMdict and Tofugu.</sub>

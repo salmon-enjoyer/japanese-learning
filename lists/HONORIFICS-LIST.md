@@ -6,79 +6,152 @@
 
 🔎 **Look up a word:** [あ](WORDS-A.md) · [か](WORDS-KA.md) · [さ](WORDS-SA.md) · [た](WORDS-TA.md) · [な](WORDS-NA.md) · [は](WORDS-HA.md) · [ま](WORDS-MA.md) · [や](WORDS-YA.md) · [ら](WORDS-RA.md) · [わ](WORDS-WA.md)
 
-1,267 words with an accent, by prefix. In each group, the most common word comes first. **Looking for one word?** Press Ctrl+F (⌘F on a Mac) and type it the way it’s written.
+1,267 words with an accent, by prefix. In each group, the most common word comes first. **To find one word,** press Ctrl+F (⌘F on a Mac) and type it the way it’s written.
 
-**Jump to:** [お](#お) (922) · [ご](#ご) (239) · [み](#み) (60) · [ぎょ](#ぎょ) (26) · [おん](#おん) (20) · [Words with ～⁠さん, ～⁠ちゃん and ～⁠様](#words-with-さん-ちゃん-and-様) (90) · [Other polite words](#other-polite-words) (222) · [Polite phrases](#polite-phrases) (87) · [Polite verbs](#polite-verbs) (78)
+**Jump to:** [お](#お) (922) · [ご](#ご) (239) · [み](#み) (60) · [ぎょ](#ぎょ) (26) · [おん](#おん) (20) · [Words with ～⁠さん, ～⁠ちゃん and ～⁠様](#words-with-さん-ちゃん-and-様) (93) · [Other polite words](#other-polite-words) (222) · [Polite phrases](#polite-phrases) (87) · [Polite verbs](#polite-verbs) (78)
 
-**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). Under a word stands its place in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”): a small number is common. The order follows 日常. 🚩 behind the number = probably less common than 日常 says: every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word.
+**The order:** the most spoken first, by two [frequency lists](../SOURCES.md#the-numbers). The numbers under a word are its places in everyday talk (“日常 38”) and in all texts on Jiten (“Jiten 120”). A small number is a common word. The order follows 日常. 🚩 behind the number = probably less common than 日常 says, because every other list has it much further back ([more](../SOURCES.md#the-numbers)). A word in brackets is the one the numbers belong to. If a line is missing, that list doesn’t have the word. Both lists cut some words in two: お元気 = お + 元気. Those show the numbers of the plain word: “日⁠常 736 (元⁠気)”.
 
-**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop · ⚠ no source prints an accent · **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked · 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked · “新⁠明⁠解 rule 92” = rule 92 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book)) · — nothing in the sources · 🔄 the word has a new meaning · ➕ the word has an extra meaning · a word in front of a meaning (“伊勢神宮 (いせじんぐう): Ise Grand Shrine”) = the English is that of this word (the part comes from it, stands for it or is used in it). The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning. “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. “for …” = the meaning, in the dictionary’s own words. A meaning is JMdict’s for the word itself, with its label if it is old. If JMdict doesn’t have the word, it is the meaning of the word without お or ご, cut down to what fits.
+**How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
+
+<details><summary>The other signs</summary>
+
+- ⚠ no source prints an accent
+- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked
+- “新⁠明⁠解 rule 92” = rule 92 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book))
+- — nothing in the sources
+- 🔄 the word has a new meaning
+- ➕ the word has an extra meaning
+- a word in front of a meaning (“お変わりありませんか (おかわりありませんか): how have you been?”) = the English is that of this word (the part comes from it, stands for it or is used in it).
+- The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
+- “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
+- “for …” = the meaning, in the dictionary’s own words.
+- A meaning is JMdict’s for the word itself, with its label if it is old.
+- If JMdict doesn’t have the word, it is the meaning of the word without お or ご, cut down to what fits.
+
+</details>
 
 ## お
 
 922 words
 
-**Jump to:** [お: 日常 1 to 1,000](#お-日常-1-to-1000-10) (10) · [お: 日常 1,001 to 3,000](#お-日常-1001-to-3000-34) (34) · [お: 日常 3,001 to 6,000](#お-日常-3001-to-6000-27) (27) · [お: 日常 6,001 and up](#お-日常-6001-and-up-98) (98) · [お: Common only in Jiten](#お-common-only-in-jiten-52) (52) · [お: Less common: up to 40,000](#お-less-common-up-to-40000-112) (112) · [お: Rare: 40,001 and up](#お-rare-40001-and-up-197) (197) · [お: Without a number](#お-without-a-number-392) (392)
+**Jump to:** [お: 日常 1 to 1,000](#お-日常-1-to-1000-28) (28) · [お: 日常 1,001 to 3,000](#お-日常-1001-to-3000-71) (71) · [お: 日常 3,001 to 6,000](#お-日常-3001-to-6000-48) (48) · [お: 日常 6,001 and up](#お-日常-6001-and-up-140) (140) · [お: Common only in Jiten](#お-common-only-in-jiten-60) (60) · [お: Less common: up to 40,000](#お-less-common-up-to-40000-112) (112) · [お: Rare: 40,001 and up](#お-rare-40001-and-up-197) (197) · [お: Without a number](#お-without-a-number-266) (266)
 
-### お: 日常 1 to 1,000 (10)
+### お: 日常 1 to 1,000 (28)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
+| お好き<br><sub>日⁠常 151 (好⁠き)</sub><br><sub>Jiten 138</sub> | お⁠す⁠き⁠￣ (NHK, 大⁠辞⁠泉) | 好き | す⁠き⁠＼ (all four) | liking; being fond of; to one's liking; to one's taste; preferred; favourite / liking (romantically); being in love with; beloved / as one likes; as it suits one |
 | お前<br><sub>日⁠常 183</sub><br><sub>Jiten 118</sub> | お⁠ま⁠え⁠￣ (all four) | 前 | ま⁠＼⁠え (all four) | 🔄 you / before (a god, nobleman, etc.); in front of<br>前 alone: in front (of); before (e.g. a building) / before; earlier; previously; prior; ago; (minutes) to (the hour) / (the) front; frontal part; fore; head (e.g. of a line) / forward; ahead / (in the) presence (of); in front (of someone) / previous (e.g. page); prior (e.g. engagement); first (e.g. half); former (e.g. example) / front (of one's body or clothing); breast (of a coat, kimono, etc.) / privates; private parts / criminal record; previous conviction; (a) prior |
+| お二人<br><sub>日⁠常 255 (二⁠人)</sub><br><sub>Jiten 678</sub> | お⁠ふ⁠た⁠り⁠＼ (新⁠明⁠解 rule 92) | 二人 | ふ⁠た⁠り⁠＼ (all four) | two persons; two people; pair; couple |
+| お一人・お独り<br><sub>日⁠常 320 (一⁠人)</sub><br><sub>Jiten 590</sub> | お⁠ひ⁠と⁠＼⁠り (NHK)<br>お⁠ひ⁠と⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉) | 一人・独り | ひ⁠と⁠＼⁠り (all four) | one person / being alone; being by oneself / being single; being unmarried / by oneself; alone |
+| お気持ち<br><sub>日⁠常 358 (気⁠持⁠ち)</sub><br><sub>Jiten 215</sub> | お⁠き⁠も⁠ち⁠￣ (大⁠辞⁠泉) | 気持ち | き⁠も⁠ち⁠￣ (all four) | feeling; sensation; mood; state of mind / preparedness; readiness; attitude / thought; sentiment; consideration; solicitude; gratitude / small token of appreciation |
 | お父さん<br><sub>日⁠常 483</sub><br><sub>Jiten 697</sub> | お⁠と⁠＼⁠う⁠さ⁠ん (all four) | 父さん | と⁠＼⁠う⁠さ⁠ん (all four) | father; dad; papa; pa; pop; daddy; dada / husband / you (of an elderly person older than the speaker); he; him |
 | お店<br><sub>日⁠常 484</sub><br><sub>Jiten 1,313</sub> | お⁠み⁠せ⁠￣ (NHK, 大⁠辞⁠泉) | 店 | み⁠せ⁠＼ (all four) | store; shop; establishment; restaurant |
+| お声<br><sub>日⁠常 497 (声)</sub><br><sub>Jiten 196</sub> | お⁠こ⁠え⁠￣ (NHK) | 声 | こ⁠＼⁠え (all four) | voice / voice; opinion (as expressed in words); view; wish; attitude; will |
+| お写真<br><sub>日⁠常 526 (写⁠真)</sub><br><sub>Jiten 828</sub> | お⁠し⁠ゃ⁠＼⁠し⁠ん (大⁠辞⁠泉) | 写真 | し⁠ゃ⁠し⁠ん⁠￣ (all four) | photograph; photo; picture; photography |
 | お母さん<br><sub>日⁠常 548</sub><br><sub>Jiten 638</sub> | お⁠か⁠＼⁠あ⁠さ⁠ん (all four) | 母さん | か⁠＼⁠あ⁠さ⁠ん (all four) | mother; mom; mum; ma / wife / you (of an elderly person older than the speaker); she; her |
 | お金<br><sub>日⁠常 557</sub><br><sub>Jiten 703</sub> | お⁠か⁠ね⁠￣ (NHK, 新⁠明⁠解) | 金 | か⁠ね⁠￣ (all four) | money |
+| お値段<br><sub>日⁠常 599 (値⁠段)</sub><br><sub>Jiten 3,508</sub> | お⁠ね⁠＼⁠だ⁠ん (NHK) | 値段 | ね⁠だ⁠ん⁠￣ (all four) | price; cost |
+| お優しい<br><sub>日⁠常 670 (優⁠し⁠い)</sub><br><sub>Jiten 461</sub> | お⁠や⁠さ⁠し⁠い⁠￣ (新⁠明⁠解 rule 92) | 優しい | や⁠さ⁠し⁠い⁠￣ (all four)<br>や⁠さ⁠し⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | tender; kind; gentle; graceful; affectionate; amiable |
+| お一つ<br><sub>日⁠常 692 (一⁠つ)</sub><br><sub>Jiten 775</sub> | お⁠ひ⁠と⁠つ⁠￣ (大⁠辞⁠泉) | 一つ | ひ⁠と⁠＼⁠つ (all four) | one |
+| お肉<br><sub>日⁠常 731 (肉)</sub><br><sub>Jiten 1,220</sub> | お⁠に⁠＼⁠く (大⁠辞⁠泉) | 肉 | に⁠く⁠＼ (all four) | flesh / meat |
+| お元気<br><sub>日⁠常 736 (元⁠気)</sub><br><sub>Jiten 353</sub> | お⁠げ⁠＼⁠ん⁠き (NHK) | 元気 | げ⁠＼⁠ん⁠き (all four) | lively; full of spirit; energetic; vigorous; vital; spirited / healthy; well; fit; in good health |
 | おはようございます・お早うございます<br><sub>日⁠常 759</sub><br><sub>Jiten 1,369</sub> | お⁠は⁠よ⁠う⁠ご⁠ざ⁠い⁠ま⁠＼⁠す (三⁠省⁠堂, 新⁠明⁠解) | — | — | good morning |
 | お子さん<br><sub>日⁠常 788 🚩</sub><br><sub>Jiten 8,080</sub> | お⁠こ⁠さ⁠ん⁠￣ (NHK, 大⁠辞⁠泉) | 子 | こ⁠￣ (all four) | child |
+| お魚<br><sub>日⁠常 802 (魚)</sub><br><sub>Jiten 1,831</sub> | お⁠さ⁠か⁠な⁠￣ (kezi, 新⁠明⁠解 rule 92) | 魚 | さ⁠か⁠な⁠￣ (all four) | fish |
+| お靴<br><sub>日⁠常 819 (靴)</sub><br><sub>Jiten 2,051</sub> | お⁠く⁠＼⁠つ (大⁠辞⁠泉) | 靴 | く⁠つ⁠＼ (all four) | shoe; shoes; boots; footwear; footgear |
+| お近く<br><sub>日⁠常 851 (近⁠く)</sub><br><sub>Jiten 442</sub> | お⁠ち⁠か⁠く⁠￣ (大⁠辞⁠泉) | 近く | ち⁠＼⁠か⁠く (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ち⁠か⁠＼⁠く (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | near; neighbourhood; neighborhood; vicinity |
+| お口<br><sub>日⁠常 853 (口)</sub><br><sub>Jiten 398</sub> | お⁠く⁠ち⁠￣ (kezi) | 口 | く⁠ち⁠￣ (all four) | mouth / speaking; speech; talk (i.e. gossip) / taste; palate |
 | お部屋<br><sub>日⁠常 872 🚩</sub><br><sub>Jiten 3,903</sub> | お⁠へ⁠や⁠￣ (NHK, 大⁠辞⁠泉) | 部屋 | へ⁠や⁠＼ (all four) | room / apartment; flat |
 | おはよう・お早う<br><sub>日⁠常 884</sub><br><sub>Jiten 974</sub> | お⁠は⁠よ⁠う⁠￣ (all four) | 早う | ⚠ はよう | good morning |
+| お師匠さん<br><sub>日⁠常 900 (師⁠匠) 🚩</sub><br><sub>Jiten 4,510</sub> | お⁠し⁠し⁠ょ⁠＼⁠う⁠さ⁠ん (新⁠明⁠解)<br>お⁠し⁠＼⁠し⁠ょ⁠う⁠さ⁠ん (新⁠明⁠解 2nd) | 師匠 | し⁠＼⁠し⁠ょ⁠う (all four)<br>し⁠し⁠ょ⁠＼⁠う (NHK 2nd) | master; teacher |
+| お馬鹿<br><sub>日⁠常 902 (馬⁠鹿)</sub><br><sub>Jiten 476</sub> | お⁠ば⁠＼⁠か (大⁠辞⁠泉, 三⁠省⁠堂) | 馬鹿 | ば⁠＼⁠か (all four) | idiot; moron; fool / stupid; foolish; dull; absurd; ridiculous |
+| お心<br><sub>日⁠常 955 (心)</sub><br><sub>Jiten 276</sub> | お⁠こ⁠こ⁠ろ⁠￣ (大⁠辞⁠泉) | 心 | こ⁠こ⁠＼⁠ろ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>こ⁠こ⁠ろ⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | mind; heart; spirit |
 | お酒<br><sub>日⁠常 959</sub><br><sub>Jiten 2,279</sub> | お⁠さ⁠け⁠￣ (新⁠明⁠解 rule 92) | 酒 | さ⁠け⁠￣ (all four) | alcohol; sake |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### お: 日常 1,001 to 3,000 (34)
+### お: 日常 1,001 to 3,000 (71)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
 | お疲れさま・お疲れ様<br><sub>日⁠常 1,026</sub><br><sub>Jiten 2,038</sub> | お⁠つ⁠か⁠れ⁠さ⁠ま⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | 疲れ | つ⁠か⁠れ⁠＼ (all four) | 🔄 thank you (for your hard work); good work / see you; goodbye; goodnight<br>疲れ alone: tiredness; fatigue |
 | おかえり・お帰り<br><sub>日⁠常 1,027</sub><br><sub>Jiten 1,749</sub> | お⁠か⁠え⁠り⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 帰り | か⁠え⁠り⁠＼ (all four) | ➕ return / welcome home<br>帰り alone: return; coming back |
 | お疲れ<br><sub>日⁠常 1,029</sub><br><sub>Jiten 1,861</sub> | お⁠つ⁠か⁠れ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 疲れ | つ⁠か⁠れ⁠＼ (all four) | ➕ thanks (for coming, helping, etc.); good work; good job!; well done! / see you; goodbye; goodnight / tiredness; fatigue<br>疲れ alone: tiredness; fatigue |
+| お力<br><sub>日⁠常 1,058 (力)</sub><br><sub>Jiten 280</sub> | お⁠ち⁠か⁠ら⁠￣ (新⁠明⁠解 rule 92) | 力 | ち⁠か⁠ら⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ち⁠か⁠＼⁠ら (大⁠辞⁠泉) | support; help; aid; assistance / capability; ability; proficiency; capacity; faculty / force; strength; might; vigour; vigor; energy |
+| お相手<br><sub>日⁠常 1,104 (相⁠手)</sub><br><sub>Jiten 217</sub> | お⁠あ⁠い⁠て⁠￣ (NHK, 三⁠省⁠堂) | 相手 | あ⁠い⁠て⁠＼ (all four) | companion; partner; company / other party; addressee; counterparty / opponent (sports, etc.) / target (of an action); object (of one's attention) |
 | おめでとう・お芽出度う<br><sub>日⁠常 1,170</sub><br><sub>Jiten 1,471</sub> | お⁠め⁠で⁠と⁠う⁠￣ (all four) | — | — | congratulations!; well done!; best wishes!; all the best! |
 | お客さん<br><sub>日⁠常 1,176</sub><br><sub>Jiten 1,280</sub> | お⁠き⁠ゃ⁠く⁠さ⁠ん⁠￣ (NHK, 新⁠明⁠解) | 客 | き⁠ゃ⁠く⁠￣ (all four) | guest; visitor / customer; client; shopper; spectator; audience; tourist; sightseer; passenger |
+| お楽<br><sub>日⁠常 1,194 (楽)</sub><br><sub>Jiten 871</sub> | お⁠ら⁠く⁠￣ (NHK) | 楽 | ら⁠く⁠＼ (all four) | comfort; ease; relief; (at) peace; relaxation |
+| お忙しい<br><sub>日⁠常 1,197 (忙⁠し⁠い)</sub><br><sub>Jiten 631</sub> | お⁠い⁠そ⁠が⁠し⁠い⁠￣ (NHK) | 忙しい | い⁠そ⁠が⁠し⁠＼⁠い (all four) | busy; occupied; hectic |
+| お掃除<br><sub>日⁠常 1,221 (掃⁠除)</sub><br><sub>Jiten 1,460</sub> | お⁠そ⁠＼⁠う⁠じ (NHK, 大⁠辞⁠泉) | 掃除 | そ⁠う⁠じ⁠￣ (all four) | cleaning; sweeping; dusting; scrubbing |
 | お互い<br><sub>日⁠常 1,229</sub><br><sub>Jiten 848</sub> | お⁠た⁠が⁠い⁠￣ (all four) | 互い | た⁠が⁠い⁠￣ (all four) | each other; one another |
 | おすすめ・お勧め・お薦め<br><sub>日⁠常 1,235</sub><br><sub>Jiten 6,815</sub> | お⁠す⁠す⁠め⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 勧め | す⁠す⁠め⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | recommendation; advice; suggestion; encouragement |
+| お隣<br><sub>日⁠常 1,289 (隣)</sub><br><sub>Jiten 731</sub> | お⁠と⁠な⁠り⁠￣ (新⁠明⁠解 rule 92) | 隣 | と⁠な⁠り⁠￣ (all four) | house next door; neighbouring house; next-door neighbour; next-door neighbor / next (to); adjoining; adjacent |
 | おしゃれ・お洒落<br><sub>日⁠常 1,330</sub><br><sub>Jiten 7,088</sub> | お⁠し⁠ゃ⁠＼⁠れ (all four) | 洒落 | し⁠ゃ⁠れ⁠￣ (all four) | 🔄 stylish; fashionable; trendy; chic; smartly dressed; careful about one's appearance / dressing (oneself) up; dressing smartly; dressing nicely; making oneself look attractive / fashionable dresser; smartly dressed person<br>洒落 alone: joke; pun; jest; witticism; wordplay |
 | お願い<br><sub>日⁠常 1,356</sub><br><sub>Jiten 306</sub> | お⁠ね⁠が⁠い⁠￣ (all four) | 願い | ね⁠が⁠＼⁠い (all four) | request; favour (to ask); wish / please |
+| お野菜<br><sub>日⁠常 1,418 (野⁠菜)</sub><br><sub>Jiten 2,762</sub> | お⁠や⁠＼⁠さ⁠い (大⁠辞⁠泉) | 野菜 | や⁠さ⁠い⁠￣ (all four) | vegetable |
 | お菓子<br><sub>日⁠常 1,438</sub><br><sub>Jiten 2,560</sub> | お⁠か⁠＼⁠し (NHK) | 菓子 | か⁠＼⁠し (all four) | confections; sweets; candy; cake |
+| お小さい<br><sub>日⁠常 1,449 (小⁠さ⁠い)</sub><br><sub>Jiten 587</sub> | お⁠ち⁠い⁠さ⁠い⁠￣ (新⁠明⁠解 rule 92) | 小さい | ち⁠い⁠さ⁠＼⁠い (all four) | young; juvenile / small; little; tiny |
 | お風呂<br><sub>日⁠常 1,457</sub><br><sub>Jiten 2,227</sub> | お⁠ふ⁠＼⁠ろ (NHK, 大⁠辞⁠泉) | 風呂 | ふ⁠ろ⁠＼ (all four)<br>ふ⁠＼⁠ろ (大⁠辞⁠泉 2nd) | bath |
+| お宜しい<br><sub>日⁠常 1,468 (宜⁠し⁠い)</sub><br><sub>Jiten 971</sub> | お⁠よ⁠ろ⁠し⁠い⁠￣ (新⁠明⁠解 rule 92) | 宜しい | よ⁠ろ⁠し⁠＼⁠い (all four) | good; OK; all right; fine; very well; will do; may; can |
 | お茶<br><sub>日⁠常 1,541</sub><br><sub>Jiten 1,211</sub> | お⁠ち⁠ゃ⁠￣ (all four) | 茶 | ち⁠ゃ⁠￣ (all four) | ➕ tea (esp. green or barley) / tea break; teatime / tea ceremony / having tea or coffee (esp. at a café)<br>茶 alone: tea / tea plant (Camellia sinensis) / tea preparation; making tea / brown |
 | おばあちゃん・お婆ちゃん<br><sub>日⁠常 1,567</sub><br><sub>Jiten 3,686</sub> | お⁠ば⁠＼⁠あ⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | 婆ちゃん | ⚠ ばあちゃん | granny; grandma; gran / old lady; old woman |
+| お幾ら<br><sub>日⁠常 1,585 (幾⁠ら)</sub><br><sub>Jiten 497</sub> | お⁠い⁠く⁠ら⁠￣ (NHK, 大⁠辞⁠泉) | 幾ら | い⁠＼⁠く⁠ら (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | how much |
 | おまけ・お負け<br><sub>日⁠常 1,598 🚩</sub><br><sub>Jiten 4,544</sub> | お⁠ま⁠け⁠￣ (all four) | 負け | ま⁠け⁠￣ (all four) | 🔄 something thrown in (with a purchase); something extra; free gift; freebie; giveaway; premium; prize / (giving a) discount; price reduction / addition; embellishment (e.g. to a story)<br>負け alone: defeat; loss; losing (a game) / discount; loss (on a sale) |
+| お姿<br><sub>日⁠常 1,616 (姿)</sub><br><sub>Jiten 347</sub> | お⁠す⁠＼⁠が⁠た (新⁠明⁠解 rule 92) | 姿 | す⁠＼⁠が⁠た (all four) | figure; form; shape / appearance; dress; guise |
+| お塩<br><sub>日⁠常 1,644 (塩)</sub><br><sub>Jiten 4,519</sub> | お⁠し⁠＼⁠お (大⁠辞⁠泉) | 塩 | し⁠お⁠＼ (all four) | salt; common salt; table salt; sodium chloride |
 | おやすみ・お休み<br><sub>日⁠常 1,657</sub><br><sub>Jiten 2,436</sub> | お⁠や⁠す⁠み⁠￣ (all four) | 休み | や⁠す⁠み⁠＼ (all four) | ➕ holiday; day off; absence / sleep; rest / good night<br>休み alone: rest; recess; respite / vacation; holiday; absence; suspension / dormancy (of a silkworm prior to moulting) |
 | おうち・お家<br><sub>日⁠常 1,672</sub><br><sub>Jiten 4,472</sub> | お⁠う⁠ち⁠￣ (三⁠省⁠堂) | 家 | う⁠ち⁠￣ (all four)<br>う⁠ち⁠＼ (NHK after a modifier, 大⁠辞⁠泉 2nd, 三⁠省⁠堂 after a modifier, 新⁠明⁠解 after a modifier) | your home; your family; their home; their family / (my) home |
+| お美しい<br><sub>日⁠常 1,724 (美⁠し⁠い)</sub><br><sub>Jiten 894</sub> | お⁠う⁠つ⁠く⁠し⁠い⁠￣ (新⁠明⁠解 rule 92) | 美しい | う⁠つ⁠く⁠し⁠＼⁠い (all four) | beautiful; pretty; lovely; sweet; pure (heart, friendship, etc.) |
 | お兄さん<br><sub>日⁠常 1,747</sub><br><sub>Jiten 2,566</sub> | お⁠に⁠＼⁠い⁠さ⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 兄さん | に⁠＼⁠い⁠さ⁠ん (all four) | older brother; elder brother / young man; buddy; fella; laddie |
 | お邪魔<br><sub>日⁠常 1,748</sub><br><sub>Jiten 2,769</sub> | お⁠じ⁠ゃ⁠ま⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 邪魔 | じ⁠ゃ⁠ま⁠￣ (all four) | hindrance; intrusion |
+| お姉様<br><sub>日⁠常 1,763 (姉)</sub><br><sub>Jiten 2,072</sub> | お⁠ね⁠＼⁠え⁠さ⁠ま (NHK, 新⁠明⁠解) | 姉 | あ⁠ね⁠￣ (all four) | older sister; elder sister |
 | おめでとうございます<br><sub>also written おめでとう御座います</sub><br><sub>日⁠常 1,776</sub><br><sub>Jiten 3,160</sub> | お⁠め⁠で⁠と⁠う⁠ご⁠ざ⁠い⁠ま⁠＼⁠す (新⁠明⁠解) | — | — | congratulations |
 | お話・お話し<br><sub>日⁠常 1,790</sub><br><sub>Jiten 924</sub> | お⁠は⁠な⁠し⁠￣ (all four) | 話 | は⁠な⁠し⁠＼ (all four) | story; tale / talk; discussion |
+| お帽子<br><sub>日⁠常 1,802 (帽⁠子)</sub><br><sub>Jiten 4,184</sub> | お⁠ぼ⁠＼⁠う⁠し (NHK) | 帽子 | ぼ⁠う⁠し⁠￣ (all four) | hat; cap |
 | お姉さん<br><sub>日⁠常 1,866</sub><br><sub>Jiten 2,139</sub> | お⁠ね⁠＼⁠え⁠さ⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 姉さん | ね⁠＼⁠え⁠さ⁠ん (all four) | older sister; elder sister / young lady / miss / ma'am / older girl |
+| お片付け<br><sub>日⁠常 1,958 (片⁠付⁠け) 🚩</sub><br><sub>Jiten 11,321</sub> | お⁠か⁠＼⁠た⁠づ⁠け (新⁠明⁠解) | 片付け | か⁠た⁠づ⁠け⁠＼ (新⁠明⁠解) | tidying up; finishing |
 | お仕事<br><sub>日⁠常 2,067</sub><br><sub>Jiten 1,916</sub> | お⁠し⁠＼⁠ご⁠と (NHK) | 仕事 | し⁠ご⁠と⁠￣ (all four) | work; job; labor; labour; business; task; assignment; occupation; employment |
+| お背中<br><sub>日⁠常 2,139 (背⁠中)</sub><br><sub>Jiten 1,005</sub> | お⁠せ⁠＼⁠な⁠か (NHK, 大⁠辞⁠泉) | 背中 | せ⁠な⁠か⁠￣ (all four) | back (of the body) |
+| お得意<br><sub>日⁠常 2,158 (得⁠意)</sub><br><sub>Jiten 1,179</sub> | お⁠と⁠く⁠い⁠￣ (NHK, 三⁠省⁠堂) | 得意 | と⁠く⁠＼⁠い (all four)<br>と⁠く⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | one's strong point; one's forte; one's specialty / regular customer; regular client; patron |
+| お幾つ<br><sub>日⁠常 2,255 (幾⁠つ)</sub><br><sub>Jiten 1,566</sub> | お⁠い⁠く⁠つ⁠￣ (NHK, 大⁠辞⁠泉) | 幾つ | い⁠＼⁠く⁠つ (all four) | how many / how old |
+| お仲間<br><sub>日⁠常 2,266 (仲⁠間)</sub><br><sub>Jiten 574</sub> | お⁠な⁠か⁠ま⁠￣ (NHK)<br>お⁠な⁠＼⁠か⁠ま (大⁠辞⁠泉) | 仲間 | な⁠か⁠ま⁠＼ (all four) | companion; fellow; friend; mate; comrade; partner; colleague; coworker; associate / group; company; circle; set; gang / member of the same category (family, class) |
 | お笑い<br><sub>日⁠常 2,286 🚩</sub><br><sub>Jiten 16,609</sub> | お⁠わ⁠ら⁠い⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 笑い | わ⁠ら⁠い⁠￣ (all four) | ➕ comical (story, song); comic / the comedy business (rakugo, manzai, etc.) / something laughable<br>笑い alone: laugh; laughter / smile / sneer / sex aids (e.g. dildos, pornographic books, erotic woodblock prints, etc.) |
+| お兄さま・お兄様<br><sub>日⁠常 2,315 (兄)</sub><br><sub>Jiten 1,642</sub> | お⁠に⁠＼⁠い⁠さ⁠ま (NHK, 新⁠明⁠解) | 兄 | あ⁠＼⁠に (all four) | older brother; elder brother |
+| お寿司<br><sub>日⁠常 2,344 (寿⁠司)</sub><br><sub>Jiten 11,253</sub> | お⁠す⁠＼⁠し (大⁠辞⁠泉) | 寿司 | す⁠し⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>す⁠＼⁠し (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | sushi; range of dishes made with vinegared rice combined with fish, vegetables, egg, etc. |
+| お刺身<br><sub>日⁠常 2,353 (刺⁠身) 🚩</sub><br><sub>Jiten 15,615</sub> | お⁠さ⁠し⁠み⁠￣ (大⁠辞⁠泉) | 刺身 | さ⁠し⁠み⁠＼ (all four) | sashimi (raw sliced fish, shellfish or crustaceans) |
 | お湯<br><sub>日⁠常 2,363</sub><br><sub>Jiten 3,808</sub> | お⁠ゆ⁠￣ (NHK, 大⁠辞⁠泉) | 湯 | ゆ⁠＼ (all four) | hot water / hot bath |
 | お土産<br><sub>日⁠常 2,406</sub><br><sub>Jiten 3,644</sub> | お⁠み⁠や⁠げ⁠￣ (NHK) | 土産 | み⁠や⁠げ⁠￣ (all four) | local specialty or souvenir bought as a gift while traveling (travelling) / present brought by a visitor / something unpleasant that one is given (e.g. an illness while on vacation); unwelcome gift; disservice |
+| お耳<br><sub>日⁠常 2,431 (耳)</sub><br><sub>Jiten 1,078</sub> | お⁠み⁠み⁠￣ (NHK, 大⁠辞⁠泉) | 耳 | み⁠み⁠＼ (all four) | ear / hearing |
+| お二階<br><sub>日⁠常 2,491 (二⁠階)</sub><br><sub>Jiten 5,756</sub> | お⁠に⁠＼⁠か⁠い (NHK) | 二階 | に⁠か⁠い⁠￣ (all four) | second floor; upstairs |
+| お布団<br><sub>日⁠常 2,532 (布⁠団)</sub><br><sub>Jiten 2,845</sub> | お⁠ふ⁠＼⁠と⁠ん (大⁠辞⁠泉) | 布団 | ふ⁠と⁠ん⁠￣ (all four) | futon; Japanese bedding consisting of a mattress and a duvet |
+| お洗濯<br><sub>日⁠常 2,533 (洗⁠濯)</sub><br><sub>Jiten 3,933</sub> | お⁠せ⁠＼⁠ん⁠た⁠く (新⁠明⁠解 rule 92) | 洗濯 | せ⁠ん⁠た⁠く⁠￣ (all four) | washing; laundry |
+| おしょう油・お醤油・おしょうゆ<br><sub>日⁠常 2,552 (醤⁠油)</sub><br><sub>Jiten 13,325</sub> | お⁠し⁠ょ⁠う⁠ゆ⁠￣ (kezi) | 醤油 | し⁠ょ⁠う⁠ゆ⁠￣ (all four) | soy sauce; soya sauce; shoyu |
+| お座席<br><sub>日⁠常 2,566 (座⁠席)</sub><br><sub>Jiten 9,272</sub> | お⁠ざ⁠＼⁠せ⁠き (大⁠辞⁠泉) | 座席 | ざ⁠せ⁠き⁠￣ (all four) | seat (esp. in public places or places with assigned seating); seating |
 | お尻・おしり<br><sub>日⁠常 2,579</sub><br><sub>Jiten 3,550</sub> | お⁠し⁠り⁠￣ (NHK, 三⁠省⁠堂) | 尻 | し⁠り⁠＼ (all four) | bottom; buttocks / bidet function (for anal cleansing) |
 | おかわり・お代わり<br><sub>日⁠常 2,620</sub><br><sub>Jiten 4,878</sub> | お⁠か⁠＼⁠わ⁠り (all four) | 代わり | か⁠わ⁠り⁠￣ (all four) | 🔄 another helping; second helping; seconds; refill / other paw!<br>代わり alone: substitute; replacement; substituting; replacing / stand-in; proxy; alternate; deputy; relief; successor |
+| お手紙<br><sub>日⁠常 2,622 (手⁠紙)</sub><br><sub>Jiten 1,532</sub> | お⁠て⁠＼⁠が⁠み (NHK, 大⁠辞⁠泉) | 手紙 | て⁠が⁠み⁠￣ (all four) | letter; note |
+| お煙草<br><sub>日⁠常 2,663 (煙⁠草)</sub><br><sub>Jiten 7,483</sub> | お⁠タ⁠＼⁠バ⁠コ (大⁠辞⁠泉) | 煙草 | た⁠ば⁠こ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | tobacco; cigarette; cigar |
 | お腹<br><sub>日⁠常 2,687</sub><br><sub>Jiten 2,571</sub> | お⁠な⁠か⁠￣ (all four) | — | — | belly; abdomen; stomach |
 | お兄ちゃん<br><sub>日⁠常 2,693</sub><br><sub>Jiten 1,992</sub> | お⁠に⁠＼⁠い⁠ち⁠ゃ⁠ん (新⁠明⁠解) | 兄ちゃん | に⁠＼⁠い⁠ち⁠ゃ⁠ん (新⁠明⁠解) | (one's) older brother / lad; sonny |
 | おじいちゃん・お爺ちゃん<br><sub>日⁠常 2,710</sub><br><sub>Jiten 4,546</sub> | お⁠じ⁠＼⁠い⁠ち⁠ゃ⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 爺ちゃん | ⚠ じいちゃん | grandpa; granddad |
 | お気に入り<br><sub>日⁠常 2,762</sub><br><sub>Jiten 3,296</sub> | お⁠き⁠に⁠い⁠り⁠￣ (all four) | 気に入り | き⁠に⁠い⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | favorite; favourite; pet (e.g. teacher's pet) / bookmark (in a web browser) |
+| お傘<br><sub>日⁠常 2,765 (傘)</sub><br><sub>Jiten 4,624</sub> | お⁠か⁠＼⁠さ (新⁠明⁠解 rule 92) | 傘 | か⁠＼⁠さ (all four) | umbrella; parasol |
+| お箸<br><sub>日⁠常 2,776 (箸)</sub><br><sub>Jiten 5,317</sub> | お⁠は⁠＼⁠し (kezi, 新⁠明⁠解 rule 92) | 箸 | は⁠＼⁠し (all four) | chopsticks |
+| お宿<br><sub>日⁠常 2,789 (宿)</sub><br><sub>Jiten 4,896</sub> | お⁠や⁠ど⁠￣ (NHK, 大⁠辞⁠泉) | 宿 | や⁠＼⁠ど (all four) | lodging; inn; hotel / house; home; dwelling / home of a servant's parents (or guarantor, etc.) |
+| お考え<br><sub>日⁠常 2,798 (考⁠え)</sub><br><sub>Jiten 751</sub> | お⁠か⁠ん⁠が⁠え⁠￣ (大⁠辞⁠泉) | 考え | か⁠ん⁠が⁠＼⁠え (all four) | thinking; thought; view; opinion; concept / idea; notion; imagination / intention; plan; design / consideration; judgement; deliberation; reflection / wish; hope; expectation |
 | お昼<br><sub>日⁠常 2,813</sub><br><sub>Jiten 2,763</sub> | お⁠ひ⁠＼⁠る (NHK, 大⁠辞⁠泉) | 昼 | ひ⁠る⁠＼ (all four) | lunch / noon; midday / daytime / waking up; getting up; rising |
 | おやすみなさい・お休みなさい<br><sub>日⁠常 2,843</sub><br><sub>Jiten 3,995</sub> | お⁠や⁠す⁠み⁠な⁠さ⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂)<br>お⁠や⁠す⁠み⁠な⁠さ⁠＼⁠い (大⁠辞⁠泉 2nd, 新⁠明⁠解) | — | — | good night |
+| お人形<br><sub>日⁠常 2,896 (人⁠形)</sub><br><sub>Jiten 2,381</sub> | お⁠に⁠ん⁠ぎ⁠ょ⁠う⁠￣ (新⁠明⁠解 rule 92) | 人形 | に⁠ん⁠ぎ⁠ょ⁠う⁠￣ (all four) | doll; puppet; marionette |
 | お楽しみ<br><sub>日⁠常 2,931</sub><br><sub>Jiten 4,445</sub> | お⁠た⁠の⁠し⁠み⁠￣ (大⁠辞⁠泉) | 楽しみ | た⁠の⁠し⁠＼⁠み (all four)<br>た⁠の⁠し⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd)<br>た⁠の⁠し⁠み⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) | enjoyment; pleasure; amusement; delight; joy; fun; diversion; hobby / anticipation; looking forward to; something to look forward to |
+| お薬<br><sub>日⁠常 2,992 (薬)</sub><br><sub>Jiten 1,437</sub> | お⁠く⁠す⁠＼⁠り (NHK)<br>お⁠く⁠＼⁠す⁠り (大⁠辞⁠泉) | 薬 | く⁠す⁠り⁠￣ (all four) | medicine; pharmaceuticals; (legal) drugs; pill; ointment; salve |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### お: 日常 3,001 to 6,000 (27)
+### お: 日常 3,001 to 6,000 (48)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
@@ -87,32 +160,53 @@
 | お水<br><sub>日⁠常 3,058</sub><br><sub>Jiten 6,151</sub> | お⁠み⁠ず⁠￣ (三⁠省⁠堂 for 「水」の美化語)<br>お⁠み⁠＼⁠ず (三⁠省⁠堂 for 水商売（の人）をかろんじて言うことば) | 水 | み⁠ず⁠￣ (all four) | ➕ water; (drinking) water; (glass of) water / night entertainment business; nightlife worker; hostess / racy; titillating; sexy; suggestive<br>水 alone: water (esp. cool or cold) / fluid (esp. in an animal tissue); liquid / flood; floodwaters / water offered to wrestlers just prior to a bout / break granted to wrestlers engaged in a prolonged bout |
 | お客様・お客さま<br><sub>日⁠常 3,064</sub><br><sub>Jiten 1,913</sub> | お⁠き⁠ゃ⁠く⁠さ⁠＼⁠ま (NHK, 大⁠辞⁠泉)<br>お⁠き⁠ゃ⁠く⁠さ⁠ま⁠￣ (NHK 2nd)<br>お⁠き⁠ゃ⁠く⁠さ⁠ま⁠＼ (NHK 3rd, 三⁠省⁠堂) | 客 | き⁠ゃ⁠く⁠￣ (all four) | guest; visitor / customer; client; shopper; spectator; audience; tourist; sightseer; passenger |
 | お知らせ<br><sub>日⁠常 3,159</sub><br><sub>Jiten 5,070</sub> | お⁠し⁠ら⁠せ⁠￣ (NHK, 三⁠省⁠堂) | 知らせ | し⁠ら⁠せ⁠￣ (all four) | notice; notification |
+| お役<br><sub>日⁠常 3,179 (役)</sub><br><sub>Jiten 1,360</sub> | お⁠や⁠く⁠￣ (kezi) | 役 | や⁠く⁠＼ (all four) | role; assignment; responsibility; duty; function; job; service / position (of responsibility); post; office |
+| お静か<br><sub>日⁠常 3,248 (静⁠か)</sub><br><sub>Jiten 1,070</sub> | お⁠し⁠ず⁠か⁠￣ (新⁠明⁠解 rule 92) | 静か | し⁠＼⁠ず⁠か (all four) | quiet; silent / calm; peaceful |
+| お客<br><sub>日⁠常 3,298 (客)</sub><br><sub>Jiten 1,089</sub> | お⁠き⁠ゃ⁠く⁠￣ (NHK, 三⁠省⁠堂) | 客 | き⁠ゃ⁠く⁠￣ (all four) | guest; visitor; customer; client / entertaining guests; invitation (to a gathering) / easy mark; sucker / party; banquet; reception; feast; dinner *(Tosa-ben)* |
+| お悩み<br><sub>日⁠常 3,315 (悩⁠み)</sub><br><sub>Jiten 2,374</sub> | お⁠な⁠や⁠み⁠￣ (三⁠省⁠堂) | 悩み | な⁠や⁠み⁠＼ (all four) | trouble; troubles; worry; distress; sorrows; anguish; agony; problem |
+| お相撲<br><sub>日⁠常 3,373 (相⁠撲)</sub><br><sub>Jiten 19,474</sub> | お⁠す⁠も⁠う⁠￣ (三⁠省⁠堂) | 相撲 | す⁠も⁠う⁠￣ (all four) | sumo (wrestling) / sumo wrestler; rikishi |
 | お名前<br><sub>日⁠常 3,380</sub><br><sub>Jiten 3,736</sub> | お⁠な⁠ま⁠え⁠￣ (郡) | 名前 | な⁠ま⁠え⁠￣ (all four) | name |
 | おいで・お出で<br><sub>日⁠常 3,415</sub><br><sub>Jiten 1,589</sub> | お⁠い⁠で⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 for 「行くこと・来ること・居ること」の尊敬語)<br>お⁠い⁠で⁠＼ (新⁠明⁠解 for 「来い」の意の、軽い敬語表現) | — | — | coming; going; being (somewhere) / (please) come; go; stay |
 | お姉ちゃん<br><sub>日⁠常 3,497</sub><br><sub>Jiten 2,244</sub> | お⁠ね⁠＼⁠え⁠ち⁠ゃ⁠ん (新⁠明⁠解) | 姉ちゃん | ね⁠＼⁠え⁠ち⁠ゃ⁠ん (新⁠明⁠解) | older sister / lass; young lady |
 | お祭り<br><sub>日⁠常 3,665</sub><br><sub>Jiten 4,987</sub> | お⁠ま⁠つ⁠り⁠￣ (all four) | 祭り | ま⁠つ⁠り⁠￣ (all four) | ➕ festival; feast; carnival; matsuri / tangling of two anglers' lines<br>祭り alone: festival; feast; matsuri / harassment by an Internet pitchfork mob; online shaming; flaming |
 | お得<br><sub>日⁠常 3,759 🚩</sub><br><sub>Jiten 13,072</sub> | お⁠と⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | 得 | と⁠く⁠￣ (all four) | good-value; economical; advantageous (price, deal, etc.) / useful; helpful |
+| お嫁<br><sub>日⁠常 3,803 (嫁)</sub><br><sub>Jiten 3,749</sub> | お⁠よ⁠め⁠￣ (新⁠明⁠解 rule 92) | 嫁 | よ⁠め⁠￣ (all four) | bride / (one's) daughter-in-law |
 | お腹いっぱい<br><sub>日⁠常 3,878</sub><br><sub>Jiten 10,038</sub> | お⁠な⁠か⁠い⁠っ⁠ぱ⁠い⁠￣ (三⁠省⁠堂) | — | — | full stomach; bellyful; (eat) heartily / to one's heart's content |
+| おそば屋<br><sub>日⁠常 3,885 (そ⁠ば⁠屋) 🚩</sub><br><sub>Jiten 33,446</sub> | お⁠そ⁠ば⁠や⁠￣ (NHK) | そば屋 | そ⁠ば⁠＼⁠や (NHK, 新⁠明⁠解) | soba restaurant |
 | お弁当<br><sub>日⁠常 3,953</sub><br><sub>Jiten 3,422</sub> | お⁠べ⁠ん⁠と⁠う⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 弁当 | べ⁠ん⁠と⁠＼⁠う (all four) | bento; Japanese box lunch |
+| お髭<br><sub>日⁠常 3,964 (髭)</sub><br><sub>Jiten 12,634</sub> | お⁠ひ⁠げ⁠￣ (三⁠省⁠堂) | 髭 | ひ⁠げ⁠￣ (all four) | moustache; mustache; beard; whiskers; sideburns; facial hair |
+| お手間<br><sub>日⁠常 3,970 (手⁠間)</sub><br><sub>Jiten 3,641</sub> | お⁠て⁠＼⁠ま (大⁠辞⁠泉) | 手間 | て⁠ま⁠＼ (all four) | time; labour; labor; effort |
+| お怪我<br><sub>日⁠常 3,975 (怪⁠我)</sub><br><sub>Jiten 2,765</sub> | お⁠け⁠＼⁠が (新⁠明⁠解 rule 92) | 怪我 | け⁠が⁠＼ (all four) | injury; wound |
+| お砂糖<br><sub>日⁠常 4,096 (砂⁠糖)</sub><br><sub>Jiten 5,081</sub> | お⁠さ⁠と⁠う⁠￣ (大⁠辞⁠泉) | 砂糖 | さ⁠と⁠＼⁠う (all four) | sugar |
+| お着物<br><sub>日⁠常 4,123 (着⁠物)</sub><br><sub>Jiten 7,120</sub> | お⁠き⁠＼⁠も⁠の (大⁠辞⁠泉) | 着物 | き⁠も⁠の⁠￣ (all four) | kimono; Japanese traditional clothing (esp. full-length) / clothing; clothes |
 | おなじみ・お馴染み<br><sub>日⁠常 4,147</sub><br><sub>Jiten 18,647</sub> | お⁠な⁠じ⁠み⁠￣ (all four) | 馴染み | な⁠じ⁠み⁠＼ (all four)<br>な⁠じ⁠み⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | familiar; well-known; regular (e.g. customer); favourite; favorite / old acquaintance; old friend; (a) regular; regular customer |
 | お届け<br><sub>日⁠常 4,197</sub><br><sub>Jiten 7,057</sub> | お⁠と⁠ど⁠け⁠￣ (大⁠辞⁠泉) | 届け | と⁠ど⁠け⁠＼ (all four) | 🔄 delivery (of a package, goods, etc.)<br>届け alone: report; notification; registration |
 | お友達<br><sub>日⁠常 4,238</sub><br><sub>Jiten 2,147</sub> | お⁠と⁠も⁠だ⁠ち⁠￣ (三⁠省⁠堂) | 友達 | と⁠も⁠だ⁠ち⁠￣ (all four) | friend / child (one does not know); another child; other children |
 | お母様<br><sub>日⁠常 4,279</sub><br><sub>Jiten 5,306</sub> | お⁠か⁠＼⁠あ⁠さ⁠ま (NHK, 新⁠明⁠解) | 母様 | か⁠＼⁠あ⁠さ⁠ま (大⁠辞⁠泉) | mother |
 | お花<br><sub>日⁠常 4,297</sub><br><sub>Jiten 6,094</sub> | お⁠は⁠な⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 花 | は⁠な⁠＼ (all four) | ➕ ikebana; Japanese art of flower arrangement / flower<br>花 alone: flower; blossom; bloom; petal / cherry blossom / beauty / blooming (esp. of cherry blossoms) / ikebana / hanafuda / (the) best / glorious; lovely |
+| お味噌<br><sub>日⁠常 4,355 (味⁠噌)</sub><br><sub>Jiten 14,588</sub> | お⁠み⁠＼⁠そ (新⁠明⁠解 rule 92) | 味噌 | み⁠＼⁠そ (all four) | miso; fermented condiment usu. made from soybeans |
 | おでん・お田<br><sub>日⁠常 4,511</sub><br><sub>Jiten 20,790</sub> | お⁠で⁠＼⁠ん (all four) | 田楽 | で⁠ん⁠が⁠く⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>で⁠＼⁠ん⁠が⁠く (大⁠辞⁠泉) | 🔄 oden; dish of various ingredients, e.g. egg, daikon, potato, chikuwa, konnyaku stewed in soy-flavored dashi<br>田楽 alone: tofu (or fish, etc.) baked and coated with miso |
 | お礼<br><sub>日⁠常 4,612</sub><br><sub>Jiten 967</sub> | お⁠れ⁠い⁠￣ (all four) | 礼 | れ⁠い⁠￣ (NHK for “thanks”, 大⁠辞⁠泉 for “thanks”, 三⁠省⁠堂 for “thanks”, 新⁠明⁠解 for “thanks”)<br>れ⁠＼⁠い (NHK for the other meanings, 大⁠辞⁠泉 for the other meanings, 三⁠省⁠堂 for the other meanings, 新⁠明⁠解 for the other meanings) | thanks; gratitude / manners; etiquette / bow / reward; gift / ceremony; ritual |
 | おかげ・お陰<br><sub>日⁠常 4,631</sub><br><sub>Jiten 1,040</sub> | お⁠か⁠げ⁠￣ (all four) | 陰 | か⁠＼⁠げ (all four) | 🔄 grace (of God); benevolence (of Buddha); blessing / assistance; help; aid / effects; influence<br>陰 alone: shade; shadow / behind (something); other side; back / the background; behind the scenes; behind someone's back / gloom (in someone's expression, nature, etc.); darkness |
 | おじいさん・お爺さん・お祖父さん<br><sub>日⁠常 4,679</sub><br><sub>Jiten 7,806</sub> | お⁠じ⁠＼⁠い⁠さ⁠ん (all four) | 爺さん・祖父さん | じ⁠＼⁠い⁠さ⁠ん (NHK, 三⁠省⁠堂) | grandfather / male senior-citizen; old man |
 | お母ちゃん・おかあちゃん<br><sub>日⁠常 4,685</sub><br><sub>Jiten 22,690</sub> | お⁠か⁠＼⁠あ⁠ち⁠ゃ⁠ん (新⁠明⁠解) | 母ちゃん・かあちゃん | か⁠＼⁠あ⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | mum; mom; mummy; mommy |
 | お皿<br><sub>日⁠常 4,941</sub><br><sub>Jiten 6,949</sub> | お⁠さ⁠ら⁠￣ (kezi) | 皿 | さ⁠ら⁠￣ (all four) | plate; dish |
+| お知恵<br><sub>日⁠常 4,957 (知⁠恵)</sub><br><sub>Jiten 4,588</sub> | お⁠ち⁠え⁠￣ (大⁠辞⁠泉) | 知恵 | ち⁠え⁠＼ (all four) | wisdom; wit; sagacity; sense; intelligence |
 | お伺い<br><sub>日⁠常 5,200</sub><br><sub>Jiten 6,573</sub> | お⁠う⁠か⁠が⁠い⁠￣ (大⁠辞⁠泉) | 伺い | う⁠か⁠が⁠い⁠￣ (all four) | call; visit / inquiry; enquiry; question |
+| お掃除ロボット<br><sub>日⁠常 5,226 (掃⁠除⁠ロ⁠ボ⁠ッ⁠ト) 🚩</sub><br><sub>Jiten 80,836</sub> | お⁠そ⁠う⁠じ⁠ロ⁠＼⁠ボ⁠ッ⁠ト (大⁠辞⁠泉) | 掃除ロボット | ⚠ そうじロボット | robotic vacuum cleaner; robovac; Roomba |
 | お時間<br><sub>日⁠常 5,320</sub><br><sub>Jiten 4,561</sub> | お⁠じ⁠＼⁠か⁠ん (大⁠辞⁠泉) | 時間 | じ⁠か⁠ん⁠￣ (all four) | (your) time |
+| お庭<br><sub>日⁠常 5,323 (庭)</sub><br><sub>Jiten 2,679</sub> | お⁠に⁠わ⁠￣ (新⁠明⁠解 rule 92) | 庭 | に⁠わ⁠￣ (all four) | garden; yard; courtyard |
 | お別れ<br><sub>日⁠常 5,390</sub><br><sub>Jiten 3,566</sub> | お⁠わ⁠か⁠れ⁠￣ (NHK, 三⁠省⁠堂) | 別れ | わ⁠か⁠れ⁠＼ (all four) | parting; farewell |
+| お芝居<br><sub>日⁠常 5,442 (芝⁠居)</sub><br><sub>Jiten 4,102</sub> | お⁠し⁠＼⁠ば⁠い (NHK, 大⁠辞⁠泉) | 芝居 | し⁠ば⁠い⁠￣ (all four) | play; drama / acting; performance / pretense; sham; play-acting |
 | お寺<br><sub>日⁠常 5,713</sub><br><sub>Jiten 16,884</sub> | お⁠て⁠ら⁠￣ (NHK, 大⁠辞⁠泉) | 寺 | て⁠ら⁠＼ (all four) | temple / monk |
+| お猿<br><sub>日⁠常 5,808 (猿)</sub><br><sub>Jiten 6,672</sub> | お⁠さ⁠る⁠￣ (新⁠明⁠解 rule 92) | 猿 | さ⁠＼⁠る (all four) | monkey (esp. the Japanese macaque, Macaca fuscata); ape; non-human primate |
+| お誕生<br><sub>日⁠常 5,852 (誕⁠生)</sub><br><sub>Jiten 3,705</sub> | お⁠た⁠ん⁠じ⁠ょ⁠う⁠￣ (新⁠明⁠解) | 誕生 | た⁠ん⁠じ⁠ょ⁠う⁠￣ (all four) | birth (of a person); nativity / one's first birthday |
+| お芋<br><sub>日⁠常 5,876 (芋)</sub><br><sub>Jiten 14,265</sub> | お⁠い⁠も⁠￣ (NHK) | 芋 | い⁠も⁠＼ (all four) | tuber; taro; potato; yam |
+| お立場<br><sub>日⁠常 5,903 (立⁠場)</sub><br><sub>Jiten 1,077</sub> | お⁠た⁠ち⁠ば⁠￣ (大⁠辞⁠泉) | 立場 | た⁠＼⁠ち⁠ば (all four)<br>た⁠ち⁠ば⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | position; situation / viewpoint; standpoint; point of view |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### お: 日常 6,001 and up (98)
+### お: 日常 6,001 and up (140)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
@@ -120,23 +214,34 @@
 | お祝い<br><sub>日⁠常 6,225</sub><br><sub>Jiten 3,361</sub> | お⁠い⁠わ⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 祝い | い⁠わ⁠い⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>い⁠わ⁠＼⁠い (大⁠辞⁠泉 2nd, 新⁠明⁠解)<br>い⁠わ⁠い⁠＼ (新⁠明⁠解 3rd) | congratulation; congratulations; celebration; festival / congratulatory gift; present |
 | おしっこ<br><sub>日⁠常 6,251</sub><br><sub>Jiten 9,777</sub> | お⁠し⁠＼⁠っ⁠こ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | しっこ | し⁠＼⁠っ⁠こ (大⁠辞⁠泉) | wee-wee; pee-pee; number one |
 | おかえりなさい・お帰りなさい<br><sub>日⁠常 6,358</sub><br><sub>Jiten 3,784</sub> | お⁠か⁠え⁠り⁠な⁠さ⁠い⁠￣ (三⁠省⁠堂)<br>お⁠か⁠え⁠り⁠な⁠さ⁠＼⁠い (新⁠明⁠解) | — | — | welcome home |
+| お花見<br><sub>日⁠常 6,439 (花⁠見)</sub><br><sub>Jiten 17,431</sub> | お⁠は⁠な⁠み⁠￣ (大⁠辞⁠泉) | 花見 | は⁠な⁠み⁠＼ (all four) | cherry blossom viewing; flower viewing |
 | お手洗い<br><sub>日⁠常 6,495</sub><br><sub>Jiten 12,437</sub> | お⁠て⁠あ⁠＼⁠ら⁠い (all four) | 手洗い | て⁠あ⁠＼⁠ら⁠い (all four) | 🔄 toilet; restroom; lavatory; bathroom<br>手洗い alone: washing one's hands; water (or basin, etc.) for washing one's hands / restroom; lavatory; toilet |
+| お説教<br><sub>日⁠常 6,547 (説⁠教)</sub><br><sub>Jiten 3,280</sub> | お⁠せ⁠っ⁠き⁠ょ⁠う⁠￣ (大⁠辞⁠泉) | 説教 | せ⁠っ⁠き⁠ょ⁠＼⁠う (all four)<br>せ⁠＼⁠っ⁠き⁠ょ⁠う (NHK 2nd) | sermon; preaching; homily / remonstration; scolding; lecturing |
 | お待ちかね<br><sub>日⁠常 6,574</sub><br><sub>Jiten 11,612</sub> | お⁠ま⁠ち⁠か⁠ね⁠￣ (NHK) | 待ちかねる | ま⁠ち⁠か⁠ね⁠＼⁠る (all four)<br>ま⁠ち⁠か⁠ね⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | long-awaited; long-waited-for / someone who has waited a long time; something that one has waited impatiently for |
 | お正月<br><sub>日⁠常 6,733</sub><br><sub>Jiten 15,961</sub> | お⁠し⁠ょ⁠う⁠が⁠つ⁠＼ (NHK)<br>お⁠し⁠ょ⁠う⁠が⁠つ⁠￣ (NHK 2nd) | 正月 | し⁠ょ⁠う⁠が⁠つ⁠＼ (all four)<br>し⁠ょ⁠う⁠が⁠つ⁠￣ (NHK 2nd, 新⁠明⁠解 as an adverb) | New Year (esp. first three days) / first month of the year; January |
+| お盛ん<br><sub>日⁠常 6,792 (盛⁠ん)</sub><br><sub>Jiten 9,991</sub> | お⁠さ⁠か⁠ん⁠￣ (三⁠省⁠堂) | 盛ん | さ⁠か⁠ん⁠￣ (all four) | active; lively; energetic; vigorous; brisk; strong |
 | おやつ・お八つ<br><sub>日⁠常 6,888</sub><br><sub>Jiten 5,802</sub> | お⁠や⁠＼⁠つ (all four) | 八つ | や⁠つ⁠＼ (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br>や⁠＼⁠つ (三⁠省⁠堂) | 🔄 between-meal snack / mid-afternoon (around 3 o'clock) snack; afternoon refreshment; afternoon tea<br>八つ alone: two o'clock (old time system) / eight / eight years of age |
 | お出かけ<br><sub>日⁠常 6,904</sub><br><sub>Jiten 5,973</sub> | お⁠で⁠か⁠け⁠￣ (all four) | 出かける | で⁠か⁠け⁠る⁠￣ (all four) | outing; trip / about to start out; just about to leave or go out |
+| お化粧<br><sub>日⁠常 7,005 (化⁠粧)</sub><br><sub>Jiten 5,138</sub> | お⁠け⁠し⁠ょ⁠う⁠￣ (NHK) | 化粧 | け⁠し⁠ょ⁠＼⁠う (all four) | make-up; makeup; cosmetics |
 | お参り<br><sub>日⁠常 7,011</sub><br><sub>Jiten 16,373</sub> | お⁠ま⁠い⁠り⁠￣ (all four) | 参り | ⚠ まいり | visit (to a shrine, grave, etc.); worship |
+| お台所<br><sub>日⁠常 7,013 (台⁠所)</sub><br><sub>Jiten 4,892</sub> | お⁠だ⁠＼⁠い⁠ど⁠こ⁠ろ (大⁠辞⁠泉) | 台所 | だ⁠い⁠ど⁠こ⁠ろ⁠￣ (all four) | kitchen |
 | お金持ち<br><sub>日⁠常 7,072</sub><br><sub>Jiten 7,255</sub> | お⁠か⁠ね⁠も⁠ち⁠￣ (大⁠辞⁠泉)<br>お⁠か⁠ね⁠＼⁠も⁠ち (大⁠辞⁠泉 2nd) | 金持ち | か⁠ね⁠も⁠＼⁠ち (all four)<br>か⁠ね⁠も⁠ち⁠＼ (NHK 2nd, 新⁠明⁠解 2nd)<br>か⁠ね⁠＼⁠も⁠ち (大⁠辞⁠泉 2nd) | rich person; wealthy person |
 | お蕎麦<br><sub>日⁠常 7,079</sub><br><sub>Jiten 16,687</sub> | お⁠そ⁠＼⁠ば (NHK) | 蕎麦 | そ⁠＼⁠ば (all four) | soba; Japanese buckwheat noodles |
+| お遊戯<br><sub>日⁠常 7,087 (遊⁠戯)</sub><br><sub>Jiten 15,993</sub> | お⁠ゆ⁠＼⁠う⁠ぎ (大⁠辞⁠泉, 三⁠省⁠堂) | 遊戯 | ゆ⁠＼⁠う⁠ぎ (all four) | play and dance (at a kindergarten or elementary school) |
 | お利口<br><sub>日⁠常 7,113</sub><br><sub>Jiten 40,863</sub> | お⁠り⁠こ⁠う⁠￣ (大⁠辞⁠泉) | 利口 | り⁠こ⁠う⁠￣ (all four) | 🔄 well-behaved (esp. of children and pets); obedient; good<br>利口 alone: clever; intelligent; bright; smart; wise; sensible; shrewd |
 | おしゃべり・お喋り<br><sub>日⁠常 7,159</sub><br><sub>Jiten 4,464</sub> | お⁠し⁠ゃ⁠＼⁠べ⁠り (all four) | 喋り | し⁠ゃ⁠べ⁠り⁠＼ (新⁠明⁠解) | ➕ chattering; talk; idle talk; chat; chitchat; gossip / chatty; talkative; chatterbox; blabbermouth<br>喋り alone: talk; chat |
+| お墓<br><sub>日⁠常 7,264 (墓)</sub><br><sub>Jiten 4,422</sub> | お⁠は⁠か⁠￣ (NHK, 大⁠辞⁠泉) | 墓 | は⁠か⁠＼ (all four) | grave; gravesite; tomb |
+| おちびさん<br><sub>日⁠常 7,286 (ち⁠び)</sub><br><sub>Jiten 8,020</sub> | お⁠ち⁠＼⁠び⁠さ⁠ん (新⁠明⁠解) | ちび | ち⁠＼⁠び (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | small child; pipsqueak; small fry; small, cute versions of manga, anime, etc. characters, typically with oversized heads |
 | お好み焼き<br><sub>日⁠常 7,356</sub><br><sub>Jiten 21,096</sub> | お⁠こ⁠の⁠み⁠や⁠き⁠￣ (all four) | — | — | okonomiyaki; savoury pancake fried on an iron griddle with vegetables, meat and/or seafood and topped with various sauces and condiments |
 | お宅<br><sub>日⁠常 7,413</sub><br><sub>Jiten 6,549</sub> | お⁠た⁠く⁠￣ (all four) | 宅 | た⁠く⁠￣ (all four) | your house; your home; your family / your husband / your organization / you |
 | おかん・お母ん<br><sub>日⁠常 7,535 🚩</sub><br><sub>Jiten 41,091</sub> | お⁠か⁠＼⁠ん (三⁠省⁠堂) | — | — | mom; mommy; mama; mother *(Kansai-ben)* |
+| お豆腐<br><sub>日⁠常 7,540 (豆⁠腐)</sub><br><sub>Jiten 11,666</sub> | お⁠と⁠う⁠ふ⁠￣ (NHK, 大⁠辞⁠泉) | 豆腐 | と⁠う⁠ふ⁠＼ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>と⁠う⁠ふ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | tofu; bean curd; beancurd |
 | お手伝い<br><sub>日⁠常 7,634</sub><br><sub>Jiten 2,747</sub> | お⁠て⁠＼⁠つ⁠だ⁠い (all four)<br>お⁠て⁠つ⁠＼⁠だ⁠い (NHK 2nd, 大⁠辞⁠泉 2nd) | 手伝い | て⁠つ⁠だ⁠＼⁠い (all four) | maid; helper / help; assistance |
 | お守り<br><sub>日⁠常 7,989</sub><br><sub>Jiten 4,326</sub> | お⁠ま⁠も⁠り⁠￣ (all four) | 守り | ま⁠も⁠り⁠＼ (all four) | 🔄 charm; amulet; talisman<br>守り alone: protection; defense; defence |
 | お返し<br><sub>日⁠常 7,995</sub><br><sub>Jiten 2,833</sub> | お⁠か⁠え⁠し⁠￣ (all four) | 返し | か⁠え⁠し⁠＼ (all four) | ➕ return gift; return favour / revenge / change (in a cash transaction)<br>返し alone: reversal; return / return gift; return favour / barb (on a fishing hook) / mixture of soy sauce, sugar and mirin |
+| お弟子<br><sub>日⁠常 8,079 (弟⁠子)</sub><br><sub>Jiten 5,473</sub> | お⁠で⁠し⁠￣ (NHK) | 弟子 | で⁠し⁠＼ (all four) | pupil; disciple; adherent; follower; apprentice; young person; teacher's student-helper |
 | おむつ・お襁褓<br><sub>日⁠常 8,128</sub><br><sub>Jiten 33,014</sub> | お⁠む⁠＼⁠つ (all four) | — | — | diaper; nappy |
+| お変わり<br><sub>日⁠常 8,172 (変⁠わ⁠り)</sub><br><sub>Jiten 3,269</sub> | お⁠か⁠わ⁠り⁠￣ (NHK)<br>お⁠か⁠＼⁠わ⁠り (NHK 2nd) | 変わり | か⁠わ⁠り⁠￣ (all four) | お変わりありませんか (おかわりありませんか): how have you been?; nothing (untoward) has happened, has it?<br>変わり alone: something wrong; abnormality; unusual event; accident; incident |
 | お世話<br><sub>日⁠常 8,206</sub><br><sub>Jiten 5,120</sub> | お⁠せ⁠＼⁠わ (all four) | 世話 | せ⁠わ⁠＼ (all four) | help; aid; assistance |
 | おつまみ・お抓み<br><sub>日⁠常 8,329</sub><br><sub>Jiten 24,433</sub> | お⁠つ⁠＼⁠ま⁠み (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 摘み・抓み | つ⁠ま⁠み⁠￣ (all four) | 🔄 snack (to have with a drink); side dish<br>摘み alone: knob; handle; button / a pinch (e.g. of salt) |
 | おかず・お菜<br><sub>日⁠常 8,340</sub><br><sub>Jiten 6,563</sub> | お⁠か⁠ず⁠￣ (all four) | — | — | small dish (usu. one of several accompanying rice); side dish / fill; fill-in (drumming) *(music)* / jack-off material; something to masturbate to *(vulgar)* |
@@ -146,29 +251,41 @@
 | お父様<br><sub>日⁠常 8,583</sub><br><sub>Jiten 4,257</sub> | お⁠と⁠＼⁠う⁠さ⁠ま (NHK, 新⁠明⁠解) | 父様 | と⁠＼⁠う⁠さ⁠ま (大⁠辞⁠泉) | father |
 | お年玉<br><sub>日⁠常 8,584</sub><br><sub>Jiten 24,291</sub> | お⁠と⁠し⁠だ⁠ま⁠￣ (all four) | 年玉 | ⚠ としだま | New Year's gift (usu. money given to a child by relatives and visitors) |
 | お座り<br><sub>日⁠常 8,585</sub><br><sub>Jiten 14,139</sub> | お⁠す⁠＼⁠わ⁠り (NHK by use, 三⁠省⁠堂 for 犬がしりを下げてじっとしていること, 新⁠明⁠解)<br>お⁠す⁠わ⁠り⁠￣ (NHK by use, 三⁠省⁠堂 for 「座ること」の美化語) | 座り | す⁠わ⁠り⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | ➕ sitting down; sitting up / sit!<br>座り alone: sitting / stability |
+| お加減<br><sub>日⁠常 8,594 (加⁠減)</sub><br><sub>Jiten 4,173</sub> | お⁠か⁠＼⁠げ⁠ん (大⁠辞⁠泉) | 加減 | か⁠げ⁠ん⁠￣ (all four) | (health) condition; state of health |
 | おさらい・お復習い<br><sub>日⁠常 8,704</sub><br><sub>Jiten 19,425</sub> | お⁠さ⁠ら⁠い⁠￣ (all four) | 復習い | さ⁠ら⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | review; rehearsal |
 | お台場<br><sub>日⁠常 8,782 🚩</sub><br><sub>Jiten 44,997</sub> | お⁠だ⁠い⁠ば⁠￣ (NHK) | 台場 | だ⁠い⁠ば⁠￣ (all four) | 🔄 Odaiba (artificial island in Tokyo Bay)<br>台場 alone: fort; battery |
+| お上品<br><sub>日⁠常 8,865 (上⁠品)</sub><br><sub>Jiten 5,469</sub> | お⁠じ⁠ょ⁠う⁠ひ⁠＼⁠ん (新⁠明⁠解 rule 92) | 上品 | じ⁠ょ⁠う⁠ひ⁠＼⁠ん (all four) | elegant; refined; polished; stylish; sophisticated |
 | お供<br><sub>日⁠常 8,894</sub><br><sub>Jiten 6,666</sub> | お⁠と⁠＼⁠も (all four) | 供 | と⁠＼⁠も (all four) | attendant; companion |
 | お父ちゃん・おとうちゃん<br><sub>日⁠常 8,910</sub><br><sub>Jiten 24,670</sub> | お⁠と⁠＼⁠う⁠ち⁠ゃ⁠ん (新⁠明⁠解) | 父ちゃん・とうちゃん | と⁠＼⁠う⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | dad; dada; daddy; pa; papa; pappa; pop |
 | お揃い<br><sub>日⁠常 8,920</sub><br><sub>Jiten 9,886</sub> | お⁠そ⁠ろ⁠い⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 揃い | そ⁠ろ⁠＼⁠い (NHK, 新⁠明⁠解 2nd)<br>そ⁠ろ⁠い⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 3rd)<br>そ⁠ろ⁠い⁠￣ (NHK 3rd, 三⁠省⁠堂, 新⁠明⁠解) | ➕ being together; going together / matching (clothing); going together<br>揃い alone: set; suit; uniform collection; matching items |
+| お堂<br><sub>日⁠常 9,038 (堂)</sub><br><sub>Jiten 10,679</sub> | お⁠ど⁠う⁠￣ (NHK) | 堂 | ど⁠＼⁠う (all four)<br>ど⁠う⁠￣ (新⁠明⁠解 2nd) | temple; shrine; chapel |
 | おしまい・お終い・お仕舞い<br><sub>日⁠常 9,172</sub><br><sub>Jiten 2,114</sub> | お⁠し⁠ま⁠い⁠￣ (all four) | 終い・仕舞い | し⁠ま⁠い⁠￣ (all four) | the end; closing; being done for / that's it; that's enough; that's all |
 | お任せ<br><sub>日⁠常 9,198</sub><br><sub>Jiten 3,073</sub> | お⁠ま⁠か⁠せ⁠￣ (三⁠省⁠堂) | 任せ | ま⁠か⁠せ⁠＼ (新⁠明⁠解)<br>ま⁠か⁠せ⁠￣ (新⁠明⁠解 2nd) | leaving (a decision, job, etc.) to someone else; entrusting / leaving the choice of a meal to the chef; omakase |
 | お迎え<br><sub>日⁠常 9,365</sub><br><sub>Jiten 4,936</sub> | お⁠む⁠か⁠え⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | 迎え | む⁠か⁠え⁠￣ (all four) | ➕ receiving; welcoming; going to meet; person sent to meet or pick up someone / final call; call of fate; approach of death<br>迎え alone: meeting; greeting; welcome / person sent to meet a visitor |
+| お助け<br><sub>日⁠常 9,434 (助⁠け)</sub><br><sub>Jiten 1,448</sub> | お⁠た⁠す⁠け⁠￣ (大⁠辞⁠泉) | 助け | た⁠す⁠け⁠＼ (all four) | assistance; help; aid; support; reinforcement |
 | お好み<br><sub>日⁠常 9,605</sub><br><sub>Jiten 13,629</sub> | お⁠こ⁠の⁠み⁠￣ (all four) | 好み | こ⁠＼⁠の⁠み (all four)<br>こ⁠の⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | (your) choice; preference; wish |
 | お医者さん<br><sub>日⁠常 9,693</sub><br><sub>Jiten 7,767</sub> | お⁠い⁠し⁠ゃ⁠さ⁠ん⁠￣ (大⁠辞⁠泉) | 医者 | い⁠し⁠ゃ⁠￣ (all four) | doctor |
 | お父<br><sub>日⁠常 9,761</sub><br><sub>Jiten 25,016</sub> | お⁠と⁠＼⁠う (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | daddy; father; husband |
+| お支度<br><sub>日⁠常 9,857 (支⁠度)</sub><br><sub>Jiten 3,466</sub> | お⁠し⁠＼⁠た⁠く (大⁠辞⁠泉)<br>お⁠し⁠た⁠く⁠￣ (大⁠辞⁠泉 2nd) | 支度 | し⁠た⁠く⁠￣ (all four) | preparation; arrangements |
+| お試し<br><sub>日⁠常 10,078 (試⁠し)</sub><br><sub>Jiten 7,759</sub> | お⁠た⁠め⁠し⁠￣ (三⁠省⁠堂) | 試し | た⁠め⁠し⁠＼ (all four) | trial; test; try |
 | お化け・おばけ<br><sub>日⁠常 10,156</sub><br><sub>Jiten 8,849</sub> | お⁠ば⁠＼⁠け (all four) | 化け | ば⁠け⁠＼ (新⁠明⁠解) | 🔄 ghost; apparition / goblin; monster; demon / something unusually large<br>化け alone: transforming oneself; taking on another form; disguising oneself / artificial fly (for fishing) |
+| お気楽<br><sub>日⁠常 10,222 (気⁠楽)</sub><br><sub>Jiten 3,451</sub> | お⁠き⁠ら⁠く⁠￣ (三⁠省⁠堂) | 気楽 | き⁠ら⁠く⁠￣ (all four) | carefree; comfortable; at ease / easygoing; happy-go-lucky |
 | お付き合い<br><sub>日⁠常 10,247</sub><br><sub>Jiten 8,621</sub> | お⁠つ⁠き⁠＼⁠あ⁠い (大⁠辞⁠泉) | 付き合い | つ⁠き⁠あ⁠＼⁠い (all four)<br>つ⁠き⁠あ⁠い⁠￣ (NHK 2nd) | association; socializing; socialising; fellowship |
+| お着替え<br><sub>日⁠常 10,498 (着⁠替⁠え)</sub><br><sub>Jiten 3,965</sub> | お⁠き⁠＼⁠が⁠え (大⁠辞⁠泉) | 着替え | き⁠が⁠え⁠￣ (all four) | changing clothes; change of clothes |
 | お宝<br><sub>日⁠常 10,558</sub><br><sub>Jiten 9,980</sub> | お⁠た⁠か⁠ら⁠￣ (all four) | 宝 | た⁠か⁠ら⁠＼ (all four) | ➕ treasure; precious article; valuable possession; thing one treasures / picture of a treasure ship / money; cash<br>宝 alone: treasure |
+| お気づき<br><sub>日⁠常 10,638 (気⁠づ⁠き)</sub><br><sub>Jiten 10,338</sub> | お⁠き⁠づ⁠き⁠￣ (大⁠辞⁠泉) | 気づき | き⁠づ⁠き⁠＼ (大⁠辞⁠泉)<br>き⁠づ⁠き⁠￣ (三⁠省⁠堂) | awareness; realization; noticing |
 | お電話<br><sub>日⁠常 10,669</sub><br><sub>Jiten 7,895</sub> | お⁠で⁠＼⁠ん⁠わ (NHK, 大⁠辞⁠泉) | 電話 | で⁠ん⁠わ⁠￣ (all four) | telephone call / telephone (device) |
 | おでこ・お凸<br><sub>日⁠常 10,709</sub><br><sub>Jiten 9,786</sub> | お⁠で⁠＼⁠こ (all four) | 凸 | で⁠＼⁠こ (NHK) | brow; forehead / prominent forehead; beetle brow / not catching anything |
+| お夜食<br><sub>日⁠常 10,901 (夜⁠食)</sub><br><sub>Jiten 14,068</sub> | お⁠や⁠＼⁠し⁠ょ⁠く (大⁠辞⁠泉) | 夜食 | や⁠し⁠ょ⁠く⁠￣ (all four) | supper; night meal; late-night snack; "fourth meal"; midnight snack |
 | お姉<br><sub>日⁠常 11,009</sub><br><sub>Jiten 12,938</sub> | お⁠ね⁠＼⁠え (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 姉さん | ね⁠＼⁠え⁠さ⁠ん (all four) | elder sister / effeminate man |
 | お越し<br><sub>日⁠常 11,042</sub><br><sub>Jiten 9,813</sub> | お⁠こ⁠し⁠￣ (all four) | — | — | coming; going |
 | お天気<br><sub>日⁠常 11,246</sub><br><sub>Jiten 12,638</sub> | お⁠て⁠＼⁠ん⁠き (all four) | 天気 | て⁠＼⁠ん⁠き (all four) | ➕ weather / mood; temper<br>天気 alone: weather / fair weather; fine weather |
+| お堀<br><sub>日⁠常 11,259 (堀)</sub><br><sub>Jiten 20,022</sub> | お⁠ほ⁠り⁠￣ (NHK) | 堀 | ほ⁠り⁠＼ (all four) | moat; fosse |
 | お茶漬け<br><sub>日⁠常 11,599</sub><br><sub>Jiten 38,875</sub> | お⁠ち⁠ゃ⁠づ⁠け⁠￣ (NHK, 大⁠辞⁠泉) | 茶漬け | ち⁠ゃ⁠づ⁠け⁠￣ (all four) | ochazuke; rice with tea poured on it |
 | お呼び<br><sub>日⁠常 11,721</sub><br><sub>Jiten 3,631</sub> | お⁠よ⁠び⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 呼び | よ⁠び⁠￣ (大⁠辞⁠泉) | call; invitation |
 | お姫様<br><sub>日⁠常 11,725</sub><br><sub>Jiten 5,467</sub> | お⁠ひ⁠＼⁠め⁠さ⁠ま (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 姫 | ひ⁠＼⁠め (all four) | princess / spoiled girl; hothouse flower / glue |
 | お酢<br><sub>日⁠常 11,850</sub><br><sub>Jiten 43,605</sub> | お⁠す⁠￣ (NHK, 新⁠明⁠解) | 酢 | す⁠＼ (all four) | vinegar |
+| お屋敷<br><sub>日⁠常 12,113 (屋⁠敷)</sub><br><sub>Jiten 3,426</sub> | お⁠や⁠し⁠き⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 屋敷 | や⁠し⁠き⁠＼ (all four) | residence; estate; grounds; premises; mansion |
 | お盆<br><sub>日⁠常 12,145</sub><br><sub>Jiten 11,725</sub> | お⁠ぼ⁠＼⁠ん (NHK by use, 大⁠辞⁠泉 for 盂蘭盆のこと, 三⁠省⁠堂 for 仏教の行事, 新⁠明⁠解 for 盂蘭盆)<br>お⁠ぼ⁠ん⁠￣ (NHK by use, 大⁠辞⁠泉 for 盂蘭盆 and for 物をのせて運ぶのに用いる縁の浅い平たい器, 三⁠省⁠堂 for 「盆」の美化語) | 盆 | ぼ⁠ん⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂 for “tray”, 新⁠明⁠解)<br>ぼ⁠＼⁠ん (NHK 2nd for “Obon”, 三⁠省⁠堂 for “Obon”, 新⁠明⁠解 2nd for “Obon”) | Obon; Bon Festival; Buddhist festival for honouring the spirits of one's ancestors, held in mid-August or in some regions, mid-July / tray |
 | おばあさん・お婆さん・お祖母さん<br><sub>日⁠常 12,273</sub><br><sub>Jiten 10,020</sub> | お⁠ば⁠＼⁠あ⁠さ⁠ん (all four) | 婆さん・祖母さん | ば⁠＼⁠あ⁠さ⁠ん (三⁠省⁠堂) | grandmother / old woman; female senior citizen |
 | お先<br><sub>日⁠常 12,310</sub><br><sub>Jiten 13,512</sub> | お⁠さ⁠き⁠￣ (all four) | 先 | さ⁠き⁠￣ (all four) | ➕ ahead; before / the future / pardon me for leaving (first)<br>先 alone: point; tip; end; nozzle / head (of a line); front / first; before; ahead (of) / (the way) ahead; beyond / future / previous; prior; former; recent; last / destination; address; place where you do something / rest (e.g. of a story); continuation; remaining part / the other party |
@@ -178,8 +295,11 @@
 | お詫び<br><sub>日⁠常 12,799</sub><br><sub>Jiten 4,951</sub> | お⁠わ⁠び⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 詫び | わ⁠び⁠￣ (all four) | apology |
 | お上手<br><sub>日⁠常 12,898</sub><br><sub>Jiten 10,527</sub> | お⁠じ⁠ょ⁠う⁠ず⁠￣ (NHK, 三⁠省⁠堂) | 上手 | じ⁠ょ⁠う⁠ず⁠＼ (all four) | skill; proficiency; dexterity / flattery |
 | お小遣い<br><sub>日⁠常 13,171</sub><br><sub>Jiten 9,239</sub> | お⁠こ⁠＼⁠づ⁠か⁠い (NHK, 大⁠辞⁠泉)<br>お⁠こ⁠づ⁠＼⁠か⁠い (NHK 2nd, 大⁠辞⁠泉 2nd) | 小遣い | こ⁠＼⁠づ⁠か⁠い (all four) | pocket money; spending money; pin money; allowance |
+| お昼過ぎ<br><sub>日⁠常 13,282 (昼⁠過⁠ぎ)</sub><br><sub>Jiten 9,695</sub> | お⁠ひ⁠る⁠す⁠ぎ⁠＼ (NHK)<br>お⁠ひ⁠る⁠す⁠ぎ⁠￣ (NHK 2nd) | 昼過ぎ | ひ⁠る⁠す⁠ぎ⁠＼ (all four)<br>ひ⁠る⁠す⁠＼⁠ぎ (NHK 2nd, 大⁠辞⁠泉 2nd) | just past noon; afternoon |
 | おみくじ・御神籤・おみ籤<br><sub>日⁠常 13,324</sub><br><sub>Jiten 25,850</sub> | お⁠み⁠く⁠じ⁠￣ (all four) | み籤 | み⁠く⁠じ⁠￣ (三⁠省⁠堂) | fortune slip (usu. bought at a shrine); omikuji |
 | おふくろ・お袋<br><sub>日⁠常 13,471</sub><br><sub>Jiten 11,472</sub> | お⁠ふ⁠く⁠ろ⁠￣ (all four) | 袋 | ふ⁠く⁠ろ⁠＼ (all four)<br>ふ⁠く⁠＼⁠ろ (新⁠明⁠解 2nd) | 🔄 (one's) mother<br>袋 alone: bag; sack; pouch / skin of an orange (and other like fruits) / dead end / plot of land surrounded by water |
+| おふくろさん<br><sub>日⁠常 13,471 (お⁠ふ⁠く⁠ろ)</sub><br><sub>Jiten 11,472</sub> | お⁠ふ⁠く⁠ろ⁠さ⁠ん⁠￣ (新⁠明⁠解) | — | — | おふくろ: (one's) mother |
+| お住まい<br><sub>日⁠常 13,503 (住⁠ま⁠い)</sub><br><sub>Jiten 9,504</sub> | お⁠す⁠＼⁠ま⁠い (大⁠辞⁠泉) | 住まい | す⁠＼⁠ま⁠い (all four) | dwelling; house; residence; address |
 | お蔵入り<br><sub>日⁠常 13,861</sub><br><sub>Jiten 41,930</sub> | お⁠く⁠ら⁠い⁠り⁠￣ (NHK, 三⁠省⁠堂) | 蔵入り | く⁠ら⁠い⁠り⁠￣ (NHK)<br>く⁠ら⁠い⁠り⁠＼ (NHK 2nd) | being shelved (of a movie, project, etc.); being postponed; being put on hold; being withheld from publication / putting in storage |
 | おもらし・お漏らし<br><sub>日⁠常 14,013</sub><br><sub>Jiten 22,895</sub> | お⁠も⁠＼⁠ら⁠し (三⁠省⁠堂, 新⁠明⁠解) | — | — | wetting oneself; peeing in one's pants |
 | 女将さん・お上さん<br><sub>日⁠常 14,153</sub><br><sub>Jiten 24,280</sub> | お⁠か⁠み⁠さ⁠ん⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 上さん | か⁠み⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | missus; missis / proprietress (of a shop, restaurant, etc.); landlady; hostess |
@@ -190,34 +310,50 @@
 | オカマ・お釜<br><sub>日⁠常 14,579</sub><br><sub>Jiten 35,101</sub> | オ⁠カ⁠マ⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | 釜 | か⁠ま⁠￣ (all four) | ➕ gay man; queer; male who acts, dresses, and speaks in an exaggeratedly feminine manner; okama *(sensitive)* / pot / (volcanic) crater / buttocks / faggot; poofter *(derogatory)*<br>釜 alone: iron pot; kettle |
 | お世辞<br><sub>日⁠常 14,587</sub><br><sub>Jiten 7,984</sub> | お⁠せ⁠じ⁠￣ (all four) | 世辞 | せ⁠じ⁠￣ (all four) | flattery; compliment |
 | お坊さん<br><sub>日⁠常 14,607</sub><br><sub>Jiten 33,777</sub> | お⁠ぼ⁠う⁠さ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | 坊さん | ぼ⁠う⁠さ⁠ん⁠￣ (all four) | Buddhist priest; monk / son (of others) |
+| お茶碗・お茶わん<br><sub>日⁠常 14,651 (茶⁠わ⁠ん)</sub><br><sub>Jiten 14,634</sub> | お⁠ち⁠ゃ⁠＼⁠わ⁠ん (NHK, 大⁠辞⁠泉) | 茶碗・茶わん | ち⁠ゃ⁠わ⁠ん⁠￣ (all four) | rice bowl; tea cup; teacup |
+| お総菜<br><sub>日⁠常 14,738 (総⁠菜)</sub><br><sub>Jiten 32,472</sub> | お⁠そ⁠う⁠ざ⁠＼⁠い (新⁠明⁠解 rule 92) | 総菜 | そ⁠う⁠ざ⁠い⁠￣ (all four) | small dish (served as a part of an ordinary household meal); side dish |
 | お新香<br><sub>日⁠常 14,928 🚩</sub><br><sub>Jiten 76,309</sub> | お⁠し⁠ん⁠こ⁠￣ (all four) | 新香 | し⁠ん⁠こ⁠￣ (all four) | pickled vegetables; pickles |
+| お名残惜しい<br><sub>日⁠常 14,953 (名⁠残⁠惜⁠し⁠い)</sub><br><sub>Jiten 7,311</sub> | お⁠な⁠ご⁠り⁠お⁠し⁠＼⁠い (新⁠明⁠解) | 名残惜しい | な⁠ご⁠り⁠お⁠し⁠＼⁠い (all four) | reluctant (to part) |
 | おめでたい・お目出度い<br><sub>日⁠常 14,961</sub><br><sub>Jiten 10,941</sub> | お⁠め⁠で⁠た⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>お⁠め⁠で⁠た⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | 目出度い | め⁠で⁠た⁠＼⁠い (all four) | (matter) for congratulations; worthy of celebration; happy (occasion, ending, etc.); joyous; auspicious / naive; too good-natured; gullible; foolish; simple |
 | お披露目<br><sub>日⁠常 14,998</sub><br><sub>Jiten 12,523</sub> | お⁠ひ⁠ろ⁠め⁠￣ (all four) | 披露目 | ひ⁠ろ⁠め⁠＼ (NHK, 新⁠明⁠解) | (formal) announcement; unveiling; introduction; debut |
+| お夕飯<br><sub>日⁠常 15,041 (夕⁠飯)</sub><br><sub>Jiten 3,760</sub> | お⁠ゆ⁠う⁠は⁠ん⁠￣ (新⁠明⁠解) | 夕飯 | ゆ⁠う⁠は⁠ん⁠￣ (all four) | evening meal; dinner; supper |
 | お待ちどおさま<br><sub>日⁠常 15,190</sub><br><sub>Jiten 32,541</sub> | お⁠ま⁠ち⁠ど⁠お⁠さ⁠ま⁠￣ (all four) | — | — | I'm sorry to have kept you waiting |
 | お年寄り<br><sub>日⁠常 15,221</sub><br><sub>Jiten 14,640</sub> | お⁠と⁠し⁠よ⁠り⁠￣ (NHK, 大⁠辞⁠泉) | 年寄り | と⁠し⁠よ⁠＼⁠り (all four)<br>と⁠し⁠よ⁠り⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | old person; elderly person; senior citizen |
+| お役所<br><sub>日⁠常 15,279 (役⁠所)</sub><br><sub>Jiten 11,879</sub> | お⁠や⁠く⁠し⁠ょ⁠￣ (NHK, 大⁠辞⁠泉) | 役所 | や⁠く⁠し⁠ょ⁠＼ (all four) | government office; public office |
 | お決まり<br><sub>日⁠常 15,559</sub><br><sub>Jiten 10,524</sub> | お⁠き⁠＼⁠ま⁠り (NHK by use, 三⁠省⁠堂 for a set menu, 新⁠明⁠解 for a person's habit and 2nd for the usual course of things)<br>お⁠き⁠ま⁠り⁠￣ (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂 for what is always the same, 新⁠明⁠解 for the usual course of things) | 決まり | き⁠ま⁠り⁠￣ (all four) | 🔄 standard; set; routine; regular; usual; conventional; stereotyped; same old / decided<br>決まり alone: rule; regulation / settlement; conclusion; end; agreement; arrangement / habit; custom; habitual way / countenance in front of another person; face |
 | おもてなし・おもて成し<br><sub>日⁠常 15,589</sub><br><sub>Jiten 14,176</sub> | お⁠も⁠て⁠な⁠し⁠￣ (NHK) | もて成し | も⁠て⁠な⁠し⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | hospitality; reception; treatment; service; entertainment / (light) refreshment; entertaining with food and drink; treat |
 | お子様<br><sub>日⁠常 15,765</sub><br><sub>Jiten 10,838</sub> | お⁠こ⁠さ⁠ま⁠￣ (NHK, 三⁠省⁠堂) | 子 | こ⁠￣ (all four) | (another's) child / child; kid |
 | お嬢<br><sub>日⁠常 16,066</sub><br><sub>Jiten 14,974</sub> | お⁠じ⁠ょ⁠＼⁠う (三⁠省⁠堂) | 嬢 | じ⁠ょ⁠＼⁠う (all four) | (another's) daughter / young lady |
 | お茶の間<br><sub>日⁠常 16,070</sub><br><sub>Jiten 40,734</sub> | お⁠ち⁠ゃ⁠の⁠ま⁠￣ (三⁠省⁠堂) | 茶の間 | ち⁠ゃ⁠の⁠ま⁠￣ (all four) | (Japanese-style) living room |
+| お気遣い・お気づかい<br><sub>日⁠常 16,151 (気⁠づ⁠か⁠い)</sub><br><sub>Jiten 3,820</sub> | お⁠き⁠づ⁠か⁠い⁠￣ (大⁠辞⁠泉)<br>お⁠き⁠づ⁠＼⁠か⁠い (大⁠辞⁠泉 2nd) | 気遣い・気づかい | き⁠づ⁠＼⁠か⁠い (all four) | consideration; concern; fear; worry; solicitude |
 | お造り・お作り<br><sub>日⁠常 16,333</sub><br><sub>Jiten 28,745</sub> | お⁠つ⁠＼⁠く⁠り (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>お⁠つ⁠く⁠り⁠￣ (NHK 2nd, 新⁠明⁠解)<br>お⁠つ⁠く⁠＼⁠り (NHK 3rd, 三⁠省⁠堂) | 作り | つ⁠く⁠り⁠＼ (all four) | 🔄 sashimi / make-up<br>作り alone: making; producing; manufacturing; building; construction; make; structure / appearance (attire, make-up, etc.) |
 | お持ち帰り<br><sub>日⁠常 16,601</sub><br><sub>Jiten 32,574</sub> | お⁠も⁠ち⁠か⁠え⁠り⁠￣ (三⁠省⁠堂 for 持って帰ること（の尊敬語）)<br>お⁠も⁠＼⁠ち⁠か⁠え⁠り (三⁠省⁠堂 for 飲み会などで好意を持った人を、そのままつれて帰ること) | 持ち帰り | も⁠ち⁠か⁠え⁠り⁠￣ (NHK, 新⁠明⁠解) | one-night stand; taking home a woman from a bar, club, etc. / takeout (food); take-out; takeaway; carry-out; to-go |
 | おふざけ<br><sub>日⁠常 16,990</sub><br><sub>Jiten 25,380</sub> | お⁠ふ⁠＼⁠ざ⁠け (三⁠省⁠堂) | ふざけ | ふ⁠ざ⁠け⁠＼ (新⁠明⁠解) | joke; playfulness; kidding around |
+| お葉書<br><sub>日⁠常 17,098 (葉⁠書)</sub><br><sub>Jiten 27,792</sub> | お⁠は⁠＼⁠が⁠き (大⁠辞⁠泉) | 葉書 | は⁠が⁠き⁠￣ (all four) | postcard |
 | おちゃめ・お茶目<br><sub>日⁠常 17,463</sub><br><sub>Jiten 24,039</sub> | お⁠ち⁠ゃ⁠＼⁠め (大⁠辞⁠泉, 三⁠省⁠堂) | 茶目 | ち⁠ゃ⁠＼⁠め (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ち⁠ゃ⁠め⁠￣ (大⁠辞⁠泉) | playful; mischievous / joker; prankster; scamp; rascal |
+| お琴<br><sub>日⁠常 17,696 (琴)</sub><br><sub>Jiten 25,450</sub> | お⁠こ⁠＼⁠と (新⁠明⁠解 rule 92) | 琴 | こ⁠＼⁠と (all four) | koto (13-stringed Japanese zither) |
 | お鍋<br><sub>日⁠常 17,790</sub><br><sub>Jiten 18,895</sub> | お⁠な⁠＼⁠べ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 for 女中の称)<br>お⁠な⁠べ⁠￣ (NHK 2nd) | 鍋 | な⁠＼⁠べ (all four) | ➕ pan; pot / transgender man (female-to-male); butch lesbian; female transvestite<br>鍋 alone: pan; pot; saucepan / stew; hot pot |
 | お見舞い<br><sub>日⁠常 17,937</sub><br><sub>Jiten 4,858</sub> | お⁠み⁠ま⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | 見舞い | み⁠ま⁠い⁠￣ (all four) | visit (to someone affected by illness or misfortune); call; inquiry (about someone's health); expression of sympathy / letter of inquiry; letter of sympathy; get-well letter; gift (in token of one's sympathy) / dealing (a hit); striking (a blow); landing (an attack) |
 | お断り<br><sub>日⁠常 18,168</sub><br><sub>Jiten 3,255</sub> | お⁠こ⁠と⁠わ⁠り⁠￣ (大⁠辞⁠泉) | 断り | こ⁠と⁠わ⁠り⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>こ⁠と⁠わ⁠り⁠＼ (NHK 2nd)<br>こ⁠と⁠わ⁠＼⁠り (NHK 3rd, 新⁠明⁠解 2nd) | declining; refusal; rejection; non-acceptance / announcement; notice |
+| お望み<br><sub>日⁠常 18,339 (望⁠み)</sub><br><sub>Jiten 2,383</sub> | お⁠の⁠ぞ⁠み⁠￣ (大⁠辞⁠泉) | 望み | の⁠ぞ⁠み⁠￣ (all four)<br>の⁠ぞ⁠み⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd) | wish; desire; hope |
+| お店屋さん<br><sub>日⁠常 18,424 (店⁠屋)</sub><br><sub>Jiten 60,179</sub> | お⁠み⁠せ⁠や⁠さ⁠ん⁠￣ (三⁠省⁠堂) | 店屋 | み⁠せ⁠＼⁠や (all four) | store; shop |
 | おしぼり・お絞り<br><sub>日⁠常 18,496</sub><br><sub>Jiten 25,946</sub> | お⁠し⁠＼⁠ぼ⁠り (all four) | 絞り | し⁠ぼ⁠り⁠＼ (all four) | 🔄 wet towel (supplied at table); hot, moistened hand towel<br>絞り alone: shibori; tie-dye; tie-dyeing / aperture; aperture stop; stop / contraction; squeezing; choke / squeeze |
 | お手本<br><sub>日⁠常 18,522</sub><br><sub>Jiten 11,736</sub> | お⁠て⁠ほ⁠ん⁠￣ (NHK, 大⁠辞⁠泉) | 手本 | て⁠ほ⁠＼⁠ん (all four) | model; (good) example; exemplar; paragon |
+| お船・お舟<br><sub>日⁠常 18,536 (舟)</sub><br><sub>Jiten 16,106</sub> | お⁠ふ⁠＼⁠ね (NHK)<br>お⁠ふ⁠ね⁠￣ (NHK 2nd) | 船・舟 | ふ⁠＼⁠ね (all four) | ship; boat; watercraft; vessel; seaplane |
+| お小皿<br><sub>日⁠常 18,640 (小⁠皿)</sub><br><sub>Jiten 22,889</sub> | お⁠こ⁠＼⁠ざ⁠ら (NHK) | 小皿 | こ⁠ざ⁠ら⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>こ⁠＼⁠ざ⁠ら (NHK 2nd, 新⁠明⁠解 2nd) | small plate; small dish |
+| お譲り<br><sub>日⁠常 18,645 (譲⁠り)</sub><br><sub>Jiten 17,260</sub> | お⁠ゆ⁠＼⁠ず⁠り (NHK) | 譲り | ゆ⁠ず⁠り⁠￣ (all four) | inheritance; something given or received |
+| お留守<br><sub>日⁠常 18,976 (留⁠守)</sub><br><sub>Jiten 3,830</sub> | お⁠る⁠＼⁠す (NHK) | 留守 | る⁠＼⁠す (all four) | absence; being away from home / neglecting (e.g. one's studies); leaving unattended |
 | お嫁さん<br><sub>日⁠常 19,033</sub><br><sub>Jiten 6,694</sub> | お⁠よ⁠め⁠さ⁠ん⁠￣ (三⁠省⁠堂) | 嫁 | よ⁠め⁠￣ (all four) | wife |
 | お買い上げ<br><sub>日⁠常 19,036</sub><br><sub>Jiten 20,672</sub> | お⁠か⁠い⁠あ⁠げ⁠￣ (NHK, 大⁠辞⁠泉) | 買い上げ | か⁠い⁠あ⁠げ⁠￣ (all four) | buying; purchasing |
+| お手柄<br><sub>日⁠常 19,106 (手⁠柄)</sub><br><sub>Jiten 5,653</sub> | お⁠て⁠が⁠ら⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 手柄 | て⁠が⁠ら⁠＼ (all four) | achievement; feat; meritorious deed; distinguished service |
 | お嬢さん<br><sub>日⁠常 19,179</sub><br><sub>Jiten 2,986</sub> | お⁠じ⁠ょ⁠＼⁠う⁠さ⁠ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 嬢 | じ⁠ょ⁠＼⁠う (all four) | (another's) daughter / young lady |
+| お恵み<br><sub>日⁠常 19,359 (恵⁠み)</sub><br><sub>Jiten 15,355</sub> | お⁠め⁠ぐ⁠み⁠￣ (三⁠省⁠堂) | 恵み | め⁠ぐ⁠み⁠￣ (all four) | 恵み (めぐみ): blessing; grace / 施す (ほどこす): to give (time, money, goods); to donate |
 | お化け屋敷<br><sub>日⁠常 19,415</sub><br><sub>Jiten 18,126</sub> | お⁠ば⁠け⁠や⁠＼⁠し⁠き (NHK, 大⁠辞⁠泉) | — | — | haunted house; spook house / haunted house (attraction); haunted attraction |
 | お釣り<br><sub>日⁠常 19,514</sub><br><sub>Jiten 19,509</sub> | お⁠つ⁠り⁠￣ (all four) | 釣り | つ⁠り⁠￣ (all four) | 🔄 change (for a purchase) / toilet splashback<br>釣り alone: fishing; angling / change (for a purchase) |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### お: Common only in Jiten (52)
+### お: Common only in Jiten (60)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
@@ -232,14 +368,18 @@
 | お墨付き<br><sub>日⁠常 24,051</sub><br><sub>Jiten 15,378</sub> | お⁠す⁠み⁠つ⁠き⁠￣ (all four) | 墨付き | す⁠み⁠つ⁠き⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>す⁠み⁠＼⁠つ⁠き (新⁠明⁠解 2nd) | certificate; certified document; authorization; authorisation / (the) thumbs up; seal of approval |
 | お約束<br><sub>日⁠常 24,185</sub><br><sub>Jiten 6,578</sub> | お⁠や⁠く⁠そ⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | 約束 | や⁠く⁠そ⁠く⁠￣ (all four) | promise; agreement; arrangement; one's word; contract; pact; appointment; engagement; date / something expected or predictable (e.g. running gag); typical or clichéd development (in a story); something considered obligatory or guaranteed (in a certain situation) |
 | お荷物<br><sub>日⁠常 24,809</sub><br><sub>Jiten 11,230</sub> | お⁠に⁠＼⁠も⁠つ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 荷物 | に⁠＼⁠も⁠つ (all four) | baggage; luggage / burden; albatross around one's neck; excess baggage |
+| お留守番<br><sub>日⁠常 25,542 (留⁠守⁠番)</sub><br><sub>Jiten 5,600</sub> | お⁠る⁠す⁠ば⁠ん⁠￣ (NHK) | 留守番 | る⁠す⁠ば⁠ん⁠￣ (all four) | care-taking; house-sitting; house-watching; staying at home / caretaker; house-sitter |
 | お預け<br><sub>日⁠常 26,728</sub><br><sub>Jiten 13,663</sub> | お⁠あ⁠ず⁠け⁠￣ (all four) | 預け | あ⁠ず⁠け⁠＼ (NHK, 新⁠明⁠解) | 🔄 making a person, pet, etc. wait (before being permitted to do something) / postponement; putting on hold<br>預け alone: custody; keeping; checking-in (e.g. bags) |
 | お勤め<br><sub>日⁠常 27,275</sub><br><sub>Jiten 15,589</sub> | お⁠つ⁠と⁠め⁠￣ (all four) | 勤め | つ⁠と⁠め⁠＼ (all four) | one's business / reading of scriptures before a (statue of) Buddha / bargain; discount |
 | お体<br><sub>日⁠常 27,633</sub><br><sub>Jiten 12,325</sub> | お⁠か⁠＼⁠ら⁠だ (NHK, 大⁠辞⁠泉) | 体 | か⁠ら⁠だ⁠￣ (all four) | body |
+| お気の毒さま<br><sub>日⁠常 27,930 (気⁠の⁠毒)</sub><br><sub>Jiten 5,214</sub> | お⁠き⁠の⁠ど⁠く⁠さ⁠ま⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 気の毒 | き⁠の⁠ど⁠＼⁠く (all four)<br>き⁠の⁠ど⁠く⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | 気の毒 (きのどく): pitiful; unfortunate; poor; miserable; wretched |
 | おまけに・お負けに<br><sub>日⁠常 27,997</sub><br><sub>Jiten 3,656</sub> | お⁠ま⁠け⁠に⁠￣ (all four) | — | — | to make matters worse; besides; what's more; in addition; on top of that |
 | お偉いさん<br><sub>日⁠常 28,391</sub><br><sub>Jiten 15,658</sub> | お⁠え⁠ら⁠い⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | 偉いさん | え⁠ら⁠い⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>え⁠ら⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | big shot; higher-ups |
 | お守り<br><sub>日⁠常 28,897</sub><br><sub>Jiten 10,115</sub> | お⁠も⁠＼⁠り (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠も⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | 守り | も⁠＼⁠り (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠り⁠￣ (大⁠辞⁠泉) | babysitting; babysitter; nanny / taking care of; looking after; accompanying |
 | お大事に<br><sub>日⁠常 28,957</sub><br><sub>Jiten 9,740</sub> | お⁠だ⁠い⁠じ⁠に⁠￣ (NHK, 新⁠明⁠解)<br>お⁠だ⁠い⁠じ⁠に⁠＼ (大⁠辞⁠泉) | — | — | take care of yourself; get well soon |
+| お当番<br><sub>日⁠常 29,051 (当⁠番)</sub><br><sub>Jiten 9,470</sub> | お⁠と⁠＼⁠う⁠ば⁠ん (新⁠明⁠解 rule 92) | 当番 | と⁠＼⁠う⁠ば⁠ん (all four) | being on duty; person on duty; one's turn |
 | お方・御方<br><sub>日⁠常 29,485</sub><br><sub>Jiten 4,773</sub> | お⁠か⁠た⁠￣ (all four) | 方 | か⁠た⁠＼ (all four) | lady; gentleman; person |
+| お二方<br><sub>日⁠常 29,762 (二⁠方)</sub><br><sub>Jiten 19,019</sub> | お⁠ふ⁠た⁠＼⁠か⁠た (NHK, 大⁠辞⁠泉) | 二方 | ふ⁠た⁠＼⁠か⁠た (三⁠省⁠堂) | both people; two people |
 | お前さん<br><sub>日⁠常 30,789</sub><br><sub>Jiten 7,550</sub> | お⁠ま⁠え⁠さ⁠ん⁠￣ (新⁠明⁠解) | — | — | you / hubby; dearie |
 | お役目<br><sub>日⁠常 31,136</sub><br><sub>Jiten 18,877</sub> | お⁠や⁠く⁠め⁠￣ (NHK) | 役目 | や⁠く⁠め⁠＼ (all four) | (public) duty |
 | お遊び<br><sub>日⁠常 31,671</sub><br><sub>Jiten 11,626</sub> | お⁠あ⁠＼⁠そ⁠び (大⁠辞⁠泉, 新⁠明⁠解) | 遊び | あ⁠そ⁠び⁠￣ (all four) | play; playing; game / lack of seriousness; half-hearted effort; just playing around |
@@ -252,14 +392,17 @@
 | おまじない・お呪い<br><sub>日⁠常 36,323</sub><br><sub>Jiten 11,984</sub> | お⁠ま⁠じ⁠な⁠い⁠￣ (NHK, 新⁠明⁠解) | 呪い | ま⁠じ⁠な⁠い⁠￣ (all four) | charm; incantation; spell; curse / code that is not (yet) necessary to understand; required boilerplate code |
 | お仕置き<br><sub>日⁠常 36,451</sub><br><sub>Jiten 7,552</sub> | お⁠し⁠お⁠き⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | 仕置き | し⁠お⁠き⁠￣ (all four)<br>し⁠お⁠き⁠＼ (大⁠辞⁠泉 2nd) | punishment (of children); spanking; smacking; scolding |
 | お連れ<br><sub>日⁠常 36,500</sub><br><sub>Jiten 7,247</sub> | お⁠つ⁠れ⁠￣ (大⁠辞⁠泉) | 連れ | つ⁠れ⁠￣ (all four) | companion; company |
+| お茶菓子<br><sub>日⁠常 37,096 (茶⁠菓⁠子)</sub><br><sub>Jiten 19,606</sub> | お⁠ち⁠ゃ⁠が⁠＼⁠し (NHK, 新⁠明⁠解)<br>お⁠ち⁠ゃ⁠が⁠し⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | 茶菓子 | ち⁠ゃ⁠が⁠＼⁠し (all four) | cake served with tea; sweets served with tea; teacake |
 | お互い様<br><sub>日⁠常 38,448</sub><br><sub>Jiten 8,417</sub> | お⁠た⁠が⁠い⁠さ⁠ま⁠￣ (all four)<br>お⁠た⁠が⁠い⁠さ⁠ま⁠＼ (NHK 2nd) | 互い | た⁠が⁠い⁠￣ (all four) | 🔄 we are of equal status in this regard; we are in the same boat / the same to you; the feeling is mutual<br>互い alone: each other; one another |
 | お手柔らかに<br><sub>日⁠常 39,629</sub><br><sub>Jiten 19,202</sub> | お⁠て⁠や⁠わ⁠ら⁠か⁠に⁠￣ (NHK, 新⁠明⁠解)<br>お⁠て⁠や⁠わ⁠＼⁠ら⁠か⁠に (NHK 2nd) | — | — | gently; mildly; leniently / don't be too hard on me (us, them); go easy on me |
 | お人よし・お人好し<br><sub>日⁠常 39,885</sub><br><sub>Jiten 11,049</sub> | お⁠ひ⁠と⁠よ⁠し⁠￣ (all four)<br>お⁠ひ⁠と⁠＼⁠よ⁠し (NHK 2nd) | 人好し | ⚠ ひとよし | good-naturedness / good-natured person; credulous person; easy mark; simple soul; soft touch |
 | お日様<br><sub>日⁠常 40,722</sub><br><sub>Jiten 19,749</sub> | お⁠ひ⁠さ⁠ま⁠￣ (all four) | 日 | ひ⁠￣ (all four) | the Sun |
 | お堅い<br><sub>日⁠常 41,433</sub><br><sub>Jiten 19,908</sub> | お⁠か⁠た⁠い⁠￣ (NHK, 三⁠省⁠堂) | 堅い | か⁠た⁠い⁠￣ (all four)<br>か⁠た⁠＼⁠い (大⁠辞⁠泉 2nd) | strict; formal; strait-laced; stuffy; prudish; serious |
 | お代<br><sub>日⁠常 43,292</sub><br><sub>Jiten 15,207</sub> | お⁠だ⁠い⁠￣ (all four) | 代 | だ⁠い⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>だ⁠＼⁠い (大⁠辞⁠泉, 新⁠明⁠解 2nd) | charge (for admission, a meal, etc.); fee; price |
+| お目覚め<br><sub>日⁠常 44,715 (目⁠覚⁠め)</sub><br><sub>Jiten 13,974</sub> | お⁠め⁠ざ⁠め⁠￣ (NHK, 大⁠辞⁠泉) | 目覚め | め⁠ざ⁠め⁠＼ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | waking; waking up; awakening |
 | お暇<br><sub>日⁠常 45,714</sub><br><sub>Jiten 15,293</sub> | お⁠い⁠と⁠ま⁠￣ (NHK, 大⁠辞⁠泉) | 暇 | い⁠と⁠ま⁠￣ (all four)<br>い⁠と⁠ま⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | taking leave (of a visited place); leaving; going home / leaving one's employment; quitting one's job; being dismissed |
 | お気に召す<br><sub>日⁠常 46,117</sub><br><sub>Jiten 8,548</sub> | お⁠き⁠に⁠め⁠＼⁠す (大⁠辞⁠泉) | 気に入る | き⁠に⁠い⁠る⁠￣ (NHK) | to like; to prefer; to be pleased by |
+| お作法<br><sub>日⁠常 48,333 (作⁠法)</sub><br><sub>Jiten 11,113</sub> | お⁠さ⁠＼⁠ほ⁠う (大⁠辞⁠泉) | 作法 | さ⁠＼⁠ほ⁠う (all four) | manners; etiquette; propriety |
 | お行儀<br><sub>日⁠常 49,160</sub><br><sub>Jiten 16,283</sub> | お⁠ぎ⁠ょ⁠う⁠ぎ⁠￣ (大⁠辞⁠泉) | 行儀 | ぎ⁠ょ⁠う⁠ぎ⁠￣ (all four)<br>ぎ⁠ょ⁠う⁠ぎ⁠＼ (大⁠辞⁠泉 2nd) | manners; behavior; behaviour |
 | お出まし<br><sub>日⁠常 49,208</sub><br><sub>Jiten 13,951</sub> | お⁠で⁠ま⁠し⁠￣ (all four) | — | — | presence; appearance; attendance; visit; going out |
 | お目<br><sub>日⁠常 60,277</sub><br><sub>Jiten 17,560</sub> | お⁠め⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 目 | め⁠＼ (all four) | eye; eyes / sight; vision; looking |
@@ -270,6 +413,7 @@
 | お返事<br><sub>日⁠常 76,002</sub><br><sub>Jiten 11,831</sub> | お⁠へ⁠ん⁠じ⁠￣ (NHK, 大⁠辞⁠泉) | 返事 | へ⁠ん⁠じ⁠＼ (all four) | reply; answer; response |
 | お開き<br><sub>日⁠常 77,466</sub><br><sub>Jiten 16,341</sub> | お⁠ひ⁠＼⁠ら⁠き (all four)<br>お⁠ひ⁠ら⁠き⁠￣ (NHK 2nd) | 開き | ひ⁠ら⁠き⁠＼ (all four) | 🔄 breakup (of a ceremony, wedding, party, meeting, etc.); closure<br>開き alone: opening; gap / extension |
 | おとぎ話<br><sub>日⁠常 77,527</sub><br><sub>Jiten 13,274</sub> | お⁠と⁠ぎ⁠ば⁠＼⁠な⁠し (all four) | — | — | fairy tale; fairy story; nursery tale |
+| お許し<br><sub>Jiten 5,799 (許⁠し)</sub> | お⁠ゆ⁠る⁠し⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | 許し | ゆ⁠る⁠し⁠＼ (all four) | pardon; forgiveness; exemption; permission |
 | お気の毒<br><sub>Jiten 15,171</sub> | お⁠き⁠の⁠ど⁠く⁠￣ (NHK) | 気の毒 | き⁠の⁠ど⁠＼⁠く (all four)<br>き⁠の⁠ど⁠く⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | I am sorry (to hear, to say, etc.); a pity |
 | お膳立て<br><sub>Jiten 16,098</sub> | お⁠ぜ⁠ん⁠だ⁠て⁠￣ (all four) | 膳立て | ぜ⁠ん⁠だ⁠て⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br>ぜ⁠ん⁠だ⁠て⁠＼ (NHK 2nd, 新⁠明⁠解 2nd)<br>ぜ⁠ん⁠だ⁠＼⁠て (大⁠辞⁠泉) | setting the table; laying the table / setting up; getting one's ducks in a row; running interference; setting the stage |
 | お見知りおき<br><sub>Jiten 18,817</sub> | お⁠み⁠し⁠り⁠お⁠き⁠￣ (三⁠省⁠堂) | — | — | pleased to make your acquaintance |
@@ -599,27 +743,21 @@
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### お: Without a number (392)
+### お: Without a number (266)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
-| お相手 | お⁠あ⁠い⁠て⁠￣ (NHK, 三⁠省⁠堂) | 相手 | あ⁠い⁠て⁠＼ (all four) | companion; partner; company / other party; addressee; counterparty / opponent (sports, etc.) / target (of an action); object (of one's attention) |
 | お熱々 | お⁠あ⁠つ⁠あ⁠つ⁠￣ (新⁠明⁠解 rule 92) | 熱々 | あ⁠つ⁠あ⁠つ⁠￣ (all four) | piping hot; scalding / madly in love; passionately in love |
 | お誂え | お⁠あ⁠つ⁠ら⁠え⁠￣ (NHK) | 誂え | あ⁠つ⁠ら⁠＼⁠え (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>あ⁠つ⁠ら⁠え⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | order; article ordered |
 | お後 | お⁠あ⁠と⁠￣ (三⁠省⁠堂) | 後 | あ⁠＼⁠と (all four) | after; later / remainder; the rest |
 | お余り | お⁠あ⁠＼⁠ま⁠り (新⁠明⁠解) | 余り | あ⁠ま⁠り⁠＼ (all four) | remainder; remnant; rest; balance; surplus; remains (of a meal); leftovers |
 | お家様 | お⁠い⁠え⁠さ⁠ま⁠￣ (NHK, 新⁠明⁠解)<br>お⁠い⁠え⁠さ⁠＼⁠ま (新⁠明⁠解 2nd) | — | — | — |
-| お幾つ | お⁠い⁠く⁠つ⁠￣ (NHK, 大⁠辞⁠泉) | 幾つ | い⁠＼⁠く⁠つ (all four) | how many / how old |
-| お幾ら | お⁠い⁠く⁠ら⁠￣ (NHK, 大⁠辞⁠泉) | 幾ら | い⁠＼⁠く⁠ら (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | how much |
 | お伊勢さん | お⁠い⁠＼⁠せ⁠さ⁠ん (新⁠明⁠解) | — | — | 伊勢神宮 (いせじんぐう): Ise Grand Shrine |
 | お伊勢参り | お⁠い⁠せ⁠ま⁠＼⁠い⁠り (NHK, 新⁠明⁠解) | 伊勢参り | い⁠せ⁠ま⁠＼⁠い⁠り (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | Ise pilgrimage; pilgrimage to the Ise Grand Shrine / Ise pilgrim |
-| お忙しい | お⁠い⁠そ⁠が⁠し⁠い⁠￣ (NHK) | 忙しい | い⁠そ⁠が⁠し⁠＼⁠い (all four) | busy; occupied; hectic |
 | お出でお出で | お⁠い⁠で⁠お⁠い⁠で⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | — | — | — |
 | お命 | お⁠い⁠＼⁠の⁠ち (新⁠明⁠解 rule 92) | 命 | い⁠＼⁠の⁠ち (all four) | life; life force |
-| お芋 | お⁠い⁠も⁠￣ (NHK) | 芋 | い⁠も⁠＼ (all four) | tuber; taro; potato; yam |
 | お歌会 | お⁠う⁠た⁠＼⁠か⁠い (NHK)<br>お⁠う⁠た⁠か⁠い⁠￣ (NHK 2nd) | 歌会 | う⁠た⁠か⁠い⁠￣ (NHK, 三⁠省⁠堂) | poetry party; tanka competition; gathering of tanka poets |
 | お歌所 | お⁠う⁠た⁠ど⁠＼⁠こ⁠ろ (NHK, 新⁠明⁠解) | 歌所 | ⚠ うたどころ | — |
-| お美しい | お⁠う⁠つ⁠く⁠し⁠い⁠￣ (新⁠明⁠解 rule 92) | 美しい | う⁠つ⁠く⁠し⁠＼⁠い (all four) | beautiful; pretty; lovely; sweet; pure (heart, friendship, etc.) |
 | お移り | お⁠う⁠＼⁠つ⁠り (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 移り | う⁠つ⁠り⁠＼ (all four) | gift placed inside a container when returning it |
 | 御裏様 | お⁠う⁠ら⁠さ⁠＼⁠ま (新⁠明⁠解)<br>お⁠う⁠＼⁠ら⁠さ⁠ま (新⁠明⁠解 2nd) | — | — | — |
 | お家さま | お⁠え⁠さ⁠ま⁠￣ (NHK) | — | — | — |
@@ -630,59 +768,36 @@
 | お母 | お⁠か⁠＼⁠か (大⁠辞⁠泉, 新⁠明⁠解) | 母 | か⁠＼⁠か (大⁠辞⁠泉, 新⁠明⁠解) | mommy; mummy; mama *(archaic)* |
 | お鏡 | お⁠か⁠が⁠み⁠￣ (NHK, 新⁠明⁠解)<br>お⁠か⁠＼⁠が⁠み (大⁠辞⁠泉) | 鏡 | か⁠が⁠み⁠＼ (all four)<br>か⁠が⁠＼⁠み (NHK 2nd, 新⁠明⁠解 2nd) | mirror-shaped mochi |
 | お神楽 | お⁠か⁠＼⁠ぐ⁠ら (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 神楽 | か⁠＼⁠ぐ⁠ら (all four) | kagura; traditional Shinto music and dancing |
-| お加減 | お⁠か⁠＼⁠げ⁠ん (大⁠辞⁠泉) | 加減 | か⁠げ⁠ん⁠￣ (all four) | (health) condition; state of health |
-| お傘 | お⁠か⁠＼⁠さ (新⁠明⁠解 rule 92) | 傘 | か⁠＼⁠さ (all four) | umbrella; parasol |
 | おかず入れ | お⁠か⁠ず⁠＼⁠い⁠れ (新⁠明⁠解) | — | — | おかず: small dish (usu. one of several accompanying rice); side dish |
-| お片付け | お⁠か⁠＼⁠た⁠づ⁠け (新⁠明⁠解) | 片付け | か⁠た⁠づ⁠け⁠＼ (新⁠明⁠解) | tidying up; finishing |
 | おかちん | お⁠か⁠＼⁠ち⁠ん (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | かちん | か⁠ち⁠＼⁠ん (新⁠明⁠解) | mochi *(archaic)* |
 | お勝手 | お⁠か⁠っ⁠て⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | 勝手 | か⁠っ⁠て⁠￣ (all four) | kitchen |
 | 御壁 | お⁠か⁠べ⁠￣ (新⁠明⁠解) | 壁 | か⁠べ⁠￣ (all four) | 🔄 tofu *(archaic)*<br>壁 alone: wall; partition / barrier; obstacle; hindrance; difficulty / Chinese "Wall" constellation (one of the 28 mansions) / wall (of stones) |
 | おかまこおろぎ・御竈蟋蟀 | お⁠か⁠ま⁠こ⁠＼⁠お⁠ろ⁠ぎ (新⁠明⁠解) | — | — | camel cricket (Diestrammena apicalis); camelback cricket; cave cricket; spider cricket |
 | おかわや | お⁠か⁠わ⁠や⁠￣ (新⁠明⁠解) | — | — | 厠 (かわや): privy; toilet *(dated)* |
-| お変わり | お⁠か⁠わ⁠り⁠￣ (NHK)<br>お⁠か⁠＼⁠わ⁠り (NHK 2nd) | 変わり | か⁠わ⁠り⁠￣ (all four) | お変わりありませんか (おかわりありませんか): how have you been?; nothing (untoward) has happened, has it?<br>変わり alone: something wrong; abnormality; unusual event; accident; incident |
 | お燗 | お⁠か⁠ん⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 燗 | か⁠ん⁠￣ (all four)<br>か⁠＼⁠ん (NHK 2nd) | warming up sake; warmed sake |
-| お考え | お⁠か⁠ん⁠が⁠え⁠￣ (大⁠辞⁠泉) | 考え | か⁠ん⁠が⁠＼⁠え (all four) | thinking; thought; view; opinion; concept / idea; notion; imagination / intention; plan; design / consideration; judgement; deliberation; reflection / wish; hope; expectation |
-| お着替え | お⁠き⁠＼⁠が⁠え (大⁠辞⁠泉) | 着替え | き⁠が⁠え⁠￣ (all four) | changing clothes; change of clothes |
 | お聞き及び | お⁠き⁠き⁠お⁠よ⁠び⁠￣ (大⁠辞⁠泉) | 聞き及び | ⚠ ききおよび | 聞き及ぶ (ききおよぶ): to hear of; to learn of |
 | お后 | お⁠き⁠＼⁠さ⁠き (大⁠辞⁠泉) | 后 | き⁠さ⁠＼⁠き (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>き⁠さ⁠き⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>き⁠＼⁠さ⁠き (大⁠辞⁠泉 2nd) | empress (consort); queen (consort) |
-| お気遣い・お気づかい | お⁠き⁠づ⁠か⁠い⁠￣ (大⁠辞⁠泉)<br>お⁠き⁠づ⁠＼⁠か⁠い (大⁠辞⁠泉 2nd) | 気遣い・気づかい | き⁠づ⁠＼⁠か⁠い (all four) | consideration; concern; fear; worry; solicitude |
-| お気づき | お⁠き⁠づ⁠き⁠￣ (大⁠辞⁠泉) | 気づき | き⁠づ⁠き⁠＼ (大⁠辞⁠泉)<br>き⁠づ⁠き⁠￣ (三⁠省⁠堂) | awareness; realization; noticing |
 | お気に | お⁠き⁠＼⁠に (三⁠省⁠堂) | — | — | favorite; favourite; pet |
-| お気の毒さま | お⁠き⁠の⁠ど⁠く⁠さ⁠ま⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 気の毒 | き⁠の⁠ど⁠＼⁠く (all four)<br>き⁠の⁠ど⁠く⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | 気の毒 (きのどく): pitiful; unfortunate; poor; miserable; wretched |
-| お気持ち | お⁠き⁠も⁠ち⁠￣ (大⁠辞⁠泉) | 気持ち | き⁠も⁠ち⁠￣ (all four) | feeling; sensation; mood; state of mind / preparedness; readiness; attitude / thought; sentiment; consideration; solicitude; gratitude / small token of appreciation |
-| お着物 | お⁠き⁠＼⁠も⁠の (大⁠辞⁠泉) | 着物 | き⁠も⁠の⁠￣ (all four) | kimono; Japanese traditional clothing (esp. full-length) / clothing; clothes |
-| お客 | お⁠き⁠ゃ⁠く⁠￣ (NHK, 三⁠省⁠堂) | 客 | き⁠ゃ⁠く⁠￣ (all four) | guest; visitor; customer; client / entertaining guests; invitation (to a gathering) / easy mark; sucker / party; banquet; reception; feast; dinner *(Tosa-ben)* |
 | お経料 | お⁠き⁠ょ⁠う⁠り⁠ょ⁠う⁠￣ (NHK)<br>お⁠き⁠ょ⁠＼⁠う⁠り⁠ょ⁠う (NHK 2nd) | 経料 | き⁠ょ⁠う⁠り⁠ょ⁠＼⁠う (NHK)<br>き⁠ょ⁠う⁠り⁠ょ⁠う⁠￣ (NHK 2nd)<br>き⁠ょ⁠＼⁠う⁠り⁠ょ⁠う (大⁠辞⁠泉) | お経 (おきょう): sutra |
 | お清め・お浄め | お⁠き⁠よ⁠め⁠￣ (大⁠辞⁠泉) | 清め・浄め | き⁠よ⁠め⁠＼ (新⁠明⁠解) | purification |
-| お気楽 | お⁠き⁠ら⁠く⁠￣ (三⁠省⁠堂) | 気楽 | き⁠ら⁠く⁠￣ (all four) | carefree; comfortable; at ease / easygoing; happy-go-lucky |
 | お義理 | お⁠ぎ⁠り⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>お⁠ぎ⁠り⁠＼ (大⁠辞⁠泉 2nd) | 義理 | ぎ⁠り⁠＼ (all four) | duty; sense of duty; honor; honour; decency; courtesy; debt of gratitude; social obligation |
 | おぐし上げ | お⁠ぐ⁠し⁠あ⁠げ⁠￣ (NHK, 新⁠明⁠解)<br>お⁠ぐ⁠し⁠＼⁠あ⁠げ (NHK 2nd, 新⁠明⁠解 2nd) | — | — | 御髪 (おぐし): hair |
-| お薬 | お⁠く⁠す⁠＼⁠り (NHK)<br>お⁠く⁠＼⁠す⁠り (大⁠辞⁠泉) | 薬 | く⁠す⁠り⁠￣ (all four) | medicine; pharmaceuticals; (legal) drugs; pill; ointment; salve |
-| お口 | お⁠く⁠ち⁠￣ (kezi) | 口 | く⁠ち⁠￣ (all four) | mouth / speaking; speech; talk (i.e. gossip) / taste; palate |
 | お口汚し | お⁠く⁠ち⁠よ⁠＼⁠ご⁠し (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 口汚し | く⁠ち⁠よ⁠ご⁠し⁠￣ (all four)<br>く⁠ち⁠よ⁠＼⁠ご⁠し (NHK 2nd, 新⁠明⁠解 2nd) | tantalizing sample (of food); tantalising sample (of food) |
-| お靴 | お⁠く⁠＼⁠つ (大⁠辞⁠泉) | 靴 | く⁠つ⁠＼ (all four) | shoe; shoes; boots; footwear; footgear |
 | お国入り | お⁠く⁠に⁠い⁠り⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 for 誇らしい思いで一時故郷へ帰ること) | 国入り | く⁠に⁠い⁠り⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | visiting one's constituency |
 | お国柄 | お⁠く⁠に⁠が⁠ら⁠￣ (新⁠明⁠解) | 国柄 | く⁠に⁠が⁠ら⁠￣ (all four) | national character; regional character |
 | お国ふう | お⁠く⁠に⁠ふ⁠う⁠￣ (NHK) | — | — | — |
 | お国振り | お⁠く⁠に⁠ぶ⁠り⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 国振り | く⁠に⁠ぶ⁠り⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | national customs and manners |
 | お供物 | お⁠く⁠＼⁠も⁠つ (NHK, 大⁠辞⁠泉)<br>お⁠く⁠も⁠つ⁠￣ (大⁠辞⁠泉 2nd) | 供物 | く⁠＼⁠も⁠つ (all four)<br>く⁠も⁠つ⁠￣ (大⁠辞⁠泉 2nd) | offering (e.g. to the gods); votive offering |
-| お怪我 | お⁠け⁠＼⁠が (新⁠明⁠解 rule 92) | 怪我 | け⁠が⁠＼ (all four) | injury; wound |
-| お化粧 | お⁠け⁠し⁠ょ⁠う⁠￣ (NHK) | 化粧 | け⁠し⁠ょ⁠＼⁠う (all four) | make-up; makeup; cosmetics |
 | お下劣 | お⁠げ⁠れ⁠つ⁠￣ (三⁠省⁠堂) | 下劣 | げ⁠れ⁠つ⁠￣ (all four) | base; mean; vulgar; despicable; low |
-| お元気 | お⁠げ⁠＼⁠ん⁠き (NHK) | 元気 | げ⁠＼⁠ん⁠き (all four) | lively; full of spirit; energetic; vigorous; vital; spirited / healthy; well; fit; in good health |
 | お濃い茶 | お⁠こ⁠＼⁠い⁠ち⁠ゃ (NHK) | 濃い茶 | こ⁠＼⁠い⁠ち⁠ゃ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>こ⁠い⁠ち⁠ゃ⁠￣ (NHK 2nd, 新⁠明⁠解) | koicha; exceptionally dark, opaque matcha |
 | お講 | お⁠こ⁠う⁠￣ (大⁠辞⁠泉) | 講 | こ⁠＼⁠う (all four) | (Buddhist) lecture meeting |
 | お香こ | お⁠こ⁠う⁠こ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 香こ | こ⁠う⁠こ⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>こ⁠＼⁠う⁠こ (三⁠省⁠堂) | 香の物 (こうのもの): pickled vegetables |
 | お香香 | お⁠こ⁠う⁠こ⁠う⁠￣ (NHK) | 香香 | こ⁠う⁠こ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | pickled vegetables |
 | お香料 | お⁠こ⁠う⁠り⁠ょ⁠＼⁠う (三⁠省⁠堂) | 香料 | こ⁠う⁠り⁠ょ⁠＼⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>こ⁠＼⁠う⁠り⁠ょ⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | condolence gift |
-| お声 | お⁠こ⁠え⁠￣ (NHK) | 声 | こ⁠＼⁠え (all four) | voice / voice; opinion (as expressed in words); view; wish; attitude; will |
-| お心 | お⁠こ⁠こ⁠ろ⁠￣ (大⁠辞⁠泉) | 心 | こ⁠こ⁠＼⁠ろ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>こ⁠こ⁠ろ⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | mind; heart; spirit |
 | お蚕さま | お⁠＼⁠こ⁠さ⁠ま (新⁠明⁠解)<br>お⁠こ⁠さ⁠ま⁠￣ (新⁠明⁠解 2nd) | — | — | 蚕 (かいこ): silkworm (Bombyx mori) |
-| お小皿 | お⁠こ⁠＼⁠ざ⁠ら (NHK) | 小皿 | こ⁠ざ⁠ら⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>こ⁠＼⁠ざ⁠ら (NHK 2nd, 新⁠明⁠解 2nd) | small plate; small dish |
 | お輿入れ | お⁠こ⁠し⁠い⁠れ⁠￣ (三⁠省⁠堂) | 輿入れ | こ⁠し⁠い⁠れ⁠￣ (all four)<br>こ⁠し⁠い⁠れ⁠＼ (NHK 2nd) | wedding; bridal procession; marriage into a family |
 | お子たち・お子達 | お⁠こ⁠＼⁠た⁠ち (三⁠省⁠堂) | 子たち・子達 | こ⁠た⁠＼⁠ち (新⁠明⁠解) | children *(Kansai-ben)* |
 | お小使い | お⁠こ⁠＼⁠づ⁠か⁠い (大⁠辞⁠泉)<br>お⁠こ⁠づ⁠＼⁠か⁠い (大⁠辞⁠泉 2nd) | 小使い | こ⁠＼⁠づ⁠か⁠い (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>こ⁠づ⁠＼⁠か⁠い (大⁠辞⁠泉 2nd) | janitor; caretaker; custodian; (slighting reference to a) handyman *(obsolete)* |
-| お琴 | お⁠こ⁠＼⁠と (新⁠明⁠解 rule 92) | 琴 | こ⁠＼⁠と (all four) | koto (13-stringed Japanese zither) |
 | お言付け | お⁠こ⁠と⁠づ⁠け⁠￣ (大⁠辞⁠泉) | 言付け | こ⁠と⁠づ⁠け⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>こ⁠と⁠づ⁠け⁠＼ (NHK 2nd) | (verbal) message; sending word |
 | お事始め | お⁠こ⁠と⁠は⁠＼⁠じ⁠め (新⁠明⁠解) | 事始め | こ⁠と⁠は⁠＼⁠じ⁠め (all four) | starting the preparations for New Year's festivities (December 8 in Tokyo, December 13 in Kyoto) |
 | お小直衣 | お⁠こ⁠の⁠＼⁠う⁠し (NHK) | 小直衣 | こ⁠の⁠＼⁠う⁠し (NHK) | — |
@@ -692,38 +807,25 @@
 | お座 | お⁠ざ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | 座 | ざ⁠￣ (all four)<br>ざ⁠＼ (NHK 2nd) | seat; place / gathering; party; company; atmosphere (of a gathering) |
 | お賽銭・おさい銭 | お⁠さ⁠い⁠せ⁠ん⁠￣ (NHK) | 賽銭・さい銭 | さ⁠い⁠せ⁠ん⁠￣ (all four)<br>さ⁠い⁠せ⁠＼⁠ん (NHK 2nd) | monetary offering; offertory |
 | お榊 | お⁠さ⁠＼⁠か⁠き (新⁠明⁠解 rule 92) | 榊 | さ⁠か⁠き⁠￣ (all four) | sakaki (species of evergreen sacred to Shinto, Cleyera japonica) |
-| お魚 | お⁠さ⁠か⁠な⁠￣ (kezi, 新⁠明⁠解 rule 92) | 魚 | さ⁠か⁠な⁠￣ (all four) | fish |
-| お盛ん | お⁠さ⁠か⁠ん⁠￣ (三⁠省⁠堂) | 盛ん | さ⁠か⁠ん⁠￣ (all four) | active; lively; energetic; vigorous; brisk; strong |
 | お先走り | お⁠さ⁠き⁠ば⁠＼⁠し⁠り (三⁠省⁠堂, 新⁠明⁠解) | 先走り | さ⁠き⁠ば⁠し⁠り⁠￣ (NHK, 新⁠明⁠解)<br>さ⁠き⁠ば⁠＼⁠し⁠り (NHK 2nd) | jumping the gun; premature action; presuming to act ahead of others; overhastiness |
 | お先払い | お⁠さ⁠き⁠ば⁠＼⁠ら⁠い (新⁠明⁠解) | 先払い | さ⁠き⁠ば⁠＼⁠ら⁠い (all four) | forerunner |
-| お刺身 | お⁠さ⁠し⁠み⁠￣ (大⁠辞⁠泉) | 刺身 | さ⁠し⁠み⁠＼ (all four) | sashimi (raw sliced fish, shellfish or crustaceans) |
-| お座席 | お⁠ざ⁠＼⁠せ⁠き (大⁠辞⁠泉) | 座席 | ざ⁠せ⁠き⁠￣ (all four) | seat (esp. in public places or places with assigned seating); seating |
 | お薩 | お⁠さ⁠＼⁠つ (all four) | — | — | 薩摩芋 (さつまいも): sweet potato (Ipomoea batatas) |
 | お座つき | お⁠ざ⁠つ⁠き⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | 座付き | ざ⁠つ⁠き⁠￣ (all four)<br>ざ⁠つ⁠き⁠＼ (NHK 2nd) | 🔄 —<br>座付き alone: working in the theater (theatre); attached to a particular theater |
-| お砂糖 | お⁠さ⁠と⁠う⁠￣ (大⁠辞⁠泉) | 砂糖 | さ⁠と⁠＼⁠う (all four) | sugar |
 | お里帰り | お⁠さ⁠と⁠が⁠＼⁠え⁠り (新⁠明⁠解) | 里帰り | さ⁠と⁠が⁠＼⁠え⁠り (all four)<br>さ⁠と⁠が⁠え⁠り⁠＼ (NHK 2nd) | returning home to one's parents (orig. of a married person); visiting one's parents (for a prolonged period of stay) / bride's first visit to her parents after getting married |
 | お座布 | お⁠ざ⁠＼⁠ぶ (三⁠省⁠堂) | — | — | 座布団 (ざぶとん): zabuton; flat floor cushion used when sitting or kneeling; usu. rectangular |
-| お作法 | お⁠さ⁠＼⁠ほ⁠う (大⁠辞⁠泉) | 作法 | さ⁠＼⁠ほ⁠う (all four) | manners; etiquette; propriety |
-| お猿 | お⁠さ⁠る⁠￣ (新⁠明⁠解 rule 92) | 猿 | さ⁠＼⁠る (all four) | monkey (esp. the Japanese macaque, Macaca fuscata); ape; non-human primate |
 | お触り | お⁠さ⁠＼⁠わ⁠り (大⁠辞⁠泉) | 触り | さ⁠わ⁠り⁠￣ (all four) | feel; touch |
 | お爺 | お⁠じ⁠＼⁠い (NHK, 三⁠省⁠堂) | 爺 | じ⁠＼⁠い (all four) | old man |
-| お塩 | お⁠し⁠＼⁠お (大⁠辞⁠泉) | 塩 | し⁠お⁠＼ (all four) | salt; common salt; table salt; sodium chloride |
 | お試験 | お⁠し⁠け⁠＼⁠ん (新⁠明⁠解 rule 92) | 試験 | し⁠け⁠＼⁠ん (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>し⁠＼⁠け⁠ん (大⁠辞⁠泉, 新⁠明⁠解 2nd) | examination; exam; test |
-| お師匠さん | お⁠し⁠し⁠ょ⁠＼⁠う⁠さ⁠ん (新⁠明⁠解)<br>お⁠し⁠＼⁠し⁠ょ⁠う⁠さ⁠ん (新⁠明⁠解 2nd) | 師匠 | し⁠＼⁠し⁠ょ⁠う (all four)<br>し⁠し⁠ょ⁠＼⁠う (NHK 2nd) | master; teacher |
-| お静か | お⁠し⁠ず⁠か⁠￣ (新⁠明⁠解 rule 92) | 静か | し⁠＼⁠ず⁠か (all four) | quiet; silent / calm; peaceful |
 | お地蔵様 | お⁠じ⁠ぞ⁠う⁠さ⁠＼⁠ま (NHK, 新⁠明⁠解)<br>お⁠じ⁠ぞ⁠う⁠さ⁠ま⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | 地蔵様 | じ⁠ぞ⁠う⁠さ⁠ま⁠＼ (NHK)<br>じ⁠ぞ⁠う⁠さ⁠＼⁠ま (NHK 2nd) | 地蔵 (じぞう): Kshitigarbha (bodhisattva who looks over children, travellers and the underworld); Ksitigarbha; Jizō |
-| お支度 | お⁠し⁠＼⁠た⁠く (大⁠辞⁠泉)<br>お⁠し⁠た⁠く⁠￣ (大⁠辞⁠泉 2nd) | 支度 | し⁠た⁠く⁠￣ (all four) | preparation; arrangements |
 | おしたし・お浸し | お⁠し⁠た⁠＼⁠し (三⁠省⁠堂) | — | — | boiled greens in bonito-flavoured soy sauce (vegetable side dish) |
 | お品書き | お⁠し⁠な⁠が⁠き⁠￣ (大⁠辞⁠泉) | 品書き | し⁠な⁠が⁠き⁠￣ (all four) | catalog; catalogue; inventory; menu |
 | お凌ぎ | お⁠し⁠の⁠ぎ⁠￣ (三⁠省⁠堂) | 凌ぎ | し⁠の⁠ぎ⁠＼ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br>し⁠の⁠ぎ⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>し⁠＼⁠の⁠ぎ (NHK 3rd) | — |
-| お芝居 | お⁠し⁠＼⁠ば⁠い (NHK, 大⁠辞⁠泉) | 芝居 | し⁠ば⁠い⁠￣ (all four) | play; drama / acting; performance / pretense; sham; play-acting |
 | お慈悲 | お⁠じ⁠＼⁠ひ (三⁠省⁠堂) | 慈悲 | じ⁠＼⁠ひ (all four)<br>じ⁠ひ⁠￣ (NHK 2nd) | mercy; compassion; clemency; pity; charity; benevolence |
 | お仕服 | お⁠し⁠＼⁠ふ⁠く (新⁠明⁠解) | 仕服 | し⁠＼⁠ふ⁠く (大⁠辞⁠泉)<br>し⁠ふ⁠く⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | silk pouch with drawstring for holding a tea caddy (tea ceremony) |
 | おしまい・お仕舞 | お⁠し⁠＼⁠ま⁠い (NHK) | 仕舞 | し⁠＼⁠ま⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>し⁠ま⁠い⁠￣ (大⁠辞⁠泉) | noh dance in plain clothes |
 | お湿 | お⁠し⁠＼⁠め (all four) | — | — | diaper; nappy |
 | お湿り | お⁠し⁠＼⁠め⁠り (all four)<br>お⁠し⁠め⁠り⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | 湿り | し⁠め⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>し⁠め⁠り⁠＼ (大⁠辞⁠泉) | 🔄 welcome rain (esp. after a dry spell); gentle rain<br>湿り alone: dampness; humidity; moisture |
 | お下 | お⁠し⁠も⁠￣ (大⁠辞⁠泉) | 下 | し⁠も⁠＼ (all four) | lower half (of the body, esp. the privates); feces (faeces); urine; menses |
-| お写真 | お⁠し⁠ゃ⁠＼⁠し⁠ん (大⁠辞⁠泉) | 写真 | し⁠ゃ⁠し⁠ん⁠￣ (all four) | photograph; photo; picture; photography |
 | お主 | お⁠し⁠ゅ⁠＼⁠う (大⁠辞⁠泉) | 主 | し⁠ゅ⁠＼⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | (one's) master; (one's) employer; (one's) lord |
 | お姑 | お⁠し⁠ゅ⁠う⁠と⁠￣ (大⁠辞⁠泉) | 姑 | し⁠ゅ⁠う⁠と⁠￣ (all four) | mother-in-law |
 | お舅 | お⁠し⁠ゅ⁠う⁠と⁠￣ (大⁠辞⁠泉) | 舅 | し⁠ゅ⁠う⁠と⁠￣ (all four) | father-in-law |
@@ -732,40 +834,25 @@
 | お嬢様育ち | お⁠じ⁠ょ⁠う⁠さ⁠ま⁠そ⁠＼⁠だ⁠ち (新⁠明⁠解) | — | — | お嬢様 (おじょうさま): young lady (of pampered upbringing); woman who has never known hardship; naive woman |
 | お小水 | お⁠し⁠ょ⁠う⁠す⁠い⁠￣ (新⁠明⁠解) | 小水 | し⁠ょ⁠う⁠す⁠い⁠￣ (all four) | urine |
 | お上手者 | お⁠じ⁠ょ⁠う⁠ず⁠も⁠の⁠￣ (新⁠明⁠解) | 上手者 | ⚠ じょうずもの | flatterer |
-| お上品 | お⁠じ⁠ょ⁠う⁠ひ⁠＼⁠ん (新⁠明⁠解 rule 92) | 上品 | じ⁠ょ⁠う⁠ひ⁠＼⁠ん (all four) | elegant; refined; polished; stylish; sophisticated |
-| おしょう油・お醤油・おしょうゆ | お⁠し⁠ょ⁠う⁠ゆ⁠￣ (kezi) | 醤油 | し⁠ょ⁠う⁠ゆ⁠￣ (all four) | soy sauce; soya sauce; shoyu |
 | お吸い物 | お⁠す⁠い⁠も⁠の⁠￣ (NHK) | 吸い物 | す⁠い⁠も⁠の⁠￣ (all four) | soup made with dashi and various toppings (usu. clear) |
 | お末 | お⁠す⁠＼⁠え (大⁠辞⁠泉)<br>お⁠す⁠え⁠￣ (大⁠辞⁠泉 2nd) | 末 | す⁠え⁠￣ (all four) | — |
-| お姿 | お⁠す⁠＼⁠が⁠た (新⁠明⁠解 rule 92) | 姿 | す⁠＼⁠が⁠た (all four) | figure; form; shape / appearance; dress; guise |
-| お好き | お⁠す⁠き⁠￣ (NHK, 大⁠辞⁠泉) | 好き | す⁠き⁠＼ (all four) | liking; being fond of; to one's liking; to one's taste; preferred; favourite / liking (romantically); being in love with; beloved / as one likes; as it suits one |
 | お数寄屋坊主 | お⁠す⁠き⁠や⁠ぼ⁠＼⁠う⁠ず (NHK) | 数寄屋坊主 | す⁠き⁠や⁠ぼ⁠＼⁠う⁠ず (NHK, 新⁠明⁠解) | — |
-| お寿司 | お⁠す⁠＼⁠し (大⁠辞⁠泉) | 寿司 | す⁠し⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>す⁠＼⁠し (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | sushi; range of dishes made with vinegared rice combined with fish, vegetables, egg, etc. |
 | お垂髪 | お⁠す⁠べ⁠ら⁠か⁠し⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠す⁠べ⁠ら⁠＼⁠か⁠し (NHK 2nd, 新⁠明⁠解 2nd) | 垂髪 | す⁠べ⁠ら⁠か⁠し⁠￣ (NHK) | hair tied behind and hanging down; long flowing hair |
 | お滑り | お⁠す⁠＼⁠べ⁠り (NHK) | 滑り | す⁠べ⁠り⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | — |
-| お住まい | お⁠す⁠＼⁠ま⁠い (大⁠辞⁠泉) | 住まい | す⁠＼⁠ま⁠い (all four) | dwelling; house; residence; address |
 | お済み | お⁠す⁠み⁠￣ (大⁠辞⁠泉) | 済み | す⁠み⁠＼ (all four) | arranged; taken care of; settled; completed; finished |
-| お相撲 | お⁠す⁠も⁠う⁠￣ (三⁠省⁠堂) | 相撲 | す⁠も⁠う⁠￣ (all four) | sumo (wrestling) / sumo wrestler; rikishi |
 | 御す文字 | お⁠す⁠＼⁠も⁠じ (新⁠明⁠解) | す文字 | す⁠＼⁠も⁠じ (NHK, 新⁠明⁠解) | sushi *(archaic)* |
 | お清書 | お⁠せ⁠い⁠し⁠ょ⁠￣ (新⁠明⁠解) | 清書 | せ⁠い⁠し⁠ょ⁠￣ (all four) | fair copy; clean copy |
 | お赤飯 | お⁠せ⁠＼⁠き⁠は⁠ん (NHK)<br>お⁠せ⁠き⁠＼⁠は⁠ん (大⁠辞⁠泉) | 赤飯 | せ⁠き⁠は⁠＼⁠ん (all four)<br>せ⁠き⁠は⁠ん⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd)<br>せ⁠き⁠＼⁠は⁠ん (NHK 3rd, 新⁠明⁠解 2nd) | red rice (beans and mochi) for auspicious occasions |
 | お世辞笑い | お⁠せ⁠じ⁠わ⁠＼⁠ら⁠い (新⁠明⁠解) | — | — | お世辞 (おせじ): flattery; compliment |
-| お説教 | お⁠せ⁠っ⁠き⁠ょ⁠う⁠￣ (大⁠辞⁠泉) | 説教 | せ⁠っ⁠き⁠ょ⁠＼⁠う (all four)<br>せ⁠＼⁠っ⁠き⁠ょ⁠う (NHK 2nd) | sermon; preaching; homily / remonstration; scolding; lecturing |
 | お節句 | お⁠せ⁠っ⁠く⁠￣ (NHK) | 節句 | せ⁠っ⁠く⁠￣ (all four)<br>せ⁠っ⁠く⁠＼ (NHK 2nd) | seasonal festival |
-| お背中 | お⁠せ⁠＼⁠な⁠か (NHK, 大⁠辞⁠泉) | 背中 | せ⁠な⁠か⁠￣ (all four) | back (of the body) |
-| お洗濯 | お⁠せ⁠＼⁠ん⁠た⁠く (新⁠明⁠解 rule 92) | 洗濯 | せ⁠ん⁠た⁠く⁠￣ (all four) | washing; laundry |
-| お総菜 | お⁠そ⁠う⁠ざ⁠＼⁠い (新⁠明⁠解 rule 92) | 総菜 | そ⁠う⁠ざ⁠い⁠￣ (all four) | small dish (served as a part of an ordinary household meal); side dish |
-| お掃除 | お⁠そ⁠＼⁠う⁠じ (NHK, 大⁠辞⁠泉) | 掃除 | そ⁠う⁠じ⁠￣ (all four) | cleaning; sweeping; dusting; scrubbing |
-| お掃除ロボット | お⁠そ⁠う⁠じ⁠ロ⁠＼⁠ボ⁠ッ⁠ト (大⁠辞⁠泉) | 掃除ロボット | ⚠ そうじロボット | robotic vacuum cleaner; robovac; Roomba |
 | お草草さま | お⁠そ⁠う⁠そ⁠う⁠さ⁠ま⁠￣ (NHK)<br>お⁠そ⁠う⁠そ⁠う⁠さ⁠ま⁠＼ (NHK 2nd) | — | — | — |
 | お供えもち | お⁠そ⁠な⁠え⁠＼⁠も⁠ち (新⁠明⁠解)<br>お⁠そ⁠な⁠＼⁠え⁠も⁠ち (新⁠明⁠解 2nd) | 供えもち | そ⁠な⁠え⁠＼⁠も⁠ち (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | offering of mochi rice cakes; mochi rice cakes used as offering |
 | お供え物 | お⁠そ⁠な⁠え⁠も⁠の⁠￣ (NHK) | 供え物 | そ⁠な⁠え⁠も⁠の⁠￣ (all four)<br>そ⁠な⁠え⁠も⁠の⁠＼ (NHK 2nd) | offering (e.g. to the gods); votive offering |
 | お側仕え | お⁠そ⁠ば⁠づ⁠＼⁠か⁠え (新⁠明⁠解) | 側仕え | そ⁠ば⁠づ⁠＼⁠か⁠え (大⁠辞⁠泉, 新⁠明⁠解) | personal attendant; valet; maid |
-| おそば屋 | お⁠そ⁠ば⁠や⁠￣ (NHK) | そば屋 | そ⁠ば⁠＼⁠や (NHK, 新⁠明⁠解) | soba restaurant |
 | 御母様 | お⁠た⁠＼⁠あ⁠さ⁠ま (新⁠明⁠解) | — | — | mother *(archaic)* |
 | 御台・お台 | お⁠だ⁠い⁠￣ (大⁠辞⁠泉) | 台 | だ⁠＼⁠い (all four) | dining table |
 | お大師様 | お⁠だ⁠＼⁠い⁠し⁠さ⁠ま (NHK) | 大師 | だ⁠＼⁠い⁠し (all four) | great teacher (i.e. a buddha, bodhisattva or high monk, esp. Kobo Daishi) |
 | お大尽 | お⁠だ⁠＼⁠い⁠じ⁠ん (新⁠明⁠解 rule 92) | 大尽 | だ⁠＼⁠い⁠じ⁠ん (all four) | rich person; millionaire; magnate / big spender; debauchee |
-| お台所 | お⁠だ⁠＼⁠い⁠ど⁠こ⁠ろ (大⁠辞⁠泉) | 台所 | だ⁠い⁠ど⁠こ⁠ろ⁠￣ (all four) | kitchen |
 | お逮夜 | お⁠た⁠い⁠や⁠￣ (新⁠明⁠解) | 逮夜 | た⁠い⁠や⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>た⁠＼⁠い⁠や (大⁠辞⁠泉, 新⁠明⁠解) | eve of the anniversary of a person's death |
 | お平ら | お⁠た⁠い⁠ら⁠￣ (新⁠明⁠解) | 平ら | た⁠い⁠ら⁠￣ (all four) | relaxed (sitting posture); comfortable |
 | お内裏様 | お⁠だ⁠い⁠り⁠さ⁠＼⁠ま (三⁠省⁠堂) | 内裏様 | だ⁠い⁠り⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>だ⁠い⁠り⁠さ⁠ま⁠＼ (NHK) | festival dolls representing the emperor and the empress |
@@ -773,31 +860,19 @@
 | お高く | お⁠た⁠か⁠く⁠￣ (NHK, 三⁠省⁠堂) | 高く | た⁠＼⁠か⁠く (NHK, 三⁠省⁠堂) | お高くとまる (おたかくとまる): to assume an air of importance; to be self-important; to put on airs |
 | お焚き上げ | お⁠た⁠き⁠あ⁠げ⁠￣ (三⁠省⁠堂) | 焚き上げ | ⚠ たきあげ | bonfire often in temple grounds, usu. of charms, talismans, New Year decorations, etc. / ritual burning of money, cedar sticks, or other objects as an offering |
 | お宅族 | お⁠た⁠く⁠＼⁠ぞ⁠く (新⁠明⁠解) | — | — | おたく: otaku; geek; nerd; enthusiast |
-| お助け | お⁠た⁠す⁠け⁠￣ (大⁠辞⁠泉) | 助け | た⁠す⁠け⁠＼ (all four) | assistance; help; aid; support; reinforcement |
 | 御母様 | お⁠た⁠＼⁠た⁠さ⁠ま (新⁠明⁠解) | — | — | mother *(archaic)* |
 | お立ち会い | お⁠た⁠ち⁠あ⁠い⁠￣ (NHK, 三⁠省⁠堂) | 立ち会い | た⁠ち⁠あ⁠い⁠￣ (all four) | 🔄 見物人 (けんぶつにん): spectator; sightseer; onlooker<br>立ち会い alone: presence (e.g. of an observer); observation; observer; witness |
-| お立場 | お⁠た⁠ち⁠ば⁠￣ (大⁠辞⁠泉) | 立場 | た⁠＼⁠ち⁠ば (all four)<br>た⁠ち⁠ば⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | position; situation / viewpoint; standpoint; point of view |
-| お煙草 | お⁠タ⁠＼⁠バ⁠コ (大⁠辞⁠泉) | 煙草 | た⁠ば⁠こ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | tobacco; cigarette; cigar |
 | お溜まり小法師 | お⁠た⁠ま⁠り⁠こ⁠＼⁠ぼ⁠し (大⁠辞⁠泉) | — | — | — |
 | お為 | お⁠た⁠め⁠￣ (三⁠省⁠堂) | 為 | た⁠め⁠＼ (all four) | good; advantage; benefit; welfare |
 | お為顔 | お⁠た⁠め⁠＼⁠が⁠お (大⁠辞⁠泉)<br>お⁠た⁠め⁠が⁠お⁠￣ (大⁠辞⁠泉 2nd) | — | — | — |
-| お試し | お⁠た⁠め⁠し⁠￣ (三⁠省⁠堂) | 試し | た⁠め⁠し⁠＼ (all four) | trial; test; try |
 | お便り | お⁠た⁠＼⁠よ⁠り (大⁠辞⁠泉) | 便り | た⁠＼⁠よ⁠り (all four) | news; tidings; information; correspondence; letter |
-| お誕生 | お⁠た⁠ん⁠じ⁠ょ⁠う⁠￣ (新⁠明⁠解) | 誕生 | た⁠ん⁠じ⁠ょ⁠う⁠￣ (all four) | birth (of a person); nativity / one's first birthday |
-| お小さい | お⁠ち⁠い⁠さ⁠い⁠￣ (新⁠明⁠解 rule 92) | 小さい | ち⁠い⁠さ⁠＼⁠い (all four) | young; juvenile / small; little; tiny |
-| お知恵 | お⁠ち⁠え⁠￣ (大⁠辞⁠泉) | 知恵 | ち⁠え⁠＼ (all four) | wisdom; wit; sagacity; sense; intelligence |
-| お近く | お⁠ち⁠か⁠く⁠￣ (大⁠辞⁠泉) | 近く | ち⁠＼⁠か⁠く (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ち⁠か⁠＼⁠く (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | near; neighbourhood; neighborhood; vicinity |
-| お力 | お⁠ち⁠か⁠ら⁠￣ (新⁠明⁠解 rule 92) | 力 | ち⁠か⁠ら⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ち⁠か⁠＼⁠ら (大⁠辞⁠泉) | support; help; aid; assistance / capability; ability; proficiency; capacity; faculty / force; strength; might; vigour; vigor; energy |
 | お力落とし | お⁠ち⁠か⁠ら⁠お⁠＼⁠と⁠し (NHK, 大⁠辞⁠泉)<br>お⁠ち⁠か⁠ら⁠お⁠と⁠し⁠￣ (NHK 2nd) | 力落とし | ち⁠か⁠ら⁠お⁠＼⁠と⁠し (all four) | discouragement; disappointment; loss of energy; fatigue |
 | お稚児 | お⁠ち⁠ご⁠￣ (NHK) | 稚児 | ち⁠＼⁠ご (all four)<br>ち⁠ご⁠￣ (NHK 2nd) | child in a traditional festival procession |
 | お乳の人 | お⁠ち⁠＼⁠の⁠ひ⁠と (新⁠明⁠解) | — | — | wet nurse (esp. for nobility) *(archaic)* |
-| おちびさん | お⁠ち⁠＼⁠び⁠さ⁠ん (新⁠明⁠解) | ちび | ち⁠＼⁠び (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | small child; pipsqueak; small fry; small, cute versions of manga, anime, etc. characters, typically with oversized heads |
 | お茶入れ | お⁠ち⁠ゃ⁠い⁠れ⁠￣ (NHK) | 茶入れ | ち⁠ゃ⁠い⁠れ⁠￣ (NHK, 三⁠省⁠堂)<br>ち⁠ゃ⁠い⁠れ⁠＼ (NHK 2nd, 大⁠辞⁠泉) | tea container (usually for thick tea used at the tea ceremony) |
-| お茶菓子 | お⁠ち⁠ゃ⁠が⁠＼⁠し (NHK, 新⁠明⁠解)<br>お⁠ち⁠ゃ⁠が⁠し⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | 茶菓子 | ち⁠ゃ⁠が⁠＼⁠し (all four) | cake served with tea; sweets served with tea; teacake |
 | お茶代 | お⁠ち⁠ゃ⁠だ⁠い⁠￣ (NHK) | 茶代 | ち⁠ゃ⁠だ⁠い⁠￣ (all four) | a tip |
 | お茶ひき | お⁠ち⁠ゃ⁠ひ⁠き⁠￣ (NHK, 大⁠辞⁠泉 2nd)<br>お⁠ち⁠ゃ⁠＼⁠ひ⁠き (大⁠辞⁠泉) | 茶ひき | ⚠ ちゃひき | — |
 | お茶坊主 | お⁠ち⁠ゃ⁠ぼ⁠＼⁠う⁠ず (NHK) | 茶坊主 | ち⁠ゃ⁠ぼ⁠＼⁠う⁠ず (all four) | tea-server / flatterer; sycophant |
-| お茶碗・お茶わん | お⁠ち⁠ゃ⁠＼⁠わ⁠ん (NHK, 大⁠辞⁠泉) | 茶碗・茶わん | ち⁠ゃ⁠わ⁠ん⁠￣ (all four) | rice bowl; tea cup; teacup |
 | お中日 | お⁠ち⁠ゅ⁠＼⁠う⁠に⁠ち (NHK) | 中日 | ち⁠ゅ⁠＼⁠う⁠に⁠ち (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ち⁠ゅ⁠う⁠に⁠ち⁠￣ (大⁠辞⁠泉) | day of an equinox |
 | お銚子 | お⁠ち⁠ょ⁠う⁠し⁠￣ (NHK, 三⁠省⁠堂) | 銚子 | ち⁠ょ⁠う⁠し⁠￣ (all four) | (sake) decanter |
 | お使い番 | お⁠つ⁠か⁠＼⁠い⁠ば⁠ん (NHK) | 使い番 | つ⁠か⁠い⁠ば⁠ん⁠￣ (大⁠辞⁠泉) | errand runner |
@@ -811,9 +886,6 @@
 | お手植え | お⁠て⁠う⁠え⁠￣ (NHK, 新⁠明⁠解) | 手植え | て⁠う⁠え⁠＼ (all four)<br>て⁠う⁠え⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | planting personally |
 | お手討ち | お⁠て⁠う⁠ち⁠￣ (NHK) | 手討ち | て⁠う⁠ち⁠＼ (all four)<br>て⁠う⁠ち⁠￣ (新⁠明⁠解 2nd) | putting (a retainer or peasant) to death with one's own sword (of a samurai) *(archaic)* |
 | お手数 | お⁠て⁠＼⁠か⁠ず (大⁠辞⁠泉)<br>お⁠て⁠か⁠ず⁠￣ (大⁠辞⁠泉 2nd) | 手数 | て⁠＼⁠か⁠ず (all four)<br>て⁠か⁠＼⁠ず (NHK 2nd) | trouble; bother |
-| お手紙 | お⁠て⁠＼⁠が⁠み (NHK, 大⁠辞⁠泉) | 手紙 | て⁠が⁠み⁠￣ (all four) | letter; note |
-| お手柄 | お⁠て⁠が⁠ら⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 手柄 | て⁠が⁠ら⁠＼ (all four) | achievement; feat; meritorious deed; distinguished service |
-| お弟子 | お⁠で⁠し⁠￣ (NHK) | 弟子 | で⁠し⁠＼ (all four) | pupil; disciple; adherent; follower; apprentice; young person; teacher's student-helper |
 | お手塩 | お⁠て⁠し⁠お⁠￣ (NHK) | 手塩 | て⁠し⁠お⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>て⁠し⁠お⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>て⁠＼⁠し⁠お (NHK 3rd) | small plate |
 | お手空き・お手透き | お⁠て⁠＼⁠す⁠き (大⁠辞⁠泉)<br>お⁠て⁠す⁠き⁠￣ (大⁠辞⁠泉 2nd) | 手空き・手透き | て⁠す⁠き⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>て⁠す⁠き⁠＼ (NHK 2nd, 大⁠辞⁠泉) | not busy; unengaged; being free / leisure |
 | お手つけ | お⁠て⁠＼⁠つ⁠け (新⁠明⁠解) | — | — | — |
@@ -822,20 +894,14 @@
 | お手の内 | お⁠て⁠の⁠う⁠ち⁠￣ (新⁠明⁠解)<br>お⁠て⁠の⁠＼⁠う⁠ち (新⁠明⁠解 2nd) | 手の内 | て⁠の⁠＼⁠う⁠ち (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>て⁠＼⁠の⁠う⁠ち (NHK 2nd, 新⁠明⁠解)<br>て⁠＼⁠の う⁠ち⁠＼ (大⁠辞⁠泉 2nd) | skill / (in one's) grip; (under one's) control; (in one's) pocket |
 | お手の筋 | お⁠て⁠の⁠す⁠＼⁠じ (三⁠省⁠堂, 新⁠明⁠解) | 手の筋 | て⁠の⁠＼⁠す⁠じ (NHK)<br>て⁠＼⁠の⁠す⁠じ (NHK 2nd) | — |
 | お手の物だ | お⁠て⁠の⁠も⁠の⁠だ⁠￣ (NHK)<br>お⁠て⁠の⁠も⁠の⁠＼⁠だ (NHK 2nd) | — | — | お手の物 (おてのもの): one's speciality; one's forte; one's strong point |
-| お手間 | お⁠て⁠＼⁠ま (大⁠辞⁠泉) | 手間 | て⁠ま⁠＼ (all four) | time; labour; labor; effort |
 | お手盛り予算 | お⁠て⁠も⁠り⁠よ⁠＼⁠さ⁠ん (新⁠明⁠解) | — | — | お手盛り (おてもり): making arbitrary decisions which benefit oneself; self-approved plan |
 | お天気博士 | お⁠て⁠ん⁠き⁠は⁠＼⁠か⁠せ (NHK, 新⁠明⁠解) | — | — | お天気 (おてんき): weather |
-| お堂 | お⁠ど⁠う⁠￣ (NHK) | 堂 | ど⁠＼⁠う (all four)<br>ど⁠う⁠￣ (新⁠明⁠解 2nd) | temple; shrine; chapel |
 | お道具 | お⁠ど⁠＼⁠う⁠ぐ (大⁠辞⁠泉) | 道具 | ど⁠う⁠ぐ⁠＼ (all four) | tool; implement; instrument; utensil; apparatus; device / furniture |
-| お当番 | お⁠と⁠＼⁠う⁠ば⁠ん (新⁠明⁠解 rule 92) | 当番 | と⁠＼⁠う⁠ば⁠ん (all four) | being on duty; person on duty; one's turn |
-| お豆腐 | お⁠と⁠う⁠ふ⁠￣ (NHK, 大⁠辞⁠泉) | 豆腐 | と⁠う⁠ふ⁠＼ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>と⁠う⁠ふ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | tofu; bean curd; beancurd |
 | お道楽 | お⁠ど⁠う⁠ら⁠く⁠＼ (新⁠明⁠解 rule 92)<br>お⁠ど⁠う⁠ら⁠く⁠￣ (新⁠明⁠解 rule 92) | 道楽 | ど⁠う⁠ら⁠く⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ど⁠う⁠ら⁠＼⁠く (NHK 2nd, 新⁠明⁠解 2nd)<br>ど⁠う⁠ら⁠く⁠￣ (NHK 3rd, 大⁠辞⁠泉) | pastime; hobby; favorite amusement / dissipation; debauchery; loose living; prodigality; indulging in alcohol, women, gambling, etc.; profligacy *(derogatory)* |
 | お咎め | お⁠と⁠が⁠め⁠￣ (大⁠辞⁠泉) | 咎め | と⁠が⁠め⁠＼ (all four) | blame; censure; rebuke; reproof |
 | お斎 | お⁠と⁠き⁠￣ (NHK)<br>お⁠と⁠＼⁠き (NHK 2nd) | 斎 | と⁠き⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | meals exchanged by parishioners and priests |
-| お得意 | お⁠と⁠く⁠い⁠￣ (NHK, 三⁠省⁠堂) | 得意 | と⁠く⁠＼⁠い (all four)<br>と⁠く⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | one's strong point; one's forte; one's specialty / regular customer; regular client; patron |
 | お毒味 | お⁠ど⁠く⁠み⁠￣ (NHK) | 毒味 | ど⁠く⁠み⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ど⁠く⁠み⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | tasting (food or drink) for poison / checking the taste (of a dish); seeing how something tastes |
 | お土砂 | お⁠ど⁠＼⁠し⁠ゃ (大⁠辞⁠泉) | 土砂 | ど⁠＼⁠し⁠ゃ (all four) | — |
-| お隣 | お⁠と⁠な⁠り⁠￣ (新⁠明⁠解 rule 92) | 隣 | と⁠な⁠り⁠￣ (all four) | house next door; neighbouring house; next-door neighbour; next-door neighbor / next (to); adjoining; adjacent |
 | お弔い | お⁠と⁠む⁠ら⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 弔い | と⁠む⁠ら⁠い⁠￣ (all four) | funeral; burial / condolence |
 | お酉様 | お⁠と⁠り⁠さ⁠ま⁠＼ (NHK, 三⁠省⁠堂)<br>お⁠と⁠り⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | 酉 | と⁠り⁠￣ (all four) | 酉の市 (とりのいち): tori-no-ichi (held at Ōtori Shrine on each day of the Rooster in November) |
 | お取り膳 | お⁠と⁠り⁠＼⁠ぜ⁠ん (新⁠明⁠解) | 取り膳 | ⚠ とりぜん | — |
@@ -844,31 +910,20 @@
 | お内儀 | お⁠な⁠＼⁠い⁠ぎ (NHK, 新⁠明⁠解) | 内儀 | な⁠＼⁠い⁠ぎ (all four) | your wife; his wife |
 | お直し | お⁠な⁠＼⁠お⁠し (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>お⁠な⁠お⁠し⁠￣ (大⁠辞⁠泉 2nd) | 直し | な⁠お⁠し⁠＼ (all four) | correction; rectification / mending; repair |
 | お直り | お⁠な⁠＼⁠お⁠り (三⁠省⁠堂)<br>お⁠な⁠お⁠り⁠￣ (新⁠明⁠解) | 直り | な⁠お⁠り⁠＼ (大⁠辞⁠泉) | — |
-| お仲間 | お⁠な⁠か⁠ま⁠￣ (NHK)<br>お⁠な⁠＼⁠か⁠ま (大⁠辞⁠泉) | 仲間 | な⁠か⁠ま⁠＼ (all four) | companion; fellow; friend; mate; comrade; partner; colleague; coworker; associate / group; company; circle; set; gang / member of the same category (family, class) |
 | お慰み | お⁠な⁠ぐ⁠さ⁠み⁠￣ (all four) | 慰み | な⁠ぐ⁠さ⁠み⁠￣ (all four)<br>な⁠ぐ⁠さ⁠み⁠＼ (新⁠明⁠解 2nd) | amusement; diversion (to pass time); pastime; recreation |
-| お名残惜しい | お⁠な⁠ご⁠り⁠お⁠し⁠＼⁠い (新⁠明⁠解) | 名残惜しい | な⁠ご⁠り⁠お⁠し⁠＼⁠い (all four) | reluctant (to part) |
 | お涙 | お⁠な⁠＼⁠み⁠だ (三⁠省⁠堂, 新⁠明⁠解) | 涙 | な⁠＼⁠み⁠だ (all four) | tear; tears; lachrymal secretion / sympathy |
-| お悩み | お⁠な⁠や⁠み⁠￣ (三⁠省⁠堂) | 悩み | な⁠や⁠み⁠＼ (all four) | trouble; troubles; worry; distress; sorrows; anguish; agony; problem |
 | お成り門 | お⁠な⁠り⁠＼⁠も⁠ん (新⁠明⁠解) | — | — | gate for important persons; gate of honor |
 | お納戸 | お⁠な⁠ん⁠ど⁠￣ (新⁠明⁠解)<br>お⁠な⁠＼⁠ん⁠ど (新⁠明⁠解 2nd) | 納戸 | な⁠ん⁠ど⁠￣ (all four) | storage room; storeroom; closet / grayish blue |
 | お納戸色 | お⁠な⁠ん⁠ど⁠い⁠ろ⁠￣ (all four) | 納戸色 | な⁠ん⁠ど⁠い⁠ろ⁠￣ (NHK, 新⁠明⁠解) | grayish blue; greyish blue |
 | お納戸役 | お⁠な⁠ん⁠ど⁠や⁠く⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>お⁠な⁠ん⁠ど⁠＼⁠や⁠く (新⁠明⁠解 2nd) | 納戸役 | な⁠ん⁠ど⁠や⁠く⁠￣ (NHK)<br>な⁠ん⁠ど⁠＼⁠や⁠く (NHK 2nd) | — |
-| お兄さま・お兄様 | お⁠に⁠＼⁠い⁠さ⁠ま (NHK, 新⁠明⁠解) | 兄 | あ⁠＼⁠に (all four) | older brother; elder brother |
-| お二階 | お⁠に⁠＼⁠か⁠い (NHK) | 二階 | に⁠か⁠い⁠￣ (all four) | second floor; upstairs |
 | お煮掛け | お⁠に⁠＼⁠か⁠け (大⁠辞⁠泉) | 煮掛け | に⁠か⁠け⁠￣ (大⁠辞⁠泉) | — |
 | お賑やか | お⁠に⁠ぎ⁠や⁠か⁠￣ (新⁠明⁠解 rule 92)<br>お⁠に⁠ぎ⁠＼⁠や⁠か (新⁠明⁠解 rule 92) | 賑やか | に⁠ぎ⁠＼⁠や⁠か (all four) | bustling; busy; crowded; lively; prosperous; thriving / lively (party, voices, etc.); loud; noisy; merry; cheerful |
 | お握り屋 | お⁠に⁠ぎ⁠り⁠や⁠￣ (新⁠明⁠解) | 握り屋 | に⁠ぎ⁠り⁠や⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | miser; grasping fellow |
-| お肉 | お⁠に⁠＼⁠く (大⁠辞⁠泉) | 肉 | に⁠く⁠＼ (all four) | flesh / meat |
 | お煮しめ | お⁠に⁠＼⁠し⁠め (NHK, 大⁠辞⁠泉) | 煮しめ | に⁠し⁠め⁠￣ (all four) | dish of vegetables, konnyaku, etc. simmered in soy sauce and water until the liquid is almost gone |
 | お似まし | お⁠に⁠＼⁠ま⁠し (三⁠省⁠堂)<br>お⁠に⁠ま⁠し⁠￣ (新⁠明⁠解) | — | — | — |
-| お庭 | お⁠に⁠わ⁠￣ (新⁠明⁠解 rule 92) | 庭 | に⁠わ⁠￣ (all four) | garden; yard; courtyard |
-| お人形 | お⁠に⁠ん⁠ぎ⁠ょ⁠う⁠￣ (新⁠明⁠解 rule 92) | 人形 | に⁠ん⁠ぎ⁠ょ⁠う⁠￣ (all four) | doll; puppet; marionette |
-| お姉様 | お⁠ね⁠＼⁠え⁠さ⁠ま (NHK, 新⁠明⁠解) | 姉 | あ⁠ね⁠￣ (all four) | older sister; elder sister |
-| お値段 | お⁠ね⁠＼⁠だ⁠ん (NHK) | 値段 | ね⁠だ⁠ん⁠￣ (all four) | price; cost |
 | お眠い | お⁠ね⁠む⁠い⁠￣ (新⁠明⁠解 rule 92) | 眠い | ね⁠む⁠い⁠￣ (all four)<br>ね⁠む⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | sleepy; drowsy; somnolent |
 | お年賀 | お⁠ね⁠＼⁠ん⁠が (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 年賀 | ね⁠＼⁠ん⁠が (all four)<br>ね⁠ん⁠が⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | New Year's greetings; New Year's call; New Year's gift |
 | お脳 | お⁠の⁠＼⁠う (三⁠省⁠堂) | 脳 | の⁠＼⁠う (all four) | brain / brains; mind |
-| お望み | お⁠の⁠ぞ⁠み⁠￣ (大⁠辞⁠泉) | 望み | の⁠ぞ⁠み⁠￣ (all four)<br>の⁠ぞ⁠み⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd) | wish; desire; hope |
 | お野立ち所 | お⁠の⁠だ⁠ち⁠し⁠ょ⁠￣ (新⁠明⁠解)<br>お⁠の⁠だ⁠ち⁠＼⁠し⁠ょ (新⁠明⁠解 2nd) | — | — | — |
 | お上り | お⁠の⁠＼⁠ぼ⁠り (NHK) | 上り | の⁠ぼ⁠り⁠￣ (all four) | upbound (esp. toward Tokyo) |
 | お惚気 | お⁠の⁠ろ⁠け⁠￣ (大⁠辞⁠泉) | 惚気 | の⁠ろ⁠け⁠＼ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>の⁠ろ⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | speaking fondly about one's sweetheart (spouse, girlfriend, etc.); going on about one's love affairs |
@@ -877,19 +932,14 @@
 | お婆 | お⁠ば⁠￣ (大⁠辞⁠泉) | 婆 | ⚠ ば | お婆さん (おばあさん): old woman; female senior citizen |
 | お婆 | お⁠ば⁠＼⁠あ (NHK, 三⁠省⁠堂) | — | — | お婆さん (おばあさん): grandmother / old woman; female senior citizen |
 | お羽織 | お⁠は⁠＼⁠お⁠り (新⁠明⁠解 rule 92) | 羽織 | は⁠お⁠り⁠￣ (all four) | haori (Japanese formal coat) |
-| お墓 | お⁠は⁠か⁠￣ (NHK, 大⁠辞⁠泉) | 墓 | は⁠か⁠＼ (all four) | grave; gravesite; tomb |
-| お馬鹿 | お⁠ば⁠＼⁠か (大⁠辞⁠泉, 三⁠省⁠堂) | 馬鹿 | ば⁠＼⁠か (all four) | idiot; moron; fool / stupid; foolish; dull; absurd; ridiculous |
-| お葉書 | お⁠は⁠＼⁠が⁠き (大⁠辞⁠泉) | 葉書 | は⁠が⁠き⁠￣ (all four) | postcard |
 | お袴 | お⁠は⁠か⁠ま⁠￣ (新⁠明⁠解 rule 92) | 袴 | は⁠か⁠ま⁠＼ (all four)<br>は⁠か⁠＼⁠ま (NHK 2nd, 新⁠明⁠解 2nd) | hakama; pleated skirt or loose-legged trousers worn over a kimono mainly on ceremonial occasions |
 | お履物・お履き物 | お⁠は⁠き⁠も⁠の⁠￣ (新⁠明⁠解 rule 92) | 履き物 | は⁠き⁠も⁠の⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>は⁠き⁠も⁠＼⁠の (大⁠辞⁠泉) | footwear; footgear; shoes |
 | 御羽車・お羽車 | お⁠は⁠ぐ⁠＼⁠る⁠ま (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 羽車 | は⁠ぐ⁠＼⁠る⁠ま (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | portable shrine used to transport a sacred object |
 | お運び | お⁠は⁠こ⁠び⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂 for 「来ること・行くこと」の尊敬語, 新⁠明⁠解 for 「来ること・行くこと」の尊敬語)<br>お⁠は⁠＼⁠こ⁠び (三⁠省⁠堂 for 料理を運ぶ〈人／こと〉, 新⁠明⁠解 for 何かを「運ぶこと」の丁寧語) | 運び | は⁠こ⁠び⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>は⁠こ⁠び⁠＼ (大⁠辞⁠泉) | — |
-| お箸 | お⁠は⁠＼⁠し (kezi, 新⁠明⁠解 rule 92) | 箸 | は⁠＼⁠し (all four) | chopsticks |
 | お端折り | お⁠は⁠＼⁠し⁠ょ⁠り (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 端折り | ⚠ はしょり | 端折る (はしょる): to tuck up (a kimono skirt); to tuck in |
 | お鉢入れ | お⁠は⁠ち⁠＼⁠い⁠れ (NHK) | — | — | お鉢 (おはち): container for boiled rice |
 | お葉漬け | お⁠は⁠づ⁠け⁠￣ (新⁠明⁠解) | — | — | — |
 | お初穂 | お⁠は⁠つ⁠ほ⁠￣ (新⁠明⁠解) | 初穂 | は⁠つ⁠ほ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | offering (to the gods) |
-| お花見 | お⁠は⁠な⁠み⁠￣ (大⁠辞⁠泉) | 花見 | は⁠な⁠み⁠＼ (all four) | cherry blossom viewing; flower viewing |
 | お跳ね | お⁠は⁠＼⁠ね (大⁠辞⁠泉, 新⁠明⁠解) | 跳ね | は⁠ね⁠＼ (all four) | — |
 | お跳ねさん | お⁠は⁠＼⁠ね⁠さ⁠ん (新⁠明⁠解) | — | — | — |
 | おは文字 | お⁠は⁠＼⁠も⁠じ (NHK) | は文字 | ⚠ はもじ | — |
@@ -901,35 +951,24 @@
 | お日柄 | お⁠ひ⁠が⁠ら⁠￣ (NHK) | 日柄 | ひ⁠が⁠ら⁠￣ (all four) | lucky or unlucky aspect of a given day |
 | お彼岸 | お⁠ひ⁠が⁠ん⁠￣ (新⁠明⁠解) | 彼岸 | ひ⁠が⁠ん⁠￣ (all four)<br>ひ⁠が⁠＼⁠ん (NHK 2nd) | equinoctial week (when Buddhist services are held) / Buddhist services during the equinoctial week |
 | お弾き初め | お⁠ひ⁠き⁠ぞ⁠め⁠￣ (新⁠明⁠解) | 弾き初め | ひ⁠き⁠ぞ⁠め⁠￣ (all four) | initial playing of an instrument in the New Year |
-| お髭 | お⁠ひ⁠げ⁠￣ (三⁠省⁠堂) | 髭 | ひ⁠げ⁠￣ (all four) | moustache; mustache; beard; whiskers; sideburns; facial hair |
 | おひざ送り | お⁠ひ⁠ざ⁠お⁠＼⁠く⁠り (NHK)<br>お⁠ひ⁠ざ⁠お⁠く⁠り⁠￣ (NHK 2nd) | ひざ送り | ひ⁠ざ⁠お⁠＼⁠く⁠り (NHK, 大⁠辞⁠泉) | — |
 | お膝繰り | お⁠ひ⁠ざ⁠ぐ⁠り⁠￣ (新⁠明⁠解) | 膝繰り | ひ⁠ざ⁠ぐ⁠り⁠￣ (新⁠明⁠解) | — |
 | お肥立ち | お⁠ひ⁠だ⁠ち⁠￣ (NHK) | 肥立ち | ひ⁠だ⁠ち⁠￣ (all four) | recovery after childbirth / growth (of a child) |
 | お一方 | お⁠ひ⁠と⁠＼⁠か⁠た (大⁠辞⁠泉) | 一方 | ひ⁠と⁠＼⁠か⁠た (三⁠省⁠堂, 新⁠明⁠解) | one person |
-| お一つ | お⁠ひ⁠と⁠つ⁠￣ (大⁠辞⁠泉) | 一つ | ひ⁠と⁠＼⁠つ (all four) | one |
-| お一人・お独り | お⁠ひ⁠と⁠＼⁠り (NHK)<br>お⁠ひ⁠と⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉) | 一人・独り | ひ⁠と⁠＼⁠り (all four) | one person / being alone; being by oneself / being single; being unmarried / by oneself; alone |
 | お日待ち | お⁠ひ⁠ま⁠ち⁠￣ (新⁠明⁠解) | 日待ち | ひ⁠ま⁠ち⁠￣ (新⁠明⁠解)<br>ひ⁠ま⁠ち⁠＼ (新⁠明⁠解 2nd) | waiting for the sun (traditional all-night event of worship and neighbourhood fellowship) |
 | お百度参り | お⁠ひ⁠ゃ⁠く⁠ど⁠ま⁠＼⁠い⁠り (NHK, 新⁠明⁠解) | 百度参り | ひ⁠ゃ⁠く⁠ど⁠ま⁠＼⁠い⁠り (大⁠辞⁠泉)<br>ひ⁠ゃ⁠く⁠ど⁠ま⁠い⁠＼⁠り (新⁠明⁠解) | hundred times worship; walking back and forth a hundred times before a shrine, offering a prayer each time / visiting a place repeatedly (to make a request) |
 | お日和 | お⁠ひ⁠よ⁠り⁠￣ (大⁠辞⁠泉) | 日和 | ひ⁠よ⁠り⁠￣ (all four)<br>ひ⁠よ⁠り⁠＼ (新⁠明⁠解 2nd) | weather; climatic conditions / fine weather; clear day |
 | お平 | お⁠ひ⁠＼⁠ら (all four) | 平 | ひ⁠＼⁠ら (all four) | — |
-| お昼過ぎ | お⁠ひ⁠る⁠す⁠ぎ⁠＼ (NHK)<br>お⁠ひ⁠る⁠す⁠ぎ⁠￣ (NHK 2nd) | 昼過ぎ | ひ⁠る⁠す⁠ぎ⁠＼ (all four)<br>ひ⁠る⁠す⁠＼⁠ぎ (NHK 2nd, 大⁠辞⁠泉 2nd) | just past noon; afternoon |
 | お昼時 | お⁠ひ⁠る⁠ど⁠き⁠￣ (新⁠明⁠解) | 昼時 | ひ⁠る⁠ど⁠き⁠￣ (all four) | noon; lunch time |
 | お賓頭盧 | お⁠び⁠＼⁠ん⁠ず⁠る (NHK, 新⁠明⁠解 2nd)<br>お⁠び⁠ん⁠ず⁠る⁠￣ (新⁠明⁠解) | 賓頭盧 | び⁠＼⁠ん⁠ず⁠る (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>び⁠ん⁠ず⁠る⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解) | Pindola; Pindola Bharadvaja (one of four Arhats asked by the Buddha to remain in the world to propagate Buddhist law) |
 | おぶう | お⁠ぶ⁠＼⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | ぶう | ⚠ ぶう | hot water (for drinking); tea / bath; bathhouse |
 | お布巾 | お⁠ふ⁠き⁠＼⁠ん (新⁠明⁠解 rule 92) | 布巾 | ふ⁠き⁠＼⁠ん (all four)<br>ふ⁠＼⁠き⁠ん (NHK 2nd) | dish towel; tea towel; dishcloth |
 | お含み置き | お⁠ふ⁠く⁠み⁠お⁠き⁠￣ (三⁠省⁠堂) | — | — | 含み置く (ふくみおく): to understand; to keep in mind |
-| おふくろさん | お⁠ふ⁠く⁠ろ⁠さ⁠ん⁠￣ (新⁠明⁠解) | — | — | おふくろ: (one's) mother |
 | お福分け | お⁠ふ⁠く⁠わ⁠け⁠￣ (all four) | 福分け | ふ⁠く⁠わ⁠け⁠￣ (NHK)<br>ふ⁠く⁠わ⁠け⁠＼ (NHK 2nd) | — |
-| お二方 | お⁠ふ⁠た⁠＼⁠か⁠た (NHK, 大⁠辞⁠泉) | 二方 | ふ⁠た⁠＼⁠か⁠た (三⁠省⁠堂) | both people; two people |
-| お二人 | お⁠ふ⁠た⁠り⁠＼ (新⁠明⁠解 rule 92) | 二人 | ふ⁠た⁠り⁠＼ (all four) | two persons; two people; pair; couple |
 | お不動様 | お⁠ふ⁠＼⁠ど⁠う⁠さ⁠ま (NHK) | 不動様 | ふ⁠＼⁠ど⁠う⁠さ⁠ま (NHK) | お不動さん (おふどうさん): Acala (Wisdom King); Acalanatha; Fudō; fierce Buddhist deity |
-| お布団 | お⁠ふ⁠＼⁠と⁠ん (大⁠辞⁠泉) | 布団 | ふ⁠と⁠ん⁠￣ (all four) | futon; Japanese bedding consisting of a mattress and a duvet |
-| お船・お舟 | お⁠ふ⁠＼⁠ね (NHK)<br>お⁠ふ⁠ね⁠￣ (NHK 2nd) | 船・舟 | ふ⁠＼⁠ね (all four) | ship; boat; watercraft; vessel; seaplane |
 | お部屋さま | お⁠へ⁠や⁠さ⁠＼⁠ま (大⁠辞⁠泉)<br>お⁠へ⁠や⁠さ⁠ま⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠へ⁠や⁠さ⁠ま⁠＼ (新⁠明⁠解 2nd) | — | — | — |
 | お遍路 | お⁠へ⁠＼⁠ん⁠ろ (NHK, 三⁠省⁠堂) | 遍路 | へ⁠＼⁠ん⁠ろ (all four) | pilgrimage / pilgrim |
 | お遍路さん | お⁠へ⁠＼⁠ん⁠ろ⁠さ⁠ん (新⁠明⁠解) | 遍路 | へ⁠＼⁠ん⁠ろ (all four) | pilgrim |
-| お帽子 | お⁠ぼ⁠＼⁠う⁠し (NHK) | 帽子 | ぼ⁠う⁠し⁠￣ (all four) | hat; cap |
-| お堀 | お⁠ほ⁠り⁠￣ (NHK) | 堀 | ほ⁠り⁠＼ (all four) | moat; fosse |
 | お堀端 | お⁠ほ⁠り⁠ば⁠た⁠￣ (NHK) | 堀端 | ほ⁠り⁠ば⁠た⁠￣ (all four) | side of a moat |
 | お混じり・お交じり | お⁠ま⁠＼⁠じ⁠り (all four) | 混じり・交じり | ま⁠じ⁠り⁠＼ (大⁠辞⁠泉) | — |
 | お座す | お⁠ま⁠＼⁠す (新⁠明⁠解) | 座す | ま⁠＼⁠す (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — |
@@ -944,18 +983,13 @@
 | 御神酒徳利 | お⁠み⁠き⁠ど⁠＼⁠く⁠り (新⁠明⁠解) | — | — | 御神酒 (おみき): sacred wine; sacred sake; sake offered to the gods |
 | お神酒徳利 | お⁠み⁠き⁠ど⁠＼⁠っ⁠く⁠り (三⁠省⁠堂, 新⁠明⁠解) | — | — | お神酒 (おみき): sacred wine; sacred sake; sake offered to the gods |
 | お水屋 | お⁠み⁠ず⁠や⁠￣ (新⁠明⁠解) | 水屋 | み⁠ず⁠や⁠￣ (all four) | purificatory font at shrines and temples |
-| お店屋さん | お⁠み⁠せ⁠や⁠さ⁠ん⁠￣ (三⁠省⁠堂) | 店屋 | み⁠せ⁠＼⁠や (all four) | store; shop |
-| お味噌 | お⁠み⁠＼⁠そ (新⁠明⁠解 rule 92) | 味噌 | み⁠＼⁠そ (all four) | miso; fermented condiment usu. made from soybeans |
 | お三つ | お⁠み⁠っ⁠つ⁠＼ (新⁠明⁠解 rule 92) | 三つ | み⁠っ⁠つ⁠＼ (all four) | three / three years of age |
-| お耳 | お⁠み⁠み⁠￣ (NHK, 大⁠辞⁠泉) | 耳 | み⁠み⁠＼ (all four) | ear / hearing |
 | お土産 | お⁠み⁠＼⁠や (三⁠省⁠堂) | — | — | お土産 (おみやげ): local specialty or souvenir bought as a gift while traveling (travelling) / present brought by a visitor |
 | お脈 | お⁠み⁠ゃ⁠＼⁠く (NHK)<br>お⁠み⁠ゃ⁠く⁠￣ (NHK 2nd) | 脈 | み⁠ゃ⁠く⁠＼ (all four) | pulse |
 | お宮さん | お⁠み⁠や⁠さ⁠ん⁠￣ (新⁠明⁠解) | 宮 | み⁠や⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>み⁠や⁠＼ (大⁠辞⁠泉) | Shinto shrine |
 | お向こう | お⁠む⁠＼⁠こ⁠う (NHK, 三⁠省⁠堂) | 向こう | む⁠こ⁠＼⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>む⁠こ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | opposite side; other side |
 | お命講 | お⁠め⁠い⁠こ⁠う⁠￣ (新⁠明⁠解) | — | — | — |
-| お恵み | お⁠め⁠ぐ⁠み⁠￣ (三⁠省⁠堂) | 恵み | め⁠ぐ⁠み⁠￣ (all four) | 恵み (めぐみ): blessing; grace / 施す (ほどこす): to give (time, money, goods); to donate |
 | お目ざ | お⁠め⁠＼⁠ざ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | — | — | early-morning treat (traditionally given to children in some parts of Japan); wake-up sweet |
-| お目覚め | お⁠め⁠ざ⁠め⁠￣ (NHK, 大⁠辞⁠泉) | 目覚め | め⁠ざ⁠め⁠＼ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | waking; waking up; awakening |
 | 御召縮緬 | お⁠め⁠し⁠ち⁠＼⁠り⁠め⁠ん (NHK, 新⁠明⁠解) | — | — | (high-quality) silk crepe (fabric) |
 | お召し料 | お⁠め⁠し⁠＼⁠り⁠ょ⁠う (新⁠明⁠解) | 召し料 | め⁠し⁠＼⁠り⁠ょ⁠う (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | — |
 | お目出度 | お⁠め⁠で⁠た⁠￣ (all four) | — | — | matter for congratulation (wedding, pregnancy, birth, etc.); happy event |
@@ -968,29 +1002,13 @@
 | お貰い | お⁠も⁠＼⁠ら⁠い (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br>お⁠も⁠ら⁠い⁠￣ (NHK 2nd) | 貰い | も⁠ら⁠い⁠￣ (all four) | — |
 | お館・お屋形 | お⁠や⁠か⁠た⁠￣ (NHK, 新⁠明⁠解)<br>お⁠や⁠＼⁠か⁠た (NHK 2nd, 新⁠明⁠解 2nd) | 館・屋形 | や⁠か⁠た⁠￣ (all four) | 🔄 —<br>館 alone: mansion; palace; manor house; castle |
 | お喧しゅう | お⁠や⁠か⁠ま⁠し⁠ゅ⁠う⁠￣ (NHK) | — | — | 喧しい (やかましい): noisy; loud; clamorous; boisterous |
-| お役 | お⁠や⁠く⁠￣ (kezi) | 役 | や⁠く⁠＼ (all four) | role; assignment; responsibility; duty; function; job; service / position (of responsibility); post; office |
-| お役所 | お⁠や⁠く⁠し⁠ょ⁠￣ (NHK, 大⁠辞⁠泉) | 役所 | や⁠く⁠し⁠ょ⁠＼ (all four) | government office; public office |
-| お野菜 | お⁠や⁠＼⁠さ⁠い (大⁠辞⁠泉) | 野菜 | や⁠さ⁠い⁠￣ (all four) | vegetable |
-| お優しい | お⁠や⁠さ⁠し⁠い⁠￣ (新⁠明⁠解 rule 92) | 優しい | や⁠さ⁠し⁠い⁠￣ (all four)<br>や⁠さ⁠し⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | tender; kind; gentle; graceful; affectionate; amiable |
-| お屋敷 | お⁠や⁠し⁠き⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 屋敷 | や⁠し⁠き⁠＼ (all four) | residence; estate; grounds; premises; mansion |
-| お夜食 | お⁠や⁠＼⁠し⁠ょ⁠く (大⁠辞⁠泉) | 夜食 | や⁠し⁠ょ⁠く⁠￣ (all four) | supper; night meal; late-night snack; "fourth meal"; midnight snack |
 | お痩せ | お⁠や⁠＼⁠せ (新⁠明⁠解) | 痩せ | や⁠せ⁠￣ (三⁠省⁠堂 for “losing weight”, 新⁠明⁠解 for “losing weight”)<br>や⁠＼⁠せ (三⁠省⁠堂 for “lean person”, 新⁠明⁠解 for “lean person”) | losing weight; slimming / lean person |
-| お宿 | お⁠や⁠ど⁠￣ (NHK, 大⁠辞⁠泉) | 宿 | や⁠＼⁠ど (all four) | lodging; inn; hotel / house; home; dwelling / home of a servant's parents (or guarantor, etc.) |
 | お雇い | お⁠や⁠と⁠い⁠￣ (NHK) | 雇い | や⁠と⁠＼⁠い (all four)<br>や⁠と⁠い⁠＼ (大⁠辞⁠泉 2nd) | employee; employment |
-| お遊戯 | お⁠ゆ⁠＼⁠う⁠ぎ (大⁠辞⁠泉, 三⁠省⁠堂) | 遊戯 | ゆ⁠＼⁠う⁠ぎ (all four) | play and dance (at a kindergarten or elementary school) |
-| お夕飯 | お⁠ゆ⁠う⁠は⁠ん⁠￣ (新⁠明⁠解) | 夕飯 | ゆ⁠う⁠は⁠ん⁠￣ (all four) | evening meal; dinner; supper |
-| お譲り | お⁠ゆ⁠＼⁠ず⁠り (NHK) | 譲り | ゆ⁠ず⁠り⁠￣ (all four) | inheritance; something given or received |
 | お湯屋 | お⁠ゆ⁠や⁠￣ (NHK) | 湯屋 | ゆ⁠や⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ゆ⁠＼⁠や (大⁠辞⁠泉) | public bathhouse / building with a bath (esp. in a shrine or temple) |
-| お許し | お⁠ゆ⁠る⁠し⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | 許し | ゆ⁠る⁠し⁠＼ (all four) | pardon; forgiveness; exemption; permission |
 | お世継ぎ | お⁠よ⁠＼⁠つ⁠ぎ (大⁠辞⁠泉) | 世継ぎ | よ⁠つ⁠ぎ⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解 3rd)<br>よ⁠つ⁠ぎ⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>よ⁠＼⁠つ⁠ぎ (新⁠明⁠解 2nd) | heir; successor |
 | お呼び立て | お⁠よ⁠び⁠た⁠て⁠￣ (all four) | 呼び立て | よ⁠び⁠た⁠て⁠￣ (新⁠明⁠解) | requesting someone to come; calling someone over |
-| お嫁 | お⁠よ⁠め⁠￣ (新⁠明⁠解 rule 92) | 嫁 | よ⁠め⁠￣ (all four) | bride / (one's) daughter-in-law |
-| お宜しい | お⁠よ⁠ろ⁠し⁠い⁠￣ (新⁠明⁠解 rule 92) | 宜しい | よ⁠ろ⁠し⁠＼⁠い (all four) | good; OK; all right; fine; very well; will do; may; can |
 | お宜しく | お⁠よ⁠ろ⁠し⁠く⁠￣ (新⁠明⁠解 rule 92) | 宜しく | よ⁠ろ⁠し⁠く⁠￣ (all four) | well; properly; suitably / best regards; please remember me; please treat me favorably (favourably); please take care of; please do |
-| お楽 | お⁠ら⁠く⁠￣ (NHK) | 楽 | ら⁠く⁠＼ (all four) | comfort; ease; relief; (at) peace; relaxation |
-| お留守 | お⁠る⁠＼⁠す (NHK) | 留守 | る⁠＼⁠す (all four) | absence; being away from home / neglecting (e.g. one's studies); leaving unattended |
 | お留守居 | お⁠る⁠す⁠い⁠￣ (NHK) | 留守居 | る⁠す⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>る⁠す⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 3rd)<br>る⁠す⁠い⁠＼ (新⁠明⁠解) | house-sitting; house-sitter |
-| お留守番 | お⁠る⁠す⁠ば⁠ん⁠￣ (NHK) | 留守番 | る⁠す⁠ば⁠ん⁠￣ (all four) | care-taking; house-sitting; house-watching; staying at home / caretaker; house-sitter |
 | お礼返し | お⁠れ⁠い⁠が⁠＼⁠え⁠し (NHK, 新⁠明⁠解) | 礼返し | れ⁠い⁠が⁠＼⁠え⁠し (NHK, 大⁠辞⁠泉) | returning a favor; gift in acknowledgement of a favor |
 | お礼回り | お⁠れ⁠い⁠ま⁠＼⁠わ⁠り (NHK) | 礼回り | れ⁠い⁠ま⁠＼⁠わ⁠り (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | making the rounds to express thanks |
 | お座します | お⁠わ⁠し⁠ま⁠＼⁠す (新⁠明⁠解) | — | — | — |
@@ -1002,12 +1020,13 @@
 
 239 words
 
-**Jump to:** [ご: 日常 1 to 1,000](#ご-日常-1-to-1000-5) (5) · [ご: 日常 1,001 to 3,000](#ご-日常-1001-to-3000-1) (1) · [ご: 日常 3,001 to 6,000](#ご-日常-3001-to-6000-4) (4) · [ご: 日常 6,001 and up](#ご-日常-6001-and-up-16) (16) · [ご: Common only in Jiten](#ご-common-only-in-jiten-7) (7) · [ご: Less common: up to 40,000](#ご-less-common-up-to-40000-20) (20) · [ご: Rare: 40,001 and up](#ご-rare-40001-and-up-76) (76) · [ご: Without a number](#ご-without-a-number-110) (110)
+**Jump to:** [ご: 日常 1 to 1,000](#ご-日常-1-to-1000-6) (6) · [ご: 日常 1,001 to 3,000](#ご-日常-1001-to-3000-3) (3) · [ご: 日常 3,001 to 6,000](#ご-日常-3001-to-6000-6) (6) · [ご: 日常 6,001 and up](#ご-日常-6001-and-up-18) (18) · [ご: Common only in Jiten](#ご-common-only-in-jiten-11) (11) · [ご: Less common: up to 40,000](#ご-less-common-up-to-40000-20) (20) · [ご: Rare: 40,001 and up](#ご-rare-40001-and-up-76) (76) · [ご: Without a number](#ご-without-a-number-99) (99)
 
-### ご: 日常 1 to 1,000 (5)
+### ご: 日常 1 to 1,000 (6)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
+| ご自分<br><sub>日⁠常 146 (自⁠分)</sub><br><sub>Jiten 64</sub> | ご⁠じ⁠ぶ⁠ん⁠￣ (kezi) | 自分 | じ⁠ぶ⁠ん⁠￣ (all four) | yourself; oneself; himself; herself |
 | ございます・御座います<br><sub>日⁠常 284</sub><br><sub>Jiten 942</sub> | ご⁠ざ⁠い⁠ま⁠＼⁠す (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | — | to be; to exist / to be (doing) |
 | ごめん・御免・ご免<br><sub>日⁠常 371</sub><br><sub>Jiten 225</sub> | ご⁠め⁠ん⁠￣ (NHK, 大⁠辞⁠泉 by use, 三⁠省⁠堂 as a noun and as a casual “sorry”, 新⁠明⁠解)<br>ご⁠め⁠＼⁠ん (大⁠辞⁠泉 for 過失などをわびるとき, 三⁠省⁠堂 as an old-fashioned greeting of men) | 免 | め⁠ん⁠￣ (大⁠辞⁠泉) | I'm sorry; my apologies; excuse me; pardon me / may I come in? / permission; leave; license / dismissal; discharge / not wanting; objecting to; being fed up with; wishing to avoid |
 | ご飯<br><sub>日⁠常 592</sub><br><sub>Jiten 1,646</sub> | ご⁠＼⁠は⁠ん (all four) | 飯 | め⁠し⁠＼ (all four) | cooked rice / meal |
@@ -1016,34 +1035,40 @@
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### ご: 日常 1,001 to 3,000 (1)
+### ご: 日常 1,001 to 3,000 (3)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
+| ご安心<br><sub>日⁠常 1,681 (安⁠心)</sub><br><sub>Jiten 452</sub> | ご⁠あ⁠ん⁠し⁠ん⁠￣ (新⁠明⁠解 rule 92) | 安心 | あ⁠ん⁠し⁠ん⁠￣ (all four) | peace of mind; relief; (sense of) security; safety; assurance; confidence |
+| ご無事<br><sub>日⁠常 1,941 (無⁠事)</sub><br><sub>Jiten 658</sub> | ご⁠ぶ⁠じ⁠￣ (新⁠明⁠解 rule 92) | 無事 | ぶ⁠じ⁠￣ (all four) | safety; security; peace; quiet / safely; without incident; successfully / good health |
 | ご覧・ごらん<br><sub>日⁠常 2,662</sub><br><sub>Jiten 4,148</sub> | ご⁠ら⁠ん⁠￣ (all four) | — | — | seeing; looking; watching / (please) look / (please) try to |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### ご: 日常 3,001 to 6,000 (4)
+### ご: 日常 3,001 to 6,000 (6)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
+| ご冗談<br><sub>日⁠常 3,128 (冗⁠談)</sub><br><sub>Jiten 645</sub> | ご⁠じ⁠ょ⁠う⁠だ⁠＼⁠ん (新⁠明⁠解 rule 92) | 冗談 | じ⁠ょ⁠う⁠だ⁠＼⁠ん (all four) | joke; jest; funny story |
 | ご存じ・ご存知<br><sub>日⁠常 3,420</sub><br><sub>Jiten 2,216</sub> | ご⁠ぞ⁠＼⁠ん⁠じ (all four) | 存じ | ぞ⁠＼⁠ん⁠じ (大⁠辞⁠泉, 新⁠明⁠解)<br>ぞ⁠ん⁠じ⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 3rd)<br>ぞ⁠ん⁠じ⁠＼ (新⁠明⁠解 2nd) | knowing; being aware (of) / (an) acquaintance |
 | ごちそうさま・ご馳走様<br><sub>日⁠常 3,611</sub><br><sub>Jiten 4,711</sub> | ご⁠ち⁠そ⁠う⁠さ⁠ま⁠￣ (all four) | 馳走 | ち⁠そ⁠う⁠￣ (all four) | 🔄 thank you (for the meal); that was a delicious meal / thank you (for displaying lovey-dovey behaviour)<br>馳走 alone: treating someone (to food or drink); dinner; wonderful food |
 | ご主人<br><sub>日⁠常 3,650</sub><br><sub>Jiten 6,430</sub> | ご⁠し⁠ゅ⁠＼⁠じ⁠ん (三⁠省⁠堂) | 主人 | し⁠ゅ⁠＼⁠じ⁠ん (all four) | your husband; her husband |
+| ご病気<br><sub>日⁠常 4,105 (病⁠気)</sub><br><sub>Jiten 1,433</sub> | ご⁠び⁠ょ⁠う⁠き⁠￣ (kezi) | 病気 | び⁠ょ⁠う⁠き⁠￣ (all four) | illness (usu. excluding minor ailments, e.g. common cold); disease; sickness |
 | ご案内<br><sub>日⁠常 4,480</sub><br><sub>Jiten 4,814</sub> | ご⁠あ⁠ん⁠な⁠い⁠￣ (NHK, 三⁠省⁠堂 for ご存じ, 新⁠明⁠解 for 「ご承知でしょうが」) | 案内 | あ⁠ん⁠な⁠＼⁠い (all four) | guidance; leading (the way); showing around / information; notice; notification / announcement (of one's arrival) / invitation / acquaintance; knowledge |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### ご: 日常 6,001 and up (16)
+### ご: 日常 6,001 and up (18)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
 | ごゆっくり<br><sub>日⁠常 6,538</sub><br><sub>Jiten 4,473</sub> | ご⁠ゆ⁠っ⁠く⁠＼⁠り (三⁠省⁠堂) | ゆっくり | ゆ⁠っ⁠く⁠＼⁠り (all four) | slowly; unhurriedly; without haste; leisurely; at one's leisure |
+| ご都合<br><sub>日⁠常 6,605 (都⁠合)</sub><br><sub>Jiten 1,904</sub> | ご⁠つ⁠ご⁠う⁠￣ (kezi) | 都合 | つ⁠ご⁠う⁠￣ (all four) | circumstances; condition; convenience |
 | ご褒美<br><sub>日⁠常 7,055</sub><br><sub>Jiten 4,389</sub> | ご⁠ほ⁠＼⁠う⁠び (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 褒美 | ほ⁠う⁠び⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ほ⁠う⁠び⁠＼ (大⁠辞⁠泉) | reward; prize / treat; delight; small joy |
 | ご無沙汰<br><sub>日⁠常 7,155</sub><br><sub>Jiten 6,152</sub> | ご⁠ぶ⁠さ⁠た⁠￣ (all four) | 無沙汰 | ぶ⁠さ⁠た⁠￣ (all four) | not writing or contacting for a while; neglecting (failing) to write (call, visit, etc.); long silence |
 | ごちそう・ご馳走<br><sub>日⁠常 7,348</sub><br><sub>Jiten 5,403</sub> | ご⁠ち⁠そ⁠う⁠￣ (all four) | 馳走 | ち⁠そ⁠う⁠￣ (all four) | treat (esp. food and drink); entertainment; treating someone (to a meal); taking someone to dinner / gorgeous dinner; feast; excellent food; special dish; delicacy |
 | ご機嫌<br><sub>日⁠常 8,275</sub><br><sub>Jiten 4,619</sub> | ご⁠き⁠げ⁠ん⁠￣ (all four) | 機嫌 | き⁠げ⁠ん⁠￣ (all four) | humour; humor; temper; mood; spirits / safety; health; well-being; one's situation / in a good mood; in high spirits; happy; cheery; merry; chipper |
+| ご遠慮<br><sub>日⁠常 8,854 (遠⁠慮)</sub><br><sub>Jiten 1,158</sub> | ご⁠え⁠ん⁠り⁠ょ⁠￣ (kezi) | 遠慮 | え⁠ん⁠り⁠ょ⁠￣ (all four) | reserve; constraint; restraint; modesty; diffidence; hesitation; holding back; discretion; tact; thoughtfulness / declining; refraining |
 | ご苦労さま・ご苦労様<br><sub>日⁠常 9,720</sub><br><sub>Jiten 5,553</sub> | ご⁠く⁠＼⁠ろ⁠う⁠さ⁠ま (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 苦労 | く⁠＼⁠ろ⁠う (all four) | 🔄 thank you (for your hard work); I appreciate your efforts<br>苦労 alone: trouble; hardship; difficulty; labour; labor; toil; pains |
 | ご両親<br><sub>日⁠常 10,718</sub><br><sub>Jiten 4,228</sub> | ご⁠り⁠ょ⁠＼⁠う⁠し⁠ん (新⁠明⁠解 rule 92) | 両親 | り⁠ょ⁠＼⁠う⁠し⁠ん (all four) | (someone else's) parents; both parents |
 | ご挨拶<br><sub>日⁠常 11,288</sub><br><sub>Jiten 4,262</sub> | ご⁠あ⁠＼⁠い⁠さ⁠つ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 挨拶 | あ⁠＼⁠い⁠さ⁠つ (all four) | ➕ greeting / a fine thing to say<br>挨拶 alone: greeting; greetings; salutation; salute; polite set phrase used when meeting or parting from someone / speech (congratulatory or appreciative); address / reply; response / courtesy visit (to offer condolences, say congratulations, pay respect, introduce oneself, etc.) / revenge; retaliation / a fine thing to say |
@@ -1058,16 +1083,20 @@
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### ご: Common only in Jiten (7)
+### ご: Common only in Jiten (11)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
 | ごきげんよう・ご機嫌よう<br><sub>日⁠常 21,370</sub><br><sub>Jiten 8,876</sub> | ご⁠き⁠げ⁠ん⁠よ⁠＼⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ご⁠き⁠げ⁠ん⁠よ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | — | — | nice to see you; good morning; good evening / adieu; farewell; bon voyage |
+| ご承知<br><sub>日⁠常 26,886 (承⁠知)</sub><br><sub>Jiten 1,691</sub> | ご⁠し⁠ょ⁠う⁠ち⁠￣ (三⁠省⁠堂) | 承知 | し⁠ょ⁠う⁠ち⁠￣ (all four) | knowledge; awareness / acceptance; consent; assent; agreement; compliance; acknowledgment; acknowledgement |
+| ご婦人<br><sub>日⁠常 27,733 (婦⁠人)</sub><br><sub>Jiten 13,154</sub> | ご⁠ふ⁠じ⁠ん⁠￣ (新⁠明⁠解 rule 92) | 婦人 | ふ⁠じ⁠ん⁠￣ (all four) | woman; lady; adult female *(dated)* |
 | ご苦労<br><sub>日⁠常 30,131</sub><br><sub>Jiten 4,023</sub> | ご⁠く⁠＼⁠ろ⁠う (all four) | 苦労 | く⁠＼⁠ろ⁠う (all four) | ➕ trouble (I have put you through); (your) hard work / thank you (for your hard work); I appreciate your efforts<br>苦労 alone: trouble; hardship; difficulty; labour; labor; toil; pains / anxiety; worry; concern; cares |
 | ごもっとも・ご尤も・御尤も<br><sub>日⁠常 34,822</sub><br><sub>Jiten 10,741</sub> | ご⁠も⁠＼⁠っ⁠と⁠も (NHK) | 尤も | も⁠っ⁠と⁠＼⁠も (三⁠省⁠堂, 新⁠明⁠解) | you are quite right / reasonable; natural; just |
+| ご子息<br><sub>日⁠常 35,774 (子⁠息)</sub><br><sub>Jiten 13,514</sub> | ご⁠し⁠＼⁠そ⁠く (NHK)<br>ご⁠し⁠そ⁠＼⁠く (NHK 2nd) | 子息 | し⁠＼⁠そ⁠く (all four)<br>し⁠そ⁠＼⁠く (NHK 2nd, 新⁠明⁠解 2nd) | (another's) son |
 | ご用・御用<br><sub>日⁠常 45,094</sub><br><sub>Jiten 6,222</sub> | ご⁠よ⁠＼⁠う (all four) | 用 | よ⁠＼⁠う (all four) | ➕ (your) business; (your) concern; (your) need / (customer's) order / official business (of the government, Imperial Court, etc.) / arrest; capture / subservient to an authority (esp. the government); pro-government<br>用 alone: business; task; errand; engagement / use; purpose / call of nature; excretion |
 | 御前<br><sub>日⁠常 47,935</sub><br><sub>Jiten 18,722</sub> | ご⁠ぜ⁠ん⁠￣ (NHK, 三⁠省⁠堂 as a noun or pronoun, 新⁠明⁠解)<br>ご⁠＼⁠ぜ⁠ん (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂 after a name) | 前 | ぜ⁠＼⁠ん (all four) | 🔄 presence (of a nobleman, the emperor, etc.) / outrider (person riding horseback in the lead position of a cavalcade) / My Lord; My Lady<br>前 alone: last (i.e. immediately preceding); previous; ex-; former / pre- (e.g. premodern) / before |
 | ご足労<br><sub>日⁠常 49,819</sub><br><sub>Jiten 16,647</sub> | ご⁠そ⁠＼⁠く⁠ろ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ご⁠そ⁠く⁠＼⁠ろ⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>ご⁠そ⁠く⁠ろ⁠う⁠￣ (NHK 3rd) | 足労 | そ⁠く⁠ろ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | inviting another to one's home, office, etc.; the trouble of coming (going) |
+| ご執心<br><sub>Jiten 19,287 (執⁠心)</sub> | ご⁠し⁠ゅ⁠う⁠し⁠ん⁠￣ (NHK, 大⁠辞⁠泉) | 執心 | し⁠ゅ⁠う⁠し⁠ん⁠￣ (all four)<br>し⁠ゅ⁠＼⁠う⁠し⁠ん (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | infatuation; (romantic) obsession |
 | ご恩<br><sub>Jiten 19,655</sub> | ご⁠お⁠＼⁠ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 恩 | お⁠＼⁠ん (all four) | (received) favor, kindness or blessing (favour) |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
@@ -1182,14 +1211,12 @@
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-### ご: Without a number (110)
+### ご: Without a number (99)
 
 | Word |         Accent         | Without お or ご |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
-| ご安心 | ご⁠あ⁠ん⁠し⁠ん⁠￣ (新⁠明⁠解 rule 92) | 安心 | あ⁠ん⁠し⁠ん⁠￣ (all four) | peace of mind; relief; (sense of) security; safety; assurance; confidence |
 | 御案内でしょうが | ご⁠あ⁠ん⁠な⁠い⁠￣ でしょうが (新⁠明⁠解) | — | — | — |
 | ご隠居様 | ご⁠い⁠ん⁠き⁠ょ⁠さ⁠ま⁠＼ (NHK)<br>ご⁠い⁠ん⁠き⁠ょ⁠さ⁠＼⁠ま (NHK 2nd) | 隠居 | い⁠ん⁠き⁠ょ⁠￣ (all four) | retired person; retiree |
-| ご遠慮 | ご⁠え⁠ん⁠り⁠ょ⁠￣ (kezi) | 遠慮 | え⁠ん⁠り⁠ょ⁠￣ (all four) | reserve; constraint; restraint; modesty; diffidence; hesitation; holding back; discretion; tact; thoughtfulness / declining; refraining |
 | ご恩報じ | ご⁠お⁠ん⁠ほ⁠＼⁠う⁠じ (NHK) | 恩報じ | お⁠ん⁠ほ⁠＼⁠う⁠じ (NHK) | — |
 | ご開帳 | ご⁠か⁠い⁠ち⁠ょ⁠う⁠￣ (NHK) | 開帳 | か⁠い⁠ち⁠ょ⁠う⁠￣ (all four) | public exhibition (of a Buddhist image); displaying (a Buddhist image) / revealing (something that is supposed to remain hidden) |
 | ご学友 | ご⁠が⁠く⁠ゆ⁠う⁠￣ (NHK) | 学友 | が⁠く⁠ゆ⁠う⁠￣ (all four) | school friend |
@@ -1208,16 +1235,11 @@
 | ご祭 | ご⁠さ⁠い⁠￣ (大⁠辞⁠泉) | 祭 | ⚠ さい | — |
 | ご在世 | ご⁠ざ⁠＼⁠い⁠せ (NHK) | 在世 | ざ⁠＼⁠い⁠せ (NHK, 大⁠辞⁠泉)<br>ざ⁠い⁠せ⁠￣ (NHK 2nd) | 在世 (ざいせい): being alive; living |
 | 御座候 | ご⁠＼⁠ざ⁠そ⁠う⁠ろ⁠う (三⁠省⁠堂) | — | — | — |
-| ご子息 | ご⁠し⁠＼⁠そ⁠く (NHK)<br>ご⁠し⁠そ⁠＼⁠く (NHK 2nd) | 子息 | し⁠＼⁠そ⁠く (all four)<br>し⁠そ⁠＼⁠く (NHK 2nd, 新⁠明⁠解 2nd) | (another's) son |
-| ご自分 | ご⁠じ⁠ぶ⁠ん⁠￣ (kezi) | 自分 | じ⁠ぶ⁠ん⁠￣ (all four) | yourself; oneself; himself; herself |
 | ご祝儀 | ご⁠し⁠ゅ⁠＼⁠う⁠ぎ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 祝儀 | し⁠ゅ⁠＼⁠う⁠ぎ (all four) | celebration; celebratory event; wedding ceremony / congratulatory gift / tip; gratuity |
-| ご執心 | ご⁠し⁠ゅ⁠う⁠し⁠ん⁠￣ (NHK, 大⁠辞⁠泉) | 執心 | し⁠ゅ⁠う⁠し⁠ん⁠￣ (all four)<br>し⁠ゅ⁠＼⁠う⁠し⁠ん (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | infatuation; (romantic) obsession |
 | ご主殿 | ご⁠し⁠ゅ⁠＼⁠で⁠ん (大⁠辞⁠泉) | 主殿 | ⚠ しゅでん | main building (of a villa, palace, etc.) |
 | ご守殿 | ご⁠し⁠ゅ⁠＼⁠で⁠ん (大⁠辞⁠泉, 新⁠明⁠解)<br>ご⁠し⁠ゅ⁠で⁠ん⁠￣ (大⁠辞⁠泉 2nd) | 守殿 | ⚠ しゅでん | — |
 | ご状 | ご⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉)<br>ご⁠＼⁠じ⁠ょ⁠う (新⁠明⁠解) | 状 | じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>じ⁠ょ⁠＼⁠う (新⁠明⁠解) | letter; correspondence |
 | ご上意 | ご⁠じ⁠ょ⁠＼⁠う⁠い (新⁠明⁠解) | 上意 | じ⁠ょ⁠＼⁠う⁠い (all four) | will (esp. of shogun); decree; emperor's wishes |
-| ご冗談 | ご⁠じ⁠ょ⁠う⁠だ⁠＼⁠ん (新⁠明⁠解 rule 92) | 冗談 | じ⁠ょ⁠う⁠だ⁠＼⁠ん (all four) | joke; jest; funny story |
-| ご承知 | ご⁠し⁠ょ⁠う⁠ち⁠￣ (三⁠省⁠堂) | 承知 | し⁠ょ⁠う⁠ち⁠￣ (all four) | knowledge; awareness / acceptance; consent; assent; agreement; compliance; acknowledgment; acknowledgement |
 | 御承知置き | ご⁠し⁠ょ⁠う⁠ち⁠お⁠き⁠￣ (三⁠省⁠堂) | — | — | 承知 (しょうち): knowledge; awareness |
 | 御所柿 | ご⁠し⁠ょ⁠＼⁠が⁠き (NHK, 新⁠明⁠解) | — | — | — |
 | 御所解き | ご⁠し⁠ょ⁠ど⁠き⁠￣ (三⁠省⁠堂) | — | — | — |
@@ -1235,7 +1257,6 @@
 | ご馳 | ご⁠＼⁠ち (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | treat; banquet; feast; entertainment; goodies / thank you (for the meal); that was a delicious meal |
 | ご注進 | ご⁠ち⁠ゅ⁠う⁠し⁠ん⁠￣ (NHK)<br>ご⁠ち⁠ゅ⁠＼⁠う⁠し⁠ん (NHK 2nd) | 注進 | ち⁠ゅ⁠う⁠し⁠ん⁠￣ (all four) | information; making a report (to a superior) |
 | ご直披 | ご⁠ち⁠ょ⁠＼⁠く⁠ひ (新⁠明⁠解) | 直披 | ち⁠ょ⁠＼⁠く⁠ひ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | personal; confidential (letter) |
-| ご都合 | ご⁠つ⁠ご⁠う⁠￣ (kezi) | 都合 | つ⁠ご⁠う⁠￣ (all four) | circumstances; condition; convenience |
 | ご亭主 | ご⁠て⁠＼⁠い⁠し⁠ゅ (NHK) | 亭主 | て⁠＼⁠い⁠し⁠ゅ (all four) | household head; master; host (e.g. of a tea gathering); innkeeper; owner (e.g. of a hotel) / husband |
 | 御灯 | ご⁠と⁠う⁠￣ (大⁠辞⁠泉) | 灯 | と⁠＼⁠う (大⁠辞⁠泉) | lighted lamp (or candle, etc.) provided as a religious offering |
 | ご同慶の至り | ご⁠ど⁠う⁠け⁠い⁠の⁠い⁠た⁠り⁠＼ (大⁠辞⁠泉) | — | — | 同慶 (どうけい): matter for mutual congratulation |
@@ -1253,12 +1274,9 @@
 | ご飯のとも | ご⁠＼⁠は⁠ん⁠の と⁠＼⁠も (三⁠省⁠堂) | — | — | — |
 | ご繁用 | ご⁠は⁠ん⁠よ⁠う⁠￣ (新⁠明⁠解) | 繁用 | は⁠ん⁠よ⁠う⁠￣ (all four) | busyness |
 | ご贔屓 | ご⁠ひ⁠＼⁠い⁠き (大⁠辞⁠泉) | 贔屓 | ひ⁠＼⁠い⁠き (all four) | favour; favor; patronage; favouritism; favoritism; partiality / favourite; favorite / patron; supporter; backer |
-| ご病気 | ご⁠び⁠ょ⁠う⁠き⁠￣ (kezi) | 病気 | び⁠ょ⁠う⁠き⁠￣ (all four) | illness (usu. excluding minor ailments, e.g. common cold); disease; sickness |
 | ご無音 | ご⁠ぶ⁠い⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 無音 | ぶ⁠い⁠ん⁠￣ (all four) | long silence; not making contact for a long time |
 | ご服 | ご⁠ふ⁠く⁠￣ (大⁠辞⁠泉) | 服 | ふ⁠く⁠＼ (all four) | clothes (esp. Western clothes); clothing; dress; costume; suit; outfit |
-| ご無事 | ご⁠ぶ⁠じ⁠￣ (新⁠明⁠解 rule 92) | 無事 | ぶ⁠じ⁠￣ (all four) | safety; security; peace; quiet / safely; without incident; successfully / good health |
 | ご不承 | ご⁠ふ⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 不承 | ふ⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | dissent; disagreement; disapproval; objection; refusal |
-| ご婦人 | ご⁠ふ⁠じ⁠ん⁠￣ (新⁠明⁠解 rule 92) | 婦人 | ふ⁠じ⁠ん⁠￣ (all four) | woman; lady; adult female *(dated)* |
 | ご不例 | ご⁠ふ⁠れ⁠い⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | 不例 | ふ⁠れ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | indisposition; sickness |
 | ご報 | ご⁠ほ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 報 | ほ⁠う⁠￣ (all four)<br>ほ⁠＼⁠う (新⁠明⁠解 2nd) | information; news; report |
 | ご報参上 | ご⁠ほ⁠う⁠￣ さ⁠ん⁠じ⁠ょ⁠う⁠￣ (新⁠明⁠解) | — | — | — |
@@ -1518,11 +1536,12 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 ## Words with ～さん, ～ちゃん and ～様
 
-90 words, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it stands beside it.
+93 words, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. The accent of the word inside it is then beside it.
 
 | Word |         Accent         | Without the ending |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
 | 皆さん<br><sub>日⁠常 237</sub><br><sub>Jiten 663</sub> | み⁠な⁠＼⁠さ⁠ん (all four) | 皆 | み⁠な⁠＼ (all four) | honorific: all; everyone; everybody |
+| 向こうさん<br><sub>日⁠常 1,022 (向⁠こ⁠う)</sub><br><sub>Jiten 530</sub> | む⁠こ⁠う⁠さ⁠ん⁠￣ (新⁠明⁠解) | 向こう | む⁠こ⁠＼⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>む⁠こ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | 向こう: opposite side; other side / over there; ahead; beyond |
 | おじさん<br><sub>also written 叔父さん, 伯父さん</sub><br><sub>日⁠常 1,271</sub><br><sub>Jiten 1,745</sub> | お⁠じ⁠さ⁠ん⁠￣ (all four) | おじ | お⁠じ⁠￣ (all four) | honorific: uncle / old man; mister |
 | 奥さん<br><sub>日⁠常 1,499</sub><br><sub>Jiten 2,185</sub> | お⁠＼⁠く⁠さ⁠ん (all four) | 奥 | お⁠＼⁠く (all four) | honorific: wife; your wife; his wife |
 | おっさん<br><sub>日⁠常 2,039</sub><br><sub>Jiten 3,831</sub> | お⁠っ⁠さ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | middle-aged man / Buddhist priest |
@@ -1534,6 +1553,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 神様<br><sub>日⁠常 2,990</sub><br><sub>Jiten 1,912</sub> | か⁠＼⁠み⁠さ⁠ま (all four) | 神 | か⁠＼⁠み (all four) | honorific: God; god; deity / ace; king; superior person |
 | 父ちゃん<br><sub>日⁠常 3,289 🚩</sub><br><sub>Jiten 11,246</sub> | と⁠＼⁠う⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | — | — | dad; daddy; papa / husband |
 | 兄さん<br><sub>日⁠常 3,589</sub><br><sub>Jiten 4,272</sub> | に⁠＼⁠い⁠さ⁠ん (all four) | — | — | honorific: older brother; elder brother / brother (as older-brother figure in friendly and or work relationship) |
+| 親父さん<br><sub>日⁠常 4,036 (親⁠父)</sub><br><sub>Jiten 2,210</sub> | お⁠や⁠じ⁠さ⁠ん⁠￣ (新⁠明⁠解) | 親父 | お⁠や⁠じ⁠￣ (all four)<br>お⁠＼⁠や⁠じ (NHK 2nd, 大⁠辞⁠泉 2nd) | 親父: one's father; one's old man; dad / middle-aged (or older) man; old man; geezer |
 | 姉さん<br><sub>日⁠常 4,364</sub><br><sub>Jiten 4,720</sub> | ね⁠＼⁠え⁠さ⁠ん (all four) | — | — | honorific: older sister; elder sister / young lady |
 | 娘さん<br><sub>日⁠常 4,985</sub><br><sub>Jiten 3,733</sub> | む⁠す⁠め⁠さ⁠ん⁠￣ (NHK) | 娘 | む⁠す⁠め⁠＼ (all four) | honorific: daughter |
 | おばさん<br><sub>also written 伯母さん, 叔母さん</sub><br><sub>日⁠常 5,018</sub><br><sub>Jiten 3,277</sub> | お⁠ば⁠さ⁠ん⁠￣ (all four) | おば | お⁠ば⁠￣ (all four) | honorific: aunt / old lady; ma'am |
@@ -1557,6 +1577,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 姉様<br><sub>日⁠常 12,408</sub><br><sub>Jiten 10,425</sub> | 🚩 あ⁠ね⁠さ⁠ま⁠￣ (大⁠辞⁠林) | 姉 | あ⁠ね⁠￣ (all four) | honorific: older sister; elder sister / young lady; young woman; girl |
 | よっちゃん<br><sub>日⁠常 12,760 🚩</sub><br><sub>Jiten 49,200</sub> | 🚩 よっちゃん (REVIEW ACCENT) | — | — | Yotchan (food company); Yocchan |
 | 奴さん<br><sub>日⁠常 13,167</sub><br><sub>Jiten 53,358</sub> | や⁠っ⁠こ⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | — | — | he; she; him / samurai's attendant (in a var. of origami) |
+| 新婚さん<br><sub>日⁠常 13,265 (新⁠婚)</sub><br><sub>Jiten 13,126</sub> | し⁠ん⁠こ⁠ん⁠さ⁠ん⁠￣ (新⁠明⁠解) | 新婚 | し⁠ん⁠こ⁠ん⁠￣ (all four) | 新婚: newly-wed; newly married |
 | 嬢ちゃん<br><sub>日⁠常 13,425</sub><br><sub>Jiten 5,211</sub> | 🚩 じ⁠ょ⁠＼⁠う⁠ち⁠ゃ⁠ん (大⁠辞⁠林) | 嬢 | じ⁠ょ⁠＼⁠う (all four) | young girl; young lady |
 | 俺様<br><sub>日⁠常 13,719</sub><br><sub>Jiten 9,297</sub> | お⁠れ⁠さ⁠ま⁠￣ (新⁠明⁠解) | 俺 | お⁠れ⁠￣ (all four) | I; me / self-centered man; egotistical man; pompous man |
 | おばはん<br><sub>日⁠常 15,203</sub><br><sub>Jiten 54,406</sub> | 🚩 おばはん (REVIEW ACCENT) | おば | お⁠ば⁠￣ (all four) | aunt / middle-aged lady |
@@ -1617,7 +1638,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 ## Other polite words
 
-222 words, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it stands beside it.
+222 words, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. The accent of the word inside it is then beside it.
 
 | Word | Accent | Meaning |
 |---|---|---|
@@ -1848,7 +1869,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 ## Polite phrases
 
-87 phrases, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it stands beside it.
+87 phrases, the most common first. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. The accent of the word inside it is then beside it.
 
 | Phrase | Accent | Main word | Accent alone | Meaning |
 |---|---|---|---|---|

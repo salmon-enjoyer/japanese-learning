@@ -6,7 +6,7 @@
 
 🔎 **Look up a word:** [あ–い](WORDS-A.md) · [う–お](WORDS-U.md) · [か–き](WORDS-KA.md) · [く–こ](WORDS-KU.md) · [さ–し](WORDS-SA.md) · [す–そ](WORDS-SU.md) · [た–ち](WORDS-TA.md) · [つ–と](WORDS-TSU.md) · [な–の](WORDS-NA.md) · [は–ひ](WORDS-HA.md) · [ふ–ほ](WORDS-FU.md) · [ま–も](WORDS-MA.md) · [や–よ](WORDS-YA.md) · [ら–ろ](WORDS-RA.md) · [わ–ん](WORDS-WA.md)
 
-173 counters, in kana order. These counters are in the sources, but **no source prints an accent for them, or for a number with them**. If the second column shows an accent, it is the one of the word said **alone**. A number with it can have another. If you find a printed accent, please tell me on Discord.
+174 counters, in kana order. These counters are in the sources, but **no source prints an accent for them, or for a number with them**. If the second column shows an accent, it is the one of the word said **alone**. A number with it can have another. If you find a printed accent, please tell me on Discord.
 
 **How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
 
@@ -21,7 +21,7 @@
 
 </details>
 
-**Jump to:** [あ row](#あ-row-7) (7) · [か row](#か-row-38) (38) · [さ row](#さ-row-39) (39) · [た row](#た-row-22) (22) · [な row](#な-row-1) (1) · [は row](#は-row-35) (35) · [ま row](#ま-row-9) (9) · [や row](#や-row-6) (6) · [ら row](#ら-row-12) (12) · [わ row](#わ-row-4) (4)
+**Jump to:** [あ row](#あ-row-7) (7) · [か row](#か-row-38) (38) · [さ row](#さ-row-39) (39) · [た row](#た-row-22) (22) · [な row](#な-row-1) (1) · [は row](#は-row-35) (35) · [ま row](#ま-row-9) (9) · [や row](#や-row-6) (6) · [ら row](#ら-row-13) (13) · [わ row](#わ-row-4) (4)
 
 ## あ row (7)
 
@@ -236,7 +236,7 @@
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-## ら row (12)
+## ら row (13)
 
 | Word | Reading |                     Meaning                     |           Listed by           |
 |---|---|---|---|
@@ -246,6 +246,7 @@
 | <a name="c0491"></a>～嶺・りょう<br><sub>Tofugu: somewhat common</sub> | りょう | counts: mountain ranges and ridges (Tofugu) | — |
 | <a name="c0864"></a>～リラ | リラ<br>the word alone: リ⁠＼⁠ラ (all four) | lira (currency of Turkey) | — |
 | <a name="c0493"></a>～鱗<br><sub>Tofugu: rare but interesting</sub> | りん | counts: fish scales; fish (Tofugu) | — |
+| <a name="c0897"></a>～リーム | リーム | ream | — |
 | <a name="c0497"></a>～嶺<br><sub>Tofugu: somewhat common</sub> | れい | counts: mountain ranges and ridges (Tofugu) | — |
 | <a name="c0499"></a>～鈴・れい | れい<br>the word alone: れ⁠＼⁠い (all four) | bell (often globular) | 三⁠省⁠堂 |
 | <a name="c0863"></a>～レム | レム<br>the word alone: レ⁠＼⁠ム (新⁠明⁠解) | rem (unit of radiation dose) | — |

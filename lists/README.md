@@ -12,8 +12,8 @@ Every entry of the guide, in kana order. The honorifics are grouped by prefix fi
 
 | List | What’s in it |
 |---|---|
-| [COUNTERS-LIST](COUNTERS-LIST.md) | 556 counters and units, and all number words |
-| [COUNTERS-NO-ACCENT](COUNTERS-NO-ACCENT.md) | 173 counters without a printed accent |
+| [COUNTERS-LIST](COUNTERS-LIST.md) | 557 counters and units, and all number words |
+| [COUNTERS-NO-ACCENT](COUNTERS-NO-ACCENT.md) | 174 counters without a printed accent |
 | [PREFIXES-LIST](PREFIXES-LIST.md) | 996 prefixes |
 | [PREFIXES-NO-ACCENT](PREFIXES-NO-ACCENT.md) | 227 prefixes without a printed accent |
 | SUFFIXES-LIST: [page 1](SUFFIXES-LIST-1.md) · [page 2](SUFFIXES-LIST-2.md) · [page 3](SUFFIXES-LIST-3.md) | 2,786 suffixes |

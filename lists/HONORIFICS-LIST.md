@@ -1521,542 +1521,597 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 | Word |         Accent         | Without the ending |     Accent alone     |                     Meaning                     |
 |---|---|---|---|---|
-| <a name="q2"></a>皆さん | み⁠な⁠＼⁠さ⁠ん (all four) | 皆 | み⁠な⁠＼ (all four) | honorific: all; everyone; everybody |
-| <a name="q5"></a>向こうさん | む⁠こ⁠う⁠さ⁠ん⁠￣ (新⁠明⁠解) | 向こう | む⁠こ⁠＼⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>む⁠こ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | 向こう: opposite side; other side / over there; ahead; beyond |
-| <a name="q7"></a>おじさん<br><sub>also written 叔父さん, 伯父さん</sub> | お⁠じ⁠さ⁠ん⁠￣ (all four) | おじ | お⁠じ⁠￣ (all four) | honorific: uncle / old man; mister |
-| <a name="q8"></a>奥さん | お⁠＼⁠く⁠さ⁠ん (all four) | 奥 | お⁠＼⁠く (all four) | honorific: wife; your wife; his wife |
-| <a name="q9"></a>おっさん | お⁠っ⁠さ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | middle-aged man / Buddhist priest |
 | <a name="q12"></a>赤ちゃん | あ⁠＼⁠か⁠ち⁠ゃ⁠ん (all four) | — | — | baby; infant |
-| <a name="q13"></a>おっちゃん | お⁠っ⁠ち⁠ゃ⁠ん⁠￣ (三⁠省⁠堂) | — | — | middle-aged man; uncle |
-| <a name="q15"></a>皆様 | み⁠な⁠＼⁠さ⁠ま (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 皆 | み⁠な⁠＼ (all four) | honorific: everyone |
-| <a name="q16"></a>ワンちゃん | ワ⁠＼⁠ン⁠ち⁠ゃ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | doggie; pooch; bow-wow |
-| <a name="q17"></a>おばちゃん<br><sub>also written 伯母ちゃん, 叔母ちゃん</sub> | お⁠ば⁠ち⁠ゃ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | おば | お⁠ば⁠￣ (all four) | auntie; older woman |
-| <a name="q18"></a>神様 | か⁠＼⁠み⁠さ⁠ま (all four) | 神 | か⁠＼⁠み (all four) | honorific: God; god; deity / ace; king; superior person |
-| <a name="q19"></a>父ちゃん | と⁠＼⁠う⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | — | — | dad; daddy; papa / husband |
-| <a name="q20"></a>兄さん | に⁠＼⁠い⁠さ⁠ん (all four) | — | — | honorific: older brother; elder brother / brother (as older-brother figure in friendly and or work relationship) |
-| <a name="q22"></a>親父さん | お⁠や⁠じ⁠さ⁠ん⁠￣ (新⁠明⁠解) | 親父 | お⁠や⁠じ⁠￣ (all four)<br>お⁠＼⁠や⁠じ (NHK 2nd, 大⁠辞⁠泉 2nd) | 親父: one's father; one's old man; dad / middle-aged (or older) man; old man; geezer |
-| <a name="q24"></a>姉さん | ね⁠＼⁠え⁠さ⁠ん (all four) | — | — | honorific: older sister; elder sister / young lady |
-| <a name="q27"></a>娘さん | む⁠す⁠め⁠さ⁠ん⁠￣ (NHK) | 娘 | む⁠す⁠め⁠＼ (all four) | honorific: daughter |
-| <a name="q28"></a>おばさん<br><sub>also written 伯母さん, 叔母さん</sub> | お⁠ば⁠さ⁠ん⁠￣ (all four) | おば | お⁠ば⁠￣ (all four) | honorific: aunt / old lady; ma'am |
-| <a name="q31"></a>奥様 | お⁠＼⁠く⁠さ⁠ま (all four) | 奥 | お⁠＼⁠く (all four) | polite: wife; your wife; his wife |
-| <a name="q32"></a>親御さん | お⁠や⁠ご⁠さ⁠ん⁠￣ (三⁠省⁠堂) | 親御 | お⁠や⁠ご⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: (another's) parents |
-| <a name="q33"></a>母ちゃん | か⁠＼⁠あ⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | — | — | mum; mom; mummy / wifey; dear; missus |
-| <a name="q34"></a>兄ちゃん | に⁠＼⁠い⁠ち⁠ゃ⁠ん (新⁠明⁠解) | — | — | (one's) older brother / young man; sonny; lad |
-| <a name="q35"></a>妹さん | 🚩 いもうとさん (REVIEW ACCENT) | 妹 | い⁠も⁠う⁠と⁠＼ (all four) | honorific: younger sister |
-| <a name="q36"></a>おじちゃん<br><sub>also written 叔父ちゃん, 伯父ちゃん</sub> | お⁠じ⁠ち⁠ゃ⁠ん⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | おじ | お⁠じ⁠￣ (all four) | middle-aged man; uncle |
-| <a name="q37"></a>ばあちゃん<br><sub>also written 婆ちゃん</sub> | 🚩 ばあちゃん (REVIEW ACCENT) | — | — | granny; grandma; gran / old lady; old woman |
-| <a name="q38"></a>息子さん | 🚩 むすこさん (REVIEW ACCENT) | 息子 | む⁠す⁠こ⁠￣ (all four) | honorific: son |
-| <a name="q39"></a>大家さん | 🚩 おおやさん (REVIEW ACCENT) | 大家 | お⁠＼⁠お⁠や (all four) | honorific: landlord; landlady |
-| <a name="q40"></a>王様 | お⁠う⁠さ⁠ま⁠￣ (all four) | 王 | お⁠＼⁠う (all four) | honorific: king |
-| <a name="q41"></a>父さん | と⁠＼⁠う⁠さ⁠ん (all four) | — | — | father; dad; papa |
-| <a name="q42"></a>嫁さん | 🚩 よめさん (REVIEW ACCENT) | 嫁 | よ⁠め⁠￣ (all four) | wife |
-| <a name="q44"></a>姉ちゃん | ね⁠＼⁠え⁠ち⁠ゃ⁠ん (新⁠明⁠解) | — | — | (one's) older sister; (one's) elder sister / girl |
-| <a name="q46"></a>貴様 | き⁠さ⁠ま⁠￣ (all four) | — | — | you; you bastard; you son of a bitch |
-| <a name="q47"></a>じいさん<br><sub>also written 爺さん</sub> | じ⁠＼⁠い⁠さ⁠ん (NHK, 三⁠省⁠堂) | じい | じ⁠＼⁠い (all four) | grandfather / male senior-citizen |
-| <a name="q48"></a>母さん | か⁠＼⁠あ⁠さ⁠ん (all four) | — | — | mother / wife |
-| <a name="q49"></a>じいちゃん<br><sub>also written 爺ちゃん, 祖父ちゃん</sub> | 🚩 じいちゃん (REVIEW ACCENT) | じい | じ⁠＼⁠い (all four) | grandfather / male senior-citizen |
-| <a name="q50"></a>姉様 | 🚩 あ⁠ね⁠さ⁠ま⁠￣ (大⁠辞⁠林) | 姉 | あ⁠ね⁠￣ (all four) | honorific: older sister; elder sister / young lady; young woman; girl |
-| <a name="q52"></a>よっちゃん | 🚩 よっちゃん (REVIEW ACCENT) | — | — | Yotchan (food company); Yocchan |
-| <a name="q53"></a>奴さん | や⁠っ⁠こ⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | — | — | he; she; him / samurai's attendant (in a var. of origami) |
-| <a name="q54"></a>新婚さん | し⁠ん⁠こ⁠ん⁠さ⁠ん⁠￣ (新⁠明⁠解) | 新婚 | し⁠ん⁠こ⁠ん⁠￣ (all four) | 新婚: newly-wed; newly married |
-| <a name="q55"></a>嬢ちゃん | じ⁠ょ⁠＼⁠う⁠ち⁠ゃ⁠ん (新⁠選⁠国⁠語) | 嬢 | じ⁠ょ⁠＼⁠う (all four) | young girl; young lady |
-| <a name="q56"></a>俺様 | お⁠れ⁠さ⁠ま⁠￣ (新⁠明⁠解) | 俺 | お⁠れ⁠￣ (all four) | I; me / self-centered man; egotistical man; pompous man |
-| <a name="q58"></a>おばはん | 🚩 おばはん (REVIEW ACCENT) | おば | お⁠ば⁠￣ (all four) | aunt / middle-aged lady |
-| <a name="q62"></a>おいちゃん | 🚩 おいちゃん (REVIEW ACCENT) | — | — | middle-aged man; uncle |
-| <a name="q64"></a>マスオさん | マ⁠ス⁠オ⁠さ⁠ん⁠￣ (三⁠省⁠堂) | — | — | husband who lives in his wife's family home without taking her surname |
-| <a name="q65"></a>偉いさん | え⁠ら⁠い⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>え⁠ら⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | 偉い | え⁠ら⁠＼⁠い (all four) | big shot; higher-ups |
-| <a name="q67"></a>王子様 | 🚩 おうじさま (REVIEW ACCENT) | 王子 | お⁠＼⁠う⁠じ (all four) | honorific: prince |
-| <a name="q68"></a>女王様 | 🚩 じょおうさま (REVIEW ACCENT) | 女王 | じ⁠ょ⁠お⁠＼⁠う (all four) | honorific: Her Majesty the Queen / mistress (in S&M); dominatrix |
-| <a name="q71"></a>ばあさん<br><sub>also written 婆さん, 祖母さん</sub> | ば⁠＼⁠あ⁠さ⁠ん (三⁠省⁠堂) | — | — | grandmother / old woman; female senior citizen |
-| <a name="q73"></a>どちら様 | ど⁠＼⁠ち⁠ら⁠さ⁠ま (NHK) | どちら | ど⁠＼⁠ち⁠ら (all four) | honorific: who |
-| <a name="q75"></a>坊ちゃん | ぼ⁠＼⁠っ⁠ち⁠ゃ⁠ん (all four) | — | — | honorific: (another's) son; boy; young master / green young man from a well-to-do family |
-| <a name="q76"></a>何様 | な⁠に⁠さ⁠ま⁠￣ (all four)<br>な⁠＼⁠に⁠さ⁠ま (新⁠明⁠解 2nd) | 何 | な⁠＼⁠に (all four) | person of importance; a someone / absolutely; certainly; to be sure |
-| <a name="q78"></a>人様 | ひ⁠と⁠＼⁠さ⁠ま (all four) | 人 | ひ⁠と⁠￣ (all four) | honorific: other people; others |
-| <a name="q79"></a>弟さん | 🚩 おとうとさん (REVIEW ACCENT) | 弟 | お⁠と⁠う⁠と⁠＼ (all four) | honorific: younger brother |
-| <a name="q82"></a>旦那様 | だ⁠ん⁠な⁠さ⁠＼⁠ま (NHK, 新⁠明⁠解)<br>だ⁠ん⁠な⁠さ⁠ま⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | 旦那 | だ⁠ん⁠な⁠￣ (all four) | honorific: husband / master (of a house, shop, etc.) |
-| <a name="q84"></a>兄様 | 🚩 あにさま (REVIEW ACCENT) | 兄 | あ⁠＼⁠に (all four) | honorific: elder brother; older brother / polite: another's elder brother / polite: older man of higher status |
-| <a name="q85"></a>姫様 | ひ⁠＼⁠め⁠さ⁠ま (新⁠明⁠解 rule 94) | 姫 | ひ⁠＼⁠め (all four) | princess; daughter of a nobleman |
-| <a name="q90"></a>誰かさん | だ⁠＼⁠れ⁠か⁠さ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | 誰か | だ⁠＼⁠れ⁠か (三⁠省⁠堂, 新⁠明⁠解) | a certain someone; you-know-who |
 | <a name="q96"></a>あなた様 | あ⁠な⁠＼⁠た⁠さ⁠ま (NHK, 新⁠明⁠解) | あなた | あ⁠な⁠＼⁠た (all four) | honorific: you (singular) |
-| ママさん | マ⁠＼⁠マ⁠さ⁠ん (三⁠省⁠堂) | ママ | マ⁠＼⁠マ (all four) | female proprietress (of a bar, etc.) / mother; housewife |
-| ぼっちゃま<br><sub>also written 坊ちゃま</sub> | ぼ⁠＼⁠っ⁠ち⁠ゃ⁠ま (新⁠明⁠解) | — | — | honorific: (another's) son; boy; young master / green young man from a well-to-do family |
-| うんちゃん<br><sub>also written 運ちゃん</sub> | う⁠＼⁠ん⁠ち⁠ゃ⁠ん (三⁠省⁠堂) | — | — | driver; chauffeur |
-| 殿様 | と⁠の⁠さ⁠ま⁠￣ (all four) | 殿 | と⁠＼⁠の (all four) | honorific: nobleman; dignitary; lord / man brought up away from the world |
+| <a name="q84"></a>兄様 | 🚩 あにさま (REVIEW ACCENT) | 兄 | あ⁠＼⁠に (all four) | honorific: elder brother; older brother / polite: another's elder brother / polite: older man of higher status |
+| <a name="q50"></a>姉様 | 🚩 あ⁠ね⁠さ⁠ま⁠￣ (大⁠辞⁠林) | 姉 | あ⁠ね⁠￣ (all four) | honorific: older sister; elder sister / young lady; young woman; girl |
 | あまちゃん<br><sub>also written 甘ちゃん</sub> | あ⁠ま⁠ち⁠ゃ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | softy; pushover; wishy-washy person |
-| カミさん<br><sub>also written 上さん</sub> | カ⁠ミ⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | — | (one's) wife / (someone's) wife |
-| 坊さん | ぼ⁠う⁠さ⁠ん⁠￣ (all four) | 坊 | ぼ⁠＼⁠う (all four) | honorific: Buddhist priest; monk / boy |
-| 仏様 | ほ⁠と⁠け⁠さ⁠ま⁠＼ (NHK)<br>ほ⁠と⁠け⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉) | 仏 | ほ⁠と⁠け⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ほ⁠と⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: (a) Buddha / deceased person |
-| かわいこちゃん<br><sub>also written かわい子ちゃん</sub> | か⁠わ⁠い⁠＼⁠こ⁠ち⁠ゃ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | cutie; sweetie |
-| 上様 | う⁠＼⁠え⁠さ⁠ま (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 by use)<br>う⁠え⁠＼⁠さ⁠ま (NHK by use, 新⁠明⁠解 by use) | 上 | う⁠え⁠￣ (all four) | emperor; shogun / honored person (honoured) |
-| 若様 | わ⁠＼⁠か⁠さ⁠ま (all four) | 若 | わ⁠＼⁠か (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: young master; son of a high-ranking person |
-| 母様 | か⁠＼⁠あ⁠さ⁠ま (大⁠辞⁠泉) | — | — | honorific: mother |
-| にいさま・兄様 | 🚩 に⁠＼⁠い⁠さ⁠ま (大⁠辞⁠林) | — | — | honorific: older brother |
-| ひいおじいさん<br><sub>also written 曾おじいさん, 曽お祖父さん</sub> | ひ⁠い⁠お⁠じ⁠＼⁠い⁠さ⁠ん (新⁠明⁠解)<br>ひ⁠＼⁠い お⁠じ⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | — | — | great-grandfather |
-| 観音様 | か⁠ん⁠の⁠ん⁠さ⁠ま⁠＼ (NHK, 新⁠明⁠解 2nd)<br>か⁠ん⁠の⁠ん⁠さ⁠＼⁠ま (NHK 2nd, 新⁠明⁠解) | 観音 | か⁠ん⁠の⁠ん⁠￣ (all four) | Avalokiteshvara (Bodhisattva); Avalokitesvara; Kannon / clitoris |
-| 先様 | さ⁠き⁠さ⁠ま⁠￣ (all four) | 先 | さ⁠き⁠￣ (all four) | the other party |
-| やーさん | や⁠ー⁠さ⁠ん⁠￣ (三⁠省⁠堂) | — | — | yakuza; gangster |
-| こいさん | こ⁠い⁠＼⁠さ⁠ん (新⁠明⁠解)<br>こ⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | — | — | honorific: youngest daughter (of a good family) |
-| 不思議ちゃん | ふ⁠し⁠ぎ⁠ち⁠ゃ⁠ん⁠￣ (大⁠辞⁠泉) | 不思議 | ふ⁠し⁠ぎ⁠￣ (all four) | eccentric young person (esp. girl) |
-| 皆々様 | み⁠な⁠み⁠な⁠＼⁠さ⁠ま (三⁠省⁠堂, 新⁠明⁠解)<br>み⁠な⁠＼⁠み⁠な⁠さ⁠ま (新⁠明⁠解 2nd) | 皆々 | み⁠な⁠＼⁠み⁠な (NHK, 三⁠省⁠堂) | Ladies and Gentlemen!; all of you; everyone |
-| よそ様 | よ⁠そ⁠＼⁠さ⁠ま (NHK) | よそ | よ⁠そ⁠＼ (all four)<br>よ⁠＼⁠そ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | polite: outsiders; another person; other people |
-| 若奥様 | わ⁠か⁠お⁠＼⁠く⁠さ⁠ま (新⁠明⁠解) | — | — | young wife; young married woman |
-| 宮様 | み⁠や⁠さ⁠ま⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 宮 | み⁠や⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>み⁠や⁠＼ (大⁠辞⁠泉) | prince; princess |
-| 一見さん | い⁠ち⁠げ⁠ん⁠さ⁠ん⁠￣ (新⁠明⁠解) | 一見 | い⁠ち⁠げ⁠ん⁠￣ (all four) | first-time customer (of an inn or a restaurant) |
-| 大奥様 | お⁠お⁠お⁠＼⁠く⁠さ⁠ま (三⁠省⁠堂, 新⁠明⁠解) | — | — | lady of the house |
-| 雷様 | か⁠み⁠な⁠り⁠さ⁠＼⁠ま (新⁠明⁠解)<br>か⁠み⁠な⁠り⁠さ⁠ま⁠＼ (新⁠明⁠解 2nd) | 雷 | か⁠み⁠な⁠＼⁠り (all four)<br>か⁠み⁠な⁠り⁠＼ (NHK 2nd, 新⁠明⁠解 2nd)<br>か⁠み⁠な⁠り⁠￣ (新⁠明⁠解 3rd) | honorific: thunder; god of thunder |
-| 午前様 | ご⁠ぜ⁠ん⁠さ⁠＼⁠ま (三⁠省⁠堂, 新⁠明⁠解) | 午前 | ご⁠＼⁠ぜ⁠ん (all four) | coming home after midnight |
 | 生き神様 | い⁠き⁠が⁠＼⁠み⁠さ⁠ま (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 生き神 | い⁠き⁠が⁠＼⁠み (大⁠辞⁠泉) | living god; saintly person |
-| 内裏様 | だ⁠い⁠り⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>だ⁠い⁠り⁠さ⁠ま⁠＼ (NHK) | 内裏 | だ⁠＼⁠い⁠り (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>だ⁠い⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: imperial palace / polite: festival dolls representing the emperor and the empress |
-| ひいおばあさん<br><sub>also written 曾おばあさん, 曽お祖母さん</sub> | ひ⁠い⁠お⁠ば⁠＼⁠あ⁠さ⁠ん (新⁠明⁠解)<br>ひ⁠＼⁠い お⁠ば⁠＼⁠あ⁠さ⁠ん (新⁠明⁠解 2nd) | — | — | great-grandmother |
-| はばかりさま<br><sub>also written 憚り様</sub> | は⁠ば⁠か⁠り⁠さ⁠ま⁠￣ (all four) | はばかり | は⁠ば⁠か⁠り⁠￣ (all four) | thank you for your trouble; unfortunately ... |
-| 今日様 | こ⁠＼⁠ん⁠に⁠ち⁠さ⁠ま (三⁠省⁠堂, 新⁠明⁠解) | 今日 | こ⁠＼⁠ん⁠に⁠ち (all four) | sun god |
-| ののさま | の⁠＼⁠の⁠さ⁠ま (大⁠辞⁠泉) | — | — | honorific: God; Buddha; sun |
+| 一見さん | い⁠ち⁠げ⁠ん⁠さ⁠ん⁠￣ (新⁠明⁠解) | 一見 | い⁠ち⁠げ⁠ん⁠￣ (all four) | first-time customer (of an inn or a restaurant) |
+| <a name="q35"></a>妹さん | 🚩 いもうとさん (REVIEW ACCENT) | 妹 | い⁠も⁠う⁠と⁠＼ (all four) | honorific: younger sister |
+| 上様 | う⁠＼⁠え⁠さ⁠ま (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 by use)<br>う⁠え⁠＼⁠さ⁠ま (NHK by use, 新⁠明⁠解 by use) | 上 | う⁠え⁠￣ (all four) | emperor; shogun / honored person (honoured) |
+| うんちゃん<br><sub>also written 運ちゃん</sub> | う⁠＼⁠ん⁠ち⁠ゃ⁠ん (三⁠省⁠堂) | — | — | driver; chauffeur |
+| <a name="q65"></a>偉いさん | え⁠ら⁠い⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>え⁠ら⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | 偉い | え⁠ら⁠＼⁠い (all four) | big shot; higher-ups |
+| <a name="q62"></a>おいちゃん | 🚩 おいちゃん (REVIEW ACCENT) | — | — | middle-aged man; uncle |
+| <a name="q40"></a>王様 | お⁠う⁠さ⁠ま⁠￣ (all four) | 王 | お⁠＼⁠う (all four) | honorific: king |
+| <a name="q67"></a>王子様 | 🚩 おうじさま (REVIEW ACCENT) | 王子 | お⁠＼⁠う⁠じ (all four) | honorific: prince |
+| 大奥様 | お⁠お⁠お⁠＼⁠く⁠さ⁠ま (三⁠省⁠堂, 新⁠明⁠解) | — | — | lady of the house |
+| <a name="q39"></a>大家さん | 🚩 おおやさん (REVIEW ACCENT) | 大家 | お⁠＼⁠お⁠や (all four) | honorific: landlord; landlady |
+| <a name="q31"></a>奥様 | お⁠＼⁠く⁠さ⁠ま (all four) | 奥 | お⁠＼⁠く (all four) | polite: wife; your wife; his wife |
+| <a name="q8"></a>奥さん | お⁠＼⁠く⁠さ⁠ん (all four) | 奥 | お⁠＼⁠く (all four) | honorific: wife; your wife; his wife |
+| <a name="q7"></a>おじさん<br><sub>also written 叔父さん, 伯父さん</sub> | お⁠じ⁠さ⁠ん⁠￣ (all four) | おじ | お⁠じ⁠￣ (all four) | honorific: uncle / old man; mister |
+| <a name="q36"></a>おじちゃん<br><sub>also written 叔父ちゃん, 伯父ちゃん</sub> | お⁠じ⁠ち⁠ゃ⁠ん⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | おじ | お⁠じ⁠￣ (all four) | middle-aged man; uncle |
+| <a name="q9"></a>おっさん | お⁠っ⁠さ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | middle-aged man / Buddhist priest |
+| <a name="q13"></a>おっちゃん | お⁠っ⁠ち⁠ゃ⁠ん⁠￣ (三⁠省⁠堂) | — | — | middle-aged man; uncle |
+| <a name="q79"></a>弟さん | 🚩 おとうとさん (REVIEW ACCENT) | 弟 | お⁠と⁠う⁠と⁠＼ (all four) | honorific: younger brother |
+| <a name="q28"></a>おばさん<br><sub>also written 伯母さん, 叔母さん</sub> | お⁠ば⁠さ⁠ん⁠￣ (all four) | おば | お⁠ば⁠￣ (all four) | honorific: aunt / old lady; ma'am |
+| <a name="q17"></a>おばちゃん<br><sub>also written 伯母ちゃん, 叔母ちゃん</sub> | お⁠ば⁠ち⁠ゃ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | おば | お⁠ば⁠￣ (all four) | auntie; older woman |
+| <a name="q58"></a>おばはん | 🚩 おばはん (REVIEW ACCENT) | おば | お⁠ば⁠￣ (all four) | aunt / middle-aged lady |
+| <a name="q32"></a>親御さん | お⁠や⁠ご⁠さ⁠ん⁠￣ (三⁠省⁠堂) | 親御 | お⁠や⁠ご⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: (another's) parents |
+| <a name="q22"></a>親父さん | お⁠や⁠じ⁠さ⁠ん⁠￣ (新⁠明⁠解) | 親父 | お⁠や⁠じ⁠￣ (all four)<br>お⁠＼⁠や⁠じ (NHK 2nd, 大⁠辞⁠泉 2nd) | 親父: one's father; one's old man; dad / middle-aged (or older) man; old man; geezer |
+| <a name="q56"></a>俺様 | お⁠れ⁠さ⁠ま⁠￣ (新⁠明⁠解) | 俺 | お⁠れ⁠￣ (all four) | I; me / self-centered man; egotistical man; pompous man |
+| 母様 | か⁠＼⁠あ⁠さ⁠ま (大⁠辞⁠泉) | — | — | honorific: mother |
+| <a name="q48"></a>母さん | か⁠＼⁠あ⁠さ⁠ん (all four) | — | — | mother / wife |
+| <a name="q33"></a>母ちゃん | か⁠＼⁠あ⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | — | — | mum; mom; mummy / wifey; dear; missus |
+| <a name="q18"></a>神様 | か⁠＼⁠み⁠さ⁠ま (all four) | 神 | か⁠＼⁠み (all four) | honorific: God; god; deity / ace; king; superior person |
+| カミさん<br><sub>also written 上さん</sub> | カ⁠ミ⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | — | (one's) wife / (someone's) wife |
+| 雷様 | か⁠み⁠な⁠り⁠さ⁠＼⁠ま (新⁠明⁠解)<br>か⁠み⁠な⁠り⁠さ⁠ま⁠＼ (新⁠明⁠解 2nd) | 雷 | か⁠み⁠な⁠＼⁠り (all four)<br>か⁠み⁠な⁠り⁠＼ (NHK 2nd, 新⁠明⁠解 2nd)<br>か⁠み⁠な⁠り⁠￣ (新⁠明⁠解 3rd) | honorific: thunder; god of thunder |
+| かわいこちゃん<br><sub>also written かわい子ちゃん</sub> | か⁠わ⁠い⁠＼⁠こ⁠ち⁠ゃ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | cutie; sweetie |
+| 観音様 | か⁠ん⁠の⁠ん⁠さ⁠ま⁠＼ (NHK, 新⁠明⁠解 2nd)<br>か⁠ん⁠の⁠ん⁠さ⁠＼⁠ま (NHK 2nd, 新⁠明⁠解) | 観音 | か⁠ん⁠の⁠ん⁠￣ (all four) | Avalokiteshvara (Bodhisattva); Avalokitesvara; Kannon / clitoris |
+| <a name="q46"></a>貴様 | き⁠さ⁠ま⁠￣ (all four) | — | — | you; you bastard; you son of a bitch |
 | 禁裏様 | き⁠ん⁠り⁠さ⁠＼⁠ま (新⁠明⁠解)<br>き⁠＼⁠ん⁠り⁠さ⁠ま (新⁠明⁠解 2nd) | 禁裏 | き⁠＼⁠ん⁠り (all four) | the emperor |
+| こいさん | こ⁠い⁠＼⁠さ⁠ん (新⁠明⁠解)<br>こ⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | — | — | honorific: youngest daughter (of a good family) |
+| 午前様 | ご⁠ぜ⁠ん⁠さ⁠＼⁠ま (三⁠省⁠堂, 新⁠明⁠解) | 午前 | ご⁠＼⁠ぜ⁠ん (all four) | coming home after midnight |
 | ごろごろ様 | ご⁠ろ⁠ご⁠ろ⁠さ⁠ま⁠＼ (NHK)<br>ご⁠ろ⁠ご⁠ろ⁠さ⁠＼⁠ま (NHK 2nd) | ごろごろ | ご⁠ろ⁠ご⁠ろ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | thunder |
+| 今日様 | こ⁠＼⁠ん⁠に⁠ち⁠さ⁠ま (三⁠省⁠堂, 新⁠明⁠解) | 今日 | こ⁠＼⁠ん⁠に⁠ち (all four) | sun god |
+| 先様 | さ⁠き⁠さ⁠ま⁠￣ (all four) | 先 | さ⁠き⁠￣ (all four) | the other party |
+| <a name="q47"></a>じいさん<br><sub>also written 爺さん</sub> | じ⁠＼⁠い⁠さ⁠ん (NHK, 三⁠省⁠堂) | じい | じ⁠＼⁠い (all four) | grandfather / male senior-citizen |
+| <a name="q49"></a>じいちゃん<br><sub>also written 爺ちゃん, 祖父ちゃん</sub> | 🚩 じいちゃん (REVIEW ACCENT) | じい | じ⁠＼⁠い (all four) | grandfather / male senior-citizen |
+| <a name="q55"></a>嬢ちゃん | じ⁠ょ⁠＼⁠う⁠ち⁠ゃ⁠ん (新⁠選⁠国⁠語) | 嬢 | じ⁠ょ⁠＼⁠う (all four) | young girl; young lady |
+| <a name="q68"></a>女王様 | 🚩 じょおうさま (REVIEW ACCENT) | 女王 | じ⁠ょ⁠お⁠＼⁠う (all four) | honorific: Her Majesty the Queen / mistress (in S&M); dominatrix |
+| <a name="q54"></a>新婚さん | し⁠ん⁠こ⁠ん⁠さ⁠ん⁠￣ (新⁠明⁠解) | 新婚 | し⁠ん⁠こ⁠ん⁠￣ (all four) | 新婚: newly-wed; newly married |
+| 内裏様 | だ⁠い⁠り⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>だ⁠い⁠り⁠さ⁠ま⁠＼ (NHK) | 内裏 | だ⁠＼⁠い⁠り (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>だ⁠い⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: imperial palace / polite: festival dolls representing the emperor and the empress |
+| <a name="q90"></a>誰かさん | だ⁠＼⁠れ⁠か⁠さ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | 誰か | だ⁠＼⁠れ⁠か (三⁠省⁠堂, 新⁠明⁠解) | a certain someone; you-know-who |
+| <a name="q82"></a>旦那様 | だ⁠ん⁠な⁠さ⁠＼⁠ま (NHK, 新⁠明⁠解)<br>だ⁠ん⁠な⁠さ⁠ま⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | 旦那 | だ⁠ん⁠な⁠￣ (all four) | honorific: husband / master (of a house, shop, etc.) |
+| <a name="q41"></a>父さん | と⁠＼⁠う⁠さ⁠ん (all four) | — | — | father; dad; papa |
 | とうさん・嬢さん | と⁠＼⁠う⁠さ⁠ん (大⁠辞⁠泉, 新⁠明⁠解) | — | — | honorific: daughter (of a good family) |
+| <a name="q19"></a>父ちゃん | と⁠＼⁠う⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | — | — | dad; daddy; papa / husband |
+| <a name="q73"></a>どちら様 | ど⁠＼⁠ち⁠ら⁠さ⁠ま (NHK) | どちら | ど⁠＼⁠ち⁠ら (all four) | honorific: who |
+| 殿様 | と⁠の⁠さ⁠ま⁠￣ (all four) | 殿 | と⁠＼⁠の (all four) | honorific: nobleman; dignitary; lord / man brought up away from the world |
+| <a name="q76"></a>何様 | な⁠に⁠さ⁠ま⁠￣ (all four)<br>な⁠＼⁠に⁠さ⁠ま (新⁠明⁠解 2nd) | 何 | な⁠＼⁠に (all four) | person of importance; a someone / absolutely; certainly; to be sure |
+| にいさま・兄様 | 🚩 に⁠＼⁠い⁠さ⁠ま (大⁠辞⁠林) | — | — | honorific: older brother |
+| <a name="q20"></a>兄さん | に⁠＼⁠い⁠さ⁠ん (all four) | — | — | honorific: older brother; elder brother / brother (as older-brother figure in friendly and or work relationship) |
+| <a name="q34"></a>兄ちゃん | に⁠＼⁠い⁠ち⁠ゃ⁠ん (新⁠明⁠解) | — | — | (one's) older brother / young man; sonny; lad |
+| <a name="q24"></a>姉さん | ね⁠＼⁠え⁠さ⁠ん (all four) | — | — | honorific: older sister; elder sister / young lady |
+| <a name="q44"></a>姉ちゃん | ね⁠＼⁠え⁠ち⁠ゃ⁠ん (新⁠明⁠解) | — | — | (one's) older sister; (one's) elder sister / girl |
+| ののさま | の⁠＼⁠の⁠さ⁠ま (大⁠辞⁠泉) | — | — | honorific: God; Buddha; sun |
+| <a name="q71"></a>ばあさん<br><sub>also written 婆さん, 祖母さん</sub> | ば⁠＼⁠あ⁠さ⁠ん (三⁠省⁠堂) | — | — | grandmother / old woman; female senior citizen |
+| <a name="q37"></a>ばあちゃん<br><sub>also written 婆ちゃん</sub> | 🚩 ばあちゃん (REVIEW ACCENT) | — | — | granny; grandma; gran / old lady; old woman |
+| はばかりさま<br><sub>also written 憚り様</sub> | は⁠ば⁠か⁠り⁠さ⁠ま⁠￣ (all four) | はばかり | は⁠ば⁠か⁠り⁠￣ (all four) | thank you for your trouble; unfortunately ... |
+| ひいおじいさん<br><sub>also written 曾おじいさん, 曽お祖父さん</sub> | ひ⁠い⁠お⁠じ⁠＼⁠い⁠さ⁠ん (新⁠明⁠解)<br>ひ⁠＼⁠い お⁠じ⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | — | — | great-grandfather |
+| ひいおばあさん<br><sub>also written 曾おばあさん, 曽お祖母さん</sub> | ひ⁠い⁠お⁠ば⁠＼⁠あ⁠さ⁠ん (新⁠明⁠解)<br>ひ⁠＼⁠い お⁠ば⁠＼⁠あ⁠さ⁠ん (新⁠明⁠解 2nd) | — | — | great-grandmother |
+| <a name="q78"></a>人様 | ひ⁠と⁠＼⁠さ⁠ま (all four) | 人 | ひ⁠と⁠￣ (all four) | honorific: other people; others |
+| <a name="q85"></a>姫様 | ひ⁠＼⁠め⁠さ⁠ま (新⁠明⁠解 rule 94) | 姫 | ひ⁠＼⁠め (all four) | princess; daughter of a nobleman |
+| 不思議ちゃん | ふ⁠し⁠ぎ⁠ち⁠ゃ⁠ん⁠￣ (大⁠辞⁠泉) | 不思議 | ふ⁠し⁠ぎ⁠￣ (all four) | eccentric young person (esp. girl) |
+| 坊さん | ぼ⁠う⁠さ⁠ん⁠￣ (all four) | 坊 | ぼ⁠＼⁠う (all four) | honorific: Buddhist priest; monk / boy |
+| ぼっちゃま<br><sub>also written 坊ちゃま</sub> | ぼ⁠＼⁠っ⁠ち⁠ゃ⁠ま (新⁠明⁠解) | — | — | honorific: (another's) son; boy; young master / green young man from a well-to-do family |
+| <a name="q75"></a>坊ちゃん | ぼ⁠＼⁠っ⁠ち⁠ゃ⁠ん (all four) | — | — | honorific: (another's) son; boy; young master / green young man from a well-to-do family |
+| 仏様 | ほ⁠と⁠け⁠さ⁠ま⁠＼ (NHK)<br>ほ⁠と⁠け⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉) | 仏 | ほ⁠と⁠け⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ほ⁠と⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: (a) Buddha / deceased person |
+| <a name="q64"></a>マスオさん | マ⁠ス⁠オ⁠さ⁠ん⁠￣ (三⁠省⁠堂) | — | — | husband who lives in his wife's family home without taking her surname |
+| ママさん | マ⁠＼⁠マ⁠さ⁠ん (三⁠省⁠堂) | ママ | マ⁠＼⁠マ (all four) | female proprietress (of a bar, etc.) / mother; housewife |
+| <a name="q15"></a>皆様 | み⁠な⁠＼⁠さ⁠ま (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 皆 | み⁠な⁠＼ (all four) | honorific: everyone |
+| <a name="q2"></a>皆さん | み⁠な⁠＼⁠さ⁠ん (all four) | 皆 | み⁠な⁠＼ (all four) | honorific: all; everyone; everybody |
+| 皆々様 | み⁠な⁠み⁠な⁠＼⁠さ⁠ま (三⁠省⁠堂, 新⁠明⁠解)<br>み⁠な⁠＼⁠み⁠な⁠さ⁠ま (新⁠明⁠解 2nd) | 皆々 | み⁠な⁠＼⁠み⁠な (NHK, 三⁠省⁠堂) | Ladies and Gentlemen!; all of you; everyone |
+| 宮様 | み⁠や⁠さ⁠ま⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 宮 | み⁠や⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>み⁠や⁠＼ (大⁠辞⁠泉) | prince; princess |
+| <a name="q5"></a>向こうさん | む⁠こ⁠う⁠さ⁠ん⁠￣ (新⁠明⁠解) | 向こう | む⁠こ⁠＼⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>む⁠こ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | 向こう: opposite side; other side / over there; ahead; beyond |
+| <a name="q38"></a>息子さん | 🚩 むすこさん (REVIEW ACCENT) | 息子 | む⁠す⁠こ⁠￣ (all four) | honorific: son |
+| <a name="q27"></a>娘さん | む⁠す⁠め⁠さ⁠ん⁠￣ (NHK) | 娘 | む⁠す⁠め⁠＼ (all four) | honorific: daughter |
+| <a name="q53"></a>奴さん | や⁠っ⁠こ⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | — | — | he; she; him / samurai's attendant (in a var. of origami) |
+| やーさん | や⁠ー⁠さ⁠ん⁠￣ (三⁠省⁠堂) | — | — | yakuza; gangster |
+| よそ様 | よ⁠そ⁠＼⁠さ⁠ま (NHK) | よそ | よ⁠そ⁠＼ (all four)<br>よ⁠＼⁠そ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | polite: outsiders; another person; other people |
+| <a name="q52"></a>よっちゃん | 🚩 よっちゃん (REVIEW ACCENT) | — | — | Yotchan (food company); Yocchan |
+| <a name="q42"></a>嫁さん | 🚩 よめさん (REVIEW ACCENT) | 嫁 | よ⁠め⁠￣ (all four) | wife |
+| 若奥様 | わ⁠か⁠お⁠＼⁠く⁠さ⁠ま (新⁠明⁠解) | — | — | young wife; young married woman |
+| 若様 | わ⁠＼⁠か⁠さ⁠ま (all four) | 若 | わ⁠＼⁠か (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: young master; son of a high-ranking person |
+| <a name="q16"></a>ワンちゃん | ワ⁠＼⁠ン⁠ち⁠ゃ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | doggie; pooch; bow-wow |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
 ## Other polite words
 
-434 words. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it is shown next to it.
+489 words. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it is shown next to it.
 
 | Word | Accent | Meaning |
 |---|---|---|
-| <a name="q1"></a>こちら | こ⁠ち⁠ら⁠￣ (all four) | polite (三⁠省⁠堂): this way; this direction / here / this (one) / I; me; we |
-| <a name="q3"></a>かた・方 | か⁠た⁠＼ (all four) | direction; way / honorific: person; lady; gentleman |
-| <a name="q4"></a>先生 | せ⁠ん⁠せ⁠＼⁠い (all four) | teacher; instructor; master / honorific: sensei |
-| <a name="q6"></a>檀那 | だ⁠ん⁠な⁠￣ (all four) | honorific (大⁠辞⁠泉): master (of a house, shop, etc.) / husband / sir; boss; master |
-| <a name="q10"></a>母 | は⁠＼⁠は (all four) | humble: mother / mother (of an animal); dam |
-| <a name="q11"></a>そちら | そ⁠ち⁠ら⁠￣ (all four) | polite (三⁠省⁠堂): that way; that direction / there / that (one) / you; your family; your company |
-| <a name="q14"></a>親方 | お⁠や⁠か⁠＼⁠た (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠や⁠か⁠た⁠￣ (NHK 3rd, 大⁠辞⁠泉)<br>お⁠や⁠か⁠た⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: master; boss; chief / stable master / craftsman; artisan |
-| <a name="q21"></a>方々 | か⁠た⁠＼⁠が⁠た (all four) | honorific: people; (all) persons; everyone |
-| <a name="q23"></a>父 | ち⁠＼⁠ち (all four)<br>ち⁠ち⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | humble: father / father (e.g. of a discipline) |
-| <a name="q25"></a>どなた<br><sub>also written 何方</sub> | ど⁠＼⁠な⁠た (all four) | honorific: who |
-| <a name="q26"></a>あちら | あ⁠ち⁠ら⁠￣ (all four) | polite (三⁠省⁠堂): that way; that direction; over there / that (one) / that person |
-| <a name="q29"></a>子たち | こ⁠た⁠＼⁠ち (新⁠明⁠解) | polite: children |
-| <a name="q30"></a>方たち | 🚩 かたたち (REVIEW ACCENT) | polite: people; (all) persons; everyone |
-| <a name="q43"></a>あの方 | あ⁠の⁠か⁠＼⁠た (NHK)<br>あ⁠の⁠か⁠た⁠＼ (NHK 2nd) | honorific: that gentleman; that lady; he |
-| <a name="q45"></a>大御所 | お⁠お⁠ご⁠し⁠ょ⁠￣ (all four)<br>お⁠お⁠ご⁠＼⁠し⁠ょ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: retired shogun *(historical)* / residence of a retired shogun *(historical)* |
-| <a name="q51"></a>高評 | こ⁠う⁠ひ⁠ょ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): high reputation; your esteemed opinion |
-| <a name="q57"></a>恩師 | お⁠＼⁠ん⁠し (all four) | honorific: teacher (to whom one owes a debt of gratitude); mentor |
-| <a name="q59"></a>校長先生 | こ⁠う⁠ち⁠ょ⁠う⁠せ⁠ん⁠せ⁠＼⁠い (NHK, 新⁠明⁠解) | honorific: school principal; school headmaster; school headmistress |
-| <a name="q60"></a>との・殿 | と⁠＼⁠の (all four) | honorific: feudal lord |
-| <a name="q61"></a>夫人 | ふ⁠じ⁠ん⁠￣ (all four) | honorific: wife; Mrs; Madam |
-| <a name="q63"></a>和尚 | お⁠＼⁠し⁠ょ⁠う (all four) | honorific: priestly teacher; preceptor / monk (esp. the head monk of a temple); priest; head priest |
-| <a name="q66"></a>某 | ぼ⁠＼⁠う (all four) | humble: I; me *(archaic)* |
-| <a name="q69"></a>大王 | だ⁠い⁠お⁠＼⁠う (all four) | honorific: great king |
-| <a name="q70"></a>あなた方 | あ⁠な⁠た⁠が⁠＼⁠た (NHK, 新⁠明⁠解)<br>あ⁠な⁠た⁠が⁠た⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: you (plural) |
-| <a name="q72"></a>殿方 | と⁠の⁠が⁠た⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>と⁠の⁠＼⁠が⁠た (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific: gentlemen; men / the men's (sign on toilet, bathroom, etc. doors) |
-| <a name="q74"></a>姉貴 | あ⁠ね⁠き⁠￣ (三⁠省⁠堂)<br>あ⁠＼⁠ね⁠き (新⁠明⁠解) | honorific: elder sister / older female friend |
-| <a name="q77"></a>二方 | ふ⁠た⁠＼⁠か⁠た (三⁠省⁠堂) | honorific: both people; two people / two directions; both directions |
-| <a name="q80"></a>拙者 | せ⁠っ⁠し⁠ゃ⁠￣ (all four) | humble: I; me *(archaic)* |
-| <a name="q81"></a>先生方 | せ⁠ん⁠せ⁠い⁠が⁠＼⁠た (NHK)<br>せ⁠ん⁠せ⁠＼⁠い⁠が⁠た (NHK 2nd) | honorific: doctors; teachers; lawyers |
-| <a name="q83"></a>愚問 | ぐ⁠も⁠ん⁠￣ (all four) | foolish question; stupid question / humble: one's question |
-| <a name="q86"></a>閣下 | か⁠＼⁠っ⁠か (all four) | honorific: your Excellency; his Excellency; her Excellency |
-| <a name="q87"></a>私ども | わ⁠た⁠く⁠し⁠ど⁠＼⁠も (NHK) | humble: we; us / I; me; my store (business, etc.) |
-| <a name="q88"></a>ごよう<br><sub>also written 御用</sub> | ご⁠よ⁠＼⁠う (all four) | honorific: (your) business; (your) concern; (your) need / (customer's) order |
-| <a name="q89"></a>母上 | は⁠は⁠＼⁠う⁠え (all four) | honorific: mother *(dated)* |
-| <a name="q91"></a>高名 | こ⁠う⁠め⁠い⁠￣ (all four)<br>こ⁠＼⁠う⁠め⁠い (NHK 2nd) | famous; well-known; renowned / honorific: your name |
-| <a name="q92"></a>令嬢 | れ⁠い⁠じ⁠ょ⁠う⁠￣ (all four) | honorific: (your) daughter; young woman / daughter of a good family |
-| <a name="q93"></a>姫君 | ひ⁠め⁠＼⁠ぎ⁠み (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: daughter of a person of high rank (esp. eldest daughter) |
-| <a name="q94"></a>てい・邸 | て⁠い⁠￣ (三⁠省⁠堂) | honorific: residence; mansion |
-| <a name="q95"></a>不肖 | ふ⁠し⁠ょ⁠う⁠￣ (all four) | unworthy (of one's father, teacher, etc.) / humble: I; me |
-| <a name="q97"></a>父上 | ち⁠ち⁠＼⁠う⁠え (all four) | honorific: father |
-| <a name="q98"></a>仰せ | お⁠お⁠せ⁠￣ (all four) | honorific: order (from one's superior); command / what you say; (someone's) words |
-| <a name="q99"></a>陛下 | へ⁠＼⁠い⁠か (all four) | honorific: Your Majesty; His Majesty; Her Majesty |
-| <a name="q100"></a>一名 | い⁠ち⁠め⁠い⁠￣ (NHK by use, 三⁠省⁠堂 for 別名, 新⁠明⁠解 for 正式の名称以外についている名)<br>い⁠ち⁠＼⁠め⁠い (NHK for 別名, 大⁠辞⁠泉, 三⁠省⁠堂 for ひとり, 新⁠明⁠解 for ひとり) | polite: one person / another name; nickname; alias |
-| <a name="q101"></a>貴殿 | き⁠＼⁠で⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: you |
-| <a name="q102"></a>兄上 | あ⁠に⁠＼⁠う⁠え (NHK) | honorific: older brother |
-| <a name="q103"></a>卿 | き⁠ょ⁠＼⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: Lord; Sir |
-| <a name="q104"></a>殿下 | で⁠＼⁠ん⁠か (all four) | honorific: Your Highness; His Highness; Her Highness |
-| 頂き物 | い⁠た⁠だ⁠き⁠も⁠の⁠￣ (all four) | humble: present (that one has received); gift |
-| 太閤 | た⁠＼⁠い⁠こ⁠う (all four) | honorific: taikō (esp. Toyotomi Hideyoshi) |
-| 弊社 | へ⁠＼⁠い⁠し⁠ゃ (all four) | humble: our company; our firm |
-| 家内 | か⁠＼⁠な⁠い (all four) | humble: (my) wife / inside the home; one's family |
-| 大師 | だ⁠＼⁠い⁠し (all four) | honorific: great teacher (i.e. a buddha, bodhisattva or high monk, esp. Kobo Daishi) |
-| このかた・此の方 | こ⁠の⁠か⁠た⁠＼ (NHK by use, 三⁠省⁠堂 by use, 新⁠明⁠解 by use)<br>こ⁠の⁠か⁠た⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 by use)<br>こ⁠の⁠＼⁠か⁠た (三⁠省⁠堂 by use)<br>こ⁠の⁠か⁠＼⁠た (NHK by use, 新⁠明⁠解 by use) | polite: this person; this gentleman; this lady |
-| 北の方 | き⁠た⁠の⁠か⁠た⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 3rd)<br>き⁠た⁠の⁠か⁠た⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠た⁠＼⁠の⁠か⁠た (NHK 3rd)<br>き⁠た⁠の⁠か⁠＼⁠た (新⁠明⁠解 2nd) | honorific: (legal) wife (of a nobleman); lady *(historical)* |
-| 拝辞 | は⁠＼⁠い⁠じ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>は⁠い⁠じ⁠￣ (NHK 2nd, 大⁠辞⁠泉) | humble (大⁠辞⁠泉): resigning; declining |
-| わらわ・私 | わ⁠＼⁠ら⁠わ (all four) | humble: I; me *(archaic)* |
-| せがれ<br><sub>also written 倅, 伜</sub> | せ⁠が⁠れ⁠￣ (all four) | humble: son / punk; brat |
-| 天皇陛下 | て⁠ん⁠の⁠う⁠へ⁠＼⁠い⁠か (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: His Majesty the Emperor |
-| おじ様 | お⁠じ⁠さ⁠ま⁠￣ (NHK, 新⁠明⁠解) | honorific: uncle *(dated)* / old man; mister *(dated)* |
-| 貴覧 | き⁠＼⁠ら⁠ん (大⁠辞⁠泉)<br>き⁠ら⁠ん⁠￣ (新⁠明⁠解) | honorific: your (visual) observation |
-| 若旦那 | わ⁠か⁠だ⁠＼⁠ん⁠な (all four) | honorific: young master; young gentleman |
-| 皆様方 | み⁠な⁠さ⁠ま⁠＼⁠が⁠た (NHK) | honorific: everyone; everybody; ladies and gentlemen |
-| 尊顔 | そ⁠ん⁠が⁠ん⁠￣ (all four) | honorific: (one's) countenance; face |
-| 老体 | ろ⁠う⁠た⁠い⁠￣ (all four) | honorific: elderly person |
-| 妄言 | も⁠う⁠げ⁠ん⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): reckless remark; rash remark; thoughtless words |
-| 姉上 | あ⁠ね⁠＼⁠う⁠え (NHK, 新⁠明⁠解) | honorific: older sister |
-| 息女 | そ⁠＼⁠く⁠じ⁠ょ (all four) | honorific: (another's) daughter |
-| 女史 | じ⁠ょ⁠＼⁠し (all four) | honorific: Ms; Mrs; Miss |
-| 小社 | し⁠ょ⁠＼⁠う⁠し⁠ゃ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: (our) company; (my) company / small company |
-| 父君 | ふ⁠＼⁠く⁠ん (all four)<br>ふ⁠く⁠＼⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | honorific: father |
 | 青二才 | あ⁠お⁠に⁠＼⁠さ⁠い (all four) | humble: green youth; immature youth; novice |
-| 母君 | は⁠は⁠＼⁠ぎ⁠み (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: mother *(dated)* |
-| 愚策 | ぐ⁠さ⁠く⁠￣ (all four) | humble: (one's own) plan; project |
-| 愚息 | ぐ⁠そ⁠く⁠￣ (all four) | humble: (one's) son / penis |
-| 姉御 | あ⁠ね⁠ご⁠￣ (all four) | honorific: elder sister |
-| 高説 | こ⁠う⁠せ⁠つ⁠￣ (all four) | honorific: your excellent opinion / insightful opinion; valuable view |
-| 大君 | た⁠＼⁠い⁠く⁠ん (大⁠辞⁠泉) | honorific: monarch |
-| 画伯 | が⁠＼⁠は⁠く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>が⁠は⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific: painter; artist |
-| 伯父貴 | お⁠じ⁠き⁠￣ (三⁠省⁠堂) | honorific: uncle (older than one's parent) |
-| 親御 | お⁠や⁠ご⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: (another's) parents |
-| 坊様 | 🚩 ぼんさま (REVIEW ACCENT) | honorific: monk; priest / boy |
-| 大兄 | た⁠い⁠け⁠い⁠￣ (all four) | honorific: older brother / you |
-| 尊君 | 🚩 そんくん (REVIEW ACCENT) | polite: someone's father; one's companion |
-| 雅兄 | が⁠け⁠い⁠￣ (大⁠辞⁠泉)<br>が⁠＼⁠け⁠い (新⁠明⁠解) | honorific: you |
-| 王父 | 🚩 おうふ (REVIEW ACCENT) | honorific: deceased grandfather |
-| 不敏 | ふ⁠び⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): inability; lack of talent; dullness |
-| 禅師 | ぜ⁠＼⁠ん⁠じ (all four) | honorific: monk |
-| 各位 | か⁠＼⁠く⁠い (all four) | honorific (大⁠辞⁠泉): everyone; each and every one (of you); ladies and gentlemen |
-| 愚書 | ぐ⁠＼⁠し⁠ょ (新⁠明⁠解) | humble: one's writings; one's letter; one's book |
-| 主上 | し⁠ゅ⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: emperor |
-| 粗茶 | そ⁠＼⁠ち⁠ゃ (all four)<br>そ⁠ち⁠ゃ⁠￣ (NHK 2nd) | humble: tea (often used when offering someone a cup) |
 | 現つ神 | あ⁠き⁠つ⁠＼⁠か⁠み (NHK, 新⁠明⁠解)<br>あ⁠き⁠つ⁠か⁠＼⁠み (NHK 2nd, 新⁠明⁠解 2nd) | honorific: emperor; living god *(archaic)* |
-| 再拝 | さ⁠い⁠は⁠い⁠￣ (all four) | honorific: yours sincerely; sincerely yours |
-| 上人 | し⁠ょ⁠＼⁠う⁠に⁠ん (all four) | honorific: reverend; venerable |
-| こうけん・高見 | こ⁠う⁠け⁠ん⁠￣ (all four) | honorific: your views; your opinion / great idea; excellent idea |
-| 弊所 | へ⁠＼⁠い⁠し⁠ょ (三⁠省⁠堂) | humble: our office |
-| 不束者 | ふ⁠つ⁠つ⁠か⁠も⁠の⁠￣ (NHK)<br>ふ⁠つ⁠つ⁠か⁠も⁠の⁠＼ (NHK 2nd) | humble: inexperienced person; incompetent person; ignoramus |
-| 微力 | び⁠り⁠ょ⁠く⁠￣ (all four)<br>び⁠＼⁠り⁠ょ⁠く (NHK 2nd) | humble: (one's) poor ability; limited ability |
-| 英霊 | え⁠い⁠れ⁠い⁠￣ (all four) | honorific: spirit of the dead (esp. of those killed in war) |
-| 小生 | し⁠ょ⁠＼⁠う⁠せ⁠い (all four) | humble: I; me; my humble self |
-| 思し召し | お⁠ぼ⁠し⁠め⁠し⁠￣ (all four) | honorific: thoughts; opinion; (one's) discretion |
-| 貴国 | き⁠＼⁠こ⁠く (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠こ⁠＼⁠く (NHK 2nd) | honorific: your country |
-| 貴君 | き⁠＼⁠く⁠ん (all four)<br>き⁠く⁠＼⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | polite: you (primarily used by men in letters to their equals or inferiors) |
-| 老骨 | ろ⁠う⁠こ⁠つ⁠￣ (all four) | humble (大⁠辞⁠泉): one's old bones; old man |
-| 心ばかり | こ⁠こ⁠ろ⁠ば⁠＼⁠か⁠り (all four) | humble: small (token of one's gratitude, etc.) |
-| 郎君 | 🚩 ろうくん (REVIEW ACCENT) | honorific: young man; boy |
-| 愚弟 | ぐ⁠て⁠い⁠￣ (all four) | humble: (one's) younger brother / foolish younger brother |
-| 姉君 | 🚩 あねぎみ (REVIEW ACCENT) | honorific: (elder) sister *(dated)* |
-| 諸氏 | し⁠ょ⁠＼⁠し (all four) | honorific (三⁠省⁠堂): (all of) you or them |
-| 猊下 | げ⁠＼⁠い⁠か (all four) | honorific: your highness; your grace; your eminence |
-| 夫君 | ふ⁠＼⁠く⁠ん (all four)<br>ふ⁠く⁠＼⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | honorific: (another's) husband |
-| きかん<br><sub>also written 貴官</sub> | き⁠＼⁠か⁠ん (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠か⁠＼⁠ん (三⁠省⁠堂) | honorific: you |
-| 寡聞 | か⁠ぶ⁠ん⁠￣ (all four) | humble: having little knowledge (of); being ill-informed |
-| 手前ども | て⁠ま⁠え⁠ど⁠＼⁠も (NHK)<br>て⁠ま⁠＼⁠え⁠ど⁠も (NHK 2nd) | humble: we (esp. used by merchants, etc.); my store; my shop |
-| 不調法 | ぶ⁠ち⁠ょ⁠＼⁠う⁠ほ⁠う (all four) | humble: being no good at drinking and entertaining |
-| 拙僧 | せ⁠＼⁠っ⁠そ⁠う (三⁠省⁠堂, 新⁠明⁠解)<br>せ⁠っ⁠そ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble: I, as a mere priest; this humble servant of Buddha |
-| 面目次第 | め⁠ん⁠ぼ⁠く⁠し⁠＼⁠だ⁠い (NHK, 新⁠明⁠解)<br>め⁠ん⁠ぼ⁠く⁠￣ し⁠だ⁠い⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | polite: face; honour; honor |
-| 娘御 | む⁠す⁠め⁠＼⁠ご (新⁠明⁠解 rule 94) | honorific: (another's) daughter |
-| 拙作 | せ⁠っ⁠さ⁠く⁠￣ (all four) | humble: poor work; humble reference to one's own work |
-| 大檀那 | お⁠お⁠だ⁠＼⁠ん⁠な (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: (one's) father-in-law / (one's) employer; master |
-| 若殿 | わ⁠か⁠と⁠の⁠￣ (all four)<br>わ⁠か⁠と⁠＼⁠の (NHK 2nd, 新⁠明⁠解 2nd) | honorific: young lord / successor of one's current lord |
-| 母堂 | ぼ⁠＼⁠ど⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ぼ⁠ど⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | honorific: (another's) mother |
-| 諸兄 | し⁠ょ⁠＼⁠け⁠い (all four) | honorific (三⁠省⁠堂): dear friends; (all of) you or those men |
-| 妹御 | い⁠も⁠う⁠と⁠＼⁠ご (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>い⁠も⁠う⁠と⁠ご⁠￣ (新⁠明⁠解 2nd) | honorific: (another person's) younger sister |
-| 令息 | れ⁠い⁠そ⁠く⁠￣ (all four) | honorific: son |
-| そのかた・その方 | そ⁠の⁠か⁠た⁠＼ (NHK)<br>そ⁠の⁠か⁠＼⁠た (NHK 2nd) | polite: that person; that gentleman; that lady |
-| 非才 | ひ⁠さ⁠い⁠￣ (all four) | humble (大⁠辞⁠泉): lack of ability; incompetence; incapacity |
-| 老公 | ろ⁠＼⁠う⁠こ⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: elderly nobleman |
-| 光臨 | こ⁠う⁠り⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: arrival; visit; call |
-| 内儀 | な⁠＼⁠い⁠ぎ (all four) | honorific: your wife; his wife / secret meeting; secrecy |
-| 愚妹 | ぐ⁠ま⁠い⁠￣ (all four) | humble: younger sister |
-| 妃殿下 | ひ⁠で⁠＼⁠ん⁠か (all four) | honorific: princess; Her Royal Highness |
-| 浅学 | せ⁠ん⁠が⁠く⁠￣ (all four) | humble (大⁠辞⁠泉): shallow knowledge; superficial learning |
-| 甥御 | お⁠い⁠ご⁠￣ (NHK, 新⁠明⁠解) | honorific: (another person's) nephew |
-| 姪御 | め⁠い⁠ご⁠￣ (NHK, 新⁠明⁠解)<br>め⁠＼⁠い⁠ご (NHK 2nd, 新⁠明⁠解 2nd) | honorific: (another person's) niece |
-| ははご<br><sub>also written 母御</sub> | は⁠は⁠ご⁠￣ (all four)<br>は⁠は⁠＼⁠ご (NHK 2nd, 新⁠明⁠解 2nd) | polite: mother |
-| 上皇 | じ⁠ょ⁠う⁠こ⁠＼⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>じ⁠ょ⁠う⁠こ⁠う⁠￣ (大⁠辞⁠泉) | honorific: retired emperor; ex-emperor; former emperor |
-| 愚兄 | ぐ⁠け⁠い⁠￣ (all four) | humble: (one's) older brother / foolish older brother |
-| 小倅 | こ⁠せ⁠＼⁠が⁠れ (all four) | humble: one's son / punk; brat; bastard |
-| 玉体 | ぎ⁠ょ⁠く⁠た⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): the Emperor's person or presence |
-| 軍門 | ぐ⁠ん⁠も⁠ん⁠￣ (all four) | polite: camp gate; general |
-| 嫁御 | よ⁠め⁠ご⁠￣ (all four)<br>よ⁠め⁠＼⁠ご (NHK 2nd, 新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉): bride / one's daughter-in-law |
-| 殿御 | と⁠の⁠＼⁠ご (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>と⁠の⁠ご⁠￣ (NHK 2nd, 新⁠明⁠解)<br>と⁠＼⁠の⁠ご (NHK 3rd) | honorific (大⁠辞⁠泉): gentlemen |
-| 賢察 | け⁠ん⁠さ⁠つ⁠￣ (all four) | honorific (新⁠明⁠解): discernment |
-| 高札 | こ⁠う⁠さ⁠つ⁠￣ (all four) | honorific: your letter |
-| 恐懼 | き⁠ょ⁠＼⁠う⁠く (all four) | honorific (大⁠辞⁠泉): being struck with awe |
-| 貴下 | き⁠＼⁠か (all four) | honorific: you |
-| 貴兄 | き⁠け⁠＼⁠い (NHK, 三⁠省⁠堂)<br>き⁠＼⁠け⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | polite: you |
-| 貴社 | き⁠＼⁠し⁠ゃ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠し⁠ゃ⁠＼ (NHK 2nd) | honorific: your company / your shrine |
-| 拙著 | せ⁠＼⁠っ⁠ち⁠ょ (all four) | humble: my book; my (humble) work; a little thing of mine |
-| 浅見 | せ⁠ん⁠け⁠ん⁠￣ (all four) | humble: (one's) view; (one's) humble opinion |
-| 拙宅 | せ⁠っ⁠た⁠く⁠￣ (all four) | humble: one's home; one's humble abode |
-| 高配 | こ⁠う⁠は⁠い⁠￣ (all four) | honorific: (your) consideration; attention; trouble / high dividends; high rate of return |
-| 両陛下 | り⁠ょ⁠う⁠へ⁠＼⁠い⁠か (NHK) | honorific: their Majesties the Emperor and Empress |
-| 至尊 | し⁠そ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>し⁠＼⁠そ⁠ん (大⁠辞⁠泉 2nd) | honorific (新⁠選⁠国⁠語): the Emperor |
-| 宿六 | や⁠ど⁠ろ⁠く⁠￣ (all four) | humble (新⁠明⁠解): husband *(dated)* |
-| 諸公 | し⁠ょ⁠＼⁠こ⁠う (all four) | honorific: ladies and gentlemen; everyone |
-| 弟御 | お⁠と⁠う⁠と⁠＼⁠ご (NHK, 新⁠明⁠解)<br>お⁠と⁠う⁠と⁠ご⁠￣ (NHK 2nd) | honorific (大⁠辞⁠泉): your younger brother |
-| 貴家 | き⁠＼⁠か (all four) | honorific: your home |
-| 尊名 | そ⁠ん⁠め⁠い⁠￣ (all four) | honorific: your name |
-| 聖帝 | せ⁠い⁠て⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): virtuous emperor |
-| 高覧 | こ⁠う⁠ら⁠ん⁠￣ (all four) | honorific: (your) perusal; (your) inspection |
-| 阿闍梨 | あ⁠＼⁠じ⁠ゃ⁠り (NHK, 新⁠明⁠解)<br>あ⁠じ⁠ゃ⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉) | honorific: high monk (esp. one of correct conduct who acts as a role model for his pupils) / initiate (esp. as a formal rank in Tendai and Shingon) |
-| 大著 | た⁠＼⁠い⁠ち⁠ょ (all four) | honorific (大⁠辞⁠泉): voluminous work; bulky volume; tome / great work; masterpiece; magnum opus |
-| ひとかた・一方 | ひ⁠と⁠＼⁠か⁠た (三⁠省⁠堂, 新⁠明⁠解 for 「ひとり」の尊敬語)<br>ひ⁠と⁠か⁠た⁠￣ (新⁠明⁠解 for 普通の程度) | honorific: one person / ordinary; common |
-| 雷名 | ら⁠い⁠め⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): fame; renown; great name |
-| 愚案 | ぐ⁠あ⁠ん⁠￣ (all four) | humble: (one's own) idea; (one's) humble opinion |
-| 伯父御 | 🚩 おじご (REVIEW ACCENT) | honorific: uncle *(archaic)* |
-| 尊父 | そ⁠＼⁠ん⁠ぷ (all four) | honorific: your father |
-| 小店 | し⁠ょ⁠＼⁠う⁠て⁠ん (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 for 自分の店)<br>し⁠ょ⁠う⁠て⁠ん⁠￣ (新⁠明⁠解 for 小さな店) | humble: my shop |
-| 愚僧 | ぐ⁠そ⁠う⁠￣ (all four)<br>ぐ⁠＼⁠そ⁠う (NHK 2nd) | humble: I; me |
-| 諸賢 | し⁠ょ⁠＼⁠け⁠ん (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (三⁠省⁠堂): (all of) you or them; various wise individuals; gentlemen |
-| 釈尊 | し⁠ゃ⁠く⁠そ⁠＼⁠ん (NHK, 三⁠省⁠堂)<br>し⁠ゃ⁠く⁠そ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>し⁠ゃ⁠＼⁠く⁠そ⁠ん (NHK 2nd, 大⁠辞⁠泉 2nd) | honorific: Gautama Buddha; Shakyamuni; the historical Buddha |
-| 玉稿 | ぎ⁠ょ⁠っ⁠こ⁠う⁠￣ (all four) | honorific: your manuscript |
-| 大姉 | だ⁠＼⁠い⁠し (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: Sister (i.e. a nun; sometimes used as a posthumous suffix) |
-| 刀自 | と⁠＼⁠じ (all four) | honorific: lady; madame; matron *(dated)* |
-| 王母 | 🚩 おうぼ (REVIEW ACCENT) | honorific: deceased grandmother |
-| 薨去 | こ⁠＼⁠う⁠き⁠ょ (all four) | honorific (三⁠省⁠堂): death (of a nobleman, Imperial family member, etc.); demise |
-| 馬齢 | ば⁠れ⁠い⁠￣ (all four) | humble: (one's own) age / age of a horse |
-| 芳名 | ほ⁠う⁠め⁠い⁠￣ (all four) | honorific: your name / one's good name; one's good reputation |
-| 貴校 | き⁠＼⁠こ⁠う (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: (your) school |
-| 令夫人 | れ⁠い⁠ふ⁠＼⁠じ⁠ん (all four) | honorific: Mrs; Lady; Madam |
-| 聖断 | せ⁠い⁠だ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (三⁠省⁠堂): imperial decision |
-| 寸志 | す⁠＼⁠ん⁠し (all four) | humble (大⁠辞⁠泉): small present; small token of appreciation |
-| 来駕 | ら⁠＼⁠い⁠が (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your coming; coming with happy news; your presence |
-| 令名 | れ⁠い⁠め⁠い⁠￣ (all four) | honorific (新⁠明⁠解): good reputation; fame |
-| 愚作 | ぐ⁠さ⁠く⁠￣ (all four) | humble: one of my works |
-| 尊師 | そ⁠＼⁠ん⁠し (三⁠省⁠堂) | honorific: holy master; guru |
-| 貴店 | き⁠＼⁠て⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your store; your shop |
-| 光来 | こ⁠う⁠ら⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: your visit; your presence |
-| 天朝 | て⁠ん⁠ち⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>て⁠＼⁠ん⁠ち⁠ょ⁠う (新⁠明⁠解 2nd) | polite: imperial court |
-| 小子 | し⁠ょ⁠＼⁠う⁠し (大⁠辞⁠泉, 新⁠明⁠解) | humble: I; me; my humble self |
-| 座所 | ざ⁠＼⁠し⁠ょ (新⁠明⁠解) | honorific (新⁠明⁠解): throne; (the place of) a nobleman's seat |
-| 申し兼ねる | も⁠う⁠し⁠か⁠ね⁠＼⁠る (all four) | humble: to hesitate to say; to find it difficult to say |
-| 茅屋 | ぼ⁠う⁠お⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): thatched cottage / my humble cottage; my humble abode |
-| 清閑 | せ⁠い⁠か⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): peaceful; quiet; tranquility |
-| 腰折れ | こ⁠し⁠お⁠れ⁠￣ (all four)<br>こ⁠し⁠お⁠れ⁠＼ (NHK 2nd) | polite: bad poem; my humble poem / stooped over (e.g. old people); bowed |
-| 聖上 | せ⁠い⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): the Emperor; His Majesty the Emperor |
-| 愚見 | ぐ⁠け⁠ん⁠￣ (all four) | humble: (one's) humble opinion |
-| 内室 | な⁠い⁠し⁠つ⁠￣ (all four) | honorific (大⁠辞⁠泉): one's wife |
-| 寓居 | ぐ⁠＼⁠う⁠き⁠ょ (all four) | humble (大⁠辞⁠泉): temporary abode; staying on a temporary basis |
-| 令孫 | れ⁠い⁠そ⁠ん⁠￣ (all four) | honorific: your grandchild |
-| 女院 | に⁠ょ⁠う⁠い⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>に⁠ょ⁠＼⁠う⁠い⁠ん (新⁠明⁠解 2nd) | honorific: woman bestowed with the title "in" (usu. the empress, imperial princesses, etc.) |
-| 貴僧 | き⁠＼⁠そ⁠う (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠そ⁠う⁠￣ (新⁠明⁠解)<br>き⁠そ⁠＼⁠う (NHK 2nd, 新⁠明⁠解 2nd) | honorific: high priest; priest |
-| 小考 | し⁠ょ⁠う⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: one's thoughts; one's opinion; one's view |
-| 拙 | せ⁠＼⁠つ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: I; me |
-| 行宮 | あ⁠ん⁠ぐ⁠＼⁠う (all four)<br>あ⁠ん⁠ぐ⁠う⁠￣ (新⁠明⁠解 2nd) | honorific (新⁠明⁠解): temporary lodging built to accommodate an Imperial visit |
-| 不才 | ふ⁠さ⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: one's own unskillfulness |
-| さんかた・三方 | さ⁠＼⁠ん⁠か⁠た (三⁠省⁠堂) | honorific: three people / day laborer (e.g. in construction); day labourer |
-| 陋屋 | ろ⁠う⁠お⁠く⁠￣ (all four) | humble (大⁠辞⁠泉): cramped home; one's humble abode; hovel |
-| 粗餐 | そ⁠さ⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): plain meal |
-| 小論 | し⁠ょ⁠う⁠ろ⁠ん⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>し⁠ょ⁠＼⁠う⁠ろ⁠ん (大⁠辞⁠泉) | humble: (one's own) article or essay |
-| 貴嬢 | き⁠＼⁠じ⁠ょ⁠う (大⁠辞⁠泉) | honorific: you (esp. unmarried women) |
-| 愚妻 | ぐ⁠さ⁠い⁠￣ (all four) | humble: wife |
-| 小宴 | し⁠ょ⁠う⁠え⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): small (dinner) party |
-| 姫御前 | ひ⁠め⁠ご⁠＼⁠ぜ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | honorific: daughter of a person of high rank |
-| 老生 | ろ⁠＼⁠う⁠せ⁠い (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ろ⁠う⁠せ⁠い⁠￣ (大⁠辞⁠泉) | humble: I; me |
-| 乱文 | ら⁠ん⁠ぶ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): poor writing; bad writing; rambling prose |
-| 尊像 | そ⁠ん⁠ぞ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): statue of a noble character; your picture |
-| 夫子 | ふ⁠＼⁠う⁠し (all four) | honorific: teacher; wise man; sage / Confucius |
-| 花嫁御寮 | は⁠な⁠よ⁠め⁠ご⁠＼⁠り⁠ょ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: bride |
-| 乱筆 | ら⁠ん⁠ぴ⁠つ⁠￣ (all four) | humble (大⁠辞⁠泉): hasty writing; scribble |
-| 愚姉 | 🚩 ぐし (REVIEW ACCENT) | humble: older sister |
-| 令室 | れ⁠い⁠し⁠つ⁠￣ (all four) | honorific: your wife |
-| 台下 | だ⁠＼⁠い⁠か (大⁠辞⁠泉, 新⁠明⁠解) | honorific: your honor (honour); his (or her) honor (honour) |
-| 草堂 | そ⁠う⁠ど⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): thatched hut; monks cell; (my) humble abode |
-| 不動尊 | ふ⁠ど⁠＼⁠う⁠そ⁠ん (all four) | honorific: Acala (Wisdom King); Āryācalanātha; Fudō |
-| 愚臣 | ぐ⁠し⁠ん⁠￣ (大⁠辞⁠泉) | humble: I; me *(archaic)* |
-| 愚論 | ぐ⁠ろ⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): foolish argument or view |
-| 国手 | こ⁠＼⁠く⁠し⁠ゅ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): skilled physician; noted doctor; master |
-| 賢弟 | け⁠ん⁠て⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): wise younger brother |
-| 草屋 | そ⁠う⁠お⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): thatched hut |
-| 尊号 | そ⁠ん⁠ご⁠＼⁠う (all four)<br>そ⁠ん⁠ご⁠う⁠￣ (新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉): honorary title; title of honour; title of honor |
-| 拝謝 | は⁠＼⁠い⁠し⁠ゃ (all four) | humble (大⁠辞⁠泉): giving thanks |
-| 賢慮 | け⁠＼⁠ん⁠り⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): a wise idea; polite reference to another's consideration |
-| 貴姉 | き⁠＼⁠し (NHK, 大⁠辞⁠泉)<br>き⁠し⁠＼ (NHK 2nd) | honorific: your older sister / you |
-| 厳父 | げ⁠＼⁠ん⁠ぷ (all four) | honorific (大⁠辞⁠泉): your honored father; your honoured father |
-| 微衷 | び⁠ち⁠ゅ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>び⁠＼⁠ち⁠ゅ⁠う (新⁠明⁠解) | humble (大⁠辞⁠泉): one's innermost thoughts (feelings) |
-| 令妹 | れ⁠い⁠ま⁠い⁠￣ (all four) | honorific: your younger sister |
-| 高恩 | こ⁠う⁠お⁠ん⁠￣ (all four) | honorific (三⁠省⁠堂): great benevolence or blessings |
-| 大愚 | た⁠＼⁠い⁠ぐ (大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): great folly or fool |
-| 拙文 | せ⁠つ⁠ぶ⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): poor writing |
-| ばんせい・晩生 | ば⁠ん⁠せ⁠い⁠￣ (all four) | humble (大⁠辞⁠泉): slow growth; slow ripening |
-| 薄謝 | は⁠く⁠し⁠ゃ⁠￣ (NHK, 三⁠省⁠堂)<br>は⁠＼⁠く⁠し⁠ゃ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): small consideration (remuneration, token of gratitude) |
-| 頓首 | と⁠＼⁠ん⁠し⁠ゅ (all four) | honorific: respectfully yours / kowtowing; kowtow |
-| 高堂 | こ⁠う⁠ど⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (三⁠省⁠堂): you; your beautiful home |
-| 尊家 | そ⁠＼⁠ん⁠か (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (新⁠明⁠解): your house |
-| 来車 | ら⁠い⁠し⁠ゃ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your coming; your visiting me |
-| 小誌 | し⁠ょ⁠＼⁠う⁠し (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: our magazine; this magazine |
-| 太上天皇 | だ⁠い⁠じ⁠ょ⁠う⁠て⁠ん⁠の⁠＼⁠う (三⁠省⁠堂) | honorific: retired emperor; ex-emperor; former emperor |
-| 臨御 | り⁠＼⁠ん⁠ぎ⁠ょ (all four) | honorific (新⁠明⁠解): emperor's visit |
-| ぎょくしょう・玉章 | ぎ⁠ょ⁠く⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): your letter; excellent composition |
-| 机下 | き⁠＼⁠か (all four) | honorific (三⁠省⁠堂): word of respect added to the addressee's name on a letter |
-| 拝眉 | は⁠＼⁠い⁠び (all four) | humble (大⁠辞⁠泉): having the pleasure of seeing (a person) |
-| 管見 | か⁠ん⁠け⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): narrow insight; narrow view / my humble opinion |
-| 拙策 | せ⁠っ⁠さ⁠く⁠￣ (all four) | humble: (one's own) plan |
-| 弊誌 | へ⁠＼⁠い⁠し (大⁠辞⁠泉, 三⁠省⁠堂) | humble: (our) magazine; periodical; journal |
-| 貴意 | き⁠＼⁠い (all four) | honorific: your will; your wishes; your request |
-| 尊兄 | そ⁠＼⁠ん⁠け⁠い (大⁠辞⁠泉, 新⁠明⁠解) | polite: elder brother; elderly person |
-| 内方 | な⁠い⁠ほ⁠う⁠￣ (大⁠辞⁠泉) | honorific: (another's) wife *(obsolete)* |
-| 医伯 | い⁠＼⁠は⁠く (大⁠辞⁠泉) | polite: doctor |
-| 弊行 | へ⁠＼⁠い⁠こ⁠う (三⁠省⁠堂) | humble: this bank; my bank |
-| 兄御 | 🚩 あにご (REVIEW ACCENT) | honorific: (another's) elder brother; older brother |
-| 尊公 | そ⁠＼⁠ん⁠こ⁠う (all four) | polite: you; your father |
-| 僻村 | へ⁠き⁠そ⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): remote village |
-| 貴所 | き⁠＼⁠し⁠ょ (all four)<br>き⁠し⁠ょ⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: your place; you |
-| 還幸 | か⁠ん⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (新⁠明⁠解): return of the Emperor (from a visit) |
-| 末輩 | ま⁠っ⁠ぱ⁠い⁠￣ (all four) | humble (新⁠明⁠解): underling; rank and file |
-| 貴論 | き⁠ろ⁠ん⁠￣ (三⁠省⁠堂) | honorific: your thesis; your paper |
-| 恐惶 | き⁠ょ⁠う⁠こ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): respectfully; yours sincerely *(dated)* |
-| 尊体 | そ⁠＼⁠ん⁠た⁠い (新⁠明⁠解)<br>そ⁠ん⁠た⁠い⁠￣ (新⁠明⁠解 2nd) | honorific: your (his, her) health / image (e.g. of Buddha) |
-| 学兄 | が⁠っ⁠け⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): my learned friend |
-| 貧道 | ひ⁠＼⁠ん⁠ど⁠う (大⁠辞⁠泉) | humble: I; me |
-| 愚老 | ぐ⁠ろ⁠う⁠￣ (all four) | humble: I; me |
-| 謹賀 | き⁠＼⁠ん⁠が (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: wishes of happiness |
-| 尊命 | そ⁠ん⁠め⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your order |
-| 薨御 | こ⁠＼⁠う⁠ぎ⁠ょ (大⁠辞⁠泉) | honorific: death of important person (e.g. prince, princess, cabinet minister) |
-| 弊店 | へ⁠＼⁠い⁠て⁠ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | humble: our shop; our store |
-| 召し上がりもの | め⁠し⁠あ⁠が⁠り⁠も⁠の⁠￣ (NHK, 三⁠省⁠堂) | honorific: food |
-| 愚女 | 🚩 ぐじょ (REVIEW ACCENT) | humble: (one's) daughter |
-| 小紙 | し⁠ょ⁠＼⁠う⁠し (大⁠辞⁠泉) | humble: our newspaper; this newspaper |
-| 芳志 | ほ⁠＼⁠う⁠し (all four) | honorific (新⁠明⁠解): (your) kindness |
-| 臨幸 | り⁠ん⁠こ⁠う⁠￣ (all four) | honorific (新⁠明⁠解): emperor's visit |
-| 拙稿 | せ⁠っ⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: my manuscript |
-| 諸姉 | し⁠ょ⁠＼⁠し (all four) | honorific (三⁠省⁠堂): you (feminine plural); you ladies |
-| 小職 | し⁠ょ⁠＼⁠う⁠し⁠ょ⁠く (大⁠辞⁠泉, 三⁠省⁠堂 for 当職, 新⁠明⁠解)<br>し⁠ょ⁠う⁠し⁠ょ⁠く⁠￣ (三⁠省⁠堂 for 地位の低い官職) | humble: I; me |
-| 尊堂 | そ⁠＼⁠ん⁠ど⁠う (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your family; your mother |
-| 芳情 | ほ⁠う⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (新⁠選⁠国⁠語): your good wishes; your kind intentions |
-| 愚父 | ぐ⁠＼⁠ふ (大⁠辞⁠泉) | humble: (one's) father |
-| 愚説 | ぐ⁠せ⁠つ⁠￣ (all four) | humble: one's (humble) opinion |
-| 令弟 | れ⁠い⁠て⁠い⁠￣ (all four) | honorific: your younger brother |
-| 高論 | こ⁠う⁠ろ⁠ん⁠￣ (all four) | honorific (三⁠省⁠堂): intelligent opinion; your esteemed opinion |
-| 院号 | い⁠ん⁠ご⁠＼⁠う (all four)<br>い⁠ん⁠ご⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | honorific: former emperor (or his empress, imperial princesses, etc.) / posthumous Buddhist name containing the character "in" |
-| 賢兄 | け⁠ん⁠け⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): wise elder brother |
-| 貴台 | き⁠＼⁠だ⁠い (三⁠省⁠堂, 新⁠明⁠解)<br>き⁠だ⁠い⁠￣ (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): honorific used in company correspondence |
-| 玉顔 | ぎ⁠ょ⁠く⁠が⁠ん⁠￣ (新⁠明⁠解) | honorific (新⁠明⁠解): imperial face |
-| 小妹 | 🚩 しょうまい (REVIEW ACCENT) | humble: my younger sister / I; me |
-| 高吟 | こ⁠う⁠ぎ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: (another's) poems |
-| 仁兄 | じ⁠＼⁠ん⁠け⁠い (大⁠辞⁠泉, 新⁠明⁠解)<br>じ⁠ん⁠け⁠い⁠￣ (大⁠辞⁠泉 2nd) | honorific: you; dear friend |
-| 尊意 | そ⁠＼⁠ん⁠い (新⁠明⁠解) | honorific (新⁠明⁠解): your idea |
-| 殿原 | と⁠の⁠＼⁠ば⁠ら (大⁠辞⁠泉, 新⁠明⁠解)<br>と⁠の⁠ば⁠ら⁠￣ (新⁠明⁠解 2nd) | the nobility / honorific: man |
-| 宿禰 | す⁠く⁠ね⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: Lord (title of respect for nobility, etc.) *(archaic)* |
-| 貴学 | き⁠＼⁠が⁠く (三⁠省⁠堂) | honorific: your university |
-| 下臣 | か⁠＼⁠し⁠ん (大⁠辞⁠泉) | humble (大⁠辞⁠泉): low-rank retainer |
-| 令兄 | れ⁠い⁠け⁠い⁠￣ (all four) | honorific: your elder brother |
-| 愚才 | ぐ⁠さ⁠い⁠￣ (大⁠辞⁠泉) | humble: (one's own) abilities and intelligence |
-| 小著 | し⁠ょ⁠＼⁠う⁠ち⁠ょ (三⁠省⁠堂, 新⁠明⁠解) | humble: my book |
-| 尊容 | そ⁠ん⁠よ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): your countenance |
-| 下名 | か⁠め⁠い⁠￣ (新⁠明⁠解)<br>か⁠＼⁠め⁠い (新⁠明⁠解 2nd) | humble (大⁠辞⁠泉): undermentioned; undersigned |
-| 小弟 | し⁠ょ⁠う⁠て⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>し⁠ょ⁠＼⁠う⁠て⁠い (新⁠明⁠解 2nd) | humble: my younger brother / I; me |
-| 破屋 | は⁠お⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (新⁠明⁠解): tumbledown or dilapidated house |
-| 令閨 | れ⁠い⁠け⁠い⁠￣ (all four) | honorific: your wife; his wife; Mrs. |
-| 高察 | こ⁠う⁠さ⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: superior insight; your idea |
-| 愚生 | ぐ⁠＼⁠せ⁠い (三⁠省⁠堂, 新⁠明⁠解)<br>ぐ⁠せ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble: I; me |
-| 清遊 | せ⁠い⁠ゆ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): excursion (for pleasure); trip |
-| 令堂 | 🚩 れいどう (REVIEW ACCENT) | honorific: home; mother |
-| 粗酒 | そ⁠＼⁠し⁠ゅ (all four) | humble: sake (implied to be low-grade) |
-| 拙訳 | せ⁠つ⁠や⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | humble: my translation |
-| 牟尼 | む⁠＼⁠に (大⁠辞⁠泉) | honorific: muni (Indian ascetic or sage) / Buddha |
-| 北の政所 | き⁠た⁠の⁠ま⁠ん⁠ど⁠＼⁠こ⁠ろ (新⁠明⁠解) | honorific: legal wife of a regent, of the imperial adviser, or of an official at the Grand Council of State |
-| 茅門 | 🚩 ぼうもん (REVIEW ACCENT) | humble: my home |
-| 入御 | に⁠ゅ⁠＼⁠う⁠ぎ⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): emperor's return to the imperial palace |
-| 日嗣 | ひ⁠つ⁠ぎ⁠￣ (all four) | honorific: imperial throne |
-| 高教 | こ⁠う⁠き⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your instructions or suggestions |
-| 卑見 | ひ⁠け⁠ん⁠￣ (all four) | humble: my humble opinion |
-| 小宅 | し⁠ょ⁠う⁠た⁠く⁠￣ (三⁠省⁠堂) | humble: house; home |
 | 現津御神 | あ⁠き⁠つ⁠み⁠＼⁠か⁠み (新⁠明⁠解) | honorific: emperor; living god *(archaic)* |
-| 粗菓 | そ⁠＼⁠か (all four) | humble: refreshments (implied to be low-grade) |
-| 豚児 | と⁠＼⁠ん⁠じ (all four) | humble: my child; my son / piglet |
-| 拝呈 | は⁠い⁠て⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: Dear (so and so); Dear Sir; Dear Madam |
-| 芳恩 | ほ⁠う⁠お⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: favour; favor; kindness |
-| 妄評 | も⁠う⁠ひ⁠ょ⁠う⁠￣ (all four) | humble (大⁠辞⁠泉): unfair criticism; abusive remarks |
-| 愚夫 | ぐ⁠＼⁠ふ (大⁠辞⁠泉) | humble: (one's) husband |
-| 侍史 | じ⁠＼⁠し (all four) | honorific: respectfully / private secretary |
-| 令姉 | れ⁠＼⁠い⁠し (all four) | honorific: your elder sister |
-| 日嗣の皇子 | ひ⁠つ⁠ぎ⁠の⁠み⁠＼⁠こ (三⁠省⁠堂) | honorific: Crown Prince (of Japan) |
-| 貴地 | き⁠＼⁠ち (all four)<br>き⁠ち⁠＼ (NHK 2nd) | honorific: your place |
-| 高誼 | こ⁠＼⁠う⁠ぎ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (三⁠省⁠堂): (your) kindness; favours (conferred on one) |
-| 粗飯 | そ⁠は⁠ん⁠￣ (all four) | humble: poor meal |
-| 弊学 | へ⁠＼⁠い⁠が⁠く (三⁠省⁠堂) | humble: my university |
-| 弊紙 | へ⁠＼⁠い⁠し (大⁠辞⁠泉, 三⁠省⁠堂) | humble: our newspaper; this newspaper |
-| 芳心 | ほ⁠う⁠し⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: kind intentions |
-| 謹白 | き⁠＼⁠ん⁠ぱ⁠く (三⁠省⁠堂) | honorific: yours sincerely; sincerely yours; yours truly |
-| 厳君 | げ⁠ん⁠く⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>げ⁠＼⁠ん⁠く⁠ん (新⁠明⁠解) | honorific: your father |
-| 尊来 | そ⁠ん⁠ら⁠い⁠￣ (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your visit |
-| 芳信 | ほ⁠う⁠し⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: letter / news that flowers have bloomed |
-| しょうにん・聖人 | し⁠ょ⁠＼⁠う⁠に⁠ん (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: high priest |
-| 高著 | こ⁠＼⁠う⁠ち⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your literary work |
-| 尊母 | そ⁠＼⁠ん⁠ぼ (新⁠明⁠解) | honorific: your mother |
-| 批正 | ひ⁠せ⁠い⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | honorific (新⁠明⁠解): critique and correction; comment and correction |
-| 微意 | び⁠＼⁠い (all four) | humble: small token (of gratitude); my (humble) feelings |
-| 来命 | ら⁠い⁠め⁠い⁠￣ (大⁠辞⁠泉) | honorific: something someone said; nature of something someone said |
-| 鳳声 | ほ⁠う⁠せ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): verbal message |
-| 鄙懐 | 🚩 ひかい (REVIEW ACCENT) | humble: one's own thought; one's own idea |
-| 愚母 | ぐ⁠＼⁠ぼ (大⁠辞⁠泉) | humble: one's mother |
-| 貴誌 | き⁠＼⁠し (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠し⁠＼ (NHK 2nd) | honorific: your magazine; your journal; your paper |
-| 賢答 | け⁠ん⁠と⁠う⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): wise answer; intelligent reply |
-| 丈人 | 🚩 じょうじん (REVIEW ACCENT) | honorific: elder; senior |
-| 拝聞 | は⁠い⁠ぶ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): hear; listen to |
-| 薄志 | は⁠＼⁠く⁠し (大⁠辞⁠泉, 新⁠明⁠解)<br>は⁠く⁠し⁠￣ (NHK, 新⁠明⁠解 2nd) | humble (大⁠辞⁠泉): weak-willed; a small token of appreciation |
-| 令嗣 | れ⁠＼⁠い⁠し (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: your heir; his heir |
-| 小照 | し⁠ょ⁠う⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): miniature; small photograph |
-| 迂拙 | う⁠せ⁠つ⁠￣ (大⁠辞⁠泉) | humble: I; me; my humble self *(archaic)* |
-| 貴見 | き⁠＼⁠け⁠ん (三⁠省⁠堂) | honorific (三⁠省⁠堂): your (esteemed) opinion |
-| 貴名 | き⁠＼⁠め⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your name |
-| 辱知 | じ⁠ょ⁠＼⁠く⁠ち (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): acquaintance |
-| 拙論 | せ⁠つ⁠ろ⁠ん⁠￣ (all four) | humble: one's argument; one's thesis; one's essay |
-| 尊台 | そ⁠＼⁠ん⁠だ⁠い (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>そ⁠ん⁠だ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉): you |
-| 移徙 | わ⁠た⁠ま⁠し⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: moving houses (of a nobleman, emperor, etc.) *(obsolete)* |
-| 迂生 | う⁠＼⁠せ⁠い (大⁠辞⁠泉, 新⁠明⁠解) | humble: I; me; my humble self *(archaic)* |
-| 懇書 | こ⁠＼⁠ん⁠し⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your kind letter |
-| 貴翰 | き⁠か⁠＼⁠ん (NHK, 三⁠省⁠堂)<br>き⁠＼⁠か⁠ん (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠か⁠ん⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | polite: your letter |
-| 愚禿 | ぐ⁠＼⁠と⁠く (新⁠明⁠解)<br>ぐ⁠と⁠く⁠￣ (新⁠明⁠解 2nd) | humble: I; me |
-| 小稿 | し⁠ょ⁠う⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: my manuscript |
-| 尊宅 | そ⁠＼⁠ん⁠た⁠く (大⁠辞⁠泉)<br>そ⁠ん⁠た⁠く⁠￣ (新⁠明⁠解) | honorific (大⁠辞⁠泉): your house |
-| 発御 | は⁠＼⁠つ⁠ぎ⁠ょ (大⁠辞⁠泉) | honorific: departure (of the emperor, etc.) |
-| 貴行 | き⁠＼⁠こ⁠う (三⁠省⁠堂) | honorific: (your) bank |
-| 貴札 | き⁠＼⁠さ⁠つ (大⁠辞⁠泉)<br>き⁠さ⁠つ⁠￣ (新⁠明⁠解)<br>き⁠さ⁠＼⁠つ (新⁠明⁠解 2nd) | honorific: your letter |
-| 貴職 | き⁠＼⁠し⁠ょ⁠く (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: you / high-ranking government official |
-| 貴宅 | き⁠＼⁠た⁠く (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your house; your home |
-| きほう・貴方 | き⁠＼⁠ほ⁠う (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠ほ⁠＼⁠う (三⁠省⁠堂, 新⁠明⁠解 2nd) | honorific: your home; your residence / you (referring to one's equal; epistolary style) |
-| 愚意 | ぐ⁠＼⁠い (新⁠明⁠解) | humble: (one's) humble opinion |
-| けい・兄 | け⁠＼⁠い (all four) | honorific: you / Mr; Mister |
-| 萱堂 | 🚩 けんどう (REVIEW ACCENT) | honorific: mother *(archaic)* |
-| 高承 | こ⁠う⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: knowledge; awareness / acknowledgement; compliance; agreement |
-| 拙筆 | せ⁠っ⁠ぴ⁠つ⁠￣ (all four) | humble: poor handwriting; humble reference to one's own handwriting |
-| 拙技 | せ⁠＼⁠つ⁠ぎ (大⁠辞⁠泉) | humble: (one's own) skill |
-| 浅才 | せ⁠ん⁠さ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): incompetence; lack of ability |
-| 尊慮 | そ⁠＼⁠ん⁠り⁠ょ (NHK, 大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your will; your idea |
-| 蕪辞 | ぶ⁠＼⁠じ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): coarse speech or writing |
-| 宝算 | ほ⁠う⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): the Emperor's age |
-| やつがれ・僕 | や⁠つ⁠が⁠れ⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | humble: I; me *(archaic)* |
-| 易簀 | え⁠き⁠さ⁠く⁠￣ (新⁠明⁠解) | honorific: the death of a scholar |
-| 蝸廬 | 🚩 かろ (REVIEW ACCENT) | humble: little house; my humble home |
-| 偶詠 | ぐ⁠う⁠え⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: impromptu poem |
-| 尊書 | そ⁠＼⁠ん⁠し⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) | polite: someone's letter |
-| 還啓 | か⁠ん⁠け⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): return to the palace (usu. of the empress, crown prince, etc.) *(archaic)* |
-| 貴信 | き⁠＼⁠し⁠ん (三⁠省⁠堂, 新⁠明⁠解)<br>き⁠し⁠ん⁠￣ (新⁠明⁠解 2nd) | polite: letter, etc. from another party; correspondence |
-| 愚計 | ぐ⁠け⁠い⁠￣ (大⁠辞⁠泉) | humble: (one's own) plan; one's modest proposal |
-| 賢覧 | け⁠ん⁠ら⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: (your) perusal; (your) inspection |
-| 拙句 | せ⁠＼⁠っ⁠く (大⁠辞⁠泉, 三⁠省⁠堂) | humble: unskilled haiku poem; clumsy haiku |
-| 足下 | そ⁠＼⁠っ⁠か (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: thou; you *(obsolete)* |
-| 陋見 | ろ⁠う⁠け⁠ん⁠￣ (大⁠辞⁠泉) | humble: one's humble opinion |
+| 阿闍梨 | あ⁠＼⁠じ⁠ゃ⁠り (NHK, 新⁠明⁠解)<br>あ⁠じ⁠ゃ⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉) | honorific: high monk (esp. one of correct conduct who acts as a role model for his pupils) / initiate (esp. as a formal rank in Tendai and Shingon) |
+| <a name="q26"></a>あちら | あ⁠ち⁠ら⁠￣ (all four) | polite (三⁠省⁠堂): that way; that direction; over there / that (one) / that person |
+| <a name="q70"></a>あなた方 | あ⁠な⁠た⁠が⁠＼⁠た (NHK, 新⁠明⁠解)<br>あ⁠な⁠た⁠が⁠た⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: you (plural) |
+| <a name="q102"></a>兄上 | あ⁠に⁠＼⁠う⁠え (NHK) | honorific: older brother |
+| 兄御 | 🚩 あにご (REVIEW ACCENT) | honorific: (another's) elder brother; older brother |
+| 兄者人 | 🚩 あにじゃひと (REVIEW ACCENT) | honorific: older brother *(archaic)* |
+| 姉上 | あ⁠ね⁠＼⁠う⁠え (NHK, 新⁠明⁠解) | honorific: older sister |
+| <a name="q74"></a>姉貴 | あ⁠ね⁠き⁠￣ (三⁠省⁠堂)<br>あ⁠＼⁠ね⁠き (新⁠明⁠解) | honorific: elder sister / older female friend |
+| 姉君 | 🚩 あねぎみ (REVIEW ACCENT) | honorific: (elder) sister *(dated)* |
+| 姉御 | あ⁠ね⁠ご⁠￣ (all four) | honorific: elder sister |
+| 姉者人 | 🚩 あねじゃひと (REVIEW ACCENT) | honorific: elder sister *(archaic)* |
+| <a name="q43"></a>あの方 | あ⁠の⁠か⁠＼⁠た (NHK)<br>あ⁠の⁠か⁠た⁠＼ (NHK 2nd) | honorific: that gentleman; that lady; he |
+| あらせられる<br><sub>also written 在らせられる</sub> | あ⁠ら⁠せ⁠ら⁠れ⁠＼⁠る (三⁠省⁠堂) | honorific: to be; to exist *(dated)* / to be *(dated)* |
 | 案下 | あ⁠＼⁠ん⁠か (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): word of respect added to the addressee's name on a letter |
+| 行宮 | あ⁠ん⁠ぐ⁠＼⁠う (all four)<br>あ⁠ん⁠ぐ⁠う⁠￣ (新⁠明⁠解 2nd) | honorific (新⁠明⁠解): temporary lodging built to accommodate an Imperial visit |
+| 頂き物 | い⁠た⁠だ⁠き⁠も⁠の⁠￣ (all four) | humble: present (that one has received); gift |
+| <a name="q100"></a>一名 | い⁠ち⁠め⁠い⁠￣ (NHK by use, 三⁠省⁠堂 for 別名, 新⁠明⁠解 for 正式の名称以外についている名)<br>い⁠ち⁠＼⁠め⁠い (NHK for 別名, 大⁠辞⁠泉, 三⁠省⁠堂 for ひとり, 新⁠明⁠解 for ひとり) | polite: one person / another name; nickname; alias |
+| 幼様 | 🚩 いとさま (REVIEW ACCENT) | honorific: daughter (of a good family) |
+| 医伯 | い⁠＼⁠は⁠く (大⁠辞⁠泉) | polite: doctor |
+| 妹御 | い⁠も⁠う⁠と⁠＼⁠ご (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>い⁠も⁠う⁠と⁠ご⁠￣ (新⁠明⁠解 2nd) | honorific: (another person's) younger sister |
+| 院号 | い⁠ん⁠ご⁠＼⁠う (all four)<br>い⁠ん⁠ご⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | honorific: former emperor (or his empress, imperial princesses, etc.) / posthumous Buddhist name containing the character "in" |
 | うし・大人 | う⁠＼⁠し (大⁠辞⁠泉, 新⁠明⁠解) | honorific: exalted person; person of high education *(archaic)* / feudal lord; nobleman *(archaic)* |
+| 迂生 | う⁠＼⁠せ⁠い (大⁠辞⁠泉, 新⁠明⁠解) | humble: I; me; my humble self *(archaic)* |
+| 迂拙 | う⁠せ⁠つ⁠￣ (大⁠辞⁠泉) | humble: I; me; my humble self *(archaic)* |
+| 迂叟 | 🚩 う⁠＼⁠そ⁠う (大⁠辞⁠林) | humble: I; me; my humble self *(archaic)* |
+| 英霊 | え⁠い⁠れ⁠い⁠￣ (all four) | honorific: spirit of the dead (esp. of those killed in war) |
+| 易簀 | え⁠き⁠さ⁠く⁠￣ (新⁠明⁠解) | honorific: the death of a scholar |
+| 閻魔王 | 🚩 えんまおう (REVIEW ACCENT) | honorific: Yamaraja (king of the world of the dead, who judges the dead) |
+| 閻魔大王 | え⁠ん⁠ま⁠だ⁠い⁠お⁠＼⁠う (NHK)<br>え⁠＼⁠ん⁠ま だ⁠い⁠お⁠＼⁠う (NHK 2nd) | 🚩 honorific (大⁠辞⁠林): Yama; judge of the afterlife |
+| 甥御 | お⁠い⁠ご⁠￣ (NHK, 新⁠明⁠解) | honorific: (another person's) nephew |
 | 翁 | お⁠＼⁠う (all four) | old man; venerable gentleman / honorific: venerable; old; father |
+| 王父 | 🚩 おうふ (REVIEW ACCENT) | honorific: deceased grandfather |
+| 王母 | 🚩 おうぼ (REVIEW ACCENT) | honorific: deceased grandmother |
+| 大御 | 🚩 おおいご (REVIEW ACCENT) | honorific: older lady *(archaic)* |
+| <a name="q45"></a>大御所 | お⁠お⁠ご⁠し⁠ょ⁠￣ (all four)<br>お⁠お⁠ご⁠＼⁠し⁠ょ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: retired shogun *(historical)* / residence of a retired shogun *(historical)* |
+| <a name="q98"></a>仰せ | お⁠お⁠せ⁠￣ (all four) | honorific: order (from one's superior); command / what you say; (someone's) words |
+| 大檀那 | お⁠お⁠だ⁠＼⁠ん⁠な (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: (one's) father-in-law / (one's) employer; master |
+| 大姉さん | 🚩 おおねえさん (REVIEW ACCENT) | honorific: eldest of one's older sisters |
+| 伯父貴 | お⁠じ⁠き⁠￣ (三⁠省⁠堂) | honorific: uncle (older than one's parent) |
+| 伯父御 | 🚩 おじご (REVIEW ACCENT) | honorific: uncle *(archaic)* |
+| おじ様 | お⁠じ⁠さ⁠ま⁠￣ (NHK, 新⁠明⁠解) | honorific: uncle *(dated)* / old man; mister *(dated)* |
+| 御寝る | 🚩 おしずまる (REVIEW ACCENT) | honorific: to sleep *(archaic)* |
+| <a name="q63"></a>和尚 | お⁠＼⁠し⁠ょ⁠う (all four) | honorific: priestly teacher; preceptor / monk (esp. the head monk of a temple); priest; head priest |
 | おたあさま<br><sub>also written 御母様</sub> | 🚩 おたあさま (REVIEW ACCENT) | honorific: mother *(archaic)* |
+| 弟御 | お⁠と⁠う⁠と⁠＼⁠ご (NHK, 新⁠明⁠解)<br>お⁠と⁠う⁠と⁠ご⁠￣ (NHK 2nd) | honorific (大⁠辞⁠泉): your younger brother |
+| 思し召し | お⁠ぼ⁠し⁠め⁠し⁠￣ (all four) | honorific: thoughts; opinion; (one's) discretion |
+| 母刀自 | 🚩 おもとじ (REVIEW ACCENT) | honorific: mother *(archaic)* |
+| <a name="q14"></a>親方 | お⁠や⁠か⁠＼⁠た (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠や⁠か⁠た⁠￣ (NHK 3rd, 大⁠辞⁠泉)<br>お⁠や⁠か⁠た⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: master; boss; chief / stable master / craftsman; artisan |
+| 親御 | お⁠や⁠ご⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: (another's) parents |
+| <a name="q57"></a>恩師 | お⁠＼⁠ん⁠し (all four) | honorific: teacher (to whom one owes a debt of gratitude); mentor |
+| 各位 | か⁠＼⁠く⁠い (all four) | honorific (大⁠辞⁠泉): everyone; each and every one (of you); ladies and gentlemen |
+| 雅兄 | が⁠け⁠い⁠￣ (大⁠辞⁠泉)<br>が⁠＼⁠け⁠い (新⁠明⁠解) | honorific: you |
+| 下臣 | か⁠＼⁠し⁠ん (大⁠辞⁠泉) | humble (大⁠辞⁠泉): low-rank retainer |
+| <a name="q3"></a>かた・方 | か⁠た⁠＼ (all four) | direction; way / honorific: person; lady; gentleman |
+| <a name="q21"></a>方々 | か⁠た⁠＼⁠が⁠た (all four) | honorific: people; (all) persons; everyone |
+| <a name="q30"></a>方たち | 🚩 かたたち (REVIEW ACCENT) | polite: people; (all) persons; everyone |
+| <a name="q86"></a>閣下 | か⁠＼⁠っ⁠か (all four) | honorific: your Excellency; his Excellency; her Excellency |
+| 学兄 | が⁠っ⁠け⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): my learned friend |
+| 家内 | か⁠＼⁠な⁠い (all four) | humble: (my) wife / inside the home; one's family |
+| 画伯 | が⁠＼⁠は⁠く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>が⁠は⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific: painter; artist |
+| 寡聞 | か⁠ぶ⁠ん⁠￣ (all four) | humble: having little knowledge (of); being ill-informed |
+| 神の命 | 🚩 かみのみこと (REVIEW ACCENT) | honorific: god; emperor *(archaic)* |
+| 神漏岐 | 🚩 かむろき (REVIEW ACCENT) | honorific: male ancestral god; male deity *(archaic)* |
+| 下名 | か⁠め⁠い⁠￣ (新⁠明⁠解)<br>か⁠＼⁠め⁠い (新⁠明⁠解 2nd) | humble (大⁠辞⁠泉): undermentioned; undersigned |
+| 下問 | か⁠も⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 🚩 honorific (大⁠辞⁠林): enquiry; inquiry; consultation |
+| 蝸廬 | 🚩 かろ (REVIEW ACCENT) | humble: little house; my humble home |
 | 寒郷 | か⁠ん⁠き⁠ょ⁠う⁠￣ (大⁠辞⁠泉) | humble: one's hometown |
+| 還啓 | か⁠ん⁠け⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): return to the palace (usu. of the empress, crown prince, etc.) *(archaic)* |
+| 管見 | か⁠ん⁠け⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): narrow insight; narrow view / my humble opinion |
+| 還幸 | か⁠ん⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (新⁠明⁠解): return of the Emperor (from a visit) |
+| 貴意 | き⁠＼⁠い (all four) | honorific: your will; your wishes; your request |
+| 貴下 | き⁠＼⁠か (all four) | honorific: you |
+| 貴家 | き⁠＼⁠か (all four) | honorific: your home |
+| 机下 | き⁠＼⁠か (all four) | honorific (三⁠省⁠堂): word of respect added to the addressee's name on a letter |
+| 貴学 | き⁠＼⁠が⁠く (三⁠省⁠堂) | honorific: your university |
+| きかん<br><sub>also written 貴官</sub> | き⁠＼⁠か⁠ん (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠か⁠＼⁠ん (三⁠省⁠堂) | honorific: you |
+| 貴翰 | き⁠か⁠＼⁠ん (NHK, 三⁠省⁠堂)<br>き⁠＼⁠か⁠ん (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠か⁠ん⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | polite: your letter |
+| 貴君 | き⁠＼⁠く⁠ん (all four)<br>き⁠く⁠＼⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | polite: you (primarily used by men in letters to their equals or inferiors) |
+| 貴兄 | き⁠け⁠＼⁠い (NHK, 三⁠省⁠堂)<br>き⁠＼⁠け⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | polite: you |
+| 貴見 | き⁠＼⁠け⁠ん (三⁠省⁠堂) | honorific (三⁠省⁠堂): your (esteemed) opinion |
+| 貴校 | き⁠＼⁠こ⁠う (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: (your) school |
+| 貴行 | き⁠＼⁠こ⁠う (三⁠省⁠堂) | honorific: (your) bank |
 | 貴稿 | 🚩 きこう (REVIEW ACCENT) | honorific: your manuscript |
+| 貴国 | き⁠＼⁠こ⁠く (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠こ⁠＼⁠く (NHK 2nd) | honorific: your country |
+| 貴札 | き⁠＼⁠さ⁠つ (大⁠辞⁠泉)<br>き⁠さ⁠つ⁠￣ (新⁠明⁠解)<br>き⁠さ⁠＼⁠つ (新⁠明⁠解 2nd) | honorific: your letter |
+| 貴姉 | き⁠＼⁠し (NHK, 大⁠辞⁠泉)<br>き⁠し⁠＼ (NHK 2nd) | honorific: your older sister / you |
+| 貴誌 | き⁠＼⁠し (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠し⁠＼ (NHK 2nd) | honorific: your magazine; your journal; your paper |
+| 貴社 | き⁠＼⁠し⁠ゃ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠し⁠ゃ⁠＼ (NHK 2nd) | honorific: your company / your shrine |
 | 貴酬 | き⁠＼⁠し⁠ゅ⁠う (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>き⁠し⁠ゅ⁠う⁠￣ (新⁠明⁠解) | humble (新⁠明⁠解): reply (epistolary) |
+| 貴所 | き⁠＼⁠し⁠ょ (all four)<br>き⁠し⁠ょ⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: your place; you |
 | きじょ・貴女 | き⁠＼⁠じ⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: you / noblewoman; lady |
+| 貴嬢 | き⁠＼⁠じ⁠ょ⁠う (大⁠辞⁠泉) | honorific: you (esp. unmarried women) |
+| 貴職 | き⁠＼⁠し⁠ょ⁠く (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: you / high-ranking government official |
+| 貴信 | き⁠＼⁠し⁠ん (三⁠省⁠堂, 新⁠明⁠解)<br>き⁠し⁠ん⁠￣ (新⁠明⁠解 2nd) | polite: letter, etc. from another party; correspondence |
+| 貴僧 | き⁠＼⁠そ⁠う (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠そ⁠う⁠￣ (新⁠明⁠解)<br>き⁠そ⁠＼⁠う (NHK 2nd, 新⁠明⁠解 2nd) | honorific: high priest; priest |
 | 貴息 | き⁠そ⁠く⁠￣ (大⁠辞⁠泉) | honorific: your son |
+| 貴台 | き⁠＼⁠だ⁠い (三⁠省⁠堂, 新⁠明⁠解)<br>き⁠だ⁠い⁠￣ (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): honorific used in company correspondence |
+| 貴宅 | き⁠＼⁠た⁠く (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your house; your home |
+| 北の方 | き⁠た⁠の⁠か⁠た⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 3rd)<br>き⁠た⁠の⁠か⁠た⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠た⁠＼⁠の⁠か⁠た (NHK 3rd)<br>き⁠た⁠の⁠か⁠＼⁠た (新⁠明⁠解 2nd) | honorific: (legal) wife (of a nobleman); lady *(historical)* |
+| 北の政所 | き⁠た⁠の⁠ま⁠ん⁠ど⁠＼⁠こ⁠ろ (新⁠明⁠解) | honorific: legal wife of a regent, of the imperial adviser, or of an official at the Grand Council of State |
+| 貴地 | き⁠＼⁠ち (all four)<br>き⁠ち⁠＼ (NHK 2nd) | honorific: your place |
+| 貴店 | き⁠＼⁠て⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your store; your shop |
+| <a name="q101"></a>貴殿 | き⁠＼⁠で⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: you |
+| きほう・貴方 | き⁠＼⁠ほ⁠う (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠ほ⁠＼⁠う (三⁠省⁠堂, 新⁠明⁠解 2nd) | honorific: your home; your residence / you (referring to one's equal; epistolary style) |
+| 貴名 | き⁠＼⁠め⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your name |
+| <a name="q103"></a>卿 | き⁠ょ⁠＼⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: Lord; Sir |
+| 恐懼 | き⁠ょ⁠＼⁠う⁠く (all four) | honorific (大⁠辞⁠泉): being struck with awe |
+| 恐惶 | き⁠ょ⁠う⁠こ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): respectfully; yours sincerely *(dated)* |
+| 玉顔 | ぎ⁠ょ⁠く⁠が⁠ん⁠￣ (新⁠明⁠解) | honorific (新⁠明⁠解): imperial face |
+| ぎょくしょう・玉章 | ぎ⁠ょ⁠く⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): your letter; excellent composition |
+| 玉体 | ぎ⁠ょ⁠く⁠た⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): the Emperor's person or presence |
+| 玉稿 | ぎ⁠ょ⁠っ⁠こ⁠う⁠￣ (all four) | honorific: your manuscript |
+| 貴覧 | き⁠＼⁠ら⁠ん (大⁠辞⁠泉)<br>き⁠ら⁠ん⁠￣ (新⁠明⁠解) | honorific: your (visual) observation |
+| 貴論 | き⁠ろ⁠ん⁠￣ (三⁠省⁠堂) | honorific: your thesis; your paper |
+| 謹賀 | き⁠＼⁠ん⁠が (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: wishes of happiness |
+| 謹白 | き⁠＼⁠ん⁠ぱ⁠く (三⁠省⁠堂) | honorific: yours sincerely; sincerely yours; yours truly |
+| 愚案 | ぐ⁠あ⁠ん⁠￣ (all four) | humble: (one's own) idea; (one's) humble opinion |
+| 愚意 | ぐ⁠＼⁠い (新⁠明⁠解) | humble: (one's) humble opinion |
+| 偶詠 | ぐ⁠う⁠え⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: impromptu poem |
+| 寓居 | ぐ⁠＼⁠う⁠き⁠ょ (all four) | humble (大⁠辞⁠泉): temporary abode; staying on a temporary basis |
+| 愚兄 | ぐ⁠け⁠い⁠￣ (all four) | humble: (one's) older brother / foolish older brother |
+| 愚計 | ぐ⁠け⁠い⁠￣ (大⁠辞⁠泉) | humble: (one's own) plan; one's modest proposal |
+| 愚見 | ぐ⁠け⁠ん⁠￣ (all four) | humble: (one's) humble opinion |
 | 愚稿 | ぐ⁠こ⁠う⁠￣ (大⁠辞⁠泉) | humble: my manuscript |
+| 愚妻 | ぐ⁠さ⁠い⁠￣ (all four) | humble: wife |
+| 愚才 | ぐ⁠さ⁠い⁠￣ (大⁠辞⁠泉) | humble: (one's own) abilities and intelligence |
+| 愚策 | ぐ⁠さ⁠く⁠￣ (all four) | humble: (one's own) plan; project |
+| 愚作 | ぐ⁠さ⁠く⁠￣ (all four) | humble: one of my works |
+| 愚姉 | 🚩 ぐし (REVIEW ACCENT) | humble: older sister |
+| 愚書 | ぐ⁠＼⁠し⁠ょ (新⁠明⁠解) | humble: one's writings; one's letter; one's book |
+| 愚女 | 🚩 ぐじょ (REVIEW ACCENT) | humble: (one's) daughter |
+| 愚臣 | ぐ⁠し⁠ん⁠￣ (大⁠辞⁠泉) | humble: I; me *(archaic)* |
+| 愚生 | ぐ⁠＼⁠せ⁠い (三⁠省⁠堂, 新⁠明⁠解)<br>ぐ⁠せ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble: I; me |
+| 愚説 | ぐ⁠せ⁠つ⁠￣ (all four) | humble: one's (humble) opinion |
+| 愚僧 | ぐ⁠そ⁠う⁠￣ (all four)<br>ぐ⁠＼⁠そ⁠う (NHK 2nd) | humble: I; me |
+| 愚息 | ぐ⁠そ⁠く⁠￣ (all four) | humble: (one's) son / penis |
+| 愚弟 | ぐ⁠て⁠い⁠￣ (all four) | humble: (one's) younger brother / foolish younger brother |
+| 愚答 | ぐ⁠と⁠う⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | foolish answer; stupid answer / humble: one's answer |
+| 愚禿 | ぐ⁠＼⁠と⁠く (新⁠明⁠解)<br>ぐ⁠と⁠く⁠￣ (新⁠明⁠解 2nd) | humble: I; me |
+| 愚父 | ぐ⁠＼⁠ふ (大⁠辞⁠泉) | humble: (one's) father |
+| 愚夫 | ぐ⁠＼⁠ふ (大⁠辞⁠泉) | humble: (one's) husband |
+| 愚母 | ぐ⁠＼⁠ぼ (大⁠辞⁠泉) | humble: one's mother |
+| 愚妹 | ぐ⁠ま⁠い⁠￣ (all four) | humble: younger sister |
+| <a name="q83"></a>愚問 | ぐ⁠も⁠ん⁠￣ (all four) | foolish question; stupid question / humble: one's question |
+| 愚老 | ぐ⁠ろ⁠う⁠￣ (all four) | humble: I; me |
+| 愚論 | ぐ⁠ろ⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): foolish argument or view |
+| 軍門 | ぐ⁠ん⁠も⁠ん⁠￣ (all four) | polite: camp gate; general |
+| けい・兄 | け⁠＼⁠い (all four) | honorific: you / Mr; Mister |
+| 猊下 | げ⁠＼⁠い⁠か (all four) | honorific: your highness; your grace; your eminence |
 | 荊妻 | け⁠い⁠さ⁠い⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble: one's own wife |
+| 下御 | 🚩 げぎょ (REVIEW ACCENT) | polite: dismounting |
 | 献芹 | 🚩 けんきん (REVIEW ACCENT) | humble: (giving a) small present; trifling gift *(archaic)* / pledging loyalty to one's lord *(archaic)* |
+| 厳君 | げ⁠ん⁠く⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>げ⁠＼⁠ん⁠く⁠ん (新⁠明⁠解) | honorific: your father |
+| 賢兄 | け⁠ん⁠け⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): wise elder brother |
+| 賢察 | け⁠ん⁠さ⁠つ⁠￣ (all four) | honorific (新⁠明⁠解): discernment |
+| 賢弟 | け⁠ん⁠て⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): wise younger brother |
+| 賢答 | け⁠ん⁠と⁠う⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): wise answer; intelligent reply |
+| 萱堂 | 🚩 けんどう (REVIEW ACCENT) | honorific: mother *(archaic)* |
+| 厳父 | げ⁠＼⁠ん⁠ぷ (all four) | honorific (大⁠辞⁠泉): your honored father; your honoured father |
+| 賢覧 | け⁠ん⁠ら⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: (your) perusal; (your) inspection |
+| 賢慮 | け⁠＼⁠ん⁠り⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): a wise idea; polite reference to another's consideration |
+| 高恩 | こ⁠う⁠お⁠ん⁠￣ (all four) | honorific (三⁠省⁠堂): great benevolence or blessings |
 | 閤下 | こ⁠＼⁠う⁠か (大⁠辞⁠泉) | honorific: your Excellency; his Excellency; her Excellency *(archaic)* |
+| 高誼 | こ⁠＼⁠う⁠ぎ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (三⁠省⁠堂): (your) kindness; favours (conferred on one) |
+| 薨去 | こ⁠＼⁠う⁠き⁠ょ (all four) | honorific (三⁠省⁠堂): death (of a nobleman, Imperial family member, etc.); demise |
+| 薨御 | こ⁠＼⁠う⁠ぎ⁠ょ (大⁠辞⁠泉) | honorific: death of important person (e.g. prince, princess, cabinet minister) |
+| 高教 | こ⁠う⁠き⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your instructions or suggestions |
+| 高吟 | こ⁠う⁠ぎ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: (another's) poems |
+| こうけん・高見 | こ⁠う⁠け⁠ん⁠￣ (all four) | honorific: your views; your opinion / great idea; excellent idea |
+| 高札 | こ⁠う⁠さ⁠つ⁠￣ (all four) | honorific: your letter |
+| 高察 | こ⁠う⁠さ⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: superior insight; your idea |
+| 高承 | こ⁠う⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: knowledge; awareness / acknowledgement; compliance; agreement |
+| 高説 | こ⁠う⁠せ⁠つ⁠￣ (all four) | honorific: your excellent opinion / insightful opinion; valuable view |
+| 高著 | こ⁠＼⁠う⁠ち⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your literary work |
+| <a name="q59"></a>校長先生 | こ⁠う⁠ち⁠ょ⁠う⁠せ⁠ん⁠せ⁠＼⁠い (NHK, 新⁠明⁠解) | honorific: school principal; school headmaster; school headmistress |
+| 高堂 | こ⁠う⁠ど⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (三⁠省⁠堂): you; your beautiful home |
+| 高配 | こ⁠う⁠は⁠い⁠￣ (all four) | honorific: (your) consideration; attention; trouble / high dividends; high rate of return |
+| 高批 | こ⁠＼⁠う⁠ひ (大⁠辞⁠泉, 新⁠明⁠解) | 🚩 honorific (大⁠辞⁠林): your valued criticism |
+| <a name="q51"></a>高評 | こ⁠う⁠ひ⁠ょ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): high reputation; your esteemed opinion |
+| <a name="q91"></a>高名 | こ⁠う⁠め⁠い⁠￣ (all four)<br>こ⁠＼⁠う⁠め⁠い (NHK 2nd) | famous; well-known; renowned / honorific: your name |
+| 光来 | こ⁠う⁠ら⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: your visit; your presence |
+| 高覧 | こ⁠う⁠ら⁠ん⁠￣ (all four) | honorific: (your) perusal; (your) inspection |
+| 光臨 | こ⁠う⁠り⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: arrival; visit; call |
+| 高論 | こ⁠う⁠ろ⁠ん⁠￣ (all four) | honorific (三⁠省⁠堂): intelligent opinion; your esteemed opinion |
+| 国手 | こ⁠＼⁠く⁠し⁠ゅ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): skilled physician; noted doctor; master |
+| 心ばかり | こ⁠こ⁠ろ⁠ば⁠＼⁠か⁠り (all four) | humble: small (token of one's gratitude, etc.) |
+| 腰折れ | こ⁠し⁠お⁠れ⁠￣ (all four)<br>こ⁠し⁠お⁠れ⁠＼ (NHK 2nd) | polite: bad poem; my humble poem / stooped over (e.g. old people); bowed |
+| 小倅 | こ⁠せ⁠＼⁠が⁠れ (all four) | humble: one's son / punk; brat; bastard |
+| <a name="q29"></a>子たち | こ⁠た⁠＼⁠ち (新⁠明⁠解) | polite: children |
+| <a name="q1"></a>こちら | こ⁠ち⁠ら⁠￣ (all four) | polite (三⁠省⁠堂): this way; this direction / here / this (one) / I; me; we |
+| 子供衆 | 🚩 こ⁠ど⁠も⁠＼⁠し⁠ゅ⁠う (大⁠辞⁠林) / 🚩 こ⁠ど⁠も⁠し⁠ゅ⁠う⁠￣ (大⁠辞⁠林 2nd) | children *(archaic)* / honorific: child *(archaic)* |
+| このかた・此の方 | こ⁠の⁠か⁠た⁠＼ (NHK by use, 三⁠省⁠堂 by use, 新⁠明⁠解 by use)<br>こ⁠の⁠か⁠た⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 by use)<br>こ⁠の⁠＼⁠か⁠た (三⁠省⁠堂 by use)<br>こ⁠の⁠か⁠＼⁠た (NHK by use, 新⁠明⁠解 by use) | polite: this person; this gentleman; this lady |
+| 臥やす | 🚩 こやす (REVIEW ACCENT) | honorific: to lie down *(archaic)* |
+| <a name="q88"></a>ごよう<br><sub>also written 御用</sub> | ご⁠よ⁠＼⁠う (all four) | honorific: (your) business; (your) concern; (your) need / (customer's) order |
+| 懇書 | こ⁠＼⁠ん⁠し⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your kind letter |
+| 懇命 | こ⁠ん⁠め⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | 🚩 honorific (大⁠辞⁠林): kind words |
+| 再拝 | さ⁠い⁠は⁠い⁠￣ (all four) | honorific: yours sincerely; sincerely yours |
+| 座所 | ざ⁠＼⁠し⁠ょ (新⁠明⁠解) | honorific (新⁠明⁠解): throne; (the place of) a nobleman's seat |
+| 候ふ | 🚩 さぶらう (REVIEW ACCENT) | humble: to attend (a person of high rank) / to be; to exist *(archaic)* |
+| さんかた・三方 | さ⁠＼⁠ん⁠か⁠た (三⁠省⁠堂) | honorific: three people / day laborer (e.g. in construction); day labourer |
 | ざんす | ざ⁠＼⁠ん⁠す (新⁠明⁠解) | polite: to be; to exist *(archaic)* / be; is *(archaic)* |
-| 私注 | し⁠ち⁠ゅ⁠う⁠￣ (大⁠辞⁠泉) | humble: personal notes (on a text, etc.); one's annotation |
-| しょう・妾 | し⁠ょ⁠＼⁠う (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | humble: I; me *(archaic)* |
+| 私見 | し⁠け⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): personal opinion |
+| 侍史 | じ⁠＼⁠し (all four) | honorific: respectfully / private secretary |
 | 侍曹 | じ⁠そ⁠う⁠￣ (大⁠辞⁠泉) | honorific: respectfully |
+| 地蔵尊 | じ⁠ぞ⁠＼⁠う⁠そ⁠ん (新⁠明⁠解) | 🚩 honorific (大⁠辞⁠林): Jizō (guardian deity of children) |
+| 至尊 | し⁠そ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>し⁠＼⁠そ⁠ん (大⁠辞⁠泉 2nd) | honorific (新⁠選⁠国⁠語): the Emperor |
 | 慈尊 | じ⁠そ⁠ん⁠￣ (大⁠辞⁠泉) | honorific: Maitreya |
+| 私注 | し⁠ち⁠ゅ⁠う⁠￣ (大⁠辞⁠泉) | humble: personal notes (on a text, etc.); one's annotation |
+| 釈尊 | し⁠ゃ⁠く⁠そ⁠＼⁠ん (NHK, 三⁠省⁠堂)<br>し⁠ゃ⁠く⁠そ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>し⁠ゃ⁠＼⁠く⁠そ⁠ん (NHK 2nd, 大⁠辞⁠泉 2nd) | honorific: Gautama Buddha; Shakyamuni; the historical Buddha |
+| 主上 | し⁠ゅ⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: emperor |
+| しょう・妾 | し⁠ょ⁠＼⁠う (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | humble: I; me *(archaic)* |
+| 小宴 | し⁠ょ⁠う⁠え⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): small (dinner) party |
+| 小官 | し⁠ょ⁠う⁠か⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 for 地位の低い官)<br>し⁠ょ⁠＼⁠う⁠か⁠ん (新⁠明⁠解 for 自分) | petty official / humble: I; me |
+| 小考 | し⁠ょ⁠う⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: one's thoughts; one's opinion; one's view |
+| 小稿 | し⁠ょ⁠う⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: my manuscript |
+| 上皇 | じ⁠ょ⁠う⁠こ⁠＼⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>じ⁠ょ⁠う⁠こ⁠う⁠￣ (大⁠辞⁠泉) | honorific: retired emperor; ex-emperor; former emperor |
+| 小子 | し⁠ょ⁠＼⁠う⁠し (大⁠辞⁠泉, 新⁠明⁠解) | humble: I; me; my humble self |
+| 小誌 | し⁠ょ⁠＼⁠う⁠し (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: our magazine; this magazine |
+| 小紙 | し⁠ょ⁠＼⁠う⁠し (大⁠辞⁠泉) | humble: our newspaper; this newspaper |
+| 小社 | し⁠ょ⁠＼⁠う⁠し⁠ゃ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: (our) company; (my) company / small company |
+| 小照 | し⁠ょ⁠う⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): miniature; small photograph |
+| 小職 | し⁠ょ⁠＼⁠う⁠し⁠ょ⁠く (大⁠辞⁠泉, 三⁠省⁠堂 for 当職, 新⁠明⁠解)<br>し⁠ょ⁠う⁠し⁠ょ⁠く⁠￣ (三⁠省⁠堂 for 地位の低い官職) | humble: I; me |
+| 丈人 | 🚩 じょうじん (REVIEW ACCENT) | honorific: elder; senior |
+| 小生 | し⁠ょ⁠＼⁠う⁠せ⁠い (all four) | humble: I; me; my humble self |
+| 小宅 | し⁠ょ⁠う⁠た⁠く⁠￣ (三⁠省⁠堂) | humble: house; home |
+| 小著 | し⁠ょ⁠＼⁠う⁠ち⁠ょ (三⁠省⁠堂, 新⁠明⁠解) | humble: my book |
+| 小弟 | し⁠ょ⁠う⁠て⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>し⁠ょ⁠＼⁠う⁠て⁠い (新⁠明⁠解 2nd) | humble: my younger brother / I; me |
+| 小店 | し⁠ょ⁠＼⁠う⁠て⁠ん (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 for 自分の店)<br>し⁠ょ⁠う⁠て⁠ん⁠￣ (新⁠明⁠解 for 小さな店) | humble: my shop |
+| 上人 | し⁠ょ⁠＼⁠う⁠に⁠ん (all four) | honorific: reverend; venerable |
+| しょうにん・聖人 | し⁠ょ⁠＼⁠う⁠に⁠ん (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: high priest |
+| 小妹 | 🚩 しょうまい (REVIEW ACCENT) | humble: my younger sister / I; me |
+| 小論 | し⁠ょ⁠う⁠ろ⁠ん⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>し⁠ょ⁠＼⁠う⁠ろ⁠ん (大⁠辞⁠泉) | humble: (one's own) article or essay |
+| 辱知 | じ⁠ょ⁠＼⁠く⁠ち (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): acquaintance |
+| 諸兄 | し⁠ょ⁠＼⁠け⁠い (all four) | honorific (三⁠省⁠堂): dear friends; (all of) you or those men |
+| 諸賢 | し⁠ょ⁠＼⁠け⁠ん (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (三⁠省⁠堂): (all of) you or them; various wise individuals; gentlemen |
+| 諸公 | し⁠ょ⁠＼⁠こ⁠う (all four) | honorific: ladies and gentlemen; everyone |
+| 諸氏 | し⁠ょ⁠＼⁠し (all four) | honorific (三⁠省⁠堂): (all of) you or them |
+| 諸姉 | し⁠ょ⁠＼⁠し (all four) | honorific (三⁠省⁠堂): you (feminine plural); you ladies |
+| 女史 | じ⁠ょ⁠＼⁠し (all four) | honorific: Ms; Mrs; Miss |
+| 仁兄 | じ⁠＼⁠ん⁠け⁠い (大⁠辞⁠泉, 新⁠明⁠解)<br>じ⁠ん⁠け⁠い⁠￣ (大⁠辞⁠泉 2nd) | honorific: you; dear friend |
+| 宿禰 | す⁠く⁠ね⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: Lord (title of respect for nobility, etc.) *(archaic)* |
+| すめらみこと・天皇 | す⁠め⁠ら⁠み⁠＼⁠こ⁠と (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>す⁠め⁠ら⁠み⁠こ⁠と⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific: Emperor of Japan *(archaic)* |
 | 寸簡 | す⁠ん⁠か⁠ん⁠￣ (大⁠辞⁠泉) | humble: (one's) letter |
+| 寸志 | す⁠＼⁠ん⁠し (all four) | humble (大⁠辞⁠泉): small present; small token of appreciation |
 | 寸書 | す⁠＼⁠ん⁠し⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: (one's) letter |
 | 寸楮 | す⁠＼⁠ん⁠ち⁠ょ (三⁠省⁠堂, 新⁠明⁠解) | humble: (one's) letter |
+| 清閑 | せ⁠い⁠か⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): peaceful; quiet; tranquility |
 | 清鑑 | せ⁠い⁠か⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: excellent judgement |
+| 聖上 | せ⁠い⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): the Emperor; His Majesty the Emperor |
+| 聖断 | せ⁠い⁠だ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (三⁠省⁠堂): imperial decision |
+| 聖帝 | せ⁠い⁠て⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): virtuous emperor |
+| 清遊 | せ⁠い⁠ゆ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): excursion (for pleasure); trip |
+| せがれ<br><sub>also written 倅, 伜</sub> | せ⁠が⁠れ⁠￣ (all four) | humble: son / punk; brat |
+| 拙 | せ⁠＼⁠つ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: I; me |
+| 拙意 | 🚩 せつい (REVIEW ACCENT) | humble: my thoughts; my opinions; my feelings |
+| 拙技 | せ⁠＼⁠つ⁠ぎ (大⁠辞⁠泉) | humble: (one's own) skill |
+| 拙句 | せ⁠＼⁠っ⁠く (大⁠辞⁠泉, 三⁠省⁠堂) | humble: unskilled haiku poem; clumsy haiku |
+| 拙稿 | せ⁠っ⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: my manuscript |
+| 拙作 | せ⁠っ⁠さ⁠く⁠￣ (all four) | humble: poor work; humble reference to one's own work |
+| 拙策 | せ⁠っ⁠さ⁠く⁠￣ (all four) | humble: (one's own) plan |
+| <a name="q80"></a>拙者 | せ⁠っ⁠し⁠ゃ⁠￣ (all four) | humble: I; me *(archaic)* |
+| 拙僧 | せ⁠＼⁠っ⁠そ⁠う (三⁠省⁠堂, 新⁠明⁠解)<br>せ⁠っ⁠そ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble: I, as a mere priest; this humble servant of Buddha |
+| 拙宅 | せ⁠っ⁠た⁠く⁠￣ (all four) | humble: one's home; one's humble abode |
+| 拙著 | せ⁠＼⁠っ⁠ち⁠ょ (all four) | humble: my book; my (humble) work; a little thing of mine |
+| 拙筆 | せ⁠っ⁠ぴ⁠つ⁠￣ (all four) | humble: poor handwriting; humble reference to one's own handwriting |
+| 拙文 | せ⁠つ⁠ぶ⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): poor writing |
+| 拙訳 | せ⁠つ⁠や⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | humble: my translation |
+| 拙論 | せ⁠つ⁠ろ⁠ん⁠￣ (all four) | humble: one's argument; one's thesis; one's essay |
+| 浅学 | せ⁠ん⁠が⁠く⁠￣ (all four) | humble (大⁠辞⁠泉): shallow knowledge; superficial learning |
+| 浅学非才 | せ⁠ん⁠が⁠く⁠￣ ひ⁠さ⁠い⁠￣ (NHK) | 🚩 humble (大⁠辞⁠林): one's lack of learning or ability |
+| 浅見 | せ⁠ん⁠け⁠ん⁠￣ (all four) | humble: (one's) view; (one's) humble opinion |
+| 浅才 | せ⁠ん⁠さ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): incompetence; lack of ability |
+| 禅師 | ぜ⁠＼⁠ん⁠じ (all four) | honorific: monk |
+| <a name="q4"></a>先生 | せ⁠ん⁠せ⁠＼⁠い (all four) | teacher; instructor; master / honorific: sensei |
+| <a name="q81"></a>先生方 | せ⁠ん⁠せ⁠い⁠が⁠＼⁠た (NHK)<br>せ⁠ん⁠せ⁠＼⁠い⁠が⁠た (NHK 2nd) | honorific: doctors; teachers; lawyers |
+| 草屋 | そ⁠う⁠お⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): thatched hut |
+| 草堂 | そ⁠う⁠ど⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): thatched hut; monks cell; (my) humble abode |
+| 粗菓 | そ⁠＼⁠か (all four) | humble: refreshments (implied to be low-grade) |
+| 息女 | そ⁠＼⁠く⁠じ⁠ょ (all four) | honorific: (another's) daughter |
+| 粗餐 | そ⁠さ⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): plain meal |
+| 粗酒 | そ⁠＼⁠し⁠ゅ (all four) | humble: sake (implied to be low-grade) |
+| 粗茶 | そ⁠＼⁠ち⁠ゃ (all four)<br>そ⁠ち⁠ゃ⁠￣ (NHK 2nd) | humble: tea (often used when offering someone a cup) |
+| <a name="q11"></a>そちら | そ⁠ち⁠ら⁠￣ (all four) | polite (三⁠省⁠堂): that way; that direction / there / that (one) / you; your family; your company |
+| 足下 | そ⁠＼⁠っ⁠か (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: thou; you *(obsolete)* |
+| そのかた・その方 | そ⁠の⁠か⁠た⁠＼ (NHK)<br>そ⁠の⁠か⁠＼⁠た (NHK 2nd) | polite: that person; that gentleman; that lady |
+| 粗飯 | そ⁠は⁠ん⁠￣ (all four) | humble: poor meal |
+| 尊意 | そ⁠＼⁠ん⁠い (新⁠明⁠解) | honorific (新⁠明⁠解): your idea |
 | 尊影 | そ⁠ん⁠え⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: portrait |
+| 尊家 | そ⁠＼⁠ん⁠か (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (新⁠明⁠解): your house |
 | 尊翰 | そ⁠ん⁠か⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: (another's) letter |
+| 尊顔 | そ⁠ん⁠が⁠ん⁠￣ (all four) | honorific: (one's) countenance; face |
+| 尊君 | 🚩 そんくん (REVIEW ACCENT) | polite: someone's father; one's companion |
+| 尊兄 | そ⁠＼⁠ん⁠け⁠い (大⁠辞⁠泉, 新⁠明⁠解) | polite: elder brother; elderly person |
+| 尊公 | そ⁠＼⁠ん⁠こ⁠う (all four) | polite: you; your father |
+| 尊号 | そ⁠ん⁠ご⁠＼⁠う (all four)<br>そ⁠ん⁠ご⁠う⁠￣ (新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉): honorary title; title of honour; title of honor |
+| 尊師 | そ⁠＼⁠ん⁠し (三⁠省⁠堂) | honorific: holy master; guru |
+| 尊書 | そ⁠＼⁠ん⁠し⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) | polite: someone's letter |
+| 尊像 | そ⁠ん⁠ぞ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): statue of a noble character; your picture |
+| 尊体 | そ⁠＼⁠ん⁠た⁠い (新⁠明⁠解)<br>そ⁠ん⁠た⁠い⁠￣ (新⁠明⁠解 2nd) | honorific: your (his, her) health / image (e.g. of Buddha) |
+| 尊台 | そ⁠＼⁠ん⁠だ⁠い (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>そ⁠ん⁠だ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉): you |
+| 尊宅 | そ⁠＼⁠ん⁠た⁠く (大⁠辞⁠泉)<br>そ⁠ん⁠た⁠く⁠￣ (新⁠明⁠解) | honorific (大⁠辞⁠泉): your house |
+| 尊堂 | そ⁠＼⁠ん⁠ど⁠う (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your family; your mother |
+| 尊父 | そ⁠＼⁠ん⁠ぷ (all four) | honorific: your father |
+| 尊母 | そ⁠＼⁠ん⁠ぼ (新⁠明⁠解) | honorific: your mother |
+| 尊名 | そ⁠ん⁠め⁠い⁠￣ (all four) | honorific: your name |
+| 尊命 | そ⁠ん⁠め⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your order |
+| 尊容 | そ⁠ん⁠よ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): your countenance |
+| 尊来 | そ⁠ん⁠ら⁠い⁠￣ (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your visit |
+| 尊慮 | そ⁠＼⁠ん⁠り⁠ょ (NHK, 大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your will; your idea |
+| <a name="q69"></a>大王 | だ⁠い⁠お⁠＼⁠う (all four) | honorific: great king |
+| 大恩教主 | 🚩 だいおんきょうしゅ (REVIEW ACCENT) | honorific: Gautama Buddha; Shakyamuni; the historical Buddha |
+| 台下 | だ⁠＼⁠い⁠か (大⁠辞⁠泉, 新⁠明⁠解) | honorific: your honor (honour); his (or her) honor (honour) |
 | 台顔 | た⁠い⁠が⁠ん⁠￣ (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your face |
+| 大愚 | た⁠＼⁠い⁠ぐ (大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): great folly or fool |
+| 大君 | た⁠＼⁠い⁠く⁠ん (大⁠辞⁠泉) | honorific: monarch |
+| 大兄 | た⁠い⁠け⁠い⁠￣ (all four) | honorific: older brother / you |
+| 太閤 | た⁠＼⁠い⁠こ⁠う (all four) | honorific: taikō (esp. Toyotomi Hideyoshi) |
+| 大師 | だ⁠＼⁠い⁠し (all four) | honorific: great teacher (i.e. a buddha, bodhisattva or high monk, esp. Kobo Daishi) |
+| 大姉 | だ⁠＼⁠い⁠し (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: Sister (i.e. a nun; sometimes used as a posthumous suffix) |
+| だいしょう・大聖 | 🚩 だいしょう (REVIEW ACCENT) | honorific: Buddha / high-ranked bodhisattva |
+| 太上天皇 | だ⁠い⁠じ⁠ょ⁠う⁠て⁠ん⁠の⁠＼⁠う (三⁠省⁠堂) | honorific: retired emperor; ex-emperor; former emperor |
+| 太上法皇 | 🚩 だいじょうほうおう (REVIEW ACCENT) | honorific: cloistered emperor; ex-emperor who has become a monk |
+| 大著 | た⁠＼⁠い⁠ち⁠ょ (all four) | honorific (大⁠辞⁠泉): voluminous work; bulky volume; tome / great work; masterpiece; magnum opus |
+| 台臨 | た⁠い⁠り⁠ん⁠￣ (大⁠辞⁠泉) | 🚩 honorific (大⁠辞⁠林): visit by the empress or the crown prince |
+| <a name="q6"></a>檀那 | だ⁠ん⁠な⁠￣ (all four) | honorific (大⁠辞⁠泉): master (of a house, shop, etc.) / husband / sir; boss; master |
+| 小姉さん | 🚩 ちいねえさん (REVIEW ACCENT) | honorific: youngest of one's older sisters |
+| <a name="q23"></a>父 | ち⁠＼⁠ち (all four)<br>ち⁠ち⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | humble: father / father (e.g. of a discipline) |
+| <a name="q97"></a>父上 | ち⁠ち⁠＼⁠う⁠え (all four) | honorific: father |
+| 父者人 | 🚩 ちちじゃひと (REVIEW ACCENT) | honorific: father *(archaic)* |
+| 父の命 | 🚩 ちちのみこと (REVIEW ACCENT) | honorific: father *(archaic)* |
+| 樗材 | 🚩 ち⁠ょ⁠ざ⁠い⁠￣ (大⁠辞⁠林) | humble: I; me |
+| 仕え奉る | 🚩 つかえまつる (REVIEW ACCENT) | polite: to serve; to build as commanded |
+| 夫の命 | 🚩 つまのみこと (REVIEW ACCENT) | polite: you (referring to one's spouse or partner); dear *(archaic)* |
+| <a name="q94"></a>てい・邸 | て⁠い⁠￣ (三⁠省⁠堂) | honorific: residence; mansion |
+| 手前ども | て⁠ま⁠え⁠ど⁠＼⁠も (NHK)<br>て⁠ま⁠＼⁠え⁠ど⁠も (NHK 2nd) | humble: we (esp. used by merchants, etc.); my store; my shop |
+| <a name="q104"></a>殿下 | で⁠＼⁠ん⁠か (all four) | honorific: Your Highness; His Highness; Her Highness |
+| 天朝 | て⁠ん⁠ち⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>て⁠＼⁠ん⁠ち⁠ょ⁠う (新⁠明⁠解 2nd) | polite: imperial court |
+| 天皇陛下 | て⁠ん⁠の⁠う⁠へ⁠＼⁠い⁠か (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: His Majesty the Emperor |
 | 禿筆 | と⁠く⁠ひ⁠つ⁠￣ (all four) | humble: my poor writing |
+| 刀自 | と⁠＼⁠じ (all four) | honorific: lady; madame; matron *(dated)* |
+| <a name="q25"></a>どなた<br><sub>also written 何方</sub> | ど⁠＼⁠な⁠た (all four) | honorific: who |
+| <a name="q60"></a>との・殿 | と⁠＼⁠の (all four) | honorific: feudal lord |
+| <a name="q72"></a>殿方 | と⁠の⁠が⁠た⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>と⁠の⁠＼⁠が⁠た (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific: gentlemen; men / the men's (sign on toilet, bathroom, etc. doors) |
+| 殿御 | と⁠の⁠＼⁠ご (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>と⁠の⁠ご⁠￣ (NHK 2nd, 新⁠明⁠解)<br>と⁠＼⁠の⁠ご (NHK 3rd) | honorific (大⁠辞⁠泉): gentlemen |
+| 殿原 | と⁠の⁠＼⁠ば⁠ら (大⁠辞⁠泉, 新⁠明⁠解)<br>と⁠の⁠ば⁠ら⁠￣ (新⁠明⁠解 2nd) | the nobility / honorific: man |
+| 豚犬 | 🚩 とんけん (REVIEW ACCENT) | humble: my child *(archaic)* |
+| 豚児 | と⁠＼⁠ん⁠じ (all four) | humble: my child; my son / piglet |
+| 頓首 | と⁠＼⁠ん⁠し⁠ゅ (all four) | honorific: respectfully yours / kowtowing; kowtow |
+| 内儀 | な⁠＼⁠い⁠ぎ (all four) | honorific: your wife; his wife / secret meeting; secrecy |
+| 内室 | な⁠い⁠し⁠つ⁠￣ (all four) | honorific (大⁠辞⁠泉): one's wife |
+| 内方 | な⁠い⁠ほ⁠う⁠￣ (大⁠辞⁠泉) | honorific: (another's) wife *(obsolete)* |
+| 為される | 🚩 な⁠さ⁠れ⁠＼⁠る (大⁠辞⁠林) | honorific: to do |
+| 入御 | に⁠ゅ⁠＼⁠う⁠ぎ⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): emperor's return to the imperial palace |
+| 女院 | に⁠ょ⁠う⁠い⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>に⁠ょ⁠＼⁠う⁠い⁠ん (新⁠明⁠解 2nd) | honorific: woman bestowed with the title "in" (usu. the empress, imperial princesses, etc.) |
+| 拝観 | は⁠い⁠か⁠ん⁠￣ (all four) | humble (三⁠省⁠堂): see; inspect; visit |
+| 拝具 | は⁠＼⁠い⁠ぐ (all four) | polite (大⁠辞⁠泉): respectfully yours |
+| 拝啓 | は⁠＼⁠い⁠け⁠い (all four) | polite (大⁠辞⁠泉): Dear (so and so); Dear Sir; Dear Madam |
+| 拝辞 | は⁠＼⁠い⁠じ (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>は⁠い⁠じ⁠￣ (NHK 2nd, 大⁠辞⁠泉) | humble (大⁠辞⁠泉): resigning; declining |
+| 拝謝 | は⁠＼⁠い⁠し⁠ゃ (all four) | humble (大⁠辞⁠泉): giving thanks |
+| 拝呈 | は⁠い⁠て⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: Dear (so and so); Dear Sir; Dear Madam |
+| 拝眉 | は⁠＼⁠い⁠び (all four) | humble (大⁠辞⁠泉): having the pleasure of seeing (a person) |
+| 拝聞 | は⁠い⁠ぶ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): hear; listen to |
+| 破屋 | は⁠お⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (新⁠明⁠解): tumbledown or dilapidated house |
+| 薄志 | は⁠＼⁠く⁠し (大⁠辞⁠泉, 新⁠明⁠解)<br>は⁠く⁠し⁠￣ (NHK, 新⁠明⁠解 2nd) | humble (大⁠辞⁠泉): weak-willed; a small token of appreciation |
+| 薄謝 | は⁠く⁠し⁠ゃ⁠￣ (NHK, 三⁠省⁠堂)<br>は⁠＼⁠く⁠し⁠ゃ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): small consideration (remuneration, token of gratitude) |
+| 発御 | は⁠＼⁠つ⁠ぎ⁠ょ (大⁠辞⁠泉) | honorific: departure (of the emperor, etc.) |
+| 花嫁御寮 | は⁠な⁠よ⁠め⁠ご⁠＼⁠り⁠ょ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: bride |
+| <a name="q10"></a>母 | は⁠＼⁠は (all four) | humble: mother / mother (of an animal); dam |
+| <a name="q89"></a>母上 | は⁠は⁠＼⁠う⁠え (all four) | honorific: mother *(dated)* |
+| 母君 | は⁠は⁠＼⁠ぎ⁠み (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: mother *(dated)* |
+| ははご<br><sub>also written 母御</sub> | は⁠は⁠ご⁠￣ (all four)<br>は⁠は⁠＼⁠ご (NHK 2nd, 新⁠明⁠解 2nd) | polite: mother |
+| 腹を召す | 🚩 はらをめす (REVIEW ACCENT) | honorific: to commit seppuku; to commit harakiri |
+| 馬齢 | ば⁠れ⁠い⁠￣ (all four) | humble: (one's own) age / age of a horse |
+| ばんせい・晩生 | ば⁠ん⁠せ⁠い⁠￣ (all four) | humble (大⁠辞⁠泉): slow growth; slow ripening |
+| 微意 | び⁠＼⁠い (all four) | humble: small token (of gratitude); my (humble) feelings |
+| 鄙懐 | 🚩 ひかい (REVIEW ACCENT) | humble: one's own thought; one's own idea |
+| 卑見 | ひ⁠け⁠ん⁠￣ (all four) | humble: my humble opinion |
+| 非才 | ひ⁠さ⁠い⁠￣ (all four) | humble (大⁠辞⁠泉): lack of ability; incompetence; incapacity |
+| 批正 | ひ⁠せ⁠い⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | honorific (新⁠明⁠解): critique and correction; comment and correction |
+| 微衷 | び⁠ち⁠ゅ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>び⁠＼⁠ち⁠ゅ⁠う (新⁠明⁠解) | humble (大⁠辞⁠泉): one's innermost thoughts (feelings) |
+| 日嗣 | ひ⁠つ⁠ぎ⁠￣ (all four) | honorific: imperial throne |
+| 日嗣の皇子 | ひ⁠つ⁠ぎ⁠の⁠み⁠＼⁠こ (三⁠省⁠堂) | honorific: Crown Prince (of Japan) |
+| 妃殿下 | ひ⁠で⁠＼⁠ん⁠か (all four) | honorific: princess; Her Royal Highness |
+| ひとかた・一方 | ひ⁠と⁠＼⁠か⁠た (三⁠省⁠堂, 新⁠明⁠解 for 「ひとり」の尊敬語)<br>ひ⁠と⁠か⁠た⁠￣ (新⁠明⁠解 for 普通の程度) | honorific: one person / ordinary; common |
+| 日の御子 | 🚩 ひのみこ (REVIEW ACCENT) | honorific: Emperor (of Japan) / Crown Prince (of Japan) |
+| <a name="q93"></a>姫君 | ひ⁠め⁠＼⁠ぎ⁠み (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific: daughter of a person of high rank (esp. eldest daughter) |
+| 姫御前 | ひ⁠め⁠ご⁠＼⁠ぜ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | honorific: daughter of a person of high rank |
+| 微力 | び⁠り⁠ょ⁠く⁠￣ (all four)<br>び⁠＼⁠り⁠ょ⁠く (NHK 2nd) | humble: (one's) poor ability; limited ability |
+| 貧道 | ひ⁠＼⁠ん⁠ど⁠う (大⁠辞⁠泉) | humble: I; me |
+| 夫子 | ふ⁠＼⁠う⁠し (all four) | honorific: teacher; wise man; sage / Confucius |
+| 父君 | ふ⁠＼⁠く⁠ん (all four)<br>ふ⁠く⁠＼⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | honorific: father |
+| 夫君 | ふ⁠＼⁠く⁠ん (all four)<br>ふ⁠く⁠＼⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | honorific: (another's) husband |
+| 不才 | ふ⁠さ⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: one's own unskillfulness |
+| 蕪辞 | ぶ⁠＼⁠じ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): coarse speech or writing |
+| <a name="q95"></a>不肖 | ふ⁠し⁠ょ⁠う⁠￣ (all four) | unworthy (of one's father, teacher, etc.) / humble: I; me |
+| <a name="q61"></a>夫人 | ふ⁠じ⁠ん⁠￣ (all four) | honorific: wife; Mrs; Madam |
+| <a name="q77"></a>二方 | ふ⁠た⁠＼⁠か⁠た (三⁠省⁠堂) | honorific: both people; two people / two directions; both directions |
+| 不調法 | ぶ⁠ち⁠ょ⁠＼⁠う⁠ほ⁠う (all four) | humble: being no good at drinking and entertaining |
+| 不束者 | ふ⁠つ⁠つ⁠か⁠も⁠の⁠￣ (NHK)<br>ふ⁠つ⁠つ⁠か⁠も⁠の⁠＼ (NHK 2nd) | humble: inexperienced person; incompetent person; ignoramus |
+| 不動尊 | ふ⁠ど⁠＼⁠う⁠そ⁠ん (all four) | honorific: Acala (Wisdom King); Āryācalanātha; Fudō |
+| 不敏 | ふ⁠び⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): inability; lack of talent; dullness |
+| <a name="q99"></a>陛下 | へ⁠＼⁠い⁠か (all four) | honorific: Your Majesty; His Majesty; Her Majesty |
+| 弊学 | へ⁠＼⁠い⁠が⁠く (三⁠省⁠堂) | humble: my university |
+| 弊行 | へ⁠＼⁠い⁠こ⁠う (三⁠省⁠堂) | humble: this bank; my bank |
+| 弊誌 | へ⁠＼⁠い⁠し (大⁠辞⁠泉, 三⁠省⁠堂) | humble: (our) magazine; periodical; journal |
+| 弊紙 | へ⁠＼⁠い⁠し (大⁠辞⁠泉, 三⁠省⁠堂) | humble: our newspaper; this newspaper |
+| 弊社 | へ⁠＼⁠い⁠し⁠ゃ (all four) | humble: our company; our firm |
+| 弊所 | へ⁠＼⁠い⁠し⁠ょ (三⁠省⁠堂) | humble: our office |
+| 弊職 | 🚩 へ⁠＼⁠い⁠し⁠ょ⁠く (大⁠辞⁠林) | humble: I; me |
+| 弊店 | へ⁠＼⁠い⁠て⁠ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | humble: our shop; our store |
+| 僻村 | へ⁠き⁠そ⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): remote village |
+| <a name="q66"></a>某 | ぼ⁠＼⁠う (all four) | humble: I; me *(archaic)* |
+| 芳韻 | ほ⁠う⁠い⁠ん⁠￣ (大⁠辞⁠泉) | honorific: Chinese poem; poem; rhyme *(archaic)* |
 | 芳詠 | ほ⁠う⁠え⁠い⁠￣ (大⁠辞⁠泉) | honorific: poem |
+| 茅屋 | ぼ⁠う⁠お⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): thatched cottage / my humble cottage; my humble abode |
+| 芳恩 | ほ⁠う⁠お⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: favour; favor; kindness |
+| 宝算 | ほ⁠う⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): the Emperor's age |
+| 芳志 | ほ⁠＼⁠う⁠し (all four) | honorific (新⁠明⁠解): (your) kindness |
 | 芳書 | ほ⁠＼⁠う⁠し⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: your esteemed letter; your highly regarded writing |
+| 芳情 | ほ⁠う⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (新⁠選⁠国⁠語): your good wishes; your kind intentions |
+| 芳心 | ほ⁠う⁠し⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: kind intentions |
+| 芳信 | ほ⁠う⁠し⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: letter / news that flowers have bloomed |
+| 鳳声 | ほ⁠う⁠せ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): verbal message |
 | 芳墨 | ほ⁠う⁠ぼ⁠く⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: your esteemed letter; your highly regarded writing |
+| 芳名 | ほ⁠う⁠め⁠い⁠￣ (all four) | honorific: your name / one's good name; one's good reputation |
+| 茅門 | 🚩 ぼうもん (REVIEW ACCENT) | humble: my home |
+| 母堂 | ぼ⁠＼⁠ど⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ぼ⁠ど⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | honorific: (another's) mother |
+| 坊様 | 🚩 ぼんさま (REVIEW ACCENT) | honorific: monk; priest / boy |
+| 参らす | ま⁠い⁠ら⁠＼⁠す (NHK) | humble: to present; to offer; to advise / to do *(archaic)* |
+| 末席を汚す | 🚩 まっせきをけがす (REVIEW ACCENT) | humble: to have the honour of being present (at a meeting, etc.) |
+| 末輩 | ま⁠っ⁠ぱ⁠い⁠￣ (all four) | humble (新⁠明⁠解): underling; rank and file |
+| 皇子の尊 | 🚩 みこのみこと (REVIEW ACCENT) | honorific: crown prince *(archaic)* |
+| 恩賚 | 🚩 みたまのふゆ (REVIEW ACCENT) | honorific: divine grace; divine protection |
+| 皆様方 | み⁠な⁠さ⁠ま⁠＼⁠が⁠た (NHK) | honorific: everyone; everybody; ladies and gentlemen |
+| 娘御 | む⁠す⁠め⁠＼⁠ご (新⁠明⁠解 rule 94) | honorific: (another's) daughter |
+| 牟尼 | む⁠＼⁠に (大⁠辞⁠泉) | honorific: muni (Indian ascetic or sage) / Buddha |
+| 姪御 | め⁠い⁠ご⁠￣ (NHK, 新⁠明⁠解)<br>め⁠＼⁠い⁠ご (NHK 2nd, 新⁠明⁠解 2nd) | honorific: (another person's) niece |
+| 女君 | 🚩 めぎみ (REVIEW ACCENT) | honorific: (another's) daughter *(archaic)* / (another's) wife *(archaic)* |
+| 召し上がりもの | め⁠し⁠あ⁠が⁠り⁠も⁠の⁠￣ (NHK, 三⁠省⁠堂) | honorific: food |
+| 面目次第 | め⁠ん⁠ぼ⁠く⁠し⁠＼⁠だ⁠い (NHK, 新⁠明⁠解)<br>め⁠ん⁠ぼ⁠く⁠￣ し⁠だ⁠い⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | polite: face; honour; honor |
+| 妄言 | も⁠う⁠げ⁠ん⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): reckless remark; rash remark; thoughtless words |
+| 申し兼ねる | も⁠う⁠し⁠か⁠ね⁠＼⁠る (all four) | humble: to hesitate to say; to find it difficult to say |
+| 妄評 | も⁠う⁠ひ⁠ょ⁠う⁠￣ (all four) | humble (大⁠辞⁠泉): unfair criticism; abusive remarks |
+| やつがれ・僕 | や⁠つ⁠が⁠れ⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | humble: I; me *(archaic)* |
+| 宿六 | や⁠ど⁠ろ⁠く⁠￣ (all four) | humble (新⁠明⁠解): husband *(dated)* |
+| 嫁御 | よ⁠め⁠ご⁠￣ (all four)<br>よ⁠め⁠＼⁠ご (NHK 2nd, 新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉): bride / one's daughter-in-law |
+| 来駕 | ら⁠＼⁠い⁠が (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your coming; coming with happy news; your presence |
+| 来車 | ら⁠い⁠し⁠ゃ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your coming; your visiting me |
+| 雷名 | ら⁠い⁠め⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): fame; renown; great name |
+| 来命 | ら⁠い⁠め⁠い⁠￣ (大⁠辞⁠泉) | honorific: something someone said; nature of something someone said |
+| 乱筆 | ら⁠ん⁠ぴ⁠つ⁠￣ (all four) | humble (大⁠辞⁠泉): hasty writing; scribble |
+| 乱文 | ら⁠ん⁠ぶ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉): poor writing; bad writing; rambling prose |
+| 両陛下 | り⁠ょ⁠う⁠へ⁠＼⁠い⁠か (NHK) | honorific: their Majesties the Emperor and Empress |
+| 臨御 | り⁠＼⁠ん⁠ぎ⁠ょ (all four) | honorific (新⁠明⁠解): emperor's visit |
+| 臨幸 | り⁠ん⁠こ⁠う⁠￣ (all four) | honorific (新⁠明⁠解): emperor's visit |
+| 令兄 | れ⁠い⁠け⁠い⁠￣ (all four) | honorific: your elder brother |
+| 令閨 | れ⁠い⁠け⁠い⁠￣ (all four) | honorific: your wife; his wife; Mrs. |
+| 令姉 | れ⁠＼⁠い⁠し (all four) | honorific: your elder sister |
+| 令嗣 | れ⁠＼⁠い⁠し (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: your heir; his heir |
+| 令室 | れ⁠い⁠し⁠つ⁠￣ (all four) | honorific: your wife |
+| <a name="q92"></a>令嬢 | れ⁠い⁠じ⁠ょ⁠う⁠￣ (all four) | honorific: (your) daughter; young woman / daughter of a good family |
 | 令婿 | れ⁠い⁠せ⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your son-in-law |
 | 令甥 | れ⁠い⁠せ⁠い⁠￣ (三⁠省⁠堂) | honorific: your nephew |
+| 令息 | れ⁠い⁠そ⁠く⁠￣ (all four) | honorific: son |
+| 令孫 | れ⁠い⁠そ⁠ん⁠￣ (all four) | honorific: your grandchild |
+| 令弟 | れ⁠い⁠て⁠い⁠￣ (all four) | honorific: your younger brother |
+| 令姪 | 🚩 れ⁠い⁠て⁠つ⁠￣ (大⁠辞⁠林) | honorific: your niece |
+| 令堂 | 🚩 れいどう (REVIEW ACCENT) | honorific: home; mother |
+| 令夫人 | れ⁠い⁠ふ⁠＼⁠じ⁠ん (all four) | honorific: Mrs; Lady; Madam |
+| 令妹 | れ⁠い⁠ま⁠い⁠￣ (all four) | honorific: your younger sister |
+| 令名 | れ⁠い⁠め⁠い⁠￣ (all four) | honorific (新⁠明⁠解): good reputation; fame |
+| 陋屋 | ろ⁠う⁠お⁠く⁠￣ (all four) | humble (大⁠辞⁠泉): cramped home; one's humble abode; hovel |
+| 郎君 | 🚩 ろうくん (REVIEW ACCENT) | honorific: young man; boy |
+| 陋見 | ろ⁠う⁠け⁠ん⁠￣ (大⁠辞⁠泉) | humble: one's humble opinion |
+| 老公 | ろ⁠＼⁠う⁠こ⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: elderly nobleman |
+| 老骨 | ろ⁠う⁠こ⁠つ⁠￣ (all four) | humble (大⁠辞⁠泉): one's old bones; old man |
+| 老生 | ろ⁠＼⁠う⁠せ⁠い (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ろ⁠う⁠せ⁠い⁠￣ (大⁠辞⁠泉) | humble: I; me |
+| 老体 | ろ⁠う⁠た⁠い⁠￣ (all four) | honorific: elderly person |
+| 我が君 | わ⁠＼⁠が⁠き⁠み (三⁠省⁠堂) | my lord; my master / polite: you; my dear |
+| 若旦那 | わ⁠か⁠だ⁠＼⁠ん⁠な (all four) | honorific: young master; young gentleman |
+| 若殿 | わ⁠か⁠と⁠の⁠￣ (all four)<br>わ⁠か⁠と⁠＼⁠の (NHK 2nd, 新⁠明⁠解 2nd) | honorific: young lord / successor of one's current lord |
+| <a name="q87"></a>私ども | わ⁠た⁠く⁠し⁠ど⁠＼⁠も (NHK) | humble: we; us / I; me; my store (business, etc.) |
+| 私奴 | 🚩 わたくしめ (REVIEW ACCENT) | humble: I; me; yours truly |
+| 移徙 | わ⁠た⁠ま⁠し⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: moving houses (of a nobleman, emperor, etc.) *(obsolete)* |
+| わらわ・私 | わ⁠＼⁠ら⁠わ (all four) | humble: I; me *(archaic)* |
+| 童部 | わ⁠ら⁠わ⁠＼⁠べ (新⁠明⁠解)<br>わ⁠ら⁠わ⁠べ⁠￣ (新⁠明⁠解 2nd) | humble: my (young or child-like) wife |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -2066,93 +2121,93 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 | Phrase | Accent | Main word | Accent alone | Meaning |
 |---|---|---|---|---|
-| <a name="q105"></a>はい | は⁠＼⁠い (all four) | — | — | polite: yes; that is correct / understood; I see; OK |
-| <a name="q106"></a>ありがとうございます<br><sub>also written 有難う御座います</sub> | あ⁠り⁠＼⁠が⁠と⁠う ご⁠ざ⁠い⁠ま⁠＼⁠す (三⁠省⁠堂) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | polite: thank you |
-| <a name="q107"></a>すいません | す⁠い⁠ま⁠せ⁠＼⁠ん (三⁠省⁠堂) | — | — | sorry; excuse me; thank you |
-| <a name="q108"></a>お願いします | お⁠ね⁠が⁠い⁠し⁠ま⁠＼⁠す (Tofugu Pronunciation, 郡) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | humble: please |
-| <a name="q109"></a>いただきます<br><sub>also written 頂きます</sub> | い⁠た⁠だ⁠き⁠ま⁠＼⁠す (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | いただく | い⁠た⁠だ⁠く⁠￣ (all four) | thank you (for the meal just served); I receive (this meal) |
-| <a name="q110"></a>ありがとうございました<br><sub>also written 有難うございました</sub> | 🚩 ありがとうございました (REVIEW ACCENT) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | polite: thank you |
-| <a name="q111"></a>よろしくお願いします | よろしくおねがいしま⁠＼⁠す (三⁠省⁠堂) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | polite: please remember me; please help me; please treat me well / please do; please take care of |
-| <a name="q112"></a>ください<br><sub>also written 下さい</sub> | く⁠だ⁠さ⁠＼⁠い (all four) | くださる | く⁠だ⁠さ⁠＼⁠る (all four) | honorific: please (give me) / please (do for me) |
-| <a name="q113"></a>失礼します | し⁠つ⁠＼⁠れ⁠い し⁠ま⁠＼⁠す (三⁠省⁠堂) | 失礼 | し⁠つ⁠＼⁠れ⁠い (all four) | polite: excuse me; pardon me; I beg your pardon |
-| <a name="q114"></a>申し訳ない | も⁠う⁠し⁠わ⁠け⁠な⁠＼⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | 申し訳 | も⁠う⁠し⁠わ⁠け⁠￣ (all four) | I'm sorry; (it's) inexcusable; I feel regretful / thank you very much (for help, etc.) |
-| <a name="q115"></a>お邪魔します | 🚩 おじゃまします (REVIEW ACCENT) | お邪魔 | お⁠じ⁠ゃ⁠ま⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | please excuse the intrusion; I'm coming in |
-| <a name="q116"></a>はじめまして<br><sub>also written 初めまして, 始めまして</sub> | は⁠じ⁠め⁠ま⁠＼⁠し⁠て (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | polite: nice to meet you; I'm glad to make your acquaintance |
-| <a name="q117"></a>いらっしゃいませ | い⁠ら⁠っ⁠し⁠ゃ⁠い⁠ま⁠＼⁠せ (郡) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | welcome |
-| <a name="q118"></a>よろしい<br><sub>also written 宜しい</sub> | よ⁠ろ⁠し⁠＼⁠い (all four) | — | — | honorific: good; OK; all right |
-| <a name="q119"></a>お世話になる | 🚩 おせわになる (REVIEW ACCENT) | お世話 | お⁠せ⁠＼⁠わ (all four) | polite: to receive favor; to receive assistance; to receive help |
-| <a name="q120"></a>ごちそうさまでした<br><sub>also written ご馳走様でした</sub> | 🚩 ごちそうさまでした (REVIEW ACCENT) | ごちそうさま | ご⁠ち⁠そ⁠う⁠さ⁠ま⁠￣ (all four) | polite: thank you for the meal; that was a delicious meal |
-| <a name="q121"></a>お待たせしました | 🚩 おまたせしました (REVIEW ACCENT) | お待たせ | お⁠ま⁠た⁠せ⁠￣ (NHK) | polite: thank you for waiting; sorry to have kept you waiting |
-| <a name="q122"></a>いってらっしゃい<br><sub>also written 行ってらっしゃい</sub> | い⁠っ⁠て⁠ら⁠っ⁠し⁠ゃ⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂)<br>い⁠っ⁠て⁠ら⁠っ⁠し⁠ゃ⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | have a good day; take care; see you |
-| <a name="q123"></a>すみません<br><sub>also written 済みません</sub> | す⁠み⁠ま⁠せ⁠＼⁠ん (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | — | polite: excuse me; pardon me; I'm sorry / thank you; you shouldn't have; it's too much |
-| <a name="q124"></a>させていただく<br><sub>also written させて頂く</sub> | 🚩 させていただく (REVIEW ACCENT) | いただく | い⁠た⁠だ⁠く⁠￣ (all four) | humble: to have the privilege of doing |
-| <a name="q125"></a>おかげで<br><sub>also written お陰で</sub> | 🚩 おかげで (REVIEW ACCENT) | おかげ | お⁠か⁠げ⁠￣ (all four) | thanks to ...; owing to ...; because of ... |
-| <a name="q126"></a>ご覧ください | 🚩 ごらんください (REVIEW ACCENT) | ご覧 | ご⁠ら⁠ん⁠￣ (all four) | honorific: please look at it |
-| <a name="q127"></a>よろしくお願いいたします | 🚩 よろしくおねがいいたします (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | polite: please remember me; please help me; please treat me well / please do; please take care of |
-| <a name="q128"></a>行ってきます | い⁠っ⁠て⁠き⁠ま⁠＼⁠す (大⁠辞⁠泉, 三⁠省⁠堂) | 行く | い⁠く⁠￣ (all four) | polite: I'm off (and will be back later); see you later |
-| <a name="q129"></a>お願いいたします | 🚩 おねがいいたします (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | humble: please |
-| <a name="q130"></a>申し訳ございません | 🚩 もうしわけございません (REVIEW ACCENT) | 申し訳 | も⁠う⁠し⁠わ⁠け⁠￣ (all four) | I'm sorry; (it's) inexcusable / thank you very much (for help, etc.) |
-| <a name="q131"></a>いらっしゃい | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂 for the command, 新⁠明⁠解)<br>い⁠ら⁠っ⁠し⁠ゃ⁠い⁠￣ (三⁠省⁠堂 for the greeting) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific: come; go; stay / welcome |
-| <a name="q132"></a>お見せする | 🚩 おみせする (REVIEW ACCENT) | 見せる | み⁠せ⁠＼⁠る (all four) | humble: to show; to display |
-| <a name="q133"></a>どうか | ど⁠＼⁠う⁠か (all four) | — | — | polite: please; if you would; would you mind / somehow or other; one way or another |
-| <a name="q134"></a>失礼しました | し⁠つ⁠＼⁠れ⁠い し⁠ま⁠＼⁠し⁠た (三⁠省⁠堂) | 失礼 | し⁠つ⁠＼⁠れ⁠い (all four) | polite: my apologies; I'm sorry; excuse me |
-| <a name="q135"></a>お風呂に入る | 🚩 おふろにはいる (REVIEW ACCENT) | お風呂 | お⁠ふ⁠＼⁠ろ (NHK, 大⁠辞⁠泉) | to take a bath; to have a bath / to take a shower |
-| <a name="q136"></a>かしこまりました<br><sub>also written 畏まりました</sub> | 🚩 かしこまりました (REVIEW ACCENT) | かしこまる | か⁠し⁠こ⁠ま⁠＼⁠る (all four) | polite: certainly!; very well; with pleasure |
-| <a name="q137"></a>お腹すく | 🚩 おなかすく (REVIEW ACCENT) | お腹 | お⁠な⁠か⁠￣ (all four) | to get hungry; to become hungry |
-| <a name="q138"></a>おはよ | 🚩 おはよ (REVIEW ACCENT) | おはよう | お⁠は⁠よ⁠う⁠￣ (all four) | good morning; g'morning |
-| <a name="q139"></a>おかげさまで<br><sub>also written お陰様で, お蔭様で</sub> | 🚩 おかげさまで (REVIEW ACCENT) | おかげさま | お⁠か⁠げ⁠さ⁠ま⁠￣ (NHK, 新⁠明⁠解) | polite: thankfully; fortunately; luckily / thanks to your (his, their, everyone's, etc.) kindness |
-| <a name="q140"></a>ご覧のとおり | 🚩 ごらんのとおり (REVIEW ACCENT) | ご覧 | ご⁠ら⁠ん⁠￣ (all four) | honorific: as you see; as you can see |
-| <a name="q141"></a>ご覧になる | 🚩 ごらんになる (REVIEW ACCENT) | ご覧 | ご⁠ら⁠ん⁠￣ (all four) | honorific: to see; to look; to watch / to try to ... |
-| <a name="q142"></a>ごち | ご⁠＼⁠ち (大⁠辞⁠泉, 三⁠省⁠堂) | ごちそう | ご⁠ち⁠そ⁠う⁠￣ (all four) | treat; banquet; feast / thank you (for the meal); that was a delicious meal |
-| <a name="q143"></a>ご注意ください | ご⁠ち⁠ゅ⁠＼⁠う⁠い⁠く⁠だ⁠さ⁠い (郡) | 注意 | ち⁠ゅ⁠＼⁠う⁠い (all four) | please be careful; please take care |
-| <a name="q144"></a>どうもありがとう<br><sub>also written どうも有難う</sub> | 🚩 どうもありがとう (REVIEW ACCENT) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | thank you very much |
-| <a name="q145"></a>あけましておめでとうございます<br><sub>also written 明けましておめでとうございます</sub> | 🚩 あけましておめでとうございます (REVIEW ACCENT) | おめでとう | お⁠め⁠で⁠と⁠う⁠￣ (all four) | polite: Happy New Year |
-| <a name="q146"></a>申し訳ありません | 🚩 もうしわけありません (REVIEW ACCENT) | 申し訳 | も⁠う⁠し⁠わ⁠け⁠￣ (all four) | I'm sorry; (it's) inexcusable / thank you very much (for help, etc.) |
-| <a name="q147"></a>おっしゃる通り | 🚩 おっしゃるとおり (REVIEW ACCENT) | おっしゃる | お⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific: as you (they, etc.) say; as you suggest; I absolutely agree |
-| <a name="q148"></a>どういたしまして<br><sub>also written どう致しまして</sub> | ど⁠＼⁠う い⁠た⁠し⁠ま⁠＼⁠し⁠て (三⁠省⁠堂, 新⁠明⁠解) | いたす | い⁠た⁠＼⁠す (all four)<br>い⁠た⁠す⁠￣ (NHK 2nd) | you're welcome; don't mention it; not at all |
-| <a name="q149"></a>ごっつぁん | ご⁠っ⁠つ⁠ぁ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | thanks |
-| <a name="q150"></a>ご了承ください | 🚩 ごりょうしょうください (REVIEW ACCENT) | 了承 | り⁠ょ⁠う⁠し⁠ょ⁠う⁠￣ (all four) | polite: please be aware (that ...); please note (that ...) |
-| <a name="q151"></a>どうもありがとうございます<br><sub>also written どうも有難うございます</sub> | 🚩 どうもありがとうございます (REVIEW ACCENT) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | thank you very much |
-| <a name="q152"></a>誠にありがとうございます | 🚩 まことにありがとうございます (REVIEW ACCENT) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | polite: thank you very much |
-| <a name="q153"></a>いただければと思う | 🚩 いただければとおもう (REVIEW ACCENT) | いただける | い⁠た⁠だ⁠け⁠る⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | polite: I would be most grateful if you could ... |
-| <a name="q154"></a>お先に | お⁠さ⁠き⁠に⁠￣ (NHK) | お先 | お⁠さ⁠き⁠￣ (all four) | polite: pardon me for leaving (before you) / before; previously / ahead |
-| <a name="q155"></a>よろしければ<br><sub>also written 宜しければ</sub> | よ⁠ろ⁠し⁠＼⁠け⁠れ⁠ば (NHK)<br>よ⁠ろ⁠＼⁠し⁠け⁠れ⁠ば (NHK 2nd) | よろしい | よ⁠ろ⁠し⁠＼⁠い (all four) | if you please; if you don't mind; when you're ready |
-| <a name="q156"></a>お世話になっております | 🚩 おせわになっております (REVIEW ACCENT) | お世話 | お⁠せ⁠＼⁠わ (all four) | thank you very much for everything |
-| <a name="q157"></a>外国の方 | 🚩 がいこくのかた (REVIEW ACCENT) | 方 | か⁠た⁠＼ (all four) | polite: foreigner; foreign person; non-national |
-| <a name="q158"></a>恐れ入ります | お⁠そ⁠＼⁠れ⁠い⁠り⁠ま⁠す (三⁠省⁠堂)<br>お⁠そ⁠＼⁠れ い⁠り⁠ま⁠＼⁠す (新⁠明⁠解) | 恐れ入る | お⁠そ⁠＼⁠れ⁠い⁠る (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>お⁠そ⁠＼⁠れ い⁠る⁠￣ (新⁠明⁠解) | humble: I feel honored; you have my sincere gratitude |
-| <a name="q159"></a>もちまして<br><sub>also written 以ちまして</sub> | 🚩 もちまして (REVIEW ACCENT) | — | — | polite: with; by; by means of / because of; on account of; for / on (a day, date); at (a time); as of (e.g. today) / therefore; and so; hence |
-| <a name="q160"></a>なさいませ | 🚩 なさいませ (REVIEW ACCENT) | なさる | な⁠さ⁠＼⁠る (all four) | polite: do ... |
-| <a name="q161"></a>いらした | 🚩 いらした (REVIEW ACCENT) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific: came; went; were (somewhere) |
-| <a name="q162"></a>お願いできますか | 🚩 おねがいできますか (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | polite: may I ask (for); might I ask (that) |
-| <a name="q163"></a>ごちそうになる<br><sub>also written ご馳走になる</sub> | 🚩 ごちそうになる (REVIEW ACCENT) | ごちそう | ご⁠ち⁠そ⁠う⁠￣ (all four) | to be treated to a meal; to be given a meal |
-| <a name="q164"></a>つきましては | つ⁠き⁠ま⁠＼⁠し⁠て⁠は (三⁠省⁠堂) | — | — | polite: in line with this; therefore; consequently |
-| <a name="q165"></a>お願いだから | 🚩 おねがいだから (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | please; I beg you; for mercy's sake |
-| <a name="q166"></a>お見えになる | 🚩 おみえになる (REVIEW ACCENT) | お見え | お⁠み⁠え⁠￣ (三⁠省⁠堂) | honorific: to arrive; to come |
-| <a name="q167"></a>お茶を入れる | 🚩 おちゃをいれる (REVIEW ACCENT) | お茶 | お⁠ち⁠ゃ⁠￣ (all four) | to make tea |
-| <a name="q168"></a>よくできました<br><sub>also written よく出来ました, 良くできました</sub> | 🚩 よくできました (REVIEW ACCENT) | できる | で⁠き⁠＼⁠る (all four) | polite: well done; good job |
-| <a name="q169"></a>失礼ですが | し⁠つ⁠＼⁠れ⁠い で⁠＼⁠す⁠が (三⁠省⁠堂) | 失礼 | し⁠つ⁠＼⁠れ⁠い (all four) | excuse me, but ... / with all due respect |
-| <a name="q170"></a>いらして | 🚩 いらして (REVIEW ACCENT) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific: coming; going; being (somewhere) |
-| <a name="q171"></a>お先に失礼します | 🚩 おさきにしつれいします (REVIEW ACCENT) | 失礼 | し⁠つ⁠＼⁠れ⁠い (all four) | pardon me for leaving (first) |
-| <a name="q172"></a>致し方ない | い⁠た⁠し⁠か⁠た⁠な⁠＼⁠い (三⁠省⁠堂) | 致し方 | い⁠た⁠し⁠か⁠た⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | humble: there's no (other) way / cannot be helped; unavoidable; inevitable / it's no use (doing); pointless; useless / hopeless (person); annoying; troublesome / cannot stand it; unbearable; cannot help (doing, feeling) |
-| <a name="q173"></a>お役に立てる | 🚩 おやくにたてる (REVIEW ACCENT) | お役 | お⁠や⁠く⁠￣ (kezi) | polite: to be of help; to be of service; to be able to assist |
-| <a name="q174"></a>お帰りなさいませ | 🚩 おかえりなさいませ (REVIEW ACCENT) | お帰り | お⁠か⁠え⁠り⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | polite: welcome home |
-| <a name="q175"></a>お世話をする | 🚩 おせわをする (REVIEW ACCENT) | お世話 | お⁠せ⁠＼⁠わ (all four) | to take care of |
-| <a name="q176"></a>お言葉ですが | 🚩 おことばですが (REVIEW ACCENT) | お言葉 | お⁠こ⁠と⁠ば⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | polite: with all due respect; I'm sorry, but ...; I'm afraid ... |
-| <a name="q177"></a>お気になさらず | 🚩 おきになさらず (REVIEW ACCENT) | なさる | な⁠さ⁠＼⁠る (all four) | not at all; don't worry about it; forget about it |
-| <a name="q178"></a>お願いを聞く | 🚩 おねがいをきく (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | to grant someone's request; to do a favour |
-| <a name="q179"></a>ご心配なく | 🚩 ごしんぱいなく (REVIEW ACCENT) | 心配 | し⁠ん⁠ぱ⁠い⁠￣ (all four) | polite: don't worry; no worries; never mind |
-| <a name="q180"></a>お構いなく | 🚩 おかまいなく (REVIEW ACCENT) | お構い | お⁠か⁠ま⁠い⁠￣ (all four) | polite: please don't fuss over me; don't go to any trouble |
-| <a name="q181"></a>お世辞にも | 🚩 おせじにも (REVIEW ACCENT) | お世辞 | お⁠せ⁠じ⁠￣ (all four) | by any standard; (not) even as flattery |
-| <a name="q182"></a>お安い御用 | 🚩 おやすいごよう (REVIEW ACCENT) | ご用 | ご⁠よ⁠＼⁠う (all four) | easy task; no problem |
-| ご存知の通り | 🚩 ごぞんじのとおり (REVIEW ACCENT) | ご存じ | ご⁠ぞ⁠＼⁠ん⁠じ (all four) | honorific: as you know; as you are aware |
-| 何卒 | な⁠に⁠と⁠ぞ⁠￣ (all four) | — | — | humble: please; kindly; I beg of you / by all means; without fail |
-| 下って | く⁠だ⁠っ⁠て⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | humble: humbly / after a time; later; down to (e.g. "down to present day") |
-| 平に | ひ⁠＼⁠ら⁠に (all four) | — | — | humble: please (e.g. forgive me); I beg of you; kindly |
-| 及ばずながら | お⁠よ⁠ば⁠ず⁠な⁠＼⁠が⁠ら (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>お⁠よ⁠ば⁠ず⁠な⁠が⁠ら⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | — | — | humble: to the best of my ability, poor though it be |
-| 謹啓 | き⁠＼⁠ん⁠け⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>き⁠ん⁠け⁠い⁠￣ (新⁠明⁠解) | — | — | honorific: Dear Sir or Madam; Dear Sirs; Gentlemen |
 | 相なるべくは | あ⁠＼⁠い な⁠る⁠べ⁠＼⁠く⁠は (三⁠省⁠堂, 新⁠明⁠解)<br>あ⁠＼⁠い な⁠る⁠べ⁠く⁠＼⁠は (新⁠明⁠解 2nd)<br>あ⁠い⁠な⁠る⁠べ⁠＼⁠く⁠は (新⁠明⁠解 3rd) | — | — | polite: if it is possible |
+| <a name="q145"></a>あけましておめでとうございます<br><sub>also written 明けましておめでとうございます</sub> | 🚩 あけましておめでとうございます (REVIEW ACCENT) | おめでとう | お⁠め⁠で⁠と⁠う⁠￣ (all four) | polite: Happy New Year |
+| <a name="q106"></a>ありがとうございます<br><sub>also written 有難う御座います</sub> | あ⁠り⁠＼⁠が⁠と⁠う ご⁠ざ⁠い⁠ま⁠＼⁠す (三⁠省⁠堂) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | polite: thank you |
+| <a name="q110"></a>ありがとうございました<br><sub>also written 有難うございました</sub> | 🚩 ありがとうございました (REVIEW ACCENT) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | polite: thank you |
+| <a name="q172"></a>致し方ない | い⁠た⁠し⁠か⁠た⁠な⁠＼⁠い (三⁠省⁠堂) | 致し方 | い⁠た⁠し⁠か⁠た⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | humble: there's no (other) way / cannot be helped; unavoidable; inevitable / it's no use (doing); pointless; useless / hopeless (person); annoying; troublesome / cannot stand it; unbearable; cannot help (doing, feeling) |
+| <a name="q109"></a>いただきます<br><sub>also written 頂きます</sub> | い⁠た⁠だ⁠き⁠ま⁠＼⁠す (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | いただく | い⁠た⁠だ⁠く⁠￣ (all four) | thank you (for the meal just served); I receive (this meal) |
+| <a name="q153"></a>いただければと思う | 🚩 いただければとおもう (REVIEW ACCENT) | いただける | い⁠た⁠だ⁠け⁠る⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | polite: I would be most grateful if you could ... |
+| <a name="q128"></a>行ってきます | い⁠っ⁠て⁠き⁠ま⁠＼⁠す (大⁠辞⁠泉, 三⁠省⁠堂) | 行く | い⁠く⁠￣ (all four) | polite: I'm off (and will be back later); see you later |
+| <a name="q122"></a>いってらっしゃい<br><sub>also written 行ってらっしゃい</sub> | い⁠っ⁠て⁠ら⁠っ⁠し⁠ゃ⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂)<br>い⁠っ⁠て⁠ら⁠っ⁠し⁠ゃ⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | have a good day; take care; see you |
+| <a name="q161"></a>いらした | 🚩 いらした (REVIEW ACCENT) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific: came; went; were (somewhere) |
+| <a name="q170"></a>いらして | 🚩 いらして (REVIEW ACCENT) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific: coming; going; being (somewhere) |
+| <a name="q131"></a>いらっしゃい | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂 for the command, 新⁠明⁠解)<br>い⁠ら⁠っ⁠し⁠ゃ⁠い⁠￣ (三⁠省⁠堂 for the greeting) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific: come; go; stay / welcome |
+| <a name="q117"></a>いらっしゃいませ | い⁠ら⁠っ⁠し⁠ゃ⁠い⁠ま⁠＼⁠せ (郡) | いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | welcome |
+| <a name="q174"></a>お帰りなさいませ | 🚩 おかえりなさいませ (REVIEW ACCENT) | お帰り | お⁠か⁠え⁠り⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | polite: welcome home |
+| <a name="q139"></a>おかげさまで<br><sub>also written お陰様で, お蔭様で</sub> | 🚩 おかげさまで (REVIEW ACCENT) | おかげさま | お⁠か⁠げ⁠さ⁠ま⁠￣ (NHK, 新⁠明⁠解) | polite: thankfully; fortunately; luckily / thanks to your (his, their, everyone's, etc.) kindness |
+| <a name="q125"></a>おかげで<br><sub>also written お陰で</sub> | 🚩 おかげで (REVIEW ACCENT) | おかげ | お⁠か⁠げ⁠￣ (all four) | thanks to ...; owing to ...; because of ... |
+| <a name="q180"></a>お構いなく | 🚩 おかまいなく (REVIEW ACCENT) | お構い | お⁠か⁠ま⁠い⁠￣ (all four) | polite: please don't fuss over me; don't go to any trouble |
+| <a name="q177"></a>お気になさらず | 🚩 おきになさらず (REVIEW ACCENT) | なさる | な⁠さ⁠＼⁠る (all four) | not at all; don't worry about it; forget about it |
+| <a name="q176"></a>お言葉ですが | 🚩 おことばですが (REVIEW ACCENT) | お言葉 | お⁠こ⁠と⁠ば⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | polite: with all due respect; I'm sorry, but ...; I'm afraid ... |
+| <a name="q154"></a>お先に | お⁠さ⁠き⁠に⁠￣ (NHK) | お先 | お⁠さ⁠き⁠￣ (all four) | polite: pardon me for leaving (before you) / before; previously / ahead |
+| <a name="q171"></a>お先に失礼します | 🚩 おさきにしつれいします (REVIEW ACCENT) | 失礼 | し⁠つ⁠＼⁠れ⁠い (all four) | pardon me for leaving (first) |
+| <a name="q115"></a>お邪魔します | 🚩 おじゃまします (REVIEW ACCENT) | お邪魔 | お⁠じ⁠ゃ⁠ま⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | please excuse the intrusion; I'm coming in |
+| <a name="q181"></a>お世辞にも | 🚩 おせじにも (REVIEW ACCENT) | お世辞 | お⁠せ⁠じ⁠￣ (all four) | by any standard; (not) even as flattery |
+| <a name="q156"></a>お世話になっております | 🚩 おせわになっております (REVIEW ACCENT) | お世話 | お⁠せ⁠＼⁠わ (all four) | thank you very much for everything |
+| <a name="q119"></a>お世話になる | 🚩 おせわになる (REVIEW ACCENT) | お世話 | お⁠せ⁠＼⁠わ (all four) | polite: to receive favor; to receive assistance; to receive help |
+| <a name="q175"></a>お世話をする | 🚩 おせわをする (REVIEW ACCENT) | お世話 | お⁠せ⁠＼⁠わ (all four) | to take care of |
+| <a name="q158"></a>恐れ入ります | お⁠そ⁠＼⁠れ⁠い⁠り⁠ま⁠す (三⁠省⁠堂)<br>お⁠そ⁠＼⁠れ い⁠り⁠ま⁠＼⁠す (新⁠明⁠解) | 恐れ入る | お⁠そ⁠＼⁠れ⁠い⁠る (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>お⁠そ⁠＼⁠れ い⁠る⁠￣ (新⁠明⁠解) | humble: I feel honored; you have my sincere gratitude |
+| <a name="q167"></a>お茶を入れる | 🚩 おちゃをいれる (REVIEW ACCENT) | お茶 | お⁠ち⁠ゃ⁠￣ (all four) | to make tea |
+| <a name="q147"></a>おっしゃる通り | 🚩 おっしゃるとおり (REVIEW ACCENT) | おっしゃる | お⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific: as you (they, etc.) say; as you suggest; I absolutely agree |
+| <a name="q137"></a>お腹すく | 🚩 おなかすく (REVIEW ACCENT) | お腹 | お⁠な⁠か⁠￣ (all four) | to get hungry; to become hungry |
+| <a name="q129"></a>お願いいたします | 🚩 おねがいいたします (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | humble: please |
+| <a name="q108"></a>お願いします | お⁠ね⁠が⁠い⁠し⁠ま⁠＼⁠す (Tofugu Pronunciation, 郡) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | humble: please |
+| <a name="q165"></a>お願いだから | 🚩 おねがいだから (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | please; I beg you; for mercy's sake |
+| <a name="q162"></a>お願いできますか | 🚩 おねがいできますか (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | polite: may I ask (for); might I ask (that) |
+| <a name="q178"></a>お願いを聞く | 🚩 おねがいをきく (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | to grant someone's request; to do a favour |
+| <a name="q138"></a>おはよ | 🚩 おはよ (REVIEW ACCENT) | おはよう | お⁠は⁠よ⁠う⁠￣ (all four) | good morning; g'morning |
+| <a name="q135"></a>お風呂に入る | 🚩 おふろにはいる (REVIEW ACCENT) | お風呂 | お⁠ふ⁠＼⁠ろ (NHK, 大⁠辞⁠泉) | to take a bath; to have a bath / to take a shower |
+| <a name="q121"></a>お待たせしました | 🚩 おまたせしました (REVIEW ACCENT) | お待たせ | お⁠ま⁠た⁠せ⁠￣ (NHK) | polite: thank you for waiting; sorry to have kept you waiting |
+| <a name="q166"></a>お見えになる | 🚩 おみえになる (REVIEW ACCENT) | お見え | お⁠み⁠え⁠￣ (三⁠省⁠堂) | honorific: to arrive; to come |
+| <a name="q132"></a>お見せする | 🚩 おみせする (REVIEW ACCENT) | 見せる | み⁠せ⁠＼⁠る (all four) | humble: to show; to display |
+| <a name="q173"></a>お役に立てる | 🚩 おやくにたてる (REVIEW ACCENT) | お役 | お⁠や⁠く⁠￣ (kezi) | polite: to be of help; to be of service; to be able to assist |
+| <a name="q182"></a>お安い御用 | 🚩 おやすいごよう (REVIEW ACCENT) | ご用 | ご⁠よ⁠＼⁠う (all four) | easy task; no problem |
+| 及ばずながら | お⁠よ⁠ば⁠ず⁠な⁠＼⁠が⁠ら (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>お⁠よ⁠ば⁠ず⁠な⁠が⁠ら⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | — | — | humble: to the best of my ability, poor though it be |
+| <a name="q157"></a>外国の方 | 🚩 がいこくのかた (REVIEW ACCENT) | 方 | か⁠た⁠＼ (all four) | polite: foreigner; foreign person; non-national |
+| <a name="q136"></a>かしこまりました<br><sub>also written 畏まりました</sub> | 🚩 かしこまりました (REVIEW ACCENT) | かしこまる | か⁠し⁠こ⁠ま⁠＼⁠る (all four) | polite: certainly!; very well; with pleasure |
+| 謹啓 | き⁠＼⁠ん⁠け⁠い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>き⁠ん⁠け⁠い⁠￣ (新⁠明⁠解) | — | — | honorific: Dear Sir or Madam; Dear Sirs; Gentlemen |
 | 謹言 | き⁠ん⁠げ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | — | honorific: Yours Sincerely ... |
+| <a name="q112"></a>ください<br><sub>also written 下さい</sub> | く⁠だ⁠さ⁠＼⁠い (all four) | くださる | く⁠だ⁠さ⁠＼⁠る (all four) | honorific: please (give me) / please (do for me) |
+| 下って | く⁠だ⁠っ⁠て⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | humble: humbly / after a time; later; down to (e.g. "down to present day") |
+| <a name="q179"></a>ご心配なく | 🚩 ごしんぱいなく (REVIEW ACCENT) | 心配 | し⁠ん⁠ぱ⁠い⁠￣ (all four) | polite: don't worry; no worries; never mind |
+| ご存知の通り | 🚩 ごぞんじのとおり (REVIEW ACCENT) | ご存じ | ご⁠ぞ⁠＼⁠ん⁠じ (all four) | honorific: as you know; as you are aware |
+| <a name="q142"></a>ごち | ご⁠＼⁠ち (大⁠辞⁠泉, 三⁠省⁠堂) | ごちそう | ご⁠ち⁠そ⁠う⁠￣ (all four) | treat; banquet; feast / thank you (for the meal); that was a delicious meal |
+| <a name="q120"></a>ごちそうさまでした<br><sub>also written ご馳走様でした</sub> | 🚩 ごちそうさまでした (REVIEW ACCENT) | ごちそうさま | ご⁠ち⁠そ⁠う⁠さ⁠ま⁠￣ (all four) | polite: thank you for the meal; that was a delicious meal |
+| <a name="q163"></a>ごちそうになる<br><sub>also written ご馳走になる</sub> | 🚩 ごちそうになる (REVIEW ACCENT) | ごちそう | ご⁠ち⁠そ⁠う⁠￣ (all four) | to be treated to a meal; to be given a meal |
+| <a name="q143"></a>ご注意ください | ご⁠ち⁠ゅ⁠＼⁠う⁠い⁠く⁠だ⁠さ⁠い (郡) | 注意 | ち⁠ゅ⁠＼⁠う⁠い (all four) | please be careful; please take care |
+| <a name="q149"></a>ごっつぁん | ご⁠っ⁠つ⁠ぁ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | thanks |
+| <a name="q126"></a>ご覧ください | 🚩 ごらんください (REVIEW ACCENT) | ご覧 | ご⁠ら⁠ん⁠￣ (all four) | honorific: please look at it |
+| <a name="q141"></a>ご覧になる | 🚩 ごらんになる (REVIEW ACCENT) | ご覧 | ご⁠ら⁠ん⁠￣ (all four) | honorific: to see; to look; to watch / to try to ... |
+| <a name="q140"></a>ご覧のとおり | 🚩 ごらんのとおり (REVIEW ACCENT) | ご覧 | ご⁠ら⁠ん⁠￣ (all four) | honorific: as you see; as you can see |
+| <a name="q150"></a>ご了承ください | 🚩 ごりょうしょうください (REVIEW ACCENT) | 了承 | り⁠ょ⁠う⁠し⁠ょ⁠う⁠￣ (all four) | polite: please be aware (that ...); please note (that ...) |
+| <a name="q124"></a>させていただく<br><sub>also written させて頂く</sub> | 🚩 させていただく (REVIEW ACCENT) | いただく | い⁠た⁠だ⁠く⁠￣ (all four) | humble: to have the privilege of doing |
+| <a name="q113"></a>失礼します | し⁠つ⁠＼⁠れ⁠い し⁠ま⁠＼⁠す (三⁠省⁠堂) | 失礼 | し⁠つ⁠＼⁠れ⁠い (all four) | polite: excuse me; pardon me; I beg your pardon |
+| <a name="q134"></a>失礼しました | し⁠つ⁠＼⁠れ⁠い し⁠ま⁠＼⁠し⁠た (三⁠省⁠堂) | 失礼 | し⁠つ⁠＼⁠れ⁠い (all four) | polite: my apologies; I'm sorry; excuse me |
+| <a name="q169"></a>失礼ですが | し⁠つ⁠＼⁠れ⁠い で⁠＼⁠す⁠が (三⁠省⁠堂) | 失礼 | し⁠つ⁠＼⁠れ⁠い (all four) | excuse me, but ... / with all due respect |
 | 粛啓 | し⁠ゅ⁠く⁠け⁠い⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | honorific: Dear (name) |
+| <a name="q107"></a>すいません | す⁠い⁠ま⁠せ⁠＼⁠ん (三⁠省⁠堂) | — | — | sorry; excuse me; thank you |
+| <a name="q123"></a>すみません<br><sub>also written 済みません</sub> | す⁠み⁠ま⁠せ⁠＼⁠ん (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | — | polite: excuse me; pardon me; I'm sorry / thank you; you shouldn't have; it's too much |
+| <a name="q164"></a>つきましては | つ⁠き⁠ま⁠＼⁠し⁠て⁠は (三⁠省⁠堂) | — | — | polite: in line with this; therefore; consequently |
+| <a name="q148"></a>どういたしまして<br><sub>also written どう致しまして</sub> | ど⁠＼⁠う い⁠た⁠し⁠ま⁠＼⁠し⁠て (三⁠省⁠堂, 新⁠明⁠解) | いたす | い⁠た⁠＼⁠す (all four)<br>い⁠た⁠す⁠￣ (NHK 2nd) | you're welcome; don't mention it; not at all |
+| <a name="q133"></a>どうか | ど⁠＼⁠う⁠か (all four) | — | — | polite: please; if you would; would you mind / somehow or other; one way or another |
+| <a name="q144"></a>どうもありがとう<br><sub>also written どうも有難う</sub> | 🚩 どうもありがとう (REVIEW ACCENT) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | thank you very much |
+| <a name="q151"></a>どうもありがとうございます<br><sub>also written どうも有難うございます</sub> | 🚩 どうもありがとうございます (REVIEW ACCENT) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | thank you very much |
+| <a name="q160"></a>なさいませ | 🚩 なさいませ (REVIEW ACCENT) | なさる | な⁠さ⁠＼⁠る (all four) | polite: do ... |
+| 何卒 | な⁠に⁠と⁠ぞ⁠￣ (all four) | — | — | humble: please; kindly; I beg of you / by all means; without fail |
+| <a name="q105"></a>はい | は⁠＼⁠い (all four) | — | — | polite: yes; that is correct / understood; I see; OK |
+| <a name="q116"></a>はじめまして<br><sub>also written 初めまして, 始めまして</sub> | は⁠じ⁠め⁠ま⁠＼⁠し⁠て (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | polite: nice to meet you; I'm glad to make your acquaintance |
+| 平に | ひ⁠＼⁠ら⁠に (all four) | — | — | humble: please (e.g. forgive me); I beg of you; kindly |
+| <a name="q152"></a>誠にありがとうございます | 🚩 まことにありがとうございます (REVIEW ACCENT) | ありがとう | あ⁠り⁠＼⁠が⁠と⁠う (all four) | polite: thank you very much |
+| <a name="q146"></a>申し訳ありません | 🚩 もうしわけありません (REVIEW ACCENT) | 申し訳 | も⁠う⁠し⁠わ⁠け⁠￣ (all four) | I'm sorry; (it's) inexcusable / thank you very much (for help, etc.) |
+| <a name="q130"></a>申し訳ございません | 🚩 もうしわけございません (REVIEW ACCENT) | 申し訳 | も⁠う⁠し⁠わ⁠け⁠￣ (all four) | I'm sorry; (it's) inexcusable / thank you very much (for help, etc.) |
+| <a name="q114"></a>申し訳ない | も⁠う⁠し⁠わ⁠け⁠な⁠＼⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | 申し訳 | も⁠う⁠し⁠わ⁠け⁠￣ (all four) | I'm sorry; (it's) inexcusable; I feel regretful / thank you very much (for help, etc.) |
+| <a name="q159"></a>もちまして<br><sub>also written 以ちまして</sub> | 🚩 もちまして (REVIEW ACCENT) | — | — | polite: with; by; by means of / because of; on account of; for / on (a day, date); at (a time); as of (e.g. today) / therefore; and so; hence |
+| <a name="q168"></a>よくできました<br><sub>also written よく出来ました, 良くできました</sub> | 🚩 よくできました (REVIEW ACCENT) | できる | で⁠き⁠＼⁠る (all four) | polite: well done; good job |
+| <a name="q118"></a>よろしい<br><sub>also written 宜しい</sub> | よ⁠ろ⁠し⁠＼⁠い (all four) | — | — | honorific: good; OK; all right |
+| <a name="q127"></a>よろしくお願いいたします | 🚩 よろしくおねがいいたします (REVIEW ACCENT) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | polite: please remember me; please help me; please treat me well / please do; please take care of |
+| <a name="q111"></a>よろしくお願いします | よろしくおねがいしま⁠＼⁠す (三⁠省⁠堂) | お願い | お⁠ね⁠が⁠い⁠￣ (all four) | polite: please remember me; please help me; please treat me well / please do; please take care of |
+| <a name="q155"></a>よろしければ<br><sub>also written 宜しければ</sub> | よ⁠ろ⁠し⁠＼⁠け⁠れ⁠ば (NHK)<br>よ⁠ろ⁠＼⁠し⁠け⁠れ⁠ば (NHK 2nd) | よろしい | よ⁠ろ⁠し⁠＼⁠い (all four) | if you please; if you don't mind; when you're ready |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -2162,103 +2217,103 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 | Verb | Accent | Kind | Meaning |
 |---|---|---|---|
-| <a name="q183"></a>いただく<br><sub>also written 頂く</sub> | い⁠た⁠だ⁠く⁠￣ (all four) | humble | to receive; to get; to accept / to eat; to drink / to get someone to do something |
-| <a name="q184"></a>おる<br><sub>also written 居る</sub> | お⁠＼⁠る (all four) | humble | to be (animate); to be; to exist |
 | <a name="q185"></a>あげる・上げる | あ⁠げ⁠る⁠￣ (all four) | polite | to give / to do for (the sake of someone else) / humble: to humbly do ... |
+| 遊ばす | あ⁠そ⁠ば⁠す⁠￣ (all four) | honorific | to do |
 | <a name="q186"></a>いたす<br><sub>also written 致す</sub> | い⁠た⁠＼⁠す (all four)<br>い⁠た⁠す⁠￣ (NHK 2nd) | humble | to do |
-| <a name="q187"></a>参る | ま⁠＼⁠い⁠る (all four) | humble | to go; to come |
-| <a name="q188"></a>いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific | to come; to go; to be (somewhere) / to be (doing) |
-| <a name="q189"></a>申す | も⁠＼⁠う⁠す (all four) | humble | to say; to be called / to do |
-| <a name="q190"></a>おっしゃる<br><sub>also written 仰る</sub> | お⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific | to say; to speak; to tell / to be called |
+| <a name="q183"></a>いただく<br><sub>also written 頂く</sub> | い⁠た⁠だ⁠く⁠￣ (all four) | humble | to receive; to get; to accept / to eat; to drink / to get someone to do something |
 | <a name="q191"></a>いただける<br><sub>also written 頂ける</sub> | い⁠た⁠だ⁠け⁠る⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | humble | to be able to receive; to be able to take / to be able to eat; to be able to drink |
-| <a name="q192"></a>くださる<br><sub>also written 下さる</sub> | く⁠だ⁠さ⁠＼⁠る (all four) | honorific | to give; to confer; to bestow / to kindly do for one; to oblige; to favour |
-| <a name="q193"></a>なさる | な⁠さ⁠＼⁠る (all four) | honorific | to do |
+| <a name="q188"></a>いらっしゃる | い⁠ら⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific | to come; to go; to be (somewhere) / to be (doing) |
 | <a name="q194"></a>伺う | う⁠か⁠が⁠う⁠￣ (all four) | humble | to call on someone; to call at a place / to ask; to inquire / to hear; to be told |
-| <a name="q195"></a>ちょうだい・頂戴（する） | ち⁠ょ⁠う⁠だ⁠＼⁠い (NHK, 大⁠辞⁠泉 by use, 新⁠明⁠解 by use)<br>ち⁠ょ⁠う⁠だ⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉 by use, 三⁠省⁠堂, 新⁠明⁠解 by use) | humble | receiving; getting; accepting / eating; drinking; having / please (give me; do for me) |
-| <a name="q196"></a>召し上がる | め⁠し⁠あ⁠が⁠る⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>め⁠し⁠あ⁠が⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific | to eat; to drink |
-| <a name="q197"></a>拝見（する） | は⁠い⁠け⁠ん⁠￣ (all four) | humble | seeing; looking at |
-| <a name="q198"></a>参上（する） | さ⁠ん⁠じ⁠ょ⁠う⁠￣ (all four) | humble | calling on; visiting |
-| <a name="q199"></a>申し上げる | も⁠う⁠し⁠あ⁠げ⁠＼⁠る (all four)<br>も⁠う⁠し⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | humble | to say; to tell; to state / to do |
+| <a name="q209"></a>承る | う⁠け⁠た⁠ま⁠わ⁠＼⁠る (all four)<br>う⁠け⁠た⁠ま⁠わ⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | humble | to receive (order); to undertake; to comply / to hear; to be told; to know |
+| 仰せ付かる | お⁠お⁠せ⁠つ⁠か⁠＼⁠る (all four) | honorific (大⁠辞⁠泉) | to be ordered (to do) |
+| 仰せ付ける | お⁠お⁠せ⁠つ⁠け⁠＼⁠る (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific | to command; to order; to tell (to do) |
+| 仰せられる | お⁠お⁠せ⁠ら⁠れ⁠＼⁠る (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific | to say; to state |
+| <a name="q207"></a>拝む | お⁠が⁠＼⁠む (all four) | humble | to see (something or someone of high status) |
+| おじゃる | お⁠じ⁠ゃ⁠＼⁠る (新⁠明⁠解) | honorific | to come; to go; to be (somewhere) / polite: to exist / polite: be; is |
+| <a name="q190"></a>おっしゃる<br><sub>also written 仰る</sub> | お⁠っ⁠し⁠ゃ⁠＼⁠る (all four) | honorific | to say; to speak; to tell / to be called |
+| 思し召す | お⁠ぼ⁠し⁠め⁠＼⁠す (all four)<br>お⁠ぼ⁠し⁠め⁠す⁠￣ (NHK 2nd) | honorific | to think (only used to speak of others) |
+| 思す | お⁠ぼ⁠＼⁠す (大⁠辞⁠泉) | honorific | to think; to consider / to think dearly of; to care for; to cherish |
+| おりゃる | お⁠り⁠ゃ⁠＼⁠る (新⁠明⁠解) | honorific | to go; to come / to be / is (doing); are (doing) |
+| <a name="q184"></a>おる<br><sub>also written 居る</sub> | お⁠＼⁠る (all four) | humble | to be (animate); to be; to exist |
+| 還御（する） | か⁠＼⁠ん⁠ぎ⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) | honorific | return (of the emperor, empress, shogun, etc.) |
+| 聞こし召す | き⁠こ⁠し⁠め⁠＼⁠す (all four) | honorific | to hear / to imbibe; to drink |
+| 聞こゆ | き⁠こ⁠ゆ⁠￣ (新⁠明⁠解) | humble | to say / to do |
+| 行啓（する） | ぎ⁠ょ⁠う⁠け⁠い⁠￣ (all four) | honorific | attendance (of the Empress) |
+| 恐察（する） | き⁠ょ⁠う⁠さ⁠つ⁠￣ (新⁠明⁠解) | humble | taking another's opinion into consideration |
+| 愚考（する） | ぐ⁠こ⁠う⁠￣ (all four) | humble | (one's own) thought; (one's own) idea |
+| <a name="q192"></a>くださる<br><sub>also written 下さる</sub> | く⁠だ⁠さ⁠＼⁠る (all four) | honorific | to give; to confer; to bestow / to kindly do for one; to oblige; to favour |
+| 啓上（する） | け⁠い⁠じ⁠ょ⁠う⁠￣ (all four) | humble | speaking respectfully |
+| 恵贈（する） | け⁠い⁠ぞ⁠う⁠￣ (all four) | honorific | presenting (a gift, etc.); giving; bestowing |
+| 恵投（する） | け⁠い⁠と⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific | presentation; giving; bestowing |
+| 恵与（する） | け⁠＼⁠い⁠よ (all four) | honorific | presentation; giving; bestowing |
+| <a name="q206"></a>献上（する） | け⁠ん⁠じ⁠ょ⁠う⁠￣ (all four) | humble | presenting (to) |
+| 薨ずる | こ⁠う⁠ず⁠る⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br>こ⁠う⁠ず⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific (新⁠明⁠解) | to die (of a nobleman, etc.) |
 | <a name="q200"></a>降臨（する） | こ⁠う⁠り⁠ん⁠￣ (all four) | honorific | arrival (of an important person); appearance |
 | <a name="q201"></a>差し上げる | さ⁠し⁠あ⁠げ⁠る⁠￣ (all four)<br>さ⁠し⁠あ⁠げ⁠＼⁠る (NHK 2nd, 新⁠明⁠解 2nd) | humble | to give; to present; to offer / to do (for someone) |
-| <a name="q202"></a>遣わす | つ⁠か⁠わ⁠す⁠￣ (all four)<br>つ⁠か⁠わ⁠＼⁠す (NHK 2nd, 新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉) | to send; to dispatch; to despatch / to bestow (favour, etc.) |
-| <a name="q203"></a>物申す | も⁠の⁠も⁠＼⁠う⁠す (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠の⁠＼⁠も⁠う⁠す (NHK 2nd, 新⁠明⁠解 2nd) | humble (大⁠辞⁠泉) | to speak; to say |
-| <a name="q204"></a>存じ上げる | ぞ⁠ん⁠じ⁠あ⁠げ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ぞ⁠ん⁠じ⁠あ⁠げ⁠る⁠￣ (NHK 2nd) | humble | to know (someone) |
-| <a name="q205"></a>存じる | ぞ⁠ん⁠じ⁠＼⁠る (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ぞ⁠ん⁠じ⁠る⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble | to know; to be aware (of) / to think; to consider; to believe |
-| <a name="q206"></a>献上（する） | け⁠ん⁠じ⁠ょ⁠う⁠￣ (all four) | humble | presenting (to) |
-| <a name="q207"></a>拝む | お⁠が⁠＼⁠む (all four) | humble | to see (something or someone of high status) |
-| <a name="q208"></a>拝借（する） | は⁠い⁠し⁠ゃ⁠く⁠￣ (all four) | humble | borrowing |
-| <a name="q209"></a>承る | う⁠け⁠た⁠ま⁠わ⁠＼⁠る (all four)<br>う⁠け⁠た⁠ま⁠わ⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | humble | to receive (order); to undertake; to comply / to hear; to be told; to know |
-| <a name="q210"></a>奉る | た⁠て⁠ま⁠つ⁠＼⁠る (all four) | humble | to offer; to present / to do respectfully |
-| <a name="q211"></a>申し遅れる | も⁠う⁠し⁠お⁠く⁠れ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠お⁠く⁠れ⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | humble | to be slow in saying |
-| <a name="q212"></a>召す | め⁠＼⁠す (all four) | honorific | to call; to summon; to send for / to eat; to drink / to put on; to wear / to buy; to purchase / to take (a bath) / to ride; to get in (a vehicle); to take / to catch (a cold) / to put on (years); to get old / to strike one's fancy; to please one / to do / to commit seppuku / indicates respect |
-| <a name="q213"></a>賜る | た⁠ま⁠わ⁠＼⁠る (all four) | humble | to be given; to be granted / honorific: to give; to bestow; to confer |
-| 在す | ま⁠し⁠ま⁠＼⁠す (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific | to be |
-| 遊ばす | あ⁠そ⁠ば⁠す⁠￣ (all four) | honorific | to do |
-| 見す | め⁠＼⁠す (大⁠辞⁠泉) | honorific | to see; to look; to watch / to rule; to govern |
-| 仕る | つ⁠か⁠ま⁠つ⁠＼⁠る (all four) | humble | to do; to perform; to carry out / to serve; to wait upon; to attend |
-| 思す | お⁠ぼ⁠＼⁠す (大⁠辞⁠泉) | honorific | to think; to consider / to think dearly of; to care for; to cherish |
 | される | さ⁠れ⁠る⁠￣ (all four) | honorific | to do; to be doing |
-| 給う | た⁠ま⁠＼⁠う (all four) | honorific | to give / to do ... |
-| 拝聴（する） | は⁠い⁠ち⁠ょ⁠う⁠￣ (all four) | humble | listening respectfully |
-| 申し付ける | も⁠う⁠し⁠つ⁠け⁠＼⁠る (all four)<br>も⁠う⁠し⁠つ⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | humble | to instruct; to tell to do; to ask to do |
-| 仰せ付かる | お⁠お⁠せ⁠つ⁠か⁠＼⁠る (all four) | honorific (大⁠辞⁠泉) | to be ordered (to do) |
-| 明察（する） | め⁠い⁠さ⁠つ⁠￣ (all four) | honorific | your discernment; your insight; your conjecture |
-| のたまう<br><sub>also written 宣う, 曰う</sub> | の⁠た⁠ま⁠＼⁠う (all four) | honorific | to say; to be pleased to say |
-| 拝命（する） | は⁠い⁠め⁠い⁠￣ (all four) | humble | receiving an official appointment; being appointed (to the post of) |
-| 存ずる | ぞ⁠ん⁠ず⁠＼⁠る (all four)<br>ぞ⁠ん⁠ず⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | humble | to know; to be aware (of) / to think; to consider; to believe |
-| 清聴（する） | せ⁠い⁠ち⁠ょ⁠う⁠￣ (all four) | honorific | attention; kind attention; courteous attention |
-| 拝謁（する） | は⁠い⁠え⁠つ⁠￣ (all four) | humble | audience with someone of high rank (e.g. the emperor) |
-| 崩御（する） | ほ⁠＼⁠う⁠ぎ⁠ょ (all four) | honorific | death of a sovereign (emperor, empress, king, queen, etc.); demise |
-| まみえる・見える | ま⁠み⁠え⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble | to have an audience; to meet; to see |
-| 拝する | は⁠い⁠す⁠＼⁠る (all four) | humble | to receive / to see |
-| 愚考（する） | ぐ⁠こ⁠う⁠￣ (all four) | humble | (one's own) thought; (one's own) idea |
+| <a name="q198"></a>参上（する） | さ⁠ん⁠じ⁠ょ⁠う⁠￣ (all four) | humble | calling on; visiting |
+| 参ずる | さ⁠ん⁠ず⁠る⁠￣ (NHK, 新⁠明⁠解)<br>さ⁠ん⁠ず⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble | to come; to go |
+| 出御（する） | し⁠ゅ⁠＼⁠つ⁠ぎ⁠ょ (大⁠辞⁠泉, 新⁠明⁠解)<br>し⁠ゅ⁠つ⁠＼⁠ぎ⁠ょ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | honorific | emperor's arrival (at his office, etc.) |
+| 上奏（する） | じ⁠ょ⁠う⁠そ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific | report to the emperor |
+| 笑納（する） | し⁠ょ⁠う⁠の⁠う⁠￣ (all four) | humble | please accept (this) |
+| 笑覧（する） | し⁠ょ⁠う⁠ら⁠ん⁠￣ (all four) | humble | (your) reading (of my work) |
+| 知ろし食す | し⁠ろ⁠し⁠め⁠＼⁠す (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific | to know; to be aware (of) / to rule; to reign over |
 | 推参（する） | す⁠い⁠さ⁠ん⁠￣ (all four) | humble | calling on (someone) uninvited; dropping in on |
 | 逝去（する） | せ⁠＼⁠い⁠き⁠ょ (all four) | honorific | death; passing |
-| 拝読（する） | は⁠い⁠ど⁠く⁠￣ (all four) | humble | reading |
-| 申し伝える | も⁠う⁠し⁠つ⁠た⁠え⁠＼⁠る (NHK, 三⁠省⁠堂)<br>も⁠う⁠し⁠つ⁠た⁠＼⁠え⁠る (NHK 2nd)<br>も⁠う⁠し⁠つ⁠た⁠え⁠る⁠￣ (NHK 3rd) | humble | to convey (a message, e.g. to one's superior); to communicate |
-| 思し召す | お⁠ぼ⁠し⁠め⁠＼⁠す (all four)<br>お⁠ぼ⁠し⁠め⁠す⁠￣ (NHK 2nd) | honorific | to think (only used to speak of others) |
-| 召される | め⁠さ⁠れ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific | to do / to eat; to drink / to put on; to wear / to buy; to purchase / to take (a bath) / to ride; to get in (a vehicle); to take / to catch (a cold) / to put on (years); to get old / to strike one's fancy; to please one / indicates respect |
-| 申し述べる | も⁠う⁠し⁠の⁠べ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble | to state; to say; to tell |
-| 身罷る | み⁠ま⁠か⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉) | to pass away; to die |
+| 清聴（する） | せ⁠い⁠ち⁠ょ⁠う⁠￣ (all four) | honorific | attention; kind attention; courteous attention |
+| <a name="q204"></a>存じ上げる | ぞ⁠ん⁠じ⁠あ⁠げ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ぞ⁠ん⁠じ⁠あ⁠げ⁠る⁠￣ (NHK 2nd) | humble | to know (someone) |
+| <a name="q205"></a>存じる | ぞ⁠ん⁠じ⁠＼⁠る (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ぞ⁠ん⁠じ⁠る⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble | to know; to be aware (of) / to think; to consider; to believe |
+| 存ずる | ぞ⁠ん⁠ず⁠＼⁠る (all four)<br>ぞ⁠ん⁠ず⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | humble | to know; to be aware (of) / to think; to consider; to believe |
+| <a name="q210"></a>奉る | た⁠て⁠ま⁠つ⁠＼⁠る (all four) | humble | to offer; to present / to do respectfully |
+| 給う | た⁠ま⁠＼⁠う (all four) | honorific | to give / to do ... |
+| <a name="q213"></a>賜る | た⁠ま⁠わ⁠＼⁠る (all four) | humble | to be given; to be granted / honorific: to give; to bestow; to confer |
 | たもう・給う | た⁠も⁠＼⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific | to give / to do ... |
-| まかり越す | ま⁠か⁠り⁠こ⁠＼⁠す (NHK, 三⁠省⁠堂)<br>ま⁠か⁠＼⁠り⁠こ⁠す (NHK 2nd) | humble | to go to; to visit; to call on |
-| 仰せ付ける | お⁠お⁠せ⁠つ⁠け⁠＼⁠る (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific | to command; to order; to tell (to do) |
-| 上奏（する） | じ⁠ょ⁠う⁠そ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific | report to the emperor |
-| 仰せられる | お⁠お⁠せ⁠ら⁠れ⁠＼⁠る (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific | to say; to state |
-| 拝受（する） | は⁠＼⁠い⁠じ⁠ゅ (all four) | humble | receiving (accepting) |
-| 参ずる | さ⁠ん⁠ず⁠る⁠￣ (NHK, 新⁠明⁠解)<br>さ⁠ん⁠ず⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble | to come; to go |
-| 来臨（する） | ら⁠い⁠り⁠ん⁠￣ (all four) | honorific | attendance; presence; visit |
-| 申し添える | も⁠う⁠し⁠そ⁠え⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠そ⁠え⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | humble | to add (to what was said before); to say in addition |
-| 申し受ける | も⁠う⁠し⁠う⁠け⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠う⁠け⁠る⁠￣ (NHK 2nd) | humble (新⁠明⁠解) | to ask for (e.g. a fee); to charge (a price) / to accept (e.g. orders); to receive |
-| 拝察（する） | は⁠い⁠さ⁠つ⁠￣ (all four) | humble | surmise; guess; inference |
-| 罷り出る | ま⁠か⁠り⁠で⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ま⁠か⁠＼⁠り⁠で⁠る (NHK 2nd, 新⁠明⁠解 2nd) | humble (大⁠辞⁠泉) | to leave; to withdraw / to appear before; to present oneself |
+| <a name="q195"></a>ちょうだい・頂戴（する） | ち⁠ょ⁠う⁠だ⁠＼⁠い (NHK, 大⁠辞⁠泉 by use, 新⁠明⁠解 by use)<br>ち⁠ょ⁠う⁠だ⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉 by use, 三⁠省⁠堂, 新⁠明⁠解 by use) | humble | receiving; getting; accepting / eating; drinking; having / please (give me; do for me) |
+| 仕る | つ⁠か⁠ま⁠つ⁠＼⁠る (all four) | humble | to do; to perform; to carry out / to serve; to wait upon; to attend |
+| <a name="q202"></a>遣わす | つ⁠か⁠わ⁠す⁠￣ (all four)<br>つ⁠か⁠わ⁠＼⁠す (NHK 2nd, 新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉) | to send; to dispatch; to despatch / to bestow (favour, etc.) |
+| 呈上（する） | て⁠い⁠じ⁠ょ⁠う⁠￣ (all four) | humble | giving; gifting; presenting |
+| 登仙（する） | と⁠う⁠せ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific | becoming a saint / death of a high-ranking person |
+| <a name="q193"></a>なさる | な⁠さ⁠＼⁠る (all four) | honorific | to do |
+| のたまう<br><sub>also written 宣う, 曰う</sub> | の⁠た⁠ま⁠＼⁠う (all four) | honorific | to say; to be pleased to say |
+| 拝謁（する） | は⁠い⁠え⁠つ⁠￣ (all four) | humble | audience with someone of high rank (e.g. the emperor) |
 | 拝顔（する） | は⁠い⁠が⁠ん⁠￣ (all four) | humble | meeting (someone) |
+| <a name="q197"></a>拝見（する） | は⁠い⁠け⁠ん⁠￣ (all four) | humble | seeing; looking at |
+| 拝察（する） | は⁠い⁠さ⁠つ⁠￣ (all four) | humble | surmise; guess; inference |
+| <a name="q208"></a>拝借（する） | は⁠い⁠し⁠ゃ⁠く⁠￣ (all four) | humble | borrowing |
+| 拝受（する） | は⁠＼⁠い⁠じ⁠ゅ (all four) | humble | receiving (accepting) |
+| 拝承（する） | は⁠い⁠し⁠ょ⁠う⁠￣ (all four) | humble | hearing; understanding; learning |
 | 拝す | は⁠＼⁠い⁠す (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble | to receive / to see |
-| 聞こし召す | き⁠こ⁠し⁠め⁠＼⁠す (all four) | honorific | to hear / to imbibe; to drink |
-| 笑覧（する） | し⁠ょ⁠う⁠ら⁠ん⁠￣ (all four) | humble | (your) reading (of my work) |
+| 拝趨（する） | は⁠い⁠す⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble | to visit someone; to call on |
+| 拝する | は⁠い⁠す⁠＼⁠る (all four) | humble | to receive / to see |
+| 拝送（する） | は⁠い⁠そ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | humble | seeing (someone) off; escorting (e.g. home) / sending; forwarding |
+| 拝聴（する） | は⁠い⁠ち⁠ょ⁠う⁠￣ (all four) | humble | listening respectfully |
+| 拝読（する） | は⁠い⁠ど⁠く⁠￣ (all four) | humble | reading |
+| 拝命（する） | は⁠い⁠め⁠い⁠￣ (all four) | humble | receiving an official appointment; being appointed (to the post of) |
+| 侍り | は⁠べ⁠＼⁠り (新⁠明⁠解) | polite | to be / to humbly do ... |
+| 崩御（する） | ほ⁠＼⁠う⁠ぎ⁠ょ (all four) | honorific | death of a sovereign (emperor, empress, king, queen, etc.); demise |
+| <a name="q187"></a>参る | ま⁠＼⁠い⁠る (all four) | humble | to go; to come |
+| まかり越す | ま⁠か⁠り⁠こ⁠＼⁠す (NHK, 三⁠省⁠堂)<br>ま⁠か⁠＼⁠り⁠こ⁠す (NHK 2nd) | humble | to go to; to visit; to call on |
+| 罷り出る | ま⁠か⁠り⁠で⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ま⁠か⁠＼⁠り⁠で⁠る (NHK 2nd, 新⁠明⁠解 2nd) | humble (大⁠辞⁠泉) | to leave; to withdraw / to appear before; to present oneself |
+| 在す | ま⁠し⁠ま⁠＼⁠す (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific | to be |
+| まみえる・見える | ま⁠み⁠え⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble | to have an audience; to meet; to see |
+| 身罷る | み⁠ま⁠か⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble (大⁠辞⁠泉) | to pass away; to die |
+| 明察（する） | め⁠い⁠さ⁠つ⁠￣ (all four) | honorific | your discernment; your insight; your conjecture |
+| 召される | め⁠さ⁠れ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific | to do / to eat; to drink / to put on; to wear / to buy; to purchase / to take (a bath) / to ride; to get in (a vehicle); to take / to catch (a cold) / to put on (years); to get old / to strike one's fancy; to please one / indicates respect |
+| <a name="q196"></a>召し上がる | め⁠し⁠あ⁠が⁠る⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>め⁠し⁠あ⁠が⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific | to eat; to drink |
+| <a name="q212"></a>召す | め⁠＼⁠す (all four) | honorific | to call; to summon; to send for / to eat; to drink / to put on; to wear / to buy; to purchase / to take (a bath) / to ride; to get in (a vehicle); to take / to catch (a cold) / to put on (years); to get old / to strike one's fancy; to please one / to do / to commit seppuku / indicates respect |
+| 見す | め⁠＼⁠す (大⁠辞⁠泉) | honorific | to see; to look; to watch / to rule; to govern |
+| <a name="q199"></a>申し上げる | も⁠う⁠し⁠あ⁠げ⁠＼⁠る (all four)<br>も⁠う⁠し⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | humble | to say; to tell; to state / to do |
+| 申し受ける | も⁠う⁠し⁠う⁠け⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠う⁠け⁠る⁠￣ (NHK 2nd) | humble (新⁠明⁠解) | to ask for (e.g. a fee); to charge (a price) / to accept (e.g. orders); to receive |
+| <a name="q211"></a>申し遅れる | も⁠う⁠し⁠お⁠く⁠れ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠お⁠く⁠れ⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | humble | to be slow in saying |
 | 申しかねる | も⁠う⁠し⁠か⁠ね⁠＼⁠る (all four) | humble | to hesitate to say; to find it difficult to say |
 | 申し聞かせる | も⁠う⁠し⁠き⁠か⁠せ⁠＼⁠る (三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠き⁠か⁠せ⁠る⁠￣ (新⁠明⁠解 2nd) | humble | to tell; to (try to) persuade; to advise |
-| 出御（する） | し⁠ゅ⁠＼⁠つ⁠ぎ⁠ょ (大⁠辞⁠泉, 新⁠明⁠解)<br>し⁠ゅ⁠つ⁠＼⁠ぎ⁠ょ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | honorific | emperor's arrival (at his office, etc.) |
-| 知ろし食す | し⁠ろ⁠し⁠め⁠＼⁠す (NHK, 三⁠省⁠堂, 新⁠明⁠解) | honorific | to know; to be aware (of) / to rule; to reign over |
-| 聞こゆ | き⁠こ⁠ゆ⁠￣ (新⁠明⁠解) | humble | to say / to do |
-| 侍り | は⁠べ⁠＼⁠り (新⁠明⁠解) | polite | to be / to humbly do ... |
-| 還御（する） | か⁠＼⁠ん⁠ぎ⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) | honorific | return (of the emperor, empress, shogun, etc.) |
-| 恵贈（する） | け⁠い⁠ぞ⁠う⁠￣ (all four) | honorific | presenting (a gift, etc.); giving; bestowing |
-| 行啓（する） | ぎ⁠ょ⁠う⁠け⁠い⁠￣ (all four) | honorific | attendance (of the Empress) |
-| 薨ずる | こ⁠う⁠ず⁠る⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br>こ⁠う⁠ず⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific (新⁠明⁠解) | to die (of a nobleman, etc.) |
-| 呈上（する） | て⁠い⁠じ⁠ょ⁠う⁠￣ (all four) | humble | giving; gifting; presenting |
-| 拝承（する） | は⁠い⁠し⁠ょ⁠う⁠￣ (all four) | humble | hearing; understanding; learning |
-| 登仙（する） | と⁠う⁠せ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific | becoming a saint / death of a high-ranking person |
-| 啓上（する） | け⁠い⁠じ⁠ょ⁠う⁠￣ (all four) | humble | speaking respectfully |
-| 恵与（する） | け⁠＼⁠い⁠よ (all four) | honorific | presentation; giving; bestowing |
-| 恐察（する） | き⁠ょ⁠う⁠さ⁠つ⁠￣ (新⁠明⁠解) | humble | taking another's opinion into consideration |
-| 拝趨（する） | は⁠い⁠す⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble | to visit someone; to call on |
-| 恵投（する） | け⁠い⁠と⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific | presentation; giving; bestowing |
-| 笑納（する） | し⁠ょ⁠う⁠の⁠う⁠￣ (all four) | humble | please accept (this) |
-| おじゃる | お⁠じ⁠ゃ⁠＼⁠る (新⁠明⁠解) | honorific | to come; to go; to be (somewhere) / polite: to exist / polite: be; is |
-| おりゃる | お⁠り⁠ゃ⁠＼⁠る (新⁠明⁠解) | honorific | to go; to come / to be / is (doing); are (doing) |
-| 拝送（する） | は⁠い⁠そ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | humble | seeing (someone) off; escorting (e.g. home) / sending; forwarding |
+| 申し添える | も⁠う⁠し⁠そ⁠え⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠そ⁠え⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | humble | to add (to what was said before); to say in addition |
+| 申し付ける | も⁠う⁠し⁠つ⁠け⁠＼⁠る (all four)<br>も⁠う⁠し⁠つ⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | humble | to instruct; to tell to do; to ask to do |
+| 申し伝える | も⁠う⁠し⁠つ⁠た⁠え⁠＼⁠る (NHK, 三⁠省⁠堂)<br>も⁠う⁠し⁠つ⁠た⁠＼⁠え⁠る (NHK 2nd)<br>も⁠う⁠し⁠つ⁠た⁠え⁠る⁠￣ (NHK 3rd) | humble | to convey (a message, e.g. to one's superior); to communicate |
+| 申し述べる | も⁠う⁠し⁠の⁠べ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble | to state; to say; to tell |
+| <a name="q189"></a>申す | も⁠＼⁠う⁠す (all four) | humble | to say; to be called / to do |
+| <a name="q203"></a>物申す | も⁠の⁠も⁠＼⁠う⁠す (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠の⁠＼⁠も⁠う⁠す (NHK 2nd, 新⁠明⁠解 2nd) | humble (大⁠辞⁠泉) | to speak; to say |
+| 来臨（する） | ら⁠い⁠り⁠ん⁠￣ (all four) | honorific | attendance; presence; visit |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 

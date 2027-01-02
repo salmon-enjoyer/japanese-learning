@@ -6,7 +6,7 @@
 
 🔎 **Look up a word:** [あ–い](WORDS-A.md) · [う–お](WORDS-U.md) · [か–き](WORDS-KA.md) · [く–こ](WORDS-KU.md) · [さ–し](WORDS-SA.md) · [す–そ](WORDS-SU.md) · [た–ち](WORDS-TA.md) · [つ–と](WORDS-TSU.md) · [な–の](WORDS-NA.md) · [は–ひ](WORDS-HA.md) · [ふ–ほ](WORDS-FU.md) · [ま–も](WORDS-MA.md) · [や–よ](WORDS-YA.md) · [ら–ろ](WORDS-RA.md) · [わ–ん](WORDS-WA.md)
 
-556 counters and units with an accent, in kana order, and then all number words. **To find one counter,** press Ctrl+F (⌘F on a Mac) and type it with ～: ～匹. If it isn’t here, look at the [counters without a printed accent](COUNTERS-NO-ACCENT.md).
+557 counters and units with an accent, in kana order, and then all number words. **To find one counter,** press Ctrl+F (⌘F on a Mac) and type it with ～: ～匹. If it isn’t here, look at the [counters without a printed accent](COUNTERS-NO-ACCENT.md).
 
 - **The accent** is the one that most numbers from 2 to 10 have: ＼ひき = drop right before ひき. “NHK table” = read from NHK’s counting tables.
 - **The examples** are three number words, and then every sound change and every number (1 to 10, 何) that breaks the accent. A number that isn’t there follows the accent. “NHK also” = NHK accepts it but prefers the form before it.
@@ -29,7 +29,7 @@
 
 </details>
 
-**Jump to:** [あ row](#あ-row-27) (27) · [か row](#か-row-136) (136) · [さ row](#さ-row-102) (102) · [た row](#た-row-86) (86) · [な row](#な-row-17) (17) · [は row](#は-row-104) (104) · [ま row](#ま-row-35) (35) · [や row](#や-row-10) (10) · [ら row](#ら-row-30) (30) · [わ row](#わ-row-9) (9) · [Number words](#number-words)
+**Jump to:** [あ row](#あ-row-27) (27) · [か row](#か-row-136) (136) · [さ row](#さ-row-102) (102) · [た row](#た-row-86) (86) · [な row](#な-row-17) (17) · [は row](#は-row-104) (104) · [ま row](#ま-row-35) (35) · [や row](#や-row-10) (10) · [ら row](#ら-row-31) (31) · [わ row](#わ-row-9) (9) · [Number words](#number-words)
 
 ## あ row (27)
 
@@ -604,7 +604,7 @@
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-## ら row (30)
+## ら row (31)
 
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
@@ -612,6 +612,7 @@
 | <a name="c0861"></a>～ラジアン | ラ⁠＼⁠ジ⁠ア⁠ン (新⁠明⁠解 rule 37) | radian | — |
 | <a name="c0486"></a>～人・り | 一人 ひ⁠と⁠＼⁠り (all four) | 人 (ひと): person; someone; somebody | 二人 ([by use](ACCENT-BY-USE-LIST-2.md#u0028)) ふ⁠た⁠り⁠＼ (all four) / ふ⁠た⁠り⁠￣ (NHK as an adverb, 新⁠明⁠解 as an adverb) |
 | <a name="c0592"></a>～里 | ＼⁠り (NHK table) | Japanese league; ri; old Japanese unit of distance, approx. 3.927 km or 2.44 miles | 一里 い⁠ち⁠＼⁠り (NHK, 大⁠辞⁠泉) · 八里 は⁠ち⁠＼⁠り (NHK) · 六里 ろ⁠く⁠＼⁠り (NHK)<br>Sound changes and exceptions: 四里 よ⁠＼⁠り (NHK) / よ⁠＼⁠ん⁠り (NHK also) · 七里 し⁠ち⁠＼⁠り (NHK) · 九里 く⁠＼⁠り (NHK) / き⁠ゅ⁠＼⁠う⁠り (NHK also) · 万里 ば⁠＼⁠ん⁠り (all four) |
+| <a name="c0896"></a>～リッター | リ⁠＼⁠ッ⁠タ⁠ー (大⁠辞⁠泉) | litre | — |
 | <a name="c0583"></a>～リットル<br><sub>Tofugu: new loanword</sub> | リ⁠＼⁠ッ⁠ト⁠ル (NHK table) | litre; liter | 一リットル い⁠ち⁠リ⁠＼⁠ッ⁠ト⁠ル (NHK) · 二リットル に⁠リ⁠＼⁠ッ⁠ト⁠ル (NHK) · 三リットル さ⁠ん⁠リ⁠＼⁠ッ⁠ト⁠ル (NHK) |
 | <a name="c0601"></a>～立方センチメートル | りっぽうセンチメ⁠＼⁠ートル (NHK table) | cubic centimeter; cubic centimetre | 一立方センチメートル いちりっぽうセンチメ⁠＼⁠ートル (NHK) · 二立方センチメートル にりっぽうセンチメ⁠＼⁠ートル (NHK) · 三立方センチメートル さんりっぽうセンチメ⁠＼⁠ートル (NHK) |
 | <a name="c0602"></a>～立方メートル | り⁠っ⁠ぽ⁠う⁠メ⁠＼⁠ー⁠ト⁠ル (NHK table) | cubic meter | 一立方メートル い⁠ち⁠り⁠っ⁠ぽ⁠う⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) · 二立方メートル に⁠り⁠っ⁠ぽ⁠う⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) · 三立方メートル さ⁠ん⁠り⁠っ⁠ぽ⁠う⁠メ⁠＼⁠ー⁠ト⁠ル (NHK) |

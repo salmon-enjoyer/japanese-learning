@@ -58,8 +58,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ワイン | ワ＼イン (all four) | wine | - |
 | ワオ | ワ＼オ (三⁠省⁠堂) | wow | - |
 | 和歌 <sub>わか</sub> | わ＼か (all four) | waka; classic Japanese poem, esp. a tanka, often 31 morae | - |
-| 和解 | わかい￣ (all four) | reconciliation; amicable settlement / court-mediated settlement | [Same kana](SAME-SOUND.md#k195) |
-| 若い <sub>わかい</sub> | わか＼い (all four) | young; youthful / immature; green | [Forms](ADJECTIVE-FORMS.md#f35) · [Same kana](SAME-SOUND.md#k195) |
+| 和解 | わかい￣ (all four) | reconciliation; amicable settlement / court-mediated settlement | [Same kana](SAME-SOUND.md#k198) |
+| 若い <sub>わかい</sub> | わか＼い (all four) | young; youthful / immature; green | [Forms](ADJECTIVE-FORMS.md#f35) · [Same kana](SAME-SOUND.md#k198) |
 | 若いうち | 🚩 わかいうち (REVIEW ACCENT)<br><sub>若い わ⁠か⁠＼⁠い (all four) · うち う⁠ち⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)</sub> | period of youth; while young | - |
 | 若い子 | 🚩 わかいこ (REVIEW ACCENT)<br><sub>若い わ⁠か⁠＼⁠い (all four) · 子 こ⁠￣ (all four)</sub> | young person (esp. young woman) | - |
 | 若い頃 | 🚩 わかいころ (REVIEW ACCENT)<br><sub>若い わ⁠か⁠＼⁠い (all four) · 頃 こ⁠＼⁠ろ (all four)</sub> | one's youth; early life | - |
@@ -116,9 +116,9 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | わきまえる・弁える | わきまえ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / わ⁠き⁠ま⁠＼⁠え⁠る (NHK 2nd, 大⁠辞⁠泉) | to discern (e.g. right from wrong) / to know (manners, one's place, etc.) | [like 食べる](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d517) |
 | 湧き水 | わきみず￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / わ⁠き⁠＼⁠み⁠ず (NHK 2nd, 大⁠辞⁠泉) | spring water | [Nouns](../NOUNS.md#f) · [Suffixes](SUFFIXES-LIST-3.md#s2396) · [Several are right](DICTIONARIES-DISAGREE.md#d377) |
 | 和牛 | わぎゅう￣ (all four) | Wagyu (any of four breeds of Japanese cattle) | - |
-| 枠 | わく＼ (all four) | frame; framework / border; box | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k58) · [Counters](COUNTERS-LIST.md#c0511) |
-| 沸く | わく￣ (all four) | to grow hot (e.g. water); to boil / to get excited (at) | [Forms](VERB-FORMS-2.md#f426) · [Same kana](SAME-SOUND.md#k58) |
-| 湧く | わく￣ (all four) | to well (up); to gush out (of water) / to appear (esp. suddenly) (sweat, tears, etc.) | [Forms](VERB-FORMS-2.md#f426) · [Same kana](SAME-SOUND.md#k58) |
+| 枠 | わく＼ (all four) | frame; framework / border; box | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k59) · [Counters](COUNTERS-LIST.md#c0511) |
+| 沸く | わく￣ (all four) | to grow hot (e.g. water); to boil / to get excited (at) | [Forms](VERB-FORMS-2.md#f426) · [Same kana](SAME-SOUND.md#k59) |
+| 湧く | わく￣ (all four) | to well (up); to gush out (of water) / to appear (esp. suddenly) (sweat, tears, etc.) | [Forms](VERB-FORMS-2.md#f426) · [Same kana](SAME-SOUND.md#k59) |
 | 惑星 | わくせい￣ (all four) | planet / dark horse; surprise contender | - |
 | ワクワク・わくわく | ワ＼クワク (all four) | to be excited; to be nervous | - |
 | わけ・訳 <sub>also written 理由</sub> | わ＼け (all four) | reason; cause; grounds / meaning; sense | [Sentence pitch](../SENTENCES.md#a) |
@@ -149,7 +149,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | わざわざ | わ＼ざわざ (all four) | expressly; especially; specially / intentionally; deliberately; on purpose | - |
 | わし <sub>also written 儂</sub> | わし￣ (all four) | I; me | - |
 | ワシ <sub>also written 鷲</sub> | ワシ￣ (all four) | eagle (Accipitridae family) | - |
-| 和紙 <sub>わし</sub> | わ＼し (all four) | washi; Japanese paper | [Same kana](SAME-SOUND.md#k155) |
+| 和紙 <sub>わし</sub> | わ＼し (all four) | washi; Japanese paper | [Same kana](SAME-SOUND.md#k156) |
 | 和室 | わしつ￣ (all four) | Japanese-style room | - |
 | 鷲掴み | わしづかみ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / わ⁠し⁠づ⁠＼⁠か⁠み (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | grabbing hold; eagle grip; tight hold | [Nouns](../NOUNS.md#d) · [Several are right](DICTIONARIES-DISAGREE.md#d565) |
 | 和食 | わしょく￣ (all four) | Japanese food; Japanese dish | - |
@@ -245,8 +245,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 割り箸 | わりばし￣ (all four) / わ⁠り⁠ば⁠＼⁠し (NHK 2nd) | dispensable chopsticks / chopsticks (hand game) | [Prefixes](PREFIXES-LIST.md#p0814) |
 | 割引 | わりびき￣ (all four) | discount; reduction; rebate / tenths discounted; tenths reduced | [Suffixes](SUFFIXES-LIST-3.md#s0728) |
 | 割り振る <sub>わりふる</sub> | わりふ＼る (all four) | to assign; to allot; to divide among | [like 飲む](VERB-FORMS.md#m1) |
-| 割る | わる￣ (all four) | to break; to crack; to smash / to divide | [Forms](VERB-FORMS-2.md#f334) · [Same kana](SAME-SOUND.md#k113) |
-| 悪 <sub>わる; also read あく</sub> | わ＼る (all four) | wicked person; evil person; scoundrel / bad child; naughty child; brat | [Same kana](SAME-SOUND.md#k113) |
+| 割る | わる￣ (all four) | to break; to crack; to smash / to divide | [Forms](VERB-FORMS-2.md#f334) · [Same kana](SAME-SOUND.md#k114) |
+| 悪 <sub>わる; also read あく</sub> | わ＼る (all four) | wicked person; evil person; scoundrel / bad child; naughty child; brat | [Same kana](SAME-SOUND.md#k114) |
 | 悪あがき | わるあ＼がき (all four) / わ⁠る⁠あ⁠が⁠き⁠￣ (大⁠辞⁠泉 2nd) | useless resistance; vain struggle | - |
 | 悪い <sub>わるい</sub> | わる＼い (all four) | bad; poor; undesirable / sorry; (my) bad; unforgivable | [Forms](ADJECTIVE-FORMS.md#f16) |
 | 悪い癖 | 🚩 わるいくせ (REVIEW ACCENT)<br><sub>悪い わ⁠る⁠＼⁠い (all four) · 癖 く⁠せ⁠＼ (all four)</sub> | bad habit; bad habits | - |

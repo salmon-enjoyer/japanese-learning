@@ -136,7 +136,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 増える <sub>ふえる</sub> | ふえ＼る (all four) | to increase; to multiply | [Forms](VERB-FORMS-2.md#f103) |
 | フォア | フォ＼ア (all four) | four | - |
 | フォアボール | フォ＼アボール (all four) / フ⁠ォ⁠ア⁠ボ⁠＼⁠ー⁠ル (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / フ⁠ォ⁠ア⁠＼⁠ボ⁠ー⁠ル (NHK 3rd, 新⁠明⁠解 3rd) | base on balls; walk; pass | [Suffixes](SUFFIXES-LIST-3.md#s2181) |
-| フォルダ | フォ＼ルダ (三⁠省⁠堂)<br>people also say フ⁠ォ⁠ル⁠ダ⁠ー⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / フ⁠ォ⁠＼⁠ル⁠ダ⁠ー (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | folder | - |
+| フォルダ | フォ＼ルダ (三⁠省⁠堂)<br>people also say フ⁠ォ⁠＼⁠ル⁠ダ⁠ー (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / フ⁠ォ⁠ル⁠ダ⁠ー⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | folder | - |
 | フォルム | フォ＼ルム (NHK, 三⁠省⁠堂, 新⁠明⁠解) | form; shape | - |
 | フォレスト | 🚩 フォ＼レスト (大⁠辞⁠林) | forest | - |
 | フォロワー | フォロワー￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / フ⁠ォ⁠＼⁠ロ⁠ワ⁠ー (新⁠明⁠解 2nd) | follower / follower (on social media) | - |
@@ -153,8 +153,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 不可 | ふ＼か (all four) / ふ⁠か⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | wrong; bad; improper / not allowed; not possible | - |
 | 付加 | ふ＼か (all four) / ふ⁠か⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | addition; annexation; appendage | - |
 | 負荷 | ふ＼か (all four) / ふ⁠か⁠＼ (NHK 2nd) | burdening; bearing; shouldering / load (electrical, mechanical, etc.) | - |
-| 不快 | ふかい￣ (all four) | displeasure; discomfort; unpleasantness / indisposition; ailment | [Same kana](SAME-SOUND.md#k119) |
-| 深い <sub>ふかい</sub> | ふか＼い (all four) | deep (hole, forest, snow, etc.) / dense (e.g. fog) | [Forms](ADJECTIVE-FORMS.md#f65) · [Same kana](SAME-SOUND.md#k119) |
+| 不快 | ふかい￣ (all four) | displeasure; discomfort; unpleasantness / indisposition; ailment | [Same kana](SAME-SOUND.md#k120) |
+| 深い <sub>ふかい</sub> | ふか＼い (all four) | deep (hole, forest, snow, etc.) / dense (e.g. fog) | [Forms](ADJECTIVE-FORMS.md#f65) · [Same kana](SAME-SOUND.md#k120) |
 | 不快感 <sub>ふかいかん</sub> | ふか＼いかん (大⁠辞⁠泉) | discomfort; displeasure | - |
 | 深入り | ふかいり￣ (all four) / ふ⁠か⁠い⁠り⁠＼ (NHK 2nd) | getting deeply involved | [Prefixes](PREFIXES-LIST.md#p0403) |
 | 不可解 <sub>ふかかい</sub> | ふか＼かい (all four) | incomprehensible; mysterious | [Prefixes](PREFIXES-LIST.md#p0739) |
@@ -166,7 +166,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 不可思議 <sub>ふかしぎ</sub> | ふか＼しぎ (all four) | mystery; something inexplicable; wonder / unfathomable (of a Buddha's abilities) | [Prefixes](PREFIXES-LIST.md#p0739) |
 | 不可能 <sub>ふかのう</sub> | ふか＼のう (all four) | impossible | [Prefixes](PREFIXES-LIST.md#p0402) |
 | フカヒレ <sub>also written 鱶鰭</sub> | フカヒレ￣ (all four) | shark fin | - |
-| ふかふか・フカフカ | ふかふか￣ (all four) / ふ⁠＼⁠か⁠ふ⁠か (all four) / ふ⁠か⁠＼⁠ふ⁠か (NHK 2nd, 新⁠明⁠解 2nd) | soft (and fluffy) (e.g. bed, bread, baked potato)<br>ふかふか￣: with だ or な<br>ふ＼かふか / ふ⁠か⁠＼⁠ふ⁠か: as an adverb | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0676) |
+| ふかふか・フカフカ | ふ＼かふか (all four) / ふ⁠か⁠＼⁠ふ⁠か (NHK 2nd, 新⁠明⁠解 2nd) / ふ⁠か⁠ふ⁠か⁠￣ (all four) | soft (and fluffy) (e.g. bed, bread, baked potato)<br>ふ＼かふか / ふ⁠か⁠＼⁠ふ⁠か: as an adverb<br>ふかふか￣: with だ or な | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0676) |
 | 深々 <sub>ふかぶか</sub> | ふかぶ＼か (大⁠辞⁠泉, 三⁠省⁠堂) | very deeply | - |
 | 深まる <sub>ふかまる</sub> | ふかま＼る (all four) | to deepen; to heighten; to intensify | [like 飲む](VERB-FORMS.md#m1) |
 | 深み | ふかみ＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ふ⁠か⁠み⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ふ⁠か⁠＼⁠み (NHK 3rd) | deep place; depths / depth; profundity | [Suffixes](SUFFIXES-LIST-3.md#s2220) · [Several are right](DICTIONARIES-DISAGREE.md#d261) |
@@ -193,13 +193,13 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 不況 | ふきょう￣ (all four) | (economic) depression; recession; slump | - |
 | 付近 <sub>ふきん</sub> | ふ＼きん (all four) / ふ⁠き⁠＼⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | neighborhood; neighbourhood; vicinity | - |
 | 不謹慎 <sub>ふきんしん</sub> | ふき＼んしん (all four) | imprudent; indiscreet; immodest | - |
-| 副 | ふく＼ (all four) | assistant; associate; vice- / duplicate; copy | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k29) |
-| 吹く | ふ＼く (all four) / ふ⁠く⁠＼ (NHK 2nd) | to blow (of the wind) / to blow (one's breath); to breathe out | [Forms](VERB-FORMS-2.md#f289) · [Verbs](../VERBS.md#c) · [Same kana](SAME-SOUND.md#k29) |
-| 噴く | ふ＼く (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ふ⁠く⁠￣ (新⁠明⁠解 2nd) | to emit; to spout; to spurt | [Forms](VERB-FORMS-2.md#f289) · [Same kana](SAME-SOUND.md#k29) |
-| 拭く | ふく￣ (all four) | to wipe; to dry | [Forms](VERB-FORMS-2.md#f287) · [Same kana](SAME-SOUND.md#k29) |
-| 服 | ふく＼ (all four) | clothes (esp. Western clothes); clothing / counter for doses of medicine, gulps of tea, puffs of a cigarette, etc. | [Nouns](../NOUNS.md#i) · [Same kana](SAME-SOUND.md#k29) · [Counters](COUNTERS-LIST.md#c0413) |
-| 福 | ふく＼ (all four) | good fortune; happiness; blessing | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k29) |
-| 福井 | ふくい￣ (UniDic)<br>ふ＼くい (UniDic, NHK 2nd, 大⁠辞⁠泉) / ふ⁠く⁠い⁠￣ (UniDic 2nd) / ふ⁠く⁠＼⁠い (NHK) | ふくい￣: family name<br>ふ＼くい / ふ⁠く⁠い⁠￣ / ふ⁠く⁠＼⁠い: Fukui (city, prefecture) | [Names](../NAMES.md#f) |
+| 副 | ふく＼ (all four) | assistant; associate; vice- / duplicate; copy | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k30) |
+| 吹く | ふ＼く (all four) / ふ⁠く⁠＼ (NHK 2nd) | to blow (of the wind) / to blow (one's breath); to breathe out | [Forms](VERB-FORMS-2.md#f289) · [Verbs](../VERBS.md#c) · [Same kana](SAME-SOUND.md#k30) |
+| 噴く | ふ＼く (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ふ⁠く⁠￣ (新⁠明⁠解 2nd) | to emit; to spout; to spurt | [Forms](VERB-FORMS-2.md#f289) · [Same kana](SAME-SOUND.md#k30) |
+| 拭く | ふく￣ (all four) | to wipe; to dry | [Forms](VERB-FORMS-2.md#f287) · [Same kana](SAME-SOUND.md#k30) |
+| 服 | ふく＼ (all four) | clothes (esp. Western clothes); clothing / counter for doses of medicine, gulps of tea, puffs of a cigarette, etc. | [Nouns](../NOUNS.md#i) · [Same kana](SAME-SOUND.md#k30) · [Counters](COUNTERS-LIST.md#c0413) |
+| 福 | ふく＼ (all four) | good fortune; happiness; blessing | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k30) |
+| 福井 | ふ＼くい (UniDic, NHK 2nd, 大⁠辞⁠泉) / ふ⁠く⁠＼⁠い (NHK) / ふ⁠く⁠い⁠￣ (UniDic 2nd)<br>ふくい￣ (UniDic) | ふ＼くい / ふ⁠く⁠＼⁠い / ふ⁠く⁠い⁠￣: Fukui (city, prefecture)<br>ふくい￣: family name | [Names](../NAMES.md#f) |
 | 福井県 <sub>ふくいけん</sub> | ふくい＼けん (大⁠辞⁠泉) | Fukui Prefecture (Hokuriku area) | - |
 | 復縁 | ふくえん￣ (all four) | reconciliation (with one's spouse, adopted child, etc.) | - |
 | 福岡 <sub>ふくおか</sub> | ふく＼おか (NHK, 大⁠辞⁠泉) | Fukuoka (city, prefecture) / family name | [Names](../NAMES.md#f) |
@@ -256,8 +256,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 不公平 <sub>ふこうへい</sub> | ふこ＼うへい (all four) | unfairness; injustice; partiality | - |
 | 不合格 <sub>ふごうかく</sub> | ふご＼うかく (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | (examination) failure; rejection | - |
 | 房・総 | ふさ＼ (all four) | tuft (of hair, threads, etc.); fringe / bunch (of grapes, bananas, etc.) | [Nouns](../NOUNS.md#a) |
-| 夫妻 <sub>ふさい</sub> | ふ＼さい (all four) / ふ⁠さ⁠＼⁠い (NHK 2nd) | husband and wife; married couple | [Nouns](../NOUNS.md#e) · [Same kana](SAME-SOUND.md#k286) |
-| 負債 | ふさい￣ (all four) | debt; liabilities | [Same kana](SAME-SOUND.md#k286) |
+| 夫妻 <sub>ふさい</sub> | ふ＼さい (all four) / ふ⁠さ⁠＼⁠い (NHK 2nd) | husband and wife; married couple | [Nouns](../NOUNS.md#e) · [Same kana](SAME-SOUND.md#k292) |
+| 負債 | ふさい￣ (all four) | debt; liabilities | [Same kana](SAME-SOUND.md#k292) |
 | 塞がる | ふさがる￣ (all four) | to be closed; to be blocked / to be clogged; to be plugged up | [Forms](VERB-FORMS-2.md#f756) |
 | 塞ぐ | ふさぐ￣ (all four) | to stop up; to close up; to block (up) / to stand in the way; to obstruct | [Forms](VERB-FORMS-2.md#f803) |
 | フサフサ | フ＼サフサ (all four) / フ⁠サ⁠＼⁠フ⁠サ (NHK 2nd, 新⁠明⁠解 2nd) / フ⁠サ⁠フ⁠サ⁠￣ (三⁠省⁠堂 by use, 新⁠明⁠解) | in tufts; tufty; bushy<br>フ＼サフサ / フ⁠サ⁠＼⁠フ⁠サ: as an adverb<br>フサフサ￣: as a noun / with だ or な | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0718) |
@@ -265,8 +265,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 不在 | ふざい￣ (all four) | absence / disregard; indifference | [Suffixes](SUFFIXES-LIST-3.md#s0743) |
 | ふざける | ふざけ＼る (all four) | to joke; to jest; to kid / to make fun of; to laugh at | [like 食べる](VERB-FORMS.md#m1) |
 | ふざけんな | 🚩 ふざけんな (REVIEW ACCENT)<br><sub>ふざける ふ⁠ざ⁠け⁠＼⁠る (all four)</sub> | stop messing around!; get real! | - |
-| 不死 | ふ＼し (all four) / ふ⁠し⁠＼ (NHK 2nd) | immortality; eternal life / undeath; undead | [Same kana](SAME-SOUND.md#k265) |
-| 節 <sub>ふし; also read せつ</sub> | ふし＼ (all four) / ～ぶ⁠し⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | ふし＼: tune; melody / node (of a plant stem); joint<br>～ぶ⁠し⁠￣: tune; melody | [Nouns](../NOUNS.md#a) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0845) · [Same kana](SAME-SOUND.md#k265) · [Counters](COUNTERS-LIST.md#c0417) |
+| 不死 | ふ＼し (all four) / ふ⁠し⁠＼ (NHK 2nd) | immortality; eternal life / undeath; undead | [Same kana](SAME-SOUND.md#k270) |
+| 節 <sub>ふし; also read せつ</sub> | ふし＼ (all four) / ～ぶ⁠し⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | ふし＼: tune; melody / node (of a plant stem); joint<br>～ぶ⁠し⁠￣: tune; melody | [Nouns](../NOUNS.md#a) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0845) · [Same kana](SAME-SOUND.md#k270) · [Counters](COUNTERS-LIST.md#c0417) |
 | 節穴 | ふしあな￣ (all four) | knothole; peep-hole / bad eyes; tunnel vision | [Suffixes](SUFFIXES-LIST-1.md#s2402) |
 | 不思議 | ふしぎ￣ (all four) | wonderful; marvelous; strange / strangely enough; oddly enough | [Prefixes](PREFIXES-LIST.md#p0402) |
 | 不思議なくらい | 🚩 ふしぎなくらい (REVIEW ACCENT) | curiously enough; oddly enough | - |
@@ -283,8 +283,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 不信感 <sub>ふしんかん</sub> | ふし＼んかん (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | distrust; suspicion | - |
 | 不審者 | 🚩 ふしんしゃ (REVIEW ACCENT)<br><sub>不審 ふ⁠し⁠ん⁠￣ (all four) + ～⁠者 ＼⁠し⁠ゃ (NHK, NotOrange)</sub> | suspicious person | [Suffixes](SUFFIXES-LIST-2.md#s0067) |
 | フジ | フジ￣ (NHK) | Fuji | - |
-| 富士 <sub>ふじ</sub> | ふ＼じ (all four) | Mount Fuji / place name | [Names](../NAMES.md#a) · [Same kana](SAME-SOUND.md#k101) |
-| 藤 | ふじ￣ (all four) | wisteria (esp. Japanese wisteria, Wisteria floribunda) | [Same kana](SAME-SOUND.md#k101) |
+| 富士 <sub>ふじ</sub> | ふ＼じ (all four) | Mount Fuji / place name | [Names](../NAMES.md#a) · [Same kana](SAME-SOUND.md#k102) |
+| 藤 | ふじ￣ (all four) | wisteria (esp. Japanese wisteria, Wisteria floribunda) | [Same kana](SAME-SOUND.md#k102) |
 | 藤井 | ふじい￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 藤岡 | ふじおか￣ (UniDic, NHK) | family name / place name | [Names](../NAMES.md#f) |
 | 藤川 <sub>ふじかわ</sub> | ふじ＼かわ (UniDic) | family name | [Names](../NAMES.md#f) |
@@ -405,7 +405,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 不当 | ふとう￣ (all four) | unfair; unjust; wrongful | - |
 | 不透明 <sub>ふとうめい</sub> | ふと＼うめい (all four) | opaque; obscure; murky / opacity; obscurity | - |
 | 懐 | ふところ￣ (all four) | inside the breast of one's clothing (esp. kimono) / space between one's chest and outstretched arms | - |
-| ふとした | ふと＼した (NHK, 三⁠省⁠堂, 新⁠明⁠解 3rd) / ふ⁠＼⁠と⁠し⁠た (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / ふ⁠と⁠し⁠た⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | impulsive; unexpected; accidental | [Several are right](DICTIONARIES-DISAGREE.md#d605) |
+| ふとした | ふと＼した (NHK, 三⁠省⁠堂, 新⁠明⁠解 3rd) / ふ⁠と⁠し⁠た⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / ふ⁠＼⁠と⁠し⁠た (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | impulsive; unexpected; accidental | [Several are right](DICTIONARIES-DISAGREE.md#d605) |
 | 太った <sub>ふとった</sub> | ふと＼った (NHK table) | plump; fat; chubby | [Forms of 太る](VERB-FORMS-2.md#f339) |
 | 太っ腹 | ふとっぱら￣ (all four) / ふ⁠と⁠っ⁠ぱ⁠ら⁠＼ (NHK 2nd) | generous; magnanimous; big-hearted | - |
 | 太め | ふとめ￣ (all four) / ふ⁠と⁠め⁠＼ (NHK 2nd) | plump; somewhat large | - |
@@ -422,7 +422,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 船酔い | ふなよい￣ (all four) | seasickness | [Prefixes](PREFIXES-LIST.md#p0409) |
 | 不慣れ <sub>ふなれ</sub> | ふ＼なれ (all four) | inexperienced; unfamiliar (with) | [Prefixes](PREFIXES-LIST.md#p0402) · [Suffixes](SUFFIXES-LIST-3.md#s0663) |
 | 腑に落ちる <sub>ふにおちる</sub> | ふにおち＼る (大⁠辞⁠泉) | to understand; to be convinced | [like 食べる](VERB-FORMS.md#m1) |
-| ふにゃふにゃ・フニャフニャ | ふにゃふにゃ￣ (all four) / ふ⁠＼⁠に⁠ゃ⁠ふ⁠に⁠ゃ (all four) | soft; limp; flabby<br>ふにゃふにゃ￣: with だ or な<br>ふ＼にゃふにゃ: as an adverb | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0693) |
+| ふにゃふにゃ・フニャフニャ | ふ＼にゃふにゃ (all four) / ふ⁠に⁠ゃ⁠ふ⁠に⁠ゃ⁠￣ (all four) | soft; limp; flabby<br>ふ＼にゃふにゃ: as an adverb<br>ふにゃふにゃ￣: with だ or な | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0693) |
 | 赴任 | ふにん￣ (all four) | moving to a different location to start a new job | - |
 | 船・舟 <sub>ふね</sub> | ふ＼ね (all four) | ship; boat; watercraft / tank; tub; vat | [Honorifics](HONORIFICS-LIST.md#h0764) · [Counters](COUNTERS-LIST.md#c0419) |
 | 不能 | ふのう￣ (all four) | impossible; incapable (of doing) / incompetence; inability | - |
@@ -480,7 +480,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | フライ | フライ￣ (all four) / フ⁠ラ⁠＼⁠イ (三⁠省⁠堂) / フ⁠＼⁠ラ⁠イ (三⁠省⁠堂) | フライ￣: deep-fried food / fly (ball)<br>フラ＼イ: fly (lure)<br>フ＼ライ: フライ級 (フライきゅう): flyweight<br>フライ￣: fly (ball) | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0939) |
 | フライト | フライト￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | flight | - |
 | フライパン | フライパン￣ (all four) | fry pan; frying pan | [Suffixes](SUFFIXES-LIST-3.md#s0716) |
-| フライヤー | フライヤー￣ (三⁠省⁠堂, 新⁠明⁠解 2nd) / フ⁠ラ⁠＼⁠イ⁠ヤ⁠ー (新⁠明⁠解) | flier; flyer | - |
+| フライヤー | フラ＼イヤー (新⁠明⁠解) / フ⁠ラ⁠イ⁠ヤ⁠ー⁠￣ (三⁠省⁠堂, 新⁠明⁠解 2nd) | flier; flyer | - |
 | フライング | フライング￣ (all four) | flying / false start | - |
 | フラグ | フラグ￣ (三⁠省⁠堂, 新⁠明⁠解) / フ⁠＼⁠ラ⁠グ (新⁠明⁠解 2nd) | flag; boolean value / something that foreshadows a future event or outcome (in a film, novel, etc.) | - |
 | フラダンス | フラダ＼ンス (all four) | hula; hula dance | - |
@@ -492,15 +492,15 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | フラット | フラ＼ット (all four) | flat; level; even / flat (e.g. in 10 seconds flat); exactly | - |
 | ふらつく | ふらつく￣ (all four) | to feel giddy; to totter; to stagger / to be unfixed (emotions, beliefs, etc.) | [like 盛る](VERB-FORMS.md#m1) |
 | 富良野 | ふ＼らの (NHK, 大⁠辞⁠泉) / ふ⁠ら⁠の⁠￣ (大⁠辞⁠泉 2nd) | place name | [Names](../NAMES.md#a) |
-| フラフラ・ふらふら | フラフラ￣ (all four) / フ⁠＼⁠ラ⁠フ⁠ラ (all four) | フラフラ￣ (with だ or な): unsteadily (e.g. on one's feet); shakily<br>フ＼ラフラ (as an adverb): unsteadily (e.g. on one's feet); shakily / wavering (in one's mind); unsteadily / aimlessly; unconsciously; whimsically | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0694) |
+| フラフラ・ふらふら | フ＼ラフラ (all four) / フ⁠ラ⁠フ⁠ラ⁠￣ (all four) | フ＼ラフラ (as an adverb): unsteadily (e.g. on one's feet); shakily / wavering (in one's mind); unsteadily<br>フラフラ￣ (with だ or な): unsteadily (e.g. on one's feet); shakily | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0694) |
 | ふらり | ふら＼り (大⁠辞⁠泉) | aimlessly; unexpectedly (showing up) / slowly swaying; staggering | - |
 | フラン | フ＼ラン (NHK, 三⁠省⁠堂, 新⁠明⁠解) | franc (currency) | - |
 | フランク | フラ＼ンク (all four) | frank; candid | - |
 | フランス | フランス￣ (all four) | France | - |
 | フランス語 | フランスご￣ (NHK) | French (language) | - |
 | フリ・振り | フリ＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / フ⁠リ⁠￣ (all four) / フ⁠＼⁠リ (新⁠明⁠解 2nd) | フリ＼: pretence; pretense; (false) show / appearance; behaviour; behavior<br>フリ￣: swing; shake; sweep / (a customer) coming to restaurant, ryokan, etc. without a reservation or introduction<br>フ＼リ: (a customer) coming to restaurant, ryokan, etc. without a reservation or introduction | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0140) · [Counters](COUNTERS-LIST.md#c0420) |
-| 不利 <sub>ふり</sub> | ふ＼り (all four) | disadvantage; handicap | [Same kana](SAME-SOUND.md#k141) |
-| 降り | ふり＼ (all four) | rainfall; snowfall / alighting; descending | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k141) |
+| 不利 <sub>ふり</sub> | ふ＼り (all four) | disadvantage; handicap | [Same kana](SAME-SOUND.md#k142) |
+| 降り | ふり＼ (all four) | rainfall; snowfall / alighting; descending | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k142) |
 | 振り上げる <sub>ふりあげる</sub> | ふりあげ＼る (all four) | to raise (a sword, fist, etc.); to lift | [like 食べる](VERB-FORMS.md#m1) |
 | 不利益 <sub>ふりえき</sub> | ふり＼えき (all four) | disadvantage; handicap; drawback | - |
 | 振り落とす <sub>ふりおとす</sub> | ふりおと＼す (NHK, 三⁠省⁠堂, 新⁠明⁠解) | to shake off; to throw off | [like 飲む](VERB-FORMS.md#m1) |
@@ -588,7 +588,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | フローラ | フロ＼ーラ (新⁠明⁠解) | flora | - |
 | フローリング | フローリング￣ (all four) | wooden flooring | - |
 | ふわっと | ふわ＼っと (NHK, 三⁠省⁠堂) | floatingly; driftingly / softly; gently; lightly | - |
-| ふわふわ・フワフワ | ふわふわ￣ (all four) / ふ⁠＼⁠わ⁠ふ⁠わ (all four) | ふわふわ￣ (with だ or な): soft; fluffy; spongy<br>ふ＼わふわ (as an adverb): soft; fluffy; spongy / lightly (floating, drifting, etc.) / unsteadily; flightily; fickly | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0194) |
+| ふわふわ・フワフワ | ふ＼わふわ (all four) / ふ⁠わ⁠ふ⁠わ⁠￣ (all four) | ふ＼わふわ (as an adverb): soft; fluffy; spongy / lightly (floating, drifting, etc.) / unsteadily; flightily; fickly<br>ふわふわ￣ (with だ or な): soft; fluffy; spongy | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0194) |
 | ふわり | ふわ＼り (大⁠辞⁠泉, 新⁠明⁠解) | softly; gently; lightly | - |
 | ふん・フン | ふ＼ん (大⁠辞⁠泉, 三⁠省⁠堂) | hmm; well ...; humph / roughly; harshly; violently | [Prefixes](PREFIXES-LIST.md#p0045) |
 | 分 <sub>ふん</sub> | ふ＼ん (all four) | minute (unit of time) / fun (one tenth of a monme, 5.787 grains) | [Counters](COUNTERS-LIST.md#c0684) |
@@ -716,7 +716,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 物量 | ぶつりょう￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ぶ⁠つ⁠＼⁠り⁠ょ⁠う (NHK 2nd, 大⁠辞⁠泉) | amount of material resources | [Several are right](DICTIONARIES-DISAGREE.md#d79) |
 | ブティック | ブ＼ティック (all four) / ブ⁠テ⁠ィ⁠＼⁠ッ⁠ク (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | boutique | - |
 | ブドウ <sub>also written 葡萄</sub> | ブドウ￣ (all four) | grape; grapevine | - |
-| 武道 <sub>ぶどう</sub> | ぶ＼どう (all four) | martial arts; military arts; Bushido | [Same kana](SAME-SOUND.md#k287) |
+| 武道 <sub>ぶどう</sub> | ぶ＼どう (all four) | martial arts; military arts; Bushido | [Same kana](SAME-SOUND.md#k293) |
 | 武道館 <sub>ぶどうかん</sub> | ぶど＼うかん (NHK) | martial arts stadium / (Nippon) Budokan (indoor arena in Tokyo) | - |
 | 無難 | ぶなん￣ (all four) | safe (e.g. choice); secure; innocuous / acceptable; passable; satisfactory | - |
 | 部品 | ぶひん￣ (all four) | parts; accessories; components | - |
@@ -742,7 +742,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ブラボー | ブラ＼ボー (all four) | bravo | - |
 | ぶらり | ぶら＼り (大⁠辞⁠泉) | dangling / aimlessly; casually; idly | - |
 | ブランケット | ブラ＼ンケット (all four) / ブ⁠ラ⁠ン⁠ケ⁠＼⁠ッ⁠ト (大⁠辞⁠泉 2nd) | blanket / (rubber) blanket | - |
-| ブランコ | ブラ＼ンコ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ブ⁠＼⁠ラ⁠ン⁠コ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | swing; trapeze | [Several are right](DICTIONARIES-DISAGREE.md#d141) |
+| ブランコ | ブ＼ランコ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ブ⁠ラ⁠＼⁠ン⁠コ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | swing; trapeze | [Several are right](DICTIONARIES-DISAGREE.md#d141) |
 | ブランド | ブランド￣ (all four) | brand / luxury brand; designer label | - |
 | ブランド品 | 🚩 ブランドひん￣ (大⁠辞⁠林)<br><sub>ブランド ブ⁠ラ⁠ン⁠ド⁠￣ (all four) + ～⁠品 ひ⁠ん⁠￣ (NHK, 大⁠辞⁠泉, NotOrange, 新⁠明⁠解 rule 14)</sub> | brand items; brand-name goods | [Suffixes](SUFFIXES-LIST-3.md#s2057) |
 | ブリ <sub>also written 鰤</sub> | ブ＼リ (all four) | Japanese amberjack (species of yellowtail, Seriola quinqueradiata) | - |
@@ -917,15 +917,15 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ヘアピン | ヘアピン￣ (all four) | hair pin; hairclip; hairgrip / hairpin curve; hairpin turn | [Suffixes](SUFFIXES-LIST-3.md#s0733) |
 | へい | へ＼い (三⁠省⁠堂) | yes; that is correct / understood; I see; OK | - |
 | ヘイ | ヘ＼イ (三⁠省⁠堂) | hey | - |
-| 兵 <sub>へい</sub> | へ＼い (all four) | (common) soldier; rank and file / army; troops | [Same kana](SAME-SOUND.md#k233) |
-| 塀 | へい￣ (all four) | wall / fence | [Same kana](SAME-SOUND.md#k233) |
+| 兵 <sub>へい</sub> | へ＼い (all four) | (common) soldier; rank and file / army; troops | [Same kana](SAME-SOUND.md#k237) |
+| 塀 | へい￣ (all four) | wall / fence | [Same kana](SAME-SOUND.md#k237) |
 | 平安 | へいあん￣ (all four) | peace; tranquility; tranquillity | - |
 | 平安時代 <sub>へいあんじだい</sub> | へ⁠い⁠あ⁠ん⁠じ⁠＼⁠だ⁠い (all four) | Heian period (794-1185) | - |
 | 平穏 | へいおん￣ (all four) | tranquil; calm; restful | - |
 | 陛下 <sub>へいか</sub> | へ＼いか (all four) | Your Majesty; His Majesty; Her Majesty | [Honorifics](HONORIFICS-LIST.md#q99) |
 | 弊害 | へいがい￣ (all four) | harmful effect; harmful influence | - |
-| 兵器 <sub>へいき</sub> | へ＼いき (all four) | arms; weapon; ordnance | [Same kana](SAME-SOUND.md#k216) |
-| 平気 | へいき￣ (all four) | cool; calm; composed / all right; fine; OK | [Same kana](SAME-SOUND.md#k216) |
+| 兵器 <sub>へいき</sub> | へ＼いき (all four) | arms; weapon; ordnance | [Same kana](SAME-SOUND.md#k219) |
+| 平気 | へいき￣ (all four) | cool; calm; composed / all right; fine; OK | [Same kana](SAME-SOUND.md#k219) |
 | 平気で | 🚩 へいきで (REVIEW ACCENT)<br><sub>平気 へ⁠い⁠き⁠￣ (all four); で stays high after a flat word</sub> | without compunction; coolly | [Nouns](../NOUNS.md#n3) |
 | 平均 | へいきん￣ (all four) | average; mean / balance; equilibrium | - |
 | 平均的 | へいきんてき￣ (新⁠明⁠解) | average; ordinary; normal | - |
@@ -941,7 +941,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 併設 | へいせつ￣ (all four) | joint establishment (esp. schools of different levels or different courses of study) | - |
 | 平然 | へいぜん￣ (all four) | calm; composed; cool | - |
 | 兵隊 | へいたい￣ (all four) | armed forces; military; troops / (common) soldier; rank-and-file soldier | - |
-| 平坦 | へいたん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / へ⁠い⁠た⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | even; flat; level / calm; peaceful; uneventful | [Several are right](DICTIONARIES-DISAGREE.md#d642) |
+| 平坦 | へいた＼ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / へ⁠い⁠た⁠ん⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) | even; flat; level / calm; peaceful; uneventful | [Several are right](DICTIONARIES-DISAGREE.md#d642) |
 | 閉店 | へいてん￣ (all four) | closing up shop (for the day) / stopping business; going out of business | - |
 | へいへい | へ＼いへい (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | yes; sure; gotcha / sycophantically; servilely; fawningly | - |
 | 平米 <sub>へいべい</sub> | へ＼いべい (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | square metre; square meter | - |
@@ -990,8 +990,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 屁理屈 <sub>へりくつ</sub> | へり＼くつ (all four) | sophism; chop logic | - |
 | ヘリコプター | ヘリコ＼プター (all four) | helicopter | - |
 | ヘル | ヘ＼ル (大⁠辞⁠泉) | hell | - |
-| 減る | へる￣ (all four) | to decrease (in size or number) | [Forms](VERB-FORMS-2.md#f67) · [Same kana](SAME-SOUND.md#k94) |
-| 経る <sub>へる</sub> | へ＼る (all four) | to pass; to elapse; to go by / to pass through; to go through | [Forms](VERB-FORMS-2.md#f563) · [Same kana](SAME-SOUND.md#k94) |
+| 減る | へる￣ (all four) | to decrease (in size or number) | [Forms](VERB-FORMS-2.md#f67) · [Same kana](SAME-SOUND.md#k95) |
+| 経る <sub>へる</sub> | へ＼る (all four) | to pass; to elapse; to go by / to pass through; to go through | [Forms](VERB-FORMS-2.md#f563) · [Same kana](SAME-SOUND.md#k95) |
 | ヘルシンキ | ヘルシ＼ンキ (NHK) | Helsinki (Finland) | - |
 | ヘルシー | ヘ＼ルシー (all four) | healthy | - |
 | ヘルプ | ヘ＼ルプ (NHK, 三⁠省⁠堂) | help | - |
@@ -1055,7 +1055,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ベスト | ベ＼スト (all four) | best / vest; waistcoat | - |
 | ベストエイト | ベストエ＼イト (大⁠辞⁠泉) | last eight (in a tournament) | - |
 | ベタ | ベ＼タ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | clichéd; hackneyed; corny / all over; filled in; solid | - |
-| ベタベタ | ベタベタ￣ (all four) / ベ⁠＼⁠タ⁠ベ⁠タ (all four) | ベタベタ￣ (with だ or な): sticky<br>ベ＼タベタ (as an adverb): sticky / clinging (e.g. of a person) / thickly (e.g. painted) | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0783) |
+| ベタベタ | ベ＼タベタ (all four) / ベ⁠タ⁠ベ⁠タ⁠￣ (all four) | ベ＼タベタ (as an adverb): sticky / clinging (e.g. of a person)<br>ベタベタ￣ (with だ or な): sticky / clichéd; hackneyed | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0783) |
 | 別格 | べっかく￣ (all four) | special; exceptional | - |
 | 別件 | べっけん￣ (all four) | separate case; another matter | - |
 | 別室 | べっしつ￣ (all four) | separate room; another room / special room | - |
@@ -1089,7 +1089,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ベビーシッター | ベ⁠ビ⁠ー⁠シ⁠＼⁠ッ⁠タ⁠ー (NHK, 三⁠省⁠堂, 新⁠明⁠解) | babysitter | [Prefixes](PREFIXES-LIST.md#p1114) |
 | ベビーベッド | 🚩 ベビーベッド (REVIEW ACCENT)<br><sub>ベビー ベ⁠＼⁠ビ⁠ー (all four) + ベッド ベ⁠＼⁠ッ⁠ド (all four)</sub> | cot; bassinet; crib | - |
 | ベラ <sub>also written 遍羅, 倍良</sub> | ベラ￣ (大⁠辞⁠泉, 新⁠明⁠解) | wrasse (any fish of family Labridae) | - |
-| べらべら | べらべら￣ (all four) / べ⁠＼⁠ら⁠べ⁠ら (all four) | non-stop talking; speaking indiscreetly / thin; flimsy<br>べらべら￣: with だ or な<br>べ＼らべら: as an adverb | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0723) |
+| べらべら | べ＼らべら (all four) / べ⁠ら⁠べ⁠ら⁠￣ (all four) | non-stop talking; speaking indiscreetly / thin; flimsy<br>べ＼らべら: as an adverb<br>べらべら￣: with だ or な | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0723) |
 | ベランダ | ベランダ￣ (all four) | balcony / veranda; verandah; porch | - |
 | ベリー | ベ＼リー (三⁠省⁠堂) | very / berry | - |
 | ベル | ベ＼ル (all four) | bell | - |
@@ -1148,7 +1148,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ペニス | ペ＼ニス (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | penis | - |
 | ペプシ | ペ＼プシ (UniDic) | Pepsi (cola) | [Names](../NAMES.md#co) |
 | ペペロンチーノ | ペ⁠ペ⁠ロ⁠ン⁠チ⁠＼⁠ー⁠ノ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | spaghetti aglio, olio e peperoncino / capsicum; chili pepper; cayenne | - |
-| ペラペラ | ペラペラ￣ (all four) / ペ⁠＼⁠ラ⁠ペ⁠ラ (all four) | ペラペラ￣ (with だ or な): fluently (speaking a foreign language) / thin (paper, cloth, etc.); flimsy; weak<br>ペ＼ラペラ (as an adverb): fluently (speaking a foreign language) / incessantly (speaking); glibly / thin (paper, cloth, etc.); flimsy; weak | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0786) |
+| ペラペラ | ペ＼ラペラ (all four) / ペ⁠ラ⁠ペ⁠ラ⁠￣ (all four) | ペ＼ラペラ (as an adverb): fluently (speaking a foreign language) / incessantly (speaking); glibly / thin (paper, cloth, etc.); flimsy; weak<br>ペラペラ￣ (with だ or な): fluently (speaking a foreign language) / thin (paper, cloth, etc.); flimsy; weak | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0786) |
 | ペロペロ・ぺろぺろ | ペ＼ロペロ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / ペ⁠ロ⁠ペ⁠ロ⁠￣ (大⁠辞⁠泉) | ペ＼ロペロ: licking; lapping up / (eating up) quickly; gobbling up<br>ペロペロ￣: — (with だ or な: 薄っぺらなさま) | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0749) |
 | ペロリ | ペロ＼リ (大⁠辞⁠泉, 新⁠明⁠解) | (eating up) quickly; in no time / quickly (sticking out one's tongue) | - |
 | ペン | ペ＼ン (all four) | pen | - |
@@ -1170,16 +1170,16 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 歩 | ほ＼ (all four) | step; stride / counter for steps | [Counters](COUNTERS-LIST.md#c0441) |
 | 保安検査 | 🚩 ほあんけんさ (REVIEW ACCENT)<br><sub>保安 ほ⁠あ⁠ん⁠￣ (all four) · 検査 け⁠＼⁠ん⁠さ (all four)</sub> | security check; safety inspection | - |
 | ほい | ほ＼い (大⁠辞⁠泉) | heave-ho / oops | - |
-| 保育 | ほ＼いく (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / ほ⁠い⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | nurturing; rearing; childcare | [Several are right](DICTIONARIES-DISAGREE.md#d859) |
+| 保育 | ほいく￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ほ⁠＼⁠い⁠く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) | nurturing; rearing; childcare | [Several are right](DICTIONARIES-DISAGREE.md#d859) |
 | 保育園 <sub>ほいくえん</sub> | ほいく＼えん (all four) | nursery school; day nursery | [Suffixes](SUFFIXES-LIST-1.md#s0991) |
 | 保育士 <sub>ほいくし</sub> | ほいく＼し (all four) | nursery school teacher; childcare worker | [Suffixes](SUFFIXES-LIST-2.md#s1399) |
 | 保育所 | ほいくしょ￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / ほ⁠い⁠く⁠し⁠ょ⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd) | nursery school; day care center | - |
 | ほいほい | ほ＼いほい (三⁠省⁠堂, 新⁠明⁠解) | recklessly; thoughtlessly; carelessly / pamperingly; indulgently | - |
 | ホイル | ホ＼イル (all four) | foil (esp. aluminium foil) | - |
-| 報 | ほう￣ (all four) / ほ⁠＼⁠う (新⁠明⁠解 2nd) | information; news; report | [Same kana](SAME-SOUND.md#k100) · [Counters](COUNTERS-LIST.md#c0445) |
-| 方 <sub>ほう; also read かた</sub> | ほ＼う (all four) | direction; way; side / side (of an argument, etc.); one's part | [Sentence pitch](../SENTENCES.md#a) · [Same kana](SAME-SOUND.md#k100) |
-| 法 | ほう￣ (all four) | law; act; principle / method | [Same kana](SAME-SOUND.md#k100) |
-| 砲 <sub>ほう</sub> | ほ＼う (all four) | gun; cannon; artillery | [Same kana](SAME-SOUND.md#k100) |
+| 報 | ほう￣ (all four) / ほ⁠＼⁠う (新⁠明⁠解 2nd) | information; news; report | [Same kana](SAME-SOUND.md#k101) · [Counters](COUNTERS-LIST.md#c0445) |
+| 方 <sub>ほう; also read かた</sub> | ほ＼う (all four) | direction; way; side / side (of an argument, etc.); one's part | [Sentence pitch](../SENTENCES.md#a) · [Same kana](SAME-SOUND.md#k101) |
+| 法 | ほう￣ (all four) | law; act; principle / method | [Same kana](SAME-SOUND.md#k101) |
+| 砲 <sub>ほう</sub> | ほ＼う (all four) | gun; cannon; artillery | [Same kana](SAME-SOUND.md#k101) |
 | ほーい・ほうい | ほ＼うい (大⁠辞⁠泉) | hey!; over here! / OK; gotcha; yep | - |
 | 包囲 <sub>ほうい</sub> | ほ＼うい (all four) | siege; encirclement; envelopment | - |
 | 放映 | ほうえい￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | televising; broadcasting; airing | - |
@@ -1206,8 +1206,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 豊作 | ほうさく￣ (all four) | abundant harvest; bumper crop | - |
 | 奉仕 | ほ＼うし (all four) / ほ⁠う⁠し⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | service; ministry; attendance / offering goods at a reduced price | [Honorifics](HONORIFICS-NO-ACCENT.md#h1747) |
 | 方式 | ほうしき￣ (all four) | form; method; system | - |
-| ホウ砂 | ホ＼ウしゃ (all four) / ホ⁠ウ⁠し⁠ゃ⁠￣ (NHK 2nd) | borax | [Same kana](SAME-SOUND.md#k289) |
-| 放射 | ほうしゃ￣ (all four) | radiation; emission | [Same kana](SAME-SOUND.md#k289) |
+| ホウ砂 | ホ＼ウしゃ (all four) / ホ⁠ウ⁠し⁠ゃ⁠￣ (NHK 2nd) | borax | [Same kana](SAME-SOUND.md#k295) |
+| 放射 | ほうしゃ￣ (all four) | radiation; emission | [Same kana](SAME-SOUND.md#k295) |
 | 報酬 | ほうしゅう￣ (all four) | remuneration; recompense; reward | - |
 | 放出 | ほうしゅつ￣ (all four) | emission; release; radiation / release (of goods, a player from a team, etc.) | - |
 | 放心 | ほうしん￣ (all four) | absentmindedness; preoccupation | - |
@@ -1367,8 +1367,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ほっぺ | ほ＼っぺ (三⁠省⁠堂, 新⁠明⁠解) | cheek | - |
 | ほっぺた <sub>also written 頬っぺた</sub> | ほっぺ＼た (all four) | cheek | - |
 | ホテル | ホ＼テル (all four) | hotel | - |
-| 火照る <sub>ほてる</sub> | ほて＼る (all four) | to feel hot; to flush; to burn | [like 飲む](VERB-FORMS.md#m1) · [Same kana](SAME-SOUND.md#k50) |
-| 仏・ほとけ | ほとけ＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ほ⁠と⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | Buddha; Shakyamuni / Buddhist image; figure of Buddha | [Several are right](DICTIONARIES-DISAGREE.md#d463) |
+| 火照る <sub>ほてる</sub> | ほて＼る (all four) | to feel hot; to flush; to burn | [like 飲む](VERB-FORMS.md#m1) · [Same kana](SAME-SOUND.md#k51) |
+| 仏・ほとけ | ほとけ￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ほ⁠と⁠け⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | Buddha; Shakyamuni / Buddhist image; figure of Buddha | [Several are right](DICTIONARIES-DISAGREE.md#d463) |
 | 迸る <sub>ほとばしる</sub> | ほとばし＼る (all four) | to surge; to well up; to gush out | [like 飲む](VERB-FORMS.md#m1) |
 | ほとんど・殆ど | ほと＼んど (all four) | almost; nearly; mostly / hardly; barely; scarcely | - |
 | ほとんどない <sub>also written 殆どない</sub> | 🚩 ほとんどない (REVIEW ACCENT)<br><sub>ほとんど ほ⁠と⁠＼⁠ん⁠ど (all four) · ない な⁠＼⁠い (all four)</sub> | hardly any; almost nonexistent | [Forms of ない](ADJECTIVE-FORMS.md#f20) |
@@ -1504,7 +1504,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ほんま・ホンマ | ほんま￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | truth; reality *(Kansai-ben)* | - |
 | 本間 | ほんま￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 本マグロ | 🚩 ホンマグロ (REVIEW ACCENT)<br><sub>本⁠～ ほ⁠＼⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) + マグロ マ⁠グ⁠ロ⁠￣ (all four)</sub> | Pacific bluefin tuna (Thunnus orientalis) | [Prefixes](PREFIXES-LIST.md#p0421) |
-| 本末転倒 <sub>ほんまつてんとう</sub> | ほ＼んまつ て⁠ん⁠と⁠う⁠￣ (NHK, 新⁠明⁠解) / ほ⁠＼⁠ん⁠ま⁠つ⁠て⁠ん⁠と⁠う (大⁠辞⁠泉, 三⁠省⁠堂) / ほ⁠ん⁠ま⁠つ⁠￣ て⁠ん⁠と⁠う⁠￣ (NHK 2nd) | putting the cart before the horse | [Several are right](DICTIONARIES-DISAGREE.md#d519) |
+| 本末転倒 <sub>ほんまつてんとう</sub> | ほ⁠＼⁠ん⁠ま⁠つ⁠て⁠ん⁠と⁠う (大⁠辞⁠泉, 三⁠省⁠堂) / ほ⁠＼⁠ん⁠ま⁠つ て⁠ん⁠と⁠う⁠￣ (NHK, 新⁠明⁠解) / ほ⁠ん⁠ま⁠つ⁠￣ て⁠ん⁠と⁠う⁠￣ (NHK 2nd) | putting the cart before the horse | [Several are right](DICTIONARIES-DISAGREE.md#d519) |
 | ほんまもん | 🚩 ほんまもん (REVIEW ACCENT)<br><sub>ほんま ほ⁠ん⁠ま⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) + ～⁠もん ＼⁠も⁠ん (NHK in place names, 大⁠辞⁠泉)</sub> | genuine article; real thing; real deal *(Kansai-ben)* | [Suffixes](SUFFIXES-LIST-3.md#s2263) |
 | 本名 <sub>ほんみょう</sub> | ほ＼んみょう (all four) | real name | - |
 | 本目 | 🚩 ほんめ￣ (大⁠辞⁠林) | type of flat knot used in nets | - |
@@ -1541,9 +1541,9 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 |---|---|---|---|
 | ボイス | ボ＼イス (NHK, 三⁠省⁠堂) | voice | - |
 | ボイン | ボイ＼ン (大⁠辞⁠泉, 新⁠明⁠解) | big breasts; big boobs / boing; sproing; pow | - |
-| 坊 <sub>ぼう</sub> | ぼ＼う (all four) | bonze; monk / monk's dwelling | [Same kana](SAME-SOUND.md#k39) |
-| 某 <sub>ぼう</sub> | ぼ＼う (all four) | certain; one | [Honorifics](HONORIFICS-LIST.md#q66) · [Same kana](SAME-SOUND.md#k39) |
-| 棒 | ぼう￣ (all four) | pole; rod; stick / line; dash | [Same kana](SAME-SOUND.md#k39) |
+| 坊 <sub>ぼう</sub> | ぼ＼う (all four) | bonze; monk / monk's dwelling | [Same kana](SAME-SOUND.md#k40) |
+| 某 <sub>ぼう</sub> | ぼ＼う (all four) | certain; one | [Honorifics](HONORIFICS-LIST.md#q66) · [Same kana](SAME-SOUND.md#k40) |
+| 棒 | ぼう￣ (all four) | pole; rod; stick / line; dash | [Same kana](SAME-SOUND.md#k40) |
 | 防衛 | ぼうえい￣ (all four) | defense; defence; protection | - |
 | 貿易 | ぼうえき￣ (all four) | (foreign) trade | - |
 | 傍観 | ぼうかん￣ (all four) | looking on; standing by and watching | - |
@@ -1611,7 +1611,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ぼそぼそ | ぼ＼そぼそ (all four) / ぼ⁠そ⁠ぼ⁠そ⁠￣ (NHK by use, 大⁠辞⁠泉, 新⁠明⁠解) | ぼ＼そぼそ: in a subdued voice; in undertones / dry and tasteless; stale<br>ぼそぼそ￣: dry and tasteless; stale | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0719) |
 | ぼそり | 🚩 ぼそ＼り (大⁠辞⁠林) / 🚩 ぼ⁠そ⁠り⁠￣ (大⁠辞⁠林 2nd) | in a subdued voice; in undertones | - |
 | ボタン | ボタン￣ (all four) / ボ⁠＼⁠タ⁠ン (all four) | ボタン￣: button (clothing) / push-button; button<br>ボ＼タン: tree peony (Paeonia suffruticosa) / wild boar (meat) | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0898) |
-| 牡丹 <sub>ぼたん</sub> | ぼ＼たん (all four) | tree peony (Paeonia suffruticosa) / wild boar (meat) | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0898) · [Same kana](SAME-SOUND.md#k285) |
+| 牡丹 <sub>ぼたん</sub> | ぼ＼たん (all four) | tree peony (Paeonia suffruticosa) / wild boar (meat) | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0898) · [Same kana](SAME-SOUND.md#k291) |
 | 墓地 <sub>ぼち</sub> | ぼ＼ち (all four) | cemetery; graveyard | - |
 | ぼちぼち | ぼ＼ちぼち (all four) / ぼ⁠ち⁠ぼ⁠＼⁠ち (三⁠省⁠堂) / ぼ⁠ち⁠ぼ⁠ち⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | ぼ＼ちぼち: leisurely; slowly; gradually / soon; shortly<br>ぼちぼ＼ち: not bad; passable; so-so *(Kansai-ben)*<br>ぼちぼち￣: ぽちぽち: dots | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0197) |
 | 勃起 | ぼっき￣ (all four) | erection (of the penis); becoming erect / welling up (of an emotion) | - |
@@ -1646,7 +1646,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ボロい | ボロ＼い (all four) | lucrative; easy-money; big-money | [like うまい](ADJECTIVE-FORMS.md#m1) |
 | ボロ勝ち | 🚩 ボロがち (REVIEW ACCENT) | decisive win; winning hands down | - |
 | ボロネーゼ | ボロネ＼ーゼ (三⁠省⁠堂) | Bolognese / bolognese sauce | - |
-| ボロボロ・ぼろぼろ | ボロボロ￣ (all four) / ボ⁠＼⁠ロ⁠ボ⁠ロ (all four) | ボロボロ￣: worn-out; ragged; tattered / crumbling; dry and crumbly<br>ボ＼ロボロ: crumbling; dry and crumbly / falling (in drops or clumps); scattering | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0707) |
+| ボロボロ・ぼろぼろ | ボロボロ￣ (all four) / ボ⁠＼⁠ロ⁠ボ⁠ロ (all four) | ボロボロ￣: worn-out; ragged; tattered / crumbling; dry and crumbly / (physically or mentally) worn-out<br>ボ＼ロボロ: crumbling; dry and crumbly / falling (in drops or clumps); scattering | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0707) |
 | ボロ負け | 🚩 ボロまけ￣ (大⁠辞⁠林)<br><sub>ボロ ボ⁠＼⁠ロ (all four) + 負け ま⁠け⁠￣ (all four)</sub> | (suffering a) decisive defeat; rout | - |
 | 盆 | ぼん￣ (all four) / ぼ⁠＼⁠ん (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | ぼん￣: tray / Obon; Bon Festival; Lantern Festival<br>ぼ＼ん: Obon; Bon Festival; Lantern Festival | [Honorifics](HONORIFICS-LIST.md#h0784) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0425) |
 | 盆踊り <sub>ぼんおどり</sub> | ぼんお＼どり (all four) | Bon Festival dance | - |

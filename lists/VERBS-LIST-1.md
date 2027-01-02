@@ -127,7 +127,7 @@
 | 現れる・表れる <sub>あらわれる</sub> | あらわれ＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f326)</sub> | to appear; to come in sight / to be expressed (e.g. emotions) |
 | 有り余る | ありあま＼る (all four) / あ⁠り⁠あ⁠ま⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to be superfluous; to be in excess |
 | ありえる・あり得る | ありえ＼る (NHK)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to be possible; to be conceivable |
-| ありつく | ありつ＼く (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / あ⁠り⁠つ⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to get; to obtain; to come by |
+| ありつく | ありつく￣ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / あ⁠り⁠つ⁠＼⁠く (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to get; to obtain; to come by |
 | ある・有る・在る | あ＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f2)</sub> | to be; to exist; to live / to have / a certain ...; some ... |
 | 歩き出す | 🚩 あるきだす (REVIEW ACCENT)<br><sub>歩く あ⁠る⁠＼⁠く (all four) + ～⁠出す だ⁠＼⁠す (NHK: 109 of 109 words)</sub> | to start walking; to begin to walk / to begin (something new) |
 | 歩き続ける <sub>あるきつづける</sub> | あ⁠る⁠き⁠つ⁠づ⁠け⁠＼⁠る (新⁠明⁠解)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to keep walking |
@@ -152,7 +152,7 @@
 | 言い終える | 🚩 いいおえる (REVIEW ACCENT) | to finish saying |
 | 言い終わる | 🚩 いいおわる (REVIEW ACCENT) | to finish speaking |
 | 言い返す <sub>いいかえす</sub> | いいか＼えす (all four)<br><sub>[like 入る](VERB-FORMS-2.md#f12)</sub> | to talk back; to answer back; to retort / to say over |
-| 言い換える <sub>いいかえる</sub> | いいか＼える (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / い⁠い⁠か⁠え⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to say in other words |
+| 言い換える <sub>いいかえる</sub> | いいかえ＼る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / い⁠い⁠か⁠＼⁠え⁠る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to say in other words |
 | 言いかける | いいかけ＼る (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / い⁠い⁠か⁠け⁠る⁠￣ (大⁠辞⁠泉)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to start to say; to attempt to say / to speak to; to address |
 | 言い聞かせる <sub>いいきかせる</sub> | いいきかせ＼る (all four)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to tell; to (try to) persuade; to advise |
 | 言い切る・言いきる <sub>いいきる</sub> | いいき＼る (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to declare; to assert / to finish saying; to say everything |
@@ -178,11 +178,11 @@
 | いかす・イカす | いかす￣ (三⁠省⁠堂)<br><sub>[like 盛る](VERB-FORMS.md#m1)</sub> | to be smart; to be cool; to be sharp |
 | 怒り狂う <sub>いかりくるう</sub> | いかりくる＼う (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to rage; to fly into a rage |
 | いかれる | いかれる￣ (all four)<br><sub>[like 漬ける](VERB-FORMS.md#m1)</sub> | to break; to break down; to go wrong / to be crazy; to be nuts |
+| 息絶える <sub>いきたえる</sub> | い＼き た⁠え⁠＼⁠る (大⁠辞⁠泉 2nd, 三⁠省⁠堂) / い⁠き⁠た⁠え⁠＼⁠る (大⁠辞⁠泉)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to die; to lay down life's burden |
 | 行き交う <sub>いきかう; also read ゆきかう</sub> | いきか＼う (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / い⁠き⁠か⁠う⁠￣ (大⁠辞⁠泉)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to come and go; to go back and forth |
 | 生き返る | いきか＼える (all four) / い⁠き⁠か⁠え⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 入る](VERB-FORMS-2.md#f12) / [盛る](VERB-FORMS.md#m1)</sub> | to revive; to come to oneself |
 | 意気込む <sub>いきごむ</sub> | いきご＼む (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to be enthusiastic (about) |
 | 行き過ぎる <sub>いきすぎる</sub> | いきすぎ＼る (all four)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to pass by; to go past / to go to extremes; to overdo it |
-| 息絶える <sub>いきたえる</sub> | いきたえ＼る (大⁠辞⁠泉) / い⁠＼⁠き た⁠え⁠＼⁠る (大⁠辞⁠泉 2nd, 三⁠省⁠堂)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to die; to lay down life's burden |
 | 行き着く | いきつ＼く (all four) / い⁠き⁠つ⁠く⁠￣ (大⁠辞⁠泉 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to arrive (at one's destination) / to come to a head; to reach a conclusion |
 | 生き続ける | 🚩 いきつづける (REVIEW ACCENT)<br><sub>生きる い⁠き⁠＼⁠る (all four) + ～⁠続ける つ⁠づ⁠け⁠＼⁠る (NHK: 8 of 8 words)</sub> | to carry on; to go on with one's life / to keep alive; to stay alive; to survive |
 | 行き詰まる <sub>いきづまる</sub> | いきづま＼る (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to come to a dead end |
@@ -234,7 +234,7 @@
 | 威張る <sub>いばる</sub> | いば＼る (all four)<br>people also say え⁠ば⁠＼⁠る (三⁠省⁠堂, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f879)</sub> | to put on airs |
 | 訝しむ <sub>いぶかしむ</sub> | いぶかし＼む (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to be suspicious of; to be doubtful of |
 | 戒める | いましめ＼る (all four) / い⁠ま⁠し⁠め⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to warn against; to caution against / to admonish; to scold; to rebuke |
-| 忌み嫌う | い＼みきらう (all four) / い⁠み⁠き⁠ら⁠＼⁠う (大⁠辞⁠泉 2nd) / い⁠み⁠き⁠ら⁠う⁠￣ (大⁠辞⁠泉 3rd) / い⁠＼⁠み き⁠ら⁠う⁠￣ (新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to detest; to abhor; to loathe |
+| 忌み嫌う | い＼みきらう (all four) / い⁠み⁠き⁠ら⁠う⁠￣ (大⁠辞⁠泉 3rd) / い⁠み⁠き⁠ら⁠＼⁠う (大⁠辞⁠泉 2nd) / い⁠＼⁠み き⁠ら⁠う⁠￣ (新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to detest; to abhor; to loathe |
 | 忌む <sub>いむ</sub> | い⁠＼⁠む (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to avoid; to refrain from; to shun / to detest |
 | 嫌がる <sub>いやがる</sub> | いやが＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f653)</sub> | to appear uncomfortable (with) |
 | 癒やす・癒す <sub>いやす</sub> | いや＼す (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to heal; to cure |
@@ -276,10 +276,10 @@
 | 浮き上がる <sub>うきあがる</sub> | うきあが＼る (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to float; to rise to the surface / to stand out; to be visible |
 | 浮き出る <sub>うきでる</sub> | うきで＼る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to rise to the surface; to surface / to stand out (e.g. against a background) |
 | 浮く | うく￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f239)</sub> | to float / to become merry; to be cheerful |
-| 受け入れる | うけいれ＼る (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / う⁠け⁠い⁠れ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f402)</sub> | to accept; to receive; to agree |
+| 受け入れる | うけいれる￣ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠け⁠い⁠れ⁠＼⁠る (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f402)</sub> | to accept; to receive; to agree |
 | 請け負う | うけお＼う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / う⁠け⁠お⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to contract (to do); to undertake |
 | 承る | うけたまわ＼る (all four) / う⁠け⁠た⁠ま⁠わ⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to hear; to be told; to know / to receive (order); to undertake |
-| 受け継ぐ | うけつ＼ぐ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠け⁠つ⁠ぐ⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f639)</sub> | to inherit; to succeed; to take over |
+| 受け継ぐ | うけつぐ￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠け⁠つ⁠＼⁠ぐ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f639)</sub> | to inherit; to succeed; to take over |
 | 受け付ける | うけつけ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠け⁠つ⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f781)</sub> | to accept; to receive (an application) / to (be able to) take (food, medicine, etc.) |
 | 受け続ける | 🚩 うけつづける (REVIEW ACCENT)<br><sub>受ける う⁠け⁠＼⁠る (all four) + ～⁠続ける つ⁠づ⁠け⁠＼⁠る (NHK: 8 of 8 words)</sub> | to continue to receive |
 | 受け止める | うけとめ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠け⁠と⁠め⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f484)</sub> | to catch; to stop the blow / to react to; to take (advice, etc.) |
@@ -299,15 +299,15 @@
 | 薄める | うすめる￣ (all four) / う⁠す⁠め⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f662)</sub> | to dilute; to water down; to thin / to soften (e.g. a statement, impression, etc.) |
 | うずめる・埋める <sub>also written 填める</sub> | うずめる￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f891)</sub> | to cover / to fill (completely); to stuff; to pack |
 | 薄汚れる | うすよごれる￣ (all four) / う⁠す⁠よ⁠ご⁠れ⁠＼⁠る (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to get slightly dirty (all over) |
-| 薄れる | うすれる￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠す⁠れ⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to fade; to become dim |
+| 薄れる | うすれ＼る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠す⁠れ⁠る⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to fade; to become dim |
 | 失せる <sub>うせる</sub> | うせ＼る (all four)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to disappear; to vanish; to fade away / to go; to leave *(derogatory)* |
 | 歌いだす | 🚩 うたいだす (REVIEW ACCENT)<br><sub>歌う う⁠た⁠う⁠￣ (all four) + ～⁠出す だ⁠＼⁠す (NHK: 109 of 109 words)</sub> | to break into song; to burst into song |
 | 歌う | うたう￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f133)</sub> | to sing / to sing of (love, beauty, etc.) in a poem |
 | 謳う | うたう￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f133)</sub> | to extol; to sing the praises of / to declare; to stipulate; to express |
 | 疑う | うたがう￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f489)</sub> | to doubt; to distrust |
 | 打ち合う | うちあ＼う (NHK, 新⁠明⁠解) / う⁠ち⁠あ⁠う⁠￣ (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to hit each other; to exchange blows |
-| 打ち明ける | うちあけ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠ち⁠あ⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f742)</sub> | to confide; to reveal; to disclose |
-| 打ち上げる | うちあげ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠ち⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to launch; to shoot up / (of waves) to dash; to wash up (ashore) |
+| 打ち明ける | うちあける￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠ち⁠あ⁠け⁠＼⁠る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f742)</sub> | to confide; to reveal; to disclose |
+| 打ち上げる | うちあげる￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠ち⁠あ⁠げ⁠＼⁠る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to launch; to shoot up / (of waves) to dash; to wash up (ashore) |
 | 打ち合わせる | うちあわせ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / う⁠ち⁠あ⁠わ⁠せ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f863)</sub> | to knock together / to arrange (e.g. a meeting) |
 | 撃ち落とす | うちおと＼す (all four) / う⁠ち⁠お⁠と⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to knock down; to shoot down; to lop off |
 | 打ち勝つ | うちか＼つ (all four) / う⁠ち⁠か⁠つ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to conquer (e.g. an enemy); to defeat / to overcome (a difficulty) |
@@ -319,7 +319,7 @@
 | 打ち倒す | うちたお＼す (NHK, 新⁠明⁠解) / う⁠ち⁠た⁠お⁠す⁠￣ (NHK 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to knock down; to defeat |
 | 打ち出す | うちだ＼す (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / う⁠ち⁠だ⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to emboss / to print out; to print |
 | 打ち付ける・打ちつける | うちつけ＼る (all four) / う⁠ち⁠つ⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to nail (to something); to nail down / to bang (e.g. one's head); to knock |
-| 打ち解ける | うちとけ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠ち⁠と⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to open up (to someone) |
+| 打ち解ける | うちとける￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠ち⁠と⁠け⁠＼⁠る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to open up (to someone) |
 | 討ち取る・打ち取る | うちと＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠ち⁠と⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to kill (with a weapon); to slay / to defeat (an opponent); to beat |
 | 打ち鳴らす | うちなら＼す (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / う⁠ち⁠な⁠ら⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to ring (a bell) |
 | 撃ち抜く | うちぬ＼く (all four) / う⁠ち⁠ぬ⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to shoot through (a door, the heart, etc.) |
@@ -427,7 +427,7 @@
 | 侵す | おか＼す (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / お⁠か⁠す⁠￣ (NHK 2nd, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f747)</sub> | to invade; to raid / to infringe; to encroach |
 | 冒す | おか＼す (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / お⁠か⁠す⁠￣ (NHK 2nd, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f747)</sub> | to brave; to risk; to face / to harm; to afflict; to affect |
 | 拝む <sub>おがむ</sub> | おが＼む (all four)<br><sub>[Forms](VERB-FORMS-2.md#f816)</sub> | to assume the posture of praying / to beg; to make a supplication |
-| 起き上がる | おきあが＼る (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / お⁠き⁠あ⁠が⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to rise; to get up; to stand up |
+| 起き上がる | おきあがる￣ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / お⁠き⁠あ⁠が⁠＼⁠る (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to rise; to get up; to stand up |
 | 置き換える | おきかえ＼る (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / お⁠き⁠か⁠＼⁠え⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / お⁠き⁠か⁠え⁠る⁠￣ (大⁠辞⁠泉 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to move (something) to another location / to replace; to exchange; to switch |
 | 補う <sub>おぎなう</sub> | おぎな＼う (all four)<br><sub>[Forms](VERB-FORMS-2.md#f852)</sub> | to supplement; to make up for |
 | 起きる <sub>おきる</sub> | おき＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f80)</sub> | to get up; to rise; to blaze up (fire) / to occur (usu. of unfavourable incidents) |
@@ -516,7 +516,7 @@
 | 大人びる <sub>おとなびる</sub> | おとなび＼る (all four)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to look (sound, behave) grown-up |
 | 踊らす | おどらす￣ (大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 盛る](VERB-FORMS.md#m1)</sub> | to manipulate (someone) / to make (someone) dance; to let dance |
 | 躍り出る <sub>おどりでる</sub> | おどりで＼る (all four)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to leap out (e.g. onto the stage) / to jump (e.g. into first place) |
-| 劣る | おと＼る (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / お⁠と⁠る⁠￣ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f838)</sub> | to be inferior to; to be less good at |
+| 劣る | おとる￣ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / お⁠と⁠＼⁠る (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f838)</sub> | to be inferior to; to be less good at |
 | 踊る | おどる￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f246)</sub> | to dance (orig. a hopping dance) / to be manipulated |
 | 躍る | おどる￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br><sub>[Forms](VERB-FORMS-2.md#f246)</sub> | to jump up; to spring up; to leap / to move around; to bounce up and down |
 | 衰える <sub>おとろえる</sub> | おとろえ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / お⁠と⁠ろ⁠＼⁠え⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f710)</sub> | to become weak; to decline; to wear |
@@ -615,7 +615,7 @@
 | かき上げる | かきあげ＼る (all four) / か⁠き⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to push up (one's hair) with one's fingers |
 | 書き上げる | かきあげ＼る (all four) / か⁠き⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to finish writing; to complete / to write down (e.g. a list) |
 | かき集める | かきあつめ＼る (all four) / か⁠き⁠あ⁠つ⁠め⁠る⁠￣ (NHK 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to gather up; to scrape up together |
-| 書き換える | かきかえ＼る (NHK, 三⁠省⁠堂, 新⁠明⁠解) / か⁠き⁠か⁠＼⁠え⁠る (NHK 2nd, 新⁠明⁠解 2nd) / か⁠き⁠か⁠え⁠る⁠￣ (NHK 3rd, 新⁠明⁠解 3rd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to rewrite; to overwrite; to renew |
+| 書き換える | かきかえ＼る (NHK, 三⁠省⁠堂, 新⁠明⁠解) / か⁠き⁠か⁠え⁠る⁠￣ (NHK 3rd, 新⁠明⁠解 3rd) / か⁠き⁠か⁠＼⁠え⁠る (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to rewrite; to overwrite; to renew |
 | かき消す | かきけ＼す (all four) / か⁠き⁠け⁠す⁠￣ (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to erase; to drown out (e.g. a voice) |
 | かき込む | かきこ＼む (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / か⁠き⁠こ⁠む⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to bolt down (food); to gulp down / to carry under the arm |
 | 書き込む | かきこ＼む (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / か⁠き⁠こ⁠む⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to fill in (field, entry, etc.) / to post a message (e.g. on a bulletin-board) |
@@ -646,7 +646,7 @@
 | 駆け下りる | かけおり＼る (NHK, 三⁠省⁠堂, 新⁠明⁠解) / か⁠け⁠お⁠り⁠る⁠￣ (NHK 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to run down (stairs, etc.) |
 | 駆け込む | かけこ＼む (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / か⁠け⁠こ⁠む⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to run into; to rush into / to (run and) seek refuge in |
 | 駆け出す・駆けだす | かけだ＼す (NHK, 三⁠省⁠堂, 新⁠明⁠解) / か⁠け⁠だ⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to run out; to rush out / to start running; to begin to run |
-| 駆けつける | かけつけ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / か⁠け⁠つ⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to run to; to come running |
+| 駆けつける | かけつける￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / か⁠け⁠つ⁠け⁠＼⁠る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to run to; to come running |
 | かけ直す | 🚩 かけなおす (REVIEW ACCENT)<br><sub>かける か⁠け⁠＼⁠る (all four) + ～⁠直す な⁠お⁠＼⁠す (NHK: 35 of 37 words)</sub> | to call again; to call (someone) back |
 | 駆け抜ける | かけぬけ＼る (all four) / か⁠け⁠ぬ⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to run through (a crowd, gate, etc.) / to run past (someone) from behind |
 | 駆け上る | かけのぼ＼る (三⁠省⁠堂, 新⁠明⁠解) / か⁠け⁠の⁠ぼ⁠る⁠￣ (新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to run (up hill, stairs, etc.) |
@@ -908,7 +908,7 @@
 | 暮らす | くらす￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f218)</sub> | to live (on, by, etc.); to lead a life / to make a living; to earn a livelihood |
 | 比べる | くらべる￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f227)</sub> | to compare / to compete (on) |
 | 食らわせる | くらわせる￣ (新⁠明⁠解) / く⁠ら⁠わ⁠せ⁠＼⁠る (新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to make someone eat / to deal (a blow); to play (a trick) |
-| 繰り返す | くりか＼えす (all four) / く⁠り⁠か⁠え⁠＼⁠す (NHK 2nd) / く⁠り⁠か⁠え⁠す⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f330)</sub> | to repeat; to do over again |
+| 繰り返す | くりか＼えす (all four) / く⁠り⁠か⁠え⁠す⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / く⁠り⁠か⁠え⁠＼⁠す (NHK 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f330)</sub> | to repeat; to do over again |
 | 繰り出す | くりだ＼す (all four) / く⁠り⁠だ⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to draw (a thread) / to head out as a group |
 | 繰り広げる | くりひろげ＼る (all four) / く⁠り⁠ひ⁠ろ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to unfold; to unroll; to open |
 | 来る <sub>くる</sub> | く＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f9)</sub> | to come (spatially or temporally) / to come back; to do ... and come back |
@@ -980,7 +980,7 @@
 | ごちゃつく | 🚩 ごちゃつく￣ (大⁠辞⁠林) | to be confused; to be in disorder |
 | 小突く <sub>こづく</sub> | こづ＼く (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to poke; to push |
 | ごった返す <sub>ごったがえす</sub> | ごったが＼えす (all four)<br><sub>[like 入る](VERB-FORMS-2.md#f12)</sub> | to be in confusion or commotion |
-| こと足りる | ことたりる￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / こ⁠と⁠＼ た⁠り⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 3rd) / こ⁠と⁠た⁠り⁠＼⁠る (NHK 3rd, 新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to suffice; to serve the purpose |
+| こと足りる | ことたりる￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / こ⁠と⁠た⁠り⁠＼⁠る (NHK 3rd, 新⁠明⁠解 2nd) / こ⁠と⁠＼ た⁠り⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 3rd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to suffice; to serve the purpose |
 | 異なる <sub>ことなる</sub> | ことな＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f764)</sub> | to differ; to be different; to disagree |
 | 断る <sub>ことわる</sub> | ことわ＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f262)</sub> | to refuse; to reject; to dismiss / to inform; to give notice |
 | こなす <sub>also written 熟す</sub> | こなす￣ (all four) / こ⁠な⁠＼⁠す (大⁠辞⁠泉 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to finish; to complete; to manage / to be able to use; to be good at |
@@ -1133,7 +1133,7 @@
 | 沈み込む <sub>しずみこむ</sub> | しずみこ＼む (NHK, 三⁠省⁠堂)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to sink (into) / to get depressed |
 | 沈む | しずむ￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f403)</sub> | to sink; to go under; to submerge / to go down (e.g. sun); to set |
 | 沈める | しずめる￣ (all four) / し⁠ず⁠め⁠＼⁠る (NHK 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f745)</sub> | to sink (e.g. a ship); to submerge / to lower (e.g. one's body into a chair) |
-| 鎮める・静める | しずめ＼る (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ず⁠め⁠る⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to quiet (a child, crowd, etc.) / to calm (one's nerves, excitement, etc.) |
+| 鎮める・静める | しずめる￣ (大⁠辞⁠泉, 新⁠明⁠解) / し⁠ず⁠め⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to quiet (a child, crowd, etc.) / to calm (one's nerves, excitement, etc.) |
 | 慕う | したう￣ (all four) / し⁠た⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to yearn for; to long for; to pine for / to follow (someone) |
 | 従う | したがう￣ (all four) / し⁠た⁠が⁠＼⁠う (NHK 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f640)</sub> | to obey (an order, law, etc.) / to follow (a person); to accompany |
 | 従える | したがえる￣ (all four) / し⁠た⁠が⁠え⁠＼⁠る (NHK 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to be accompanied by; to be attended by / to conquer; to subjugate; to subdue |
@@ -1143,7 +1143,7 @@
 | 滴る | したた＼る (all four) / し⁠た⁠た⁠る⁠￣ (大⁠辞⁠泉 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to drip; to drop; to trickle / to overflow (with freshness, beauty, etc.) |
 | 仕立て上げる | 🚩 したてあげ＼る (大⁠辞⁠林) | to make out to be |
 | 仕立てる <sub>したてる</sub> | したて＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f782)</sub> | to tailor; to make (clothing) / to train; to bring up |
-| 下回る | したまわ⁠＼⁠る (all four) / したまわる⁠￣ (NHK 2nd) / したま⁠＼⁠わる (大辞泉 2nd, 新明解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1) / [入る](VERB-FORMS-2.md#f12)</sub> | to fall below (esp. figures: profits, unemployment rate, etc.) |
+| 下回る | したまわ⁠＼⁠る (all four) / したま⁠＼⁠わる (大辞泉 2nd, 新明解 2nd) / したまわる⁠￣ (NHK 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1) / [入る](VERB-FORMS-2.md#f12)</sub> | to fall below (esp. figures: profits, unemployment rate, etc.) |
 | 下向く | したむ＼く (新⁠明⁠解) / し⁠た⁠む⁠く⁠￣ (新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to point down; to look down / to get worse |
 | し尽くす <sub>しつくす</sub> | しつく＼す (NHK)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to leave nothing undone |
 | し続ける | 🚩 しつづける (REVIEW ACCENT)<br><sub>する す⁠る⁠￣ (all four) + ～⁠続ける つ⁠づ⁠け⁠＼⁠る (NHK: 8 of 8 words)</sub> | to continue to do; to persist in doing |
@@ -1271,7 +1271,7 @@
 | 住まう <sub>すまう</sub> | すま＼う (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to live; to reside; to inhabit |
 | 済ます <sub>すます</sub> | すま＼す (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to finish; to get it over with / to settle; to pay back |
 | 済ませる <sub>すませる</sub> | すませ＼る (NHK, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f714)</sub> | to finish; to make an end of / to make do (with); to manage (with) |
-| 住み着く | すみつ＼く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / す⁠み⁠つ⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to settle (in a place); to settle down |
+| 住み着く | すみつく￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / す⁠み⁠つ⁠＼⁠く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to settle (in a place); to settle down |
 | 住む <sub>すむ</sub> | す＼む (all four)<br><sub>[Forms](VERB-FORMS-2.md#f95)</sub> | to live (of humans); to reside |
 | 済む <sub>すむ</sub> | す＼む (all four)<br><sub>[Forms](VERB-FORMS-2.md#f323)</sub> | to finish; to end; to be completed / to suffice; to be enough; to get by with |
 | 澄む <sub>すむ</sub> | す＼む (all four)<br><sub>[Forms](VERB-FORMS-2.md#f763)</sub> | to become clear (water, air, etc.) / to resonate clearly (e.g. voice) |
@@ -1599,7 +1599,7 @@
 | 伝える | つたえる￣ (all four) / つ⁠た⁠え⁠＼⁠る (NHK 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f116)</sub> | to convey; to report; to transmit |
 | 伝わる | つたわる￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f162)</sub> | to be conveyed (of a feeling, impression, etc.) / to spread (of a rumour, news, etc.) |
 | 培う <sub>つちかう</sub> | つちか＼う (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to cultivate; to foster |
-| つっかえる | つっか＼える (三⁠省⁠堂, 新⁠明⁠解 2nd) / つ⁠っ⁠か⁠え⁠＼⁠る (新⁠明⁠解)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to stick; to get stuck; to get caught / to be unavailable; to be busy |
+| つっかえる | つっかえ＼る (新⁠明⁠解) / つ⁠っ⁠か⁠＼⁠え⁠る (三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to stick; to get stuck; to get caught / to be unavailable; to be busy |
 | 突っかかる <sub>つっかかる</sub> | つっかか＼る (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to charge; to lunge; to rush / to flare up (at someone) |
 | 突っ切る <sub>つっきる</sub> | つっき＼る (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to cross; to go across; to go through |
 | つつく <sub>also written 突く</sub> | つつ＼く (all four)<br><sub>[Forms](VERB-FORMS-2.md#f633)</sub> | to poke (repeatedly, lightly); to nudge / to peck at (one's food); to pick at |
@@ -1699,7 +1699,7 @@
 | 出張る | でば＼る (all four) / で⁠ば⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to project; to stand out; to jut out / to go somewhere (e.g. for work) |
 | 手間取る <sub>てまどる</sub> | てまど＼る (all four)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to take more time than expected |
 | 出回る | でまわる￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / で⁠ま⁠わ⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to appear on the market / to circulate widely; to make the rounds |
-| 出迎える | でむかえ＼る (NHK, 大⁠辞⁠泉 3rd, 新⁠明⁠解 2nd) / で⁠む⁠か⁠＼⁠え⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 3rd) / で⁠む⁠か⁠え⁠る⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to meet; to greet |
+| 出迎える | でむかえる￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / で⁠む⁠か⁠え⁠＼⁠る (NHK, 大⁠辞⁠泉 3rd, 新⁠明⁠解 2nd) / で⁠む⁠か⁠＼⁠え⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 3rd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to meet; to greet |
 | 出向く | でむ＼く (all four) / で⁠む⁠く⁠￣ (NHK 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to head out (for); to head (to) |
 | でもある | 🚩 でもある (REVIEW ACCENT)<br><sub>でも で⁠＼⁠も (NHK) · ある あ⁠＼⁠る (all four)</sub><br><sub>[Forms of ある](VERB-FORMS-2.md#f2)</sub> | to also be (implies that as well as the earlier stated this is also the case) / to be ... or something |
 | 照らし合わせる <sub>てらしあわせる</sub> | て⁠ら⁠し⁠あ⁠わ⁠せ⁠＼⁠る (all four)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to check; to compare |
@@ -1749,7 +1749,7 @@
 | 溶け込む | とけこむ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / と⁠け⁠こ⁠＼⁠む (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to melt into; to dissolve into / to blend into (surroundings); to fit in |
 | 溶ける <sub>とける</sub> | とけ＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f370)</sub> | to melt; to liquefy / to dissolve (in a liquid) |
 | 解ける <sub>とける</sub> | とけ＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f370)</sub> | to be solved; to be worked out / to come loose; to come untied |
-| 遂げる | とげ＼る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / と⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to accomplish; to achieve; to carry out / to arrive at (a certain outcome) |
+| 遂げる | とげる￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / と⁠げ⁠＼⁠る (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to accomplish; to achieve; to carry out / to arrive at (a certain outcome) |
 | どける <sub>also written 退ける</sub> | どける￣ (all four)<br><sub>[Forms](VERB-FORMS-2.md#f570)</sub> | to put something out of the way |
 | 閉ざす | とざ＼す (all four) / と⁠ざ⁠す⁠￣ (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to shut; to close; to fasten / to block (a street, entrance, etc.) |
 | 年老いる <sub>としおいる</sub> | としおい＼る (all four)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to grow old |
@@ -2073,7 +2073,7 @@
 | 飲ます <sub>のます</sub> | のま＼す (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 飲む](VERB-FORMS.md#m1)</sub> | to make (someone) drink / to serve (alcohol) |
 | 飲ませる <sub>のませる</sub> | のませ＼る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to make (someone) drink / to serve (alcohol) |
 | 飲み下す | のみくだ＼す (all four) / の⁠み⁠く⁠だ⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to swallow; to gulp down |
-| 飲み込む・呑み込む・のみ込む・飲みこむ | のみこ＼む (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / の⁠み⁠こ⁠む⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f488)</sub> | to swallow; to gulp down / to understand; to grasp; to take in |
+| 飲み込む・呑み込む・のみ込む・飲みこむ | のみこむ￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / の⁠み⁠こ⁠＼⁠む (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f488)</sub> | to swallow; to gulp down / to understand; to grasp; to take in |
 | 飲み過ぎる | 🚩 のみすぎる (REVIEW ACCENT)<br><sub>飲む の⁠＼⁠む (all four) + ～⁠過ぎる す⁠ぎ⁠＼⁠る (NHK: 11 of 11 words)</sub> | to drink too much |
 | 飲み干す | のみほ＼す (all four) / の⁠み⁠ほ⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to drink up; to drink to the last drop |
 | 飲む・呑む・吞む <sub>のむ</sub> | の＼む (all four)<br><sub>[Forms](VERB-FORMS-2.md#f33)</sub> | to drink; to swallow; to take (medicine) / to smoke (tobacco) |

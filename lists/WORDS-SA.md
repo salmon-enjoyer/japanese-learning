@@ -81,7 +81,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 最高潮 <sub>さいこうちょう</sub> | さ⁠い⁠こ⁠＼⁠う⁠ち⁠ょ⁠う (all four) | climax; peak; zenith | - |
 | 最後尾 <sub>さいこうび</sub> | さいこ＼うび (NHK, 新⁠明⁠解) | end (e.g. of a line); tail end; rear | - |
 | 最高峰 <sub>さいこうほう</sub> | さいこ＼うほう (all four) | highest peak; highest mountain / greatest authority | [Suffixes](SUFFIXES-LIST-3.md#s2152) |
-| サイコパス | サ＼イコパス (三⁠省⁠堂) / サ⁠イ⁠コ⁠パ⁠＼⁠ス (新⁠明⁠解) | psychopath | - |
+| サイコパス | サイコパ＼ス (新⁠明⁠解) / サ⁠＼⁠イ⁠コ⁠パ⁠ス (三⁠省⁠堂) | psychopath | - |
 | サイコロ | サイコ＼ロ (all four) / サ⁠イ⁠コ⁠ロ⁠＼ (NHK 2nd) | dice; die | - |
 | 再婚 | さいこん￣ (all four) | second marriage; remarriage | - |
 | 最後 <sub>さいご</sub> | さ＼いご (all four) | end; conclusion / last; final; latest | [Nouns](../NOUNS.md#i) |
@@ -127,7 +127,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 催促 <sub>さいそく</sub> | さ＼いそく (all four) | pressing; urging; demanding | - |
 | 最速 | さいそく￣ (大⁠辞⁠泉, 三⁠省⁠堂) | fastest | - |
 | 最多 | さいた￣ (all four) | most (numerous); largest (number of) | - |
-| 最高値 <sub>さいたかね</sub> | さいた＼かね (NHK) / さ⁠い⁠た⁠か⁠＼⁠ね (NHK 2nd, 三⁠省⁠堂) | all-time high (price, in trading) | [Nouns](../NOUNS.md#g) |
+| 最高値 <sub>さいたかね</sub> | さいたか＼ね (NHK 2nd, 三⁠省⁠堂) / さ⁠い⁠た⁠＼⁠か⁠ね (NHK) | all-time high (price, in trading) | [Nouns](../NOUNS.md#g) |
 | 埼玉 <sub>さいたま</sub> | さ＼いたま (NHK, 大⁠辞⁠泉) | Saitama (city, prefecture) | [Names](../NAMES.md#c) |
 | 埼玉県 <sub>さいたまけん</sub> | さいたま＼けん (大⁠辞⁠泉) | Saitama Prefecture (Kanto area) | [Nouns](../NOUNS.md#h) |
 | 最短 | さいたん￣ (all four) | shortest | - |
@@ -229,7 +229,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 探し求める <sub>さがしもとめる</sub> | さ⁠が⁠し⁠も⁠と⁠め⁠＼⁠る (NHK, 大⁠辞⁠泉) | to search for; to seek for; to look for | [like 食べる](VERB-FORMS.md#m1) |
 | 探し物 | さがしもの￣ (all four) | looking for something / object being sought | - |
 | 探す・捜す | さがす￣ (all four) | to search for; to look for; to hunt for / to search (a house, pocket, etc.) | [Forms](VERB-FORMS-2.md#f81) |
-| 下がり | さがり＼ (all four) / さ⁠＼⁠が⁠り (NHK, 三⁠省⁠堂, 新⁠明⁠解) | さがり＼: fall; decline; lowering / food offering to the gods; leftovers<br>さ＼がり: string apron | [Honorifics](HONORIFICS-LIST.md#h0056) · [Accent by use](ACCENT-BY-USE-LIST-1.md#u0426) |
+| 下がり | さがり＼ (all four) / さ⁠＼⁠が⁠り (NHK, 三⁠省⁠堂, 新⁠明⁠解) | さがり＼: fall; decline; lowering / food offering to the gods; leftovers<br>さ＼がり: string apron | [Nouns](../NOUNS.md#a) · [Honorifics](HONORIFICS-LIST.md#h0056) · [Accent by use](ACCENT-BY-USE-LIST-1.md#u0426) |
 | 下がる <sub>さがる</sub> | さが＼る (all four) | to come down; to go down; to fall / to hang; to dangle | [Forms](VERB-FORMS-2.md#f220) |
 | 先 | さき￣ (all four) | first; before; ahead (of) / (the way) ahead; beyond | [Honorifics](HONORIFICS-LIST.md#h0057) |
 | 魁 | さきがけ￣ (all four) | pioneer; leader; taking the initiative / leading an attack | - |
@@ -259,15 +259,15 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 作業場 | さぎょうば￣ (NHK) | workshop; works | - |
 | サク・さく | サク＼ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / サ⁠＼⁠ク (新⁠明⁠解 2nd) | block (usu. of fish for sashimi) | - |
 | 作 | さく＼ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / さ⁠く⁠￣ (NHK, 新⁠明⁠解) / さ⁠＼⁠く (NHK 2nd, 新⁠明⁠解) | さく＼ / さ⁠く⁠￣: work (e.g. of art); piece; production / harvest; crop; yield<br>さ＼く: work (e.g. of art); piece; production | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0132) |
-| 割く・裂く <sub>さく</sub> | さ＼く (all four) | to cut up; to cleave / to spare (time, money, etc.) | [Forms](VERB-FORMS-2.md#f807) · [Same kana](SAME-SOUND.md#k144) |
-| 咲く | さく￣ (all four) | to bloom; to flower; to blossom | [Forms](VERB-FORMS-2.md#f463) · [Same kana](SAME-SOUND.md#k144) |
-| 柵 | さく＼ (all four) / さ⁠＼⁠く (NHK 2nd) | fence; paling; railing | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k144) |
+| 割く・裂く <sub>さく</sub> | さ＼く (all four) | to cut up; to cleave / to spare (time, money, etc.) | [Forms](VERB-FORMS-2.md#f807) · [Same kana](SAME-SOUND.md#k145) |
+| 咲く | さく￣ (all four) | to bloom; to flower; to blossom | [Forms](VERB-FORMS-2.md#f463) · [Same kana](SAME-SOUND.md#k145) |
+| 柵 | さく＼ (all four) / さ⁠＼⁠く (NHK 2nd) | fence; paling; railing | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k145) |
 | 策 | さ＼く (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / さ⁠く⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | plan; policy; means / fifth principle of the Eight Principles of Yong | [Several are right](DICTIONARIES-DISAGREE.md#d552) |
 | 削減 | さくげん￣ (all four) | cut; reduction; curtailment | - |
 | 錯誤 <sub>さくご</sub> | さ＼くご (all four) | mistake; error; discrepancy / discrepancy between one's actions and intentions | - |
 | サクサク | サ＼クサク (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / サ⁠ク⁠サ⁠ク⁠￣ (大⁠辞⁠泉) | サ＼クサク (as an adverb): crisp (not moist or juicy); crunchy / crunching sound (of walking on snow, frost, sand, etc.)<br>サクサク￣ (with だ or な): crisp (not moist or juicy); crunchy | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0771) |
-| 作詞 | さくし￣ (all four) | (writing) song lyrics | [Same kana](SAME-SOUND.md#k251) |
-| 策士 <sub>さくし</sub> | さ＼くし (all four) | tactician; schemer; intriguer | [Same kana](SAME-SOUND.md#k251) |
+| 作詞 | さくし￣ (all four) | (writing) song lyrics | [Same kana](SAME-SOUND.md#k255) |
+| 策士 <sub>さくし</sub> | さ＼くし (all four) | tactician; schemer; intriguer | [Same kana](SAME-SOUND.md#k255) |
 | 作者 <sub>さくしゃ</sub> | さ＼くしゃ (all four) | creator (of a work); author; writer | - |
 | 搾取 <sub>さくしゅ</sub> | さ＼くしゅ (all four) | exploitation; bleeding dry / milking (e.g. a cow's teat) | - |
 | 昨日 <sub>さくじつ; also read きのう</sub> | さく＼じつ (all four) | yesterday | [Prefixes](PREFIXES-LIST.md#p0209) |
@@ -296,8 +296,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 探り当てる <sub>さぐりあてる</sub> | さぐりあて＼る (all four) | to find out | [like 食べる](VERB-FORMS.md#m1) |
 | 探りを入れる | 🚩 さぐりをいれる (REVIEW ACCENT)<br><sub>探り さ⁠ぐ⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) · 入れる い⁠れ⁠る⁠￣ (all four)</sub> | to probe; to search; to sound out | [Forms of 入れる](VERB-FORMS-2.md#f24) |
 | 探る | さぐる￣ (all four) | to feel around for; to fumble for / to investigate; to probe into; to spy on | [Forms](VERB-FORMS-2.md#f493) |
-| 酒 | さけ￣ (all four) | alcohol; sake | [The basics](../WORD-ACCENT.md#same-kana-different-pitch) · [Honorifics](HONORIFICS-LIST.md#h1021) · [Same kana](SAME-SOUND.md#k90) |
-| 鮭 <sub>さけ</sub> | さ＼け (all four) | salmon (Salmonidae spp.) / chum salmon (Oncorhynchus keta) | [The basics](../WORD-ACCENT.md#same-kana-different-pitch) · [Same kana](SAME-SOUND.md#k90) |
+| 酒 | さけ￣ (all four) | alcohol; sake | [The basics](../WORD-ACCENT.md#same-kana-different-pitch) · [Honorifics](HONORIFICS-LIST.md#h1021) · [Same kana](SAME-SOUND.md#k91) |
+| 鮭 <sub>さけ</sub> | さ＼け (all four) | salmon (Salmonidae spp.) / chum salmon (Oncorhynchus keta) | [The basics](../WORD-ACCENT.md#same-kana-different-pitch) · [Same kana](SAME-SOUND.md#k91) |
 | 酒臭い <sub>さけくさい</sub> | さけくさ＼い (NHK, 三⁠省⁠堂) | reeking of liquor; smelling of alcohol | [like うまい](ADJECTIVE-FORMS.md#m1) · [Suffixes](SUFFIXES-LIST-1.md#s0313) |
 | 酒好き | さけずき￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / さ⁠け⁠ず⁠き⁠＼ (NHK 2nd) | love of drink; fondness for alcohol | [Suffixes](SUFFIXES-LIST-2.md#s1570) |
 | 酒飲み | さけの＼み (all four) / さ⁠け⁠の⁠み⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | (heavy) drinker; drunkard; tippler | [Nouns](../NOUNS.md#f) |
@@ -379,7 +379,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | サッカー部 | 🚩 サッカーぶ (REVIEW ACCENT)<br><sub>サッカー サ⁠＼⁠ッ⁠カ⁠ー (all four) + ～⁠部 ＼⁠ぶ (NHK, 大⁠辞⁠泉, NotOrange)</sub> | soccer club (at a school); football club | [Suffixes](SUFFIXES-LIST-3.md#s0087) |
 | サッカーボール | 🚩 サッカーボール (REVIEW ACCENT)<br><sub>サッカー サ⁠＼⁠ッ⁠カ⁠ー (all four) + ～⁠ボール ボ⁠＼⁠ー⁠ル (新⁠明⁠解 rule 16)</sub> | soccer ball | [Suffixes](SUFFIXES-LIST-3.md#s2181) |
 | さっき | さ＼っき (all four) | a short while ago; a moment ago | - |
-| 殺気 | さっき￣ (all four) | thirst for blood; bloodlust | [Same kana](SAME-SOUND.md#k262) |
+| 殺気 | さっき￣ (all four) | thirst for blood; bloodlust | [Same kana](SAME-SOUND.md#k267) |
 | さっきから | 🚩 さっきから (REVIEW ACCENT)<br><sub>さっき さ⁠＼⁠っ⁠き (all four); から stays low after the drop</sub> | since some time ago; for some time | [Nouns](../NOUNS.md#n8) |
 | 作曲 | さっきょく￣ (all four) | composition (of music); setting | - |
 | サックス | サ＼ックス (all four) / サ⁠ッ⁠ク⁠ス⁠￣ (大⁠辞⁠泉 2nd) | saxophone; sax | - |
@@ -434,15 +434,15 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | サバ・鯖 | サバ￣ (all four) | mackerel (esp. the chub mackerel, Scomber japonicus) / server (esp. in an online game) | - |
 | サバイバル | サバ＼イバル (all four) | survival | - |
 | 裁き | さ＼ばき (all four) / さ⁠ば⁠き⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | judgment; judgement; decision | [Nouns](../NOUNS.md#b) |
-| 捌く・さばく | さば＼く (all four) | to handle well; to handle deftly / to prepare (meat or fish) for cooking | [like 飲む](VERB-FORMS.md#m1) · [Same kana](SAME-SOUND.md#k146) |
-| 砂漠 | さばく￣ (all four) | desert | [Same kana](SAME-SOUND.md#k146) |
-| 裁く <sub>さばく</sub> | さば＼く (all four) | to judge; to try | [like 飲む](VERB-FORMS.md#m1) · [Same kana](SAME-SOUND.md#k146) |
+| 捌く・さばく | さば＼く (all four) | to handle well; to handle deftly / to prepare (meat or fish) for cooking | [like 飲む](VERB-FORMS.md#m1) · [Same kana](SAME-SOUND.md#k147) |
+| 砂漠 | さばく￣ (all four) | desert | [Same kana](SAME-SOUND.md#k147) |
+| 裁く <sub>さばく</sub> | さば＼く (all four) | to judge; to try | [like 飲む](VERB-FORMS.md#m1) · [Same kana](SAME-SOUND.md#k147) |
 | サバゲー | サバゲー￣ (新⁠明⁠解) | airsoft (war game using air guns firing plastic pellets) | [Suffixes](SUFFIXES-LIST-1.md#s1267) |
 | サバヒー <sub>also written 虱目魚</sub> | 🚩 サバヒー￣ (大⁠辞⁠林) | milkfish (Chanos chanos) | - |
 | サバンナ | サバ＼ンナ (all four) | savanna; savannah | - |
 | 寂しい <sub>さびしい</sub> | さびし＼い (all four) | lonely (e.g. person, feeling); lonesome / desolate; deserted; lonely (e.g. place) | [like うまい](ADJECTIVE-FORMS.md#m1) |
 | 寂しがり屋 | 🚩 さびしがりや￣ (大⁠辞⁠林)<br><sub>寂しがる さ⁠び⁠し⁠が⁠＼⁠る (NHK, 新⁠明⁠解) + ～⁠屋 や⁠￣ (NHK, NotOrange)</sub> | person who gets lonely easily | [Suffixes](SUFFIXES-LIST-3.md#s0002) |
-| 寂しげ | さびしげ＼ (新⁠明⁠解) / さ⁠び⁠し⁠げ⁠￣ (新⁠明⁠解 2nd) / さ⁠び⁠し⁠＼⁠げ (新⁠明⁠解 3rd) | seeming lonely | - |
+| 寂しげ | さびしげ＼ (新⁠明⁠解) / さ⁠び⁠し⁠＼⁠げ (新⁠明⁠解 3rd) / さ⁠び⁠し⁠げ⁠￣ (新⁠明⁠解 2nd) | seeming lonely | - |
 | 寂しさ <sub>さびしさ</sub> | さび＼しさ (NHK, 新⁠明⁠解 2nd) / さ⁠び⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解) | (feeling of) loneliness; desolation | [Nouns](../NOUNS.md#b) |
 | 錆びつく | さびつく￣ (all four) / さ⁠び⁠つ⁠＼⁠く (NHK 2nd, 新⁠明⁠解 2nd) | to become rusted together / to rust; to become (completely) rusty | [like 盛る, 飲む](VERB-FORMS.md#m1) |
 | さびる・錆びる | さび＼る (all four) | to rust; to become rusty / to become deep and mellow (of a voice) | [Forms](VERB-FORMS-2.md#f666) |
@@ -490,7 +490,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 白湯 <sub>さゆ</sub> | さ＼ゆ (all four) | (plain) hot water; boiled water | - |
 | 左右 <sub>さゆう</sub> | さ＼ゆう (all four) | left and right; right and left / (asserting) control; influence | [Nouns](../NOUNS.md#e) |
 | さよう・左様 <sub>also written 然様</sub> | さよう￣ (all four) | so; like that / that's right; indeed | - |
-| 作用 <sub>さよう</sub> | さ＼よう (all four) | action; operation; process | [Same kana](SAME-SOUND.md#k206) |
+| 作用 <sub>さよう</sub> | さ＼よう (all four) | action; operation; process | [Same kana](SAME-SOUND.md#k209) |
 | さようなら | さような＼ら (NHK, 三⁠省⁠堂, 新⁠明⁠解) / さ⁠よ⁠う⁠な⁠ら⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | farewell; adieu; goodbye | [Other words](../OTHER-WORDS.md#q33) |
 | さよなら | さよな＼ら (all four) / さ⁠よ⁠な⁠ら⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | goodbye; so long; farewell / saying goodbye to (e.g. life as a bachelor) | [Other words](../OTHER-WORDS.md#q32) |
 | 皿 | さら￣ (all four) | plate; dish; platter / serving; helping; course | [Honorifics](HONORIFICS-LIST.md#h0092) · [Counters](COUNTERS-LIST.md#c0165) |
@@ -531,10 +531,10 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 障る | さわる￣ (all four) | to be harmful to; to hinder | [Forms](VERB-FORMS-2.md#f118) |
 | 左腕 <sub>さわん; also read ひだりうで</sub> | さ＼わん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | left arm / left-handed (baseball pitcher) | - |
 | サワー | サ＼ワー (NHK, 三⁠省⁠堂, 新⁠明⁠解) | sour cocktail (oft. carbonated) / sour (taste) | - |
-| 三 | さん￣ (all four) | three; 3 | [Counters](../COUNTERS.md#q13) · [Same kana](SAME-SOUND.md#k59) |
-| 産 | さん￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / さ⁠＼⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | さん￣: product of; produced in; -grown / (giving) birth; childbirth; delivery<br>さ＼ん: (giving) birth; childbirth; delivery / native (of) / assets; property; fortune | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0229) · [Same kana](SAME-SOUND.md#k59) · [Suffixes](SUFFIXES-LIST-2.md#s1377) |
-| 算 <sub>さん</sub> | さ＼ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | divining sticks / counting; calculation | [Same kana](SAME-SOUND.md#k59) |
-| 酸 <sub>さん</sub> | さ＼ん (all four) | acid / sourness; sour taste | [Same kana](SAME-SOUND.md#k59) |
+| 三 | さん￣ (all four) | three; 3 | [Counters](../COUNTERS.md#q13) · [Same kana](SAME-SOUND.md#k60) |
+| 産 | さん￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / さ⁠＼⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | さん￣: product of; produced in; -grown / (giving) birth; childbirth; delivery<br>さ＼ん: (giving) birth; childbirth; delivery / native (of) / assets; property; fortune | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0229) · [Same kana](SAME-SOUND.md#k60) · [Suffixes](SUFFIXES-LIST-2.md#s1377) |
+| 算 <sub>さん</sub> | さ＼ん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | divining sticks / counting; calculation | [Same kana](SAME-SOUND.md#k60) |
+| 酸 <sub>さん</sub> | さ＼ん (all four) | acid / sourness; sour taste | [Same kana](SAME-SOUND.md#k60) |
 | 三位 <sub>さんい</sub> | さ＼んい (NHK, 大⁠辞⁠泉) / さ⁠＼⁠ん⁠み (all four) | さ＼んい: 3 (rank, order)<br>さ＼んい / さ⁠＼⁠ん⁠み: 3 (old court rank) | [Counters](COUNTERS-LIST.md#c0012) |
 | 三ウォン <sub>さんウォン</sub> | さんウォ＼ン (NHK) | 3: won (currency of North Korea and South Korea) | [Counters](COUNTERS-LIST.md#c0587) |
 | 三円 | さんえん￣ (NHK) / さ⁠＼⁠ん⁠え⁠ん (NHK 2nd) | 3: yen (currency of Japan) | [Counters](COUNTERS-LIST.md#c0548) |
@@ -542,8 +542,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 参加 | さんか￣ (all four) | participation; joining; entry | - |
 | 酸化 | さんか￣ (all four) | oxidation; oxidization | [Nouns](../NOUNS.md#c) |
 | 三回 <sub>さんかい</sub> | さんか＼い (NHK) | three times | [Counters](COUNTERS-LIST.md#c0032) |
-| 三角 <sub>さんかく</sub> | さ＼んかく (all four) | triangle; triangular shape | [Same kana](SAME-SOUND.md#k300) |
-| 参画 | さんかく￣ (all four) | taking part (in planning); participation | [Same kana](SAME-SOUND.md#k300) |
+| 三角 <sub>さんかく</sub> | さ＼んかく (all four) | triangle; triangular shape | [Same kana](SAME-SOUND.md#k306) |
+| 参画 | さんかく￣ (all four) | taking part (in planning); participation | [Same kana](SAME-SOUND.md#k306) |
 | 三角関係 <sub>さんかくかんけい</sub> | さ⁠ん⁠か⁠く⁠か⁠＼⁠ん⁠け⁠い (NHK, 三⁠省⁠堂, 新⁠明⁠解) | love triangle; eternal triangle | [Suffixes](SUFFIXES-LIST-1.md#s0224) |
 | 三角形 <sub>さんかくけい</sub> | さんか＼くけい (NHK, 三⁠省⁠堂, 新⁠明⁠解) / さ⁠ん⁠か⁠く⁠＼⁠け⁠い (NHK 2nd, 新⁠明⁠解 2nd) | triangle | [Counters](../COUNTERS.md#q197) · [Suffixes](SUFFIXES-LIST-1.md#s1056) |
 | 三か月 <sub>さんかげつ</sub> | さんか＼げつ (NHK) | 3: counter for months | [Counters](../COUNTERS.md#a) |
@@ -715,8 +715,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 三歩 <sub>さんぽ</sub> | さ＼んぽ (NHK) / さ⁠＼⁠ん⁠ぼ (NHK also) | 3: counter for steps | [Counters](COUNTERS-LIST.md#c0441) |
 | 散歩 | さんぽ￣ (all four) | walk; stroll | - |
 | サンマ・さんま <sub>also written 秋刀魚</sub> | サンマ￣ (all four) | Pacific saury (Cololabis saira) | - |
-| 三昧 | さんまい￣ (all four) | samadhi (state of intense concentration achieved through meditation) / being immersed in; being absorbed in | [Same kana](SAME-SOUND.md#k232) · [Suffixes](SUFFIXES-LIST-2.md#s0408) |
-| 三枚 | さ＼んまい (all four) / さ⁠ん⁠ま⁠い⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | さ＼んまい: three flat objects (sheets of paper, pieces of cloth, etc.)<br>さんまい￣: cutting a fish into two boneless fillets and a piece with the skeleton | [Counters](COUNTERS-LIST.md#c0450) · [Accent by use](ACCENT-BY-USE-LIST-1.md#u0483) · [Same kana](SAME-SOUND.md#k232) |
+| 三昧 | さんまい￣ (all four) | samadhi (state of intense concentration achieved through meditation) / being immersed in; being absorbed in | [Same kana](SAME-SOUND.md#k236) · [Suffixes](SUFFIXES-LIST-2.md#s0408) |
+| 三枚 | さ＼んまい (all four) / さ⁠ん⁠ま⁠い⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | さ＼んまい: three flat objects (sheets of paper, pieces of cloth, etc.)<br>さんまい￣: cutting a fish into two boneless fillets and a piece with the skeleton | [Counters](COUNTERS-LIST.md#c0450) · [Accent by use](ACCENT-BY-USE-LIST-1.md#u0483) · [Same kana](SAME-SOUND.md#k236) |
 | サンマリノ | サンマ＼リノ (NHK) | San Marino | [Prefixes](PREFIXES-LIST.md#p0936) |
 | 酸味 | さんみ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / さ⁠ん⁠み⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / さ⁠＼⁠ん⁠み (新⁠明⁠解 3rd) | sourness; acidity | [Several are right](DICTIONARIES-DISAGREE.md#d153) |
 | 山脈 | さんみゃく￣ (all four) | mountain range; mountain belt | - |
@@ -833,11 +833,11 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 
 | Word |         Accent         |                     Meaning                     | Page |
 |---|---|---|---|
-| 四 <sub>し; also read よん</sub> | し＼ (all four) | four; 4 | [Counters](../COUNTERS.md#q23) · [Same kana](SAME-SOUND.md#k73) |
-| 市 <sub>し; also read いち</sub> | し＼ (all four) | city | [Same kana](SAME-SOUND.md#k73) |
-| 師 | し＼ (all four) | teacher; master; mentor / religious leader | [Same kana](SAME-SOUND.md#k73) |
-| 死 | し＼ (all four) | death / (an) out | [Same kana](SAME-SOUND.md#k73) |
-| 詩 | し￣ (all four) | poem; poetry; verse / Chinese poem | [Same kana](SAME-SOUND.md#k73) |
+| 四 <sub>し; also read よん</sub> | し＼ (all four) | four; 4 | [Counters](../COUNTERS.md#q23) · [Same kana](SAME-SOUND.md#k74) |
+| 市 <sub>し; also read いち</sub> | し＼ (all four) | city | [Same kana](SAME-SOUND.md#k74) |
+| 師 | し＼ (all four) | teacher; master; mentor / religious leader | [Same kana](SAME-SOUND.md#k74) |
+| 死 | し＼ (all four) | death / (an) out | [Same kana](SAME-SOUND.md#k74) |
+| 詩 | し￣ (all four) | poem; poetry; verse / Chinese poem | [Same kana](SAME-SOUND.md#k74) |
 | シア | 🚩 シア (REVIEW ACCENT) | shea tree (Vitellaria paradoxa) | - |
 | 試合 | しあい￣ (all four) | match; game; bout | [Counters](COUNTERS-LIST.md#c0177) |
 | し合う <sub>しあう</sub> | しあ＼う (NHK) | to do together | [like 飲む](VERB-FORMS.md#m1) |
@@ -890,11 +890,11 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 視界 | しかい￣ (all four) | field of vision; visibility; view | - |
 | 司会者 <sub>しかいしゃ</sub> | しか＼いしゃ (NHK, 新⁠明⁠解) | chairman; moderator; toastmaster | - |
 | 仕返し | しかえし￣ (all four) | payback; tit for tat; retaliation / doing over again; redoing | - |
-| 刺客 | しかく￣ (all four) | assassin / candidate fielded by a political party to oust an incumbent of the same party | [Same kana](SAME-SOUND.md#k116) |
-| 四角 | しかく＼ (all four) | quadrilateral; square | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k116) |
-| 死角 | しかく￣ (all four) | blind spot (e.g. of a driver) / dead angle; dead ground; dead space | [Same kana](SAME-SOUND.md#k116) |
-| 視覚 | しかく￣ (all four) | (sense of) sight; eyesight; vision | [Same kana](SAME-SOUND.md#k116) |
-| 資格 | しかく￣ (all four) | qualifications; requirements / capacity (such as that of a representative) | [Same kana](SAME-SOUND.md#k116) |
+| 刺客 | しかく￣ (all four) | assassin / candidate fielded by a political party to oust an incumbent of the same party | [Same kana](SAME-SOUND.md#k117) |
+| 四角 | しかく＼ (all four) | quadrilateral; square | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k117) |
+| 死角 | しかく￣ (all four) | blind spot (e.g. of a driver) / dead angle; dead ground; dead space | [Same kana](SAME-SOUND.md#k117) |
+| 視覚 | しかく￣ (all four) | (sense of) sight; eyesight; vision | [Same kana](SAME-SOUND.md#k117) |
+| 資格 | しかく￣ (all four) | qualifications; requirements / capacity (such as that of a representative) | [Same kana](SAME-SOUND.md#k117) |
 | 四角い | しかく＼い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠か⁠く⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | square; rectangular | [Forms](ADJECTIVE-FORMS.md#f116) · [Several are right](DICTIONARIES-DISAGREE.md#d205) |
 | 資格がない | 🚩 しかくがない (REVIEW ACCENT)<br><sub>資格 し⁠か⁠く⁠￣ (all four) · ない な⁠＼⁠い (all four)</sub> | unqualified; without qualifications | [Forms of ない](ADJECTIVE-FORMS.md#f20) |
 | 仕掛け | しかけ￣ (all four) | device; contrivance; mechanism / trick; trap; calculated manipulation | [Nouns](../NOUNS.md#b) · [Prefixes](PREFIXES-LIST.md#p0220) |
@@ -1006,8 +1006,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 刺繍 | ししゅう￣ (all four) | embroidery | - |
 | 支出 | ししゅつ￣ (all four) | expenditure; disbursement; expenses | - |
 | 思春期 <sub>ししゅんき</sub> | ししゅ＼んき (all four) | puberty; adolescence | - |
-| 師匠 <sub>ししょう</sub> | し＼しょう (all four) / し⁠し⁠ょ⁠＼⁠う (NHK 2nd) | master; teacher / stable master *(sumo)* | [Honorifics](HONORIFICS-LIST.md#h0365) · [Same kana](SAME-SOUND.md#k147) |
-| 支障 | ししょう￣ (all four) | obstacle; hindrance; impediment | [Same kana](SAME-SOUND.md#k147) |
+| 師匠 <sub>ししょう</sub> | し＼しょう (all four) / し⁠し⁠ょ⁠＼⁠う (NHK 2nd) | master; teacher / stable master *(sumo)* | [Honorifics](HONORIFICS-LIST.md#h0365) · [Same kana](SAME-SOUND.md#k148) |
+| 支障 | ししょう￣ (all four) | obstacle; hindrance; impediment | [Same kana](SAME-SOUND.md#k148) |
 | 試食 | ししょく￣ (all four) | sampling food; tasting; trying | - |
 | 指示 <sub>しじ</sub> | し＼じ (all four) | instructions; directions / indication; denotation; designation | - |
 | 支持 <sub>しじ</sub> | し＼じ (all four) | support; backing; endorsement / propping up; holding up; support | - |
@@ -1033,7 +1033,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 沈み込む <sub>しずみこむ</sub> | しずみこ＼む (NHK, 三⁠省⁠堂) | to sink (into) / to get depressed | [like 飲む](VERB-FORMS.md#m1) |
 | 沈む | しずむ￣ (all four) | to sink; to go under; to submerge / to go down (e.g. sun); to set | [Forms](VERB-FORMS-2.md#f403) |
 | 沈める | しずめる￣ (all four) / し⁠ず⁠め⁠＼⁠る (NHK 2nd) | to sink (e.g. a ship); to submerge / to lower (e.g. one's body into a chair) | [Forms](VERB-FORMS-2.md#f745) |
-| 鎮める・静める | しずめ＼る (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ず⁠め⁠る⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | to quiet (a child, crowd, etc.) / to calm (one's nerves, excitement, etc.) | [like 食べる, 漬ける](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d748) |
+| 鎮める・静める | しずめる￣ (大⁠辞⁠泉, 新⁠明⁠解) / し⁠ず⁠め⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) | to quiet (a child, crowd, etc.) / to calm (one's nerves, excitement, etc.) | [like 漬ける, 食べる](VERB-FORMS.md#m1) · [Several are right](DICTIONARIES-DISAGREE.md#d748) |
 | 姿勢 | しせい￣ (all four) | posture; pose; position / attitude; approach; stance | - |
 | 私生活 <sub>しせいかつ</sub> | しせ＼いかつ (all four) | private life | [Prefixes](PREFIXES-LIST.md#p0221) · [Suffixes](SUFFIXES-LIST-2.md#s0508) |
 | 資生堂 | 🚩 しせいどう (REVIEW ACCENT) | Shiseido (Japanese cosmetics firm) | [Names](../NAMES.md#co) |
@@ -1047,8 +1047,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 思想 | しそう￣ (all four) | thought; idea; ideology | - |
 | 子息 <sub>しそく</sub> | し＼そく (all four) / し⁠そ⁠＼⁠く (NHK 2nd, 新⁠明⁠解 2nd) | (another's) son | [Honorifics](HONORIFICS-LIST.md#h1377) |
 | 子孫 <sub>しそん</sub> | し＼そん (all four) | descendant; progeny; offspring | - |
-| 下 <sub>した; also read もと</sub> | した￣ (all four) / し⁠た⁠＼ (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 by use) | below; down; under / bottom<br>した￣: without a modifier / as a noun<br>した＼: after a modifier / after ～⁠の | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0206) · [Sentence pitch](../SENTENCES.md#words-that-change-when-something-comes-before-them) · [Same kana](SAME-SOUND.md#k56) |
-| 舌 | した＼ (all four) | tongue / tongue-like object; clapper (of a bell) | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k56) |
+| 下 <sub>した; also read もと</sub> | した￣ (all four) / し⁠た⁠＼ (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 by use) | below; down; under / bottom<br>した￣: without a modifier / as a noun<br>した＼: after a modifier / after ～⁠の | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0206) · [Sentence pitch](../SENTENCES.md#words-that-change-when-something-comes-before-them) · [Same kana](SAME-SOUND.md#k57) |
+| 舌 | した＼ (all four) | tongue / tongue-like object; clapper (of a bell) | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k57) |
 | したい | 🚩 したい (REVIEW ACCENT) | want to do | - |
 | 死体 | したい￣ (all four) | dead body; corpse; cadaver | - |
 | 肢体 | したい￣ (all four) / し⁠た⁠＼⁠い (NHK 2nd) | limbs; arms and legs; body | - |
@@ -1086,7 +1086,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | した方がいい | 🚩 したほうがいい (REVIEW ACCENT)<br><sub>する す⁠る⁠￣ (all four) · 方 ほ⁠＼⁠う (all four) · いい い⁠＼⁠い (all four)</sub> | had better do so | [Forms of いい](ADJECTIVE-FORMS.md#f1) |
 | したまえ <sub>also written し給え</sub> | 🚩 したまえ (REVIEW ACCENT) | please do (something) | - |
 | 下町 | したまち￣ (all four) | low-lying part of a city (usu. containing shops, factories, etc.) / Shitamachi (low-lying area of eastern Tokyo near Tokyo Bay, incl. Asakusa, Shitaya, Kanda, Fukugawa, Honjo, Nihonbashi, Kyobashi and surrounds) | [Suffixes](SUFFIXES-LIST-3.md#s2206) |
-| 下回る | したまわ＼る (all four) / し⁠た⁠ま⁠わ⁠る⁠￣ (NHK 2nd) / し⁠た⁠ま⁠＼⁠わ⁠る (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | to fall below (esp. figures: profits, unemployment rate, etc.) | [like 飲む, 盛る](VERB-FORMS.md#m1) / [入る](VERB-FORMS-2.md#f12) |
+| 下回る | したまわ＼る (all four) / し⁠た⁠ま⁠＼⁠わ⁠る (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / し⁠た⁠ま⁠わ⁠る⁠￣ (NHK 2nd) | to fall below (esp. figures: profits, unemployment rate, etc.) | [like 飲む, 盛る](VERB-FORMS.md#m1) / [入る](VERB-FORMS-2.md#f12) |
 | 下見 | したみ￣ (all four) / し⁠た⁠＼⁠み (NHK, 三⁠省⁠堂, 新⁠明⁠解) | したみ￣: preliminary inspection / preparatory read-through (e.g. of lesson notes)<br>した＼み: siding (on a house); clapboard | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0415) |
 | 下向く | したむ＼く (新⁠明⁠解) / し⁠た⁠む⁠く⁠￣ (新⁠明⁠解 2nd) | to point down; to look down / to get worse | [like 飲む, 盛る](VERB-FORMS.md#m1) |
 | 舌を出す | 🚩 したをだす (REVIEW ACCENT)<br><sub>舌 し⁠た⁠＼ (all four) · 出す だ⁠＼⁠す (all four)</sub> | to stick out one's tongue / to ridicule someone (behind their back) | [Forms of 出す](VERB-FORMS-2.md#f20) |
@@ -1137,15 +1137,15 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 失態 | しったい￣ (all four) | blunder; fault; error | - |
 | 知ったことか | 🚩 しったことか (REVIEW ACCENT) | I don't give a damn | - |
 | 知っての通り | 🚩 しってのとおり (REVIEW ACCENT) | as you know; as we know | - |
-| 嫉妬 | しっと￣ (all four) / し⁠っ⁠と⁠＼ (NHK 2nd) / し⁠＼⁠っ⁠と (NHK 3rd, 新⁠明⁠解 2nd) | jealousy; envy | - |
+| 嫉妬 | しっと￣ (all four) / し⁠＼⁠っ⁠と (NHK 3rd, 新⁠明⁠解 2nd) / し⁠っ⁠と⁠＼ (NHK 2nd) | jealousy; envy | - |
 | しっとり | しっと＼り (all four) | damp; moist; (slightly) wet / quiet; calm; peaceful | - |
 | 失敗 | しっぱい￣ (all four) | failure; mistake; blunder | - |
 | 失敗作 | 🚩 しっぱいさく (REVIEW ACCENT)<br><sub>失敗 し⁠っ⁠ぱ⁠い⁠￣ (all four) + ～⁠作 ＼⁠さ⁠く (NHK)</sub> | failure (i.e. an unsuccessful work) | [Suffixes](SUFFIXES-LIST-2.md#s1355) |
 | 執筆 | しっぴつ￣ (all four) | writing; authoring | - |
 | 疾病 | しっぺい￣ (all four) | illness; disease | - |
 | 尻尾 | しっぽ＼ (all four) | tail (of an animal) / tail end; tip | [Nouns](../NOUNS.md#a) |
-| 室 | しつ＼ (all four) | room / wife (of someone of high rank) | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k71) · [Counters](COUNTERS-LIST.md#c0181) |
-| 質 | しつ￣ (all four) | quality; value / nature; inherent quality; character | [Same kana](SAME-SOUND.md#k71) |
+| 室 | しつ＼ (all four) | room / wife (of someone of high rank) | [Nouns](../NOUNS.md#a) · [Same kana](SAME-SOUND.md#k72) · [Counters](COUNTERS-LIST.md#c0181) |
+| 質 | しつ￣ (all four) | quality; value / nature; inherent quality; character | [Same kana](SAME-SOUND.md#k72) |
 | 質感 | しつかん￣ (all four) | feel (of a material); texture | - |
 | 質疑 <sub>しつぎ</sub> | しつ＼ぎ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / し⁠＼⁠つ⁠ぎ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | question / interpellation | [Several are right](DICTIONARIES-DISAGREE.md#d894) |
 | 失業 | しつぎょう￣ (all four) | unemployment / losing one's job; becoming unemployed | - |
@@ -1258,10 +1258,10 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 私服 | しふく￣ (all four) | ordinary clothes (i.e. non-uniform) / plainclothes police officer | - |
 | 至福 | しふく￣ (all four) | beatitude; supreme bliss | - |
 | シフト | シ＼フト (all four) / シ⁠フ⁠ト⁠￣ (大⁠辞⁠泉 2nd) | shift; move / (work) shift; work schedule | - |
-| 支部 <sub>しぶ</sub> | し＼ぶ (all four) | branch; branch office; subdivision | [Same kana](SAME-SOUND.md#k80) |
-| 渋 | しぶ＼ (all four) | astringent persimmon juice used as a dye or to treat wood, paper, etc. | [Same kana](SAME-SOUND.md#k80) |
+| 支部 <sub>しぶ</sub> | し＼ぶ (all four) | branch; branch office; subdivision | [Same kana](SAME-SOUND.md#k81) |
+| 渋 | しぶ＼ (all four) | astringent persimmon juice used as a dye or to treat wood, paper, etc. | [Same kana](SAME-SOUND.md#k81) |
 | 渋い <sub>しぶい</sub> | しぶ＼い (all four) | astringent; bitter; puckery / austere; elegant (and unobtrusive) | [Forms](ADJECTIVE-FORMS.md#f83) |
-| しぶき・飛沫 | しぶき＼ (all four) / し⁠ぶ⁠き⁠￣ (NHK 2nd) / し⁠＼⁠ぶ⁠き (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | spray; splash | - |
+| しぶき・飛沫 | しぶき＼ (all four) / し⁠＼⁠ぶ⁠き (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / し⁠ぶ⁠き⁠￣ (NHK 2nd) | spray; splash | - |
 | 渋々 | し＼ぶしぶ (all four) / し⁠ぶ⁠し⁠ぶ⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | reluctantly; unwillingly | - |
 | 私物 | しぶつ￣ (all four) | private property; personal belongings | - |
 | しぶとい | しぶと＼い (all four) | tenacious; tough; enduring | [like うまい](ADJECTIVE-FORMS.md#m1) |
@@ -1269,7 +1269,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 渋谷駅 | 🚩 しぶやえき (REVIEW ACCENT)<br><sub>渋谷 し⁠ぶ⁠や⁠￣ (NHK) + ～⁠駅 ＼⁠え⁠き (NHK in place names, 大⁠辞⁠泉, NotOrange)</sub> | train station | [Suffixes](SUFFIXES-LIST-1.md#s0023) |
 | 渋る <sub>しぶる</sub> | しぶ＼る (all four) | to be reluctant (to do) / to falter; to slacken; to slow down | [like 飲む](VERB-FORMS.md#m1) |
 | 紙幣 <sub>しへい</sub> | し＼へい (all four) | paper money; note; bill | - |
-| 司法 | し＼ほう (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ほ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | administration of justice; judicature | [Several are right](DICTIONARIES-DISAGREE.md#d880) |
+| 司法 | しほう￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠＼⁠ほ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) | administration of justice; judicature | [Several are right](DICTIONARIES-DISAGREE.md#d880) |
 | 四方 <sub>しほう</sub> | しほ＼う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / し⁠＼⁠ほ⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | the four cardinal directions / surroundings | [Several are right](DICTIONARIES-DISAGREE.md#d568) |
 | 四方八方 <sub>しほうはっぽう</sub> | しほ＼う は⁠っ⁠ぽ⁠＼⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / し⁠ほ⁠＼⁠う⁠は⁠っ⁠ぽ⁠う (大⁠辞⁠泉) / し⁠＼⁠ほ⁠う は⁠っ⁠ぽ⁠＼⁠う (NHK 2nd) | all directions; every direction | [Several are right](DICTIONARIES-DISAGREE.md#d825) |
 | 資本 | しほん￣ (all four) / し⁠＼⁠ほ⁠ん (NHK 2nd) | funds; capital | - |
@@ -1289,7 +1289,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | しまう・終う・仕舞う | しまう￣ (all four) | to put away; to put back; to keep / to do completely; to finish | [Forms](VERB-FORMS-2.md#f341) |
 | シマウマ <sub>also written 縞馬</sub> | シマウマ￣ (all four) | zebra | [Suffixes](SUFFIXES-LIST-1.md#s2488) |
 | 島崎 <sub>しまざき</sub> | しま＼ざき (UniDic) | family name | [Names](../NAMES.md#f) |
-| 島田 | しまだ＼ (NHK, 三⁠省⁠堂)<br>しまだ￣ (UniDic, NHK, 大⁠辞⁠泉, 新⁠明⁠解) | しまだ＼: pompadour-like hair style, popular for unmarried women in the Edo period<br>しまだ￣: family name / place name | [Nouns](../NOUNS.md#l) · [Names](../NAMES.md#f) · [Several are right](DICTIONARIES-DISAGREE.md#d438) |
+| 島田 | しまだ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ま⁠だ⁠＼ (NHK, 三⁠省⁠堂) | しまだ￣ / し⁠ま⁠だ⁠＼: pompadour-like hair style, popular for unmarried women in the Edo period<br>しまだ￣: family name / place name | [Nouns](../NOUNS.md#l) · [Names](../NAMES.md#f) · [Several are right](DICTIONARIES-DISAGREE.md#d438) |
 | 嶋田 | しまだ￣ (UniDic) | family name | [Names](../NAMES.md#f) |
 | しまった | しま＼った (NHK, 三⁠省⁠堂, 新⁠明⁠解) | darn it!; darn!; oops! | [Other words](../OTHER-WORDS.md#q73) |
 | 始末 <sub>しまつ</sub> | し＼まつ (all four) | management; dealing with; settlement / course of events; circumstances | - |
@@ -1311,9 +1311,9 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 志村 <sub>しむら</sub> | し＼むら (UniDic) | family name | [Names](../NAMES.md#f) |
 | 締め | しめ＼ (all four) | conclusion (e.g. of a gathering); end / final meal after a drinking party | [Nouns](../NOUNS.md#a) |
 | 締め上げる | しめあげ＼る (all four) / し⁠め⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | to firmly tighten (e.g. around neck, throat) / to strongly press (someone) | [like 食べる, 漬ける](VERB-FORMS.md#m1) |
-| 使命 <sub>しめい</sub> | し＼めい (all four) | mission; errand / task; duty; obligation | [Same kana](SAME-SOUND.md#k203) |
-| 指名 | しめい￣ (all four) | naming; nominating; designating / calling on; asking for; requesting | [Same kana](SAME-SOUND.md#k203) |
-| 氏名 <sub>しめい</sub> | し＼めい (all four) | (full) name; identity | [Suffixes](SUFFIXES-LIST-3.md#s0054) · [Same kana](SAME-SOUND.md#k203) |
+| 使命 <sub>しめい</sub> | し＼めい (all four) | mission; errand / task; duty; obligation | [Same kana](SAME-SOUND.md#k206) |
+| 指名 | しめい￣ (all four) | naming; nominating; designating / calling on; asking for; requesting | [Same kana](SAME-SOUND.md#k206) |
+| 氏名 <sub>しめい</sub> | し＼めい (all four) | (full) name; identity | [Suffixes](SUFFIXES-LIST-3.md#s0054) · [Same kana](SAME-SOUND.md#k206) |
 | 使命感 <sub>しめいかん</sub> | しめ＼いかん (三⁠省⁠堂) | sense of duty; sense of purpose | - |
 | 指名手配 <sub>しめいてはい</sub> | しめいて＼はい (NHK, 三⁠省⁠堂, 新⁠明⁠解) | putting (a named suspect) on the wanted list | - |
 | 締め切り | しめきり￣ (all four) | deadline; closing; cut-off / closing (a door, window, etc.) | - |
@@ -1488,8 +1488,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 姑 | しゅうとめ￣ (all four) | mother-in-law | - |
 | 収入 | しゅうにゅう￣ (all four) | income; earnings; revenue | - |
 | 就任 | しゅうにん￣ (all four) | assumption (of office) | - |
-| 周年 | しゅうねん￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | whole year; entire year / n-th year anniversary | [Same kana](SAME-SOUND.md#k205) · [Counters](COUNTERS-LIST.md#c0193) |
-| 執念 <sub>しゅうねん</sub> | しゅ＼うねん (all four) | tenacity; persistence; obsession | [Same kana](SAME-SOUND.md#k205) |
+| 周年 | しゅうねん￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | whole year; entire year / n-th year anniversary | [Same kana](SAME-SOUND.md#k208) · [Counters](COUNTERS-LIST.md#c0193) |
+| 執念 <sub>しゅうねん</sub> | しゅ＼うねん (all four) | tenacity; persistence; obsession | [Same kana](SAME-SOUND.md#k208) |
 | 収納 | しゅうのう￣ (all four) | storage; putting away / receipt (of funds, payment, etc.) | [Nouns](../NOUNS.md#i) |
 | 終盤 | しゅうばん￣ (all four) | endgame; final stage | - |
 | 修復 | しゅうふく￣ (all four) | restoration; repair; mending | - |
@@ -1499,7 +1499,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 集約 | しゅうやく￣ (all four) / し⁠ゅ⁠＼⁠う⁠や⁠く (NHK 2nd, 新⁠明⁠解 2nd) | putting together (e.g. opinions) | - |
 | 収容 | しゅうよう￣ (all four) | accommodation; taking in; receiving / imprisonment; detention; internment | - |
 | 襲来 | しゅうらい￣ (all four) | invasion; raid; attack | - |
-| 集落 | しゅ＼うらく (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ゅ⁠う⁠ら⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | settlement; village; community / (bacterial) colony | [Several are right](DICTIONARIES-DISAGREE.md#d323) |
+| 集落 | しゅうらく￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ゅ⁠＼⁠う⁠ら⁠く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | settlement; village; community / (bacterial) colony | [Several are right](DICTIONARIES-DISAGREE.md#d323) |
 | 修理 <sub>しゅうり</sub> | しゅ＼うり (all four) | repair; mending; fixing | - |
 | 修了 | しゅうりょう￣ (all four) | completion (of a course) | - |
 | 終了 | しゅうりょう￣ (all four) | end; close; conclusion | - |
@@ -1604,7 +1604,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 種類 <sub>しゅるい</sub> | しゅ＼るい (all four) | variety; kind; type / counter for kinds, species, etc. | [Counters](COUNTERS-LIST.md#c0197) |
 | シュワシュワ | シュ＼ワシュワ (三⁠省⁠堂) | bubbliness (of a carbonated drink) | - |
 | 手腕 | しゅ＼わん (all four) / し⁠ゅ⁠わ⁠ん⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | ability; capability; skill | - |
-| 旬 | しゅん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / し⁠ゅ⁠＼⁠ん (大⁠辞⁠泉, 新⁠明⁠解) | season (for fruit, seafood, etc.) / in vogue; popular; hot | [Several are right](DICTIONARIES-DISAGREE.md#d52) |
+| 旬 | しゅ＼ん (大⁠辞⁠泉, 新⁠明⁠解) / し⁠ゅ⁠ん⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) | season (for fruit, seafood, etc.) / in vogue; popular; hot | [Several are right](DICTIONARIES-DISAGREE.md#d52) |
 | 春夏 | 🚩 しゅんか (REVIEW ACCENT) | spring and summer | - |
 | 春夏秋冬 <sub>しゅんかしゅうとう</sub> | しゅ＼んか し⁠ゅ⁠う⁠と⁠う⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ゅ⁠＼⁠ん⁠か⁠し⁠ゅ⁠う⁠と⁠う (三⁠省⁠堂) | spring, summer, autumn (fall) and winter | [Several are right](DICTIONARIES-DISAGREE.md#d345) |
 | 瞬間 | しゅんかん￣ (all four) | moment; instant; second / just then; right at that moment | - |
@@ -1639,16 +1639,16 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 昇格 | しょうかく￣ (all four) | promotion; raising of status | - |
 | 召喚 | しょうかん￣ (all four) | summoning (a spirit, demon, etc.) / summons; subpoena; citation | - |
 | 生姜・しょうが | しょうが￣ (all four) | ginger (Zingiber officinale) | - |
-| 生涯 <sub>しょうがい</sub> | しょ＼うがい (all four) | life; lifetime; career / for life; all one's life | [Same kana](SAME-SOUND.md#k135) |
-| 障害 | しょうがい￣ (all four) | obstacle; impediment; hindrance / disability; handicap; impairment | [Same kana](SAME-SOUND.md#k135) |
+| 生涯 <sub>しょうがい</sub> | しょ＼うがい (all four) | life; lifetime; career / for life; all one's life | [Same kana](SAME-SOUND.md#k136) |
+| 障害 | しょうがい￣ (all four) | obstacle; impediment; hindrance / disability; handicap; impairment | [Same kana](SAME-SOUND.md#k136) |
 | 障害物 <sub>しょうがいぶつ</sub> | し⁠ょ⁠う⁠が⁠＼⁠い⁠ぶ⁠つ (NHK) | obstacle; hurdle | [Suffixes](SUFFIXES-LIST-3.md#s2112) |
 | 小学 | しょうがく￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | elementary school; primary school / traditional Chinese philology | - |
 | 小学生 <sub>しょうがくせい</sub> | し⁠ょ⁠う⁠が⁠＼⁠く⁠せ⁠い (NHK, 三⁠省⁠堂, 新⁠明⁠解) / し⁠ょ⁠う⁠が⁠く⁠＼⁠せ⁠い (大⁠辞⁠泉) | elementary school student | [Suffixes](SUFFIXES-LIST-2.md#s0070) · [Several are right](DICTIONARIES-DISAGREE.md#d21) |
 | 小学校 <sub>しょうがっこう</sub> | し⁠ょ⁠う⁠が⁠＼⁠っ⁠こ⁠う (all four) | primary school; elementary school | [Nouns](../NOUNS.md#g) · [Prefixes](PREFIXES-LIST.md#p0239) · [Suffixes](SUFFIXES-LIST-1.md#s0249) |
 | 正月 | しょうがつ＼ (all four) / し⁠ょ⁠う⁠が⁠つ⁠￣ (NHK 2nd, 新⁠明⁠解 as an adverb) | しょうがつ＼: New Year (esp. first three days) / first month of the year; January<br>しょうがつ￣: first month of the year; January | [Nouns](../NOUNS.md#a) · [Honorifics](HONORIFICS-LIST.md#h0388) · [Accent by use](ACCENT-BY-USE-LIST-1.md#u0054) |
 | しょうがない | しょうがな＼い (NHK, 三⁠省⁠堂, 新⁠明⁠解) | there's no (other) way / cannot be helped; unavoidable | [like もったいない](ADJECTIVE-FORMS.md#f42) |
-| 勝機 <sub>しょうき</sub> | しょ＼うき (all four) | chance to win; opportunity to win | [Same kana](SAME-SOUND.md#k245) |
-| 正気 | しょうき￣ (all four) / し⁠ょ⁠＼⁠う⁠き (NHK 2nd, 新⁠明⁠解 2nd) | sanity; consciousness; soberness | [Same kana](SAME-SOUND.md#k245) |
+| 勝機 <sub>しょうき</sub> | しょ＼うき (all four) | chance to win; opportunity to win | [Same kana](SAME-SOUND.md#k249) |
+| 正気 | しょうき￣ (all four) / し⁠ょ⁠＼⁠う⁠き (NHK 2nd, 新⁠明⁠解 2nd) | sanity; consciousness; soberness | [Same kana](SAME-SOUND.md#k249) |
 | 小規模 <sub>しょうきぼ</sub> | しょうき＼ぼ (all four) | small scale | [Prefixes](PREFIXES-LIST.md#p0239) |
 | 消去 <sub>しょうきょ</sub> | しょ＼うきょ (all four) | erasure; deletion; elimination / elimination (of variables) | - |
 | 消極的 | し⁠ょ⁠う⁠き⁠ょ⁠く⁠て⁠き⁠￣ (all four) | negative; passive; half-hearted | - |
@@ -1657,7 +1657,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 将棋 | しょうぎ￣ (all four) | shogi; Japanese chess | - |
 | 商業 <sub>しょうぎょう</sub> | しょ＼うぎょう (all four) | commerce; trade; business | - |
 | 将軍 | しょうぐん￣ (all four) | general | - |
-| 証券 | しょ＼うけん (NHK, 三⁠省⁠堂) / し⁠ょ⁠う⁠け⁠ん⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | bond; bill; certificate | [Several are right](DICTIONARIES-DISAGREE.md#d895) |
+| 証券 | しょうけん￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ょ⁠＼⁠う⁠け⁠ん (NHK, 三⁠省⁠堂) | bond; bill; certificate | [Several are right](DICTIONARIES-DISAGREE.md#d895) |
 | 衝撃 | しょうげき￣ (all four) | impact; shock; impulse / (psychological) shock | - |
 | 衝撃的 | し⁠ょ⁠う⁠げ⁠き⁠て⁠き⁠￣ (三⁠省⁠堂) | devastating; gut-wrenching; shocking | - |
 | 衝撃波 <sub>しょうげきは</sub> | しょうげ＼きは (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ょ⁠う⁠げ⁠き⁠＼⁠は (NHK 2nd, 新⁠明⁠解) | shock wave | [Suffixes](SUFFIXES-LIST-3.md#s1965) · [Several are right](DICTIONARIES-DISAGREE.md#d827) |
@@ -1675,7 +1675,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 消臭 | しょうしゅう￣ (all four) | deodorization | - |
 | 少々 <sub>しょうしょう</sub> | しょ＼うしょう (all four) | a little; a bit; a small amount / a little while; a short time; a moment | [Nouns](../NOUNS.md#j) |
 | 昇進 | しょうしん￣ (all four) | promotion; advancement; rising in rank | - |
-| 正真正銘 | しょうしん￣ し⁠ょ⁠う⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) / し⁠ょ⁠う⁠し⁠ん⁠し⁠ょ⁠う⁠め⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | genuine; authentic; true | - |
+| 正真正銘 | し⁠ょ⁠う⁠し⁠ん⁠し⁠ょ⁠う⁠め⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / し⁠ょ⁠う⁠し⁠ん⁠￣ し⁠ょ⁠う⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) | genuine; authentic; true | - |
 | 庄司 <sub>しょうじ</sub> | しょ＼うじ (UniDic) | family name | [Names](../NAMES.md#f) |
 | 障子 | しょうじ￣ (all four) | shoji (paper sliding door) | - |
 | 正直 | しょうじ＼き (all four) / し⁠ょ⁠う⁠じ⁠き⁠＼ (NHK 2nd) | honest; frank; candid / honestly; frankly | - |
@@ -1706,9 +1706,9 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 承知の上 | 🚩 しょうちのうえ (REVIEW ACCENT)<br><sub>承知 し⁠ょ⁠う⁠ち⁠￣ (all four) · 上 う⁠え⁠＼ (all four)</sub> | (being) fully aware; knowing full well | - |
 | 焼酎 <sub>しょうちゅう</sub> | しょうちゅ＼う (all four) | shōchū; Japanese spirit distilled from sweet potatoes, rice, etc. | - |
 | 象徴 | しょうちょう￣ (all four) | symbol (of something abstract); emblem | - |
-| 商店 <sub>しょうてん</sub> | しょ＼うてん (all four) | shop; store; firm | [Same kana](SAME-SOUND.md#k190) |
-| 昇天 | しょうてん￣ (all four) | ascension (into heaven); the Ascension / death | [Same kana](SAME-SOUND.md#k190) |
-| 焦点 <sub>しょうてん</sub> | しょ＼うてん (all four) | focus; focal point / focus (of attention, a discussion, etc.) | [Same kana](SAME-SOUND.md#k190) |
+| 商店 <sub>しょうてん</sub> | しょ＼うてん (all four) | shop; store; firm | [Same kana](SAME-SOUND.md#k193) |
+| 昇天 | しょうてん￣ (all four) | ascension (into heaven); the Ascension / death | [Same kana](SAME-SOUND.md#k193) |
+| 焦点 <sub>しょうてん</sub> | しょ＼うてん (all four) | focus; focal point / focus (of attention, a discussion, etc.) | [Same kana](SAME-SOUND.md#k193) |
 | 商店街 <sub>しょうてんがい</sub> | し⁠ょ⁠う⁠て⁠＼⁠ん⁠が⁠い (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | shopping district; shopping street | [Suffixes](SUFFIXES-LIST-1.md#s0022) |
 | 消灯 | しょうとう￣ (all four) | putting out the lights | - |
 | 衝突 | しょうとつ￣ (all four) | collision; crash; impact / clash; skirmish; conflict | - |
@@ -1720,9 +1720,9 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 性に合う | 🚩 しょうにあう (REVIEW ACCENT) | to be congenial; to agree with one | - |
 | 小児科 | しょうにか￣ (all four) | pediatrics | - |
 | 鍾乳洞 | し⁠ょ⁠う⁠に⁠ゅ⁠＼⁠う⁠ど⁠う (all four) / し⁠ょ⁠う⁠に⁠ゅ⁠う⁠ど⁠う⁠￣ (NHK 2nd) | limestone cave; limestone cavern | [Suffixes](SUFFIXES-LIST-2.md#s1885) |
-| 商人 <sub>しょうにん</sub> | しょ＼うにん (all four) | merchant; trader; tradesman | [Same kana](SAME-SOUND.md#k261) |
-| 承認 | しょうにん￣ (all four) | recognition; acknowledgement | [Same kana](SAME-SOUND.md#k261) |
-| 証人 | しょうにん￣ (all four) | witness | [Same kana](SAME-SOUND.md#k261) |
+| 商人 <sub>しょうにん</sub> | しょ＼うにん (all four) | merchant; trader; tradesman | [Same kana](SAME-SOUND.md#k266) |
+| 承認 | しょうにん￣ (all four) | recognition; acknowledgement | [Same kana](SAME-SOUND.md#k266) |
+| 証人 | しょうにん￣ (all four) | witness | [Same kana](SAME-SOUND.md#k266) |
 | 性根 | しょうね＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ょ⁠う⁠ね⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) / し⁠ょ⁠＼⁠う⁠ね (NHK 2nd, 大⁠辞⁠泉 2nd) | nature; character; disposition | [Several are right](DICTIONARIES-DISAGREE.md#d692) |
 | 少年 | しょうねん￣ (all four) | boy / juvenile; child | - |
 | 正念場 | しょうねんば￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | critical moment; do-or-die situation / pivotal scene revealing the protagonist's true nature (in kabuki, jōruri, etc.) | - |
@@ -1733,8 +1733,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 消費者 <sub>しょうひしゃ</sub> | しょうひ＼しゃ (all four) | consumer (of a product, service, etc.) / consumer (in a food chain) | - |
 | 消費税 <sub>しょうひぜい</sub> | しょうひ＼ぜい (all four) | consumption tax (incl. sales tax, VAT, excise duty, etc.) | [Suffixes](SUFFIXES-LIST-2.md#s1617) |
 | 商標 | しょうひょう￣ (all four) | trademark | - |
-| 商品 <sub>しょうひん</sub> | しょ＼うひん (all four) | commodity; article of commerce; goods | [Same kana](SAME-SOUND.md#k199) |
-| 賞品 | しょうひん￣ (all four) | prize; trophy | [Same kana](SAME-SOUND.md#k199) |
+| 商品 <sub>しょうひん</sub> | しょ＼うひん (all four) | commodity; article of commerce; goods | [Same kana](SAME-SOUND.md#k202) |
+| 賞品 | しょうひん￣ (all four) | prize; trophy | [Same kana](SAME-SOUND.md#k202) |
 | 商品名 <sub>しょうひんめい</sub> | し⁠ょ⁠う⁠ひ⁠＼⁠ん⁠め⁠い (NHK) | brand name; trade name; product name | [Suffixes](SUFFIXES-LIST-3.md#s0054) |
 | 勝負 <sub>しょうぶ</sub> | しょ＼うぶ (all four) | match; contest; game / victory or defeat | [Nouns](../NOUNS.md#e) |
 | 菖蒲 | しょ＼うぶ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / し⁠ょ⁠う⁠ぶ⁠￣ (NHK 2nd, 大⁠辞⁠泉) | sweet flag (Acorus calamus); calamus / Japanese iris (Iris ensata var. ensata) | [Several are right](DICTIONARIES-DISAGREE.md#d872) |
@@ -1784,7 +1784,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 贖罪 | しょくざい￣ (all four) | atonement / the Atonement (of Jesus Christ) | - |
 | 食材 | しょくざい￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | foodstuff; ingredient | - |
 | 職種 | しょくしゅ￣ (all four) / し⁠ょ⁠＼⁠く⁠し⁠ゅ (新⁠明⁠解 2nd) | type of occupation | - |
-| 触手 | しょ＼くしゅ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ょ⁠く⁠し⁠ゅ⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | feeler; tentacle; antenna / touching (with one's hand); feeling | [Several are right](DICTIONARIES-DISAGREE.md#d733) |
+| 触手 | しょくしゅ￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ょ⁠＼⁠く⁠し⁠ゅ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | feeler; tentacle; antenna / touching (with one's hand); feeling | [Several are right](DICTIONARIES-DISAGREE.md#d733) |
 | 食事 | しょくじ￣ (all four) | meal (e.g. lunch, dinner) / diet | - |
 | 食事をとる | 🚩 しょくじをとる (REVIEW ACCENT)<br><sub>食事 し⁠ょ⁠く⁠じ⁠￣ (all four) · 取る と⁠＼⁠る (all four)</sub> | to have a meal; to take a meal | [Forms of 取る](VERB-FORMS-2.md#f34) |
 | 食する <sub>しょくする</sub> | しょくす＼る (all four) | to eat / to become eclipsed (of an astronomical object) | - |
@@ -1913,7 +1913,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 知り得る | 🚩 しりえる (REVIEW ACCENT) | to acquire knowledge | - |
 | 尻軽女 <sub>しりがるおんな</sub> | し⁠り⁠が⁠る⁠お⁠＼⁠ん⁠な (新⁠明⁠解) | promiscuous woman; wanton girl | [Suffixes](SUFFIXES-LIST-1.md#s2401) |
 | シリコン | シ＼リコン (all four) | silicon (Si) / silicone (synthetic polymer) | - |
-| 尻込み | しりご＼み (all four) / し⁠り⁠ご⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) / し⁠り⁠ご⁠み⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) | hesitation; wavering; faltering | - |
+| 尻込み | しりご＼み (all four) / し⁠り⁠ご⁠み⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / し⁠り⁠ご⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | hesitation; wavering; faltering | - |
 | 退く <sub>しりぞく</sub> | しりぞ＼く (all four) | to step back; to move back; to retreat / to withdraw (from the presence of a superior) | [like 飲む](VERB-FORMS.md#m1) |
 | 退ける <sub>しりぞける</sub> | しりぞけ＼る (all four) | to refuse; to reject; to turn down / to repel; to repulse; to drive away | [like 食べる](VERB-FORMS.md#m1) |
 | 私立 <sub>しりつ</sub> | し＼りつ (all four)<br>people also say わ⁠た⁠く⁠し⁠＼⁠り⁠つ (all four) | private (establishment) | - |
@@ -1925,8 +1925,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 資料館 <sub>しりょうかん</sub> | しりょ＼うかん (新⁠明⁠解) | museum; reference library; archive | - |
 | 視力 | し＼りょく (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠り⁠ょ⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | eyesight; vision; visual acuity | [Several are right](DICTIONARIES-DISAGREE.md#d232) |
 | シリーズ | シ＼リーズ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / シ⁠リ⁠＼⁠ー⁠ズ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | series | [Several are right](DICTIONARIES-DISAGREE.md#d24) |
-| 汁 <sub>しる</sub> | し＼る (all four) | juice; sap / soup; broth | [Same kana](SAME-SOUND.md#k48) |
-| 知る | しる￣ (all four) | to know; to be aware (of) / to sense; to feel; to notice | [Forms](VERB-FORMS-2.md#f26) · [Same kana](SAME-SOUND.md#k48) |
+| 汁 <sub>しる</sub> | し＼る (all four) | juice; sap / soup; broth | [Same kana](SAME-SOUND.md#k49) |
+| 知る | しる￣ (all four) | to know; to be aware (of) / to sense; to feel; to notice | [Forms](VERB-FORMS-2.md#f26) · [Same kana](SAME-SOUND.md#k49) |
 | シルエット | シ＼ルエット (all four) / シ⁠ル⁠エ⁠＼⁠ッ⁠ト (NHK 2nd) | silhouette | - |
 | 知るか | 🚩 しるか (REVIEW ACCENT)<br><sub>知る し⁠る⁠￣ (all four)</sub> | I don't care; how should I know? | [Nouns](../NOUNS.md#k) |
 | 知る限り | 🚩 しるかぎり (REVIEW ACCENT)<br><sub>知る し⁠る⁠￣ (all four) · 限り か⁠＼⁠ぎ⁠り (all four)</sub> | as far as I know | - |
@@ -1942,8 +1942,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 知れる | しれる￣ (all four) | to become known; to come to light / to be known; to be understood | [Forms](VERB-FORMS-2.md#f440) |
 | 知れ渡る <sub>しれわたる</sub> | しれわた＼る (all four) | to become widely known | [like 飲む](VERB-FORMS.md#m1) · [Verbs](../VERBS.md#s2369) |
 | 試練 <sub>しれん</sub> | し＼れん (all four) | test; trial; ordeal | - |
-| 城 | しろ￣ (all four) | castle | [Same kana](SAME-SOUND.md#k35) |
-| 白 <sub>しろ</sub> | し＼ろ (all four) | white / innocence; innocent person | [Nouns](../NOUNS.md#b) · [Same kana](SAME-SOUND.md#k35) |
+| 城 | しろ￣ (all four) | castle | [Same kana](SAME-SOUND.md#k36) |
+| 白 <sub>しろ</sub> | し＼ろ (all four) | white / innocence; innocent person | [Nouns](../NOUNS.md#b) · [Same kana](SAME-SOUND.md#k36) |
 | シロアリ <sub>also written 白蟻</sub> | シロアリ￣ (all four) | termite; white ant | - |
 | 白い <sub>しろい</sub> | しろ＼い (all four) | white / blank (e.g. paper); uncolored; unmarked | [Forms](ADJECTIVE-FORMS.md#f47) |
 | 素人 <sub>しろうと</sub> | し＼ろうと (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ろ⁠＼⁠う⁠と (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | amateur; layman; ordinary person / respectable woman (i.e. not a prostitute, hostess, geisha) | [Several are right](DICTIONARIES-DISAGREE.md#d53) |
@@ -2033,7 +2033,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 新種 | しんしゅ￣ (all four) | new species; new variety | - |
 | 信州 <sub>しんしゅう</sub> | し＼んしゅう (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | Shinshū (alt. name of former Shinano province) / place name | [Names](../NAMES.md#a) |
 | 進出 | しんしゅつ￣ (all four) | advance (into a new market, industry, etc.) / advance (to the next round of a competition) | - |
-| 神出鬼没 | しんしゅつ￣ き⁠ぼ⁠つ⁠￣ (NHK, 新⁠明⁠解) / し⁠ん⁠し⁠ゅ⁠つ⁠き⁠ぼ⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / し⁠＼⁠ん⁠し⁠ゅ⁠つ き⁠ぼ⁠つ⁠￣ (NHK 2nd) | appearing in unexpected places and at unexpected moments | - |
+| 神出鬼没 | し⁠ん⁠し⁠ゅ⁠つ⁠き⁠ぼ⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / し⁠ん⁠し⁠ゅ⁠つ⁠￣ き⁠ぼ⁠つ⁠￣ (NHK, 新⁠明⁠解) / し⁠＼⁠ん⁠し⁠ゅ⁠つ き⁠ぼ⁠つ⁠￣ (NHK 2nd) | appearing in unexpected places and at unexpected moments | - |
 | 新商品 | 🚩 しんしょうひん (REVIEW ACCENT) | new product | - |
 | 侵食 | しんしょく￣ (all four) | encroachment; invasion / erosion; corrosion | - |
 | 心身 <sub>しんしん</sub> | し＼んしん (all four) | mind and body | [Nouns](../NOUNS.md#e) |
@@ -2057,8 +2057,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 新生活 <sub>しんせいかつ</sub> | しんせ＼いかつ (NHK) | new life; fresh start; new routine | - |
 | 新世界 <sub>しんせかい</sub> | しんせ＼かい (all four) | New World (esp. the Americas, but also Australasia) / new world | [Prefixes](PREFIXES-LIST.md#p0245) |
 | 親戚 | しんせき￣ (all four) | relative; relation; kin | - |
-| 新設 | しんせつ￣ (all four) | establishing; founding; setting up | [Same kana](SAME-SOUND.md#k294) |
-| 親切 <sub>しんせつ</sub> | し＼んせつ (all four) | kind; gentle; considerate | [Same kana](SAME-SOUND.md#k294) |
+| 新設 | しんせつ￣ (all four) | establishing; founding; setting up | [Same kana](SAME-SOUND.md#k300) |
+| 親切 <sub>しんせつ</sub> | し＼んせつ (all four) | kind; gentle; considerate | [Same kana](SAME-SOUND.md#k300) |
 | 新鮮 | しんせん￣ (all four) | fresh; new | - |
 | 真相 | しんそう￣ (all four) | truth; real situation | - |
 | 心底 | し＼んそこ (all four) / し⁠ん⁠そ⁠こ⁠￣ (NHK 2nd) | bottom of one's heart / from the bottom of one's heart | - |
@@ -2086,8 +2086,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | シンデレラ | シンデ＼レラ (all four) | Cinderella | - |
 | 神殿 | しんでん￣ (all four) | temple; shrine; sanctuary | - |
 | シンと・しんと | シンと￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | silent (as the grave); deadly silent | - |
-| 浸透 | しんとう￣ (all four) | permeation (of thought, ideology, culture, etc.) / permeation (of a liquid, etc.); soaking | [Same kana](SAME-SOUND.md#k301) |
-| 神道 <sub>しんとう</sub> | し＼んとう (all four) | Shinto; Shintoism | [Same kana](SAME-SOUND.md#k301) |
+| 浸透 | しんとう￣ (all four) | permeation (of thought, ideology, culture, etc.) / permeation (of a liquid, etc.); soaking | [Same kana](SAME-SOUND.md#k307) |
+| 神道 <sub>しんとう</sub> | し＼んとう (all four) | Shinto; Shintoism | [Same kana](SAME-SOUND.md#k307) |
 | 震度 <sub>しんど</sub> | し＼んど (all four) | seismic intensity | - |
 | しんどい | しんど＼い (all four) | tired; frazzled *(Kansai-ben)* / tiresome; tiring; draining *(Kansai-ben)* | - |
 | 振動 | しんどう￣ (all four) | oscillation; vibration | - |
@@ -2173,8 +2173,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 
 | Word |         Accent         |                     Meaning                     | Page |
 |---|---|---|---|
-| 字 | じ＼ (all four) | character (esp. kanji); letter / handwriting; penmanship | [Same kana](SAME-SOUND.md#k86) · [Counters](COUNTERS-LIST.md#c0210) |
-| 痔 | じ￣ (all four) | hemorrhoids; piles | [Same kana](SAME-SOUND.md#k86) |
+| 字 | じ＼ (all four) | character (esp. kanji); letter / handwriting; penmanship | [Same kana](SAME-SOUND.md#k87) · [Counters](COUNTERS-LIST.md#c0210) |
+| 痔 | じ￣ (all four) | hemorrhoids; piles | [Same kana](SAME-SOUND.md#k87) |
 | 慈愛 | じあい￣ (all four) / じ⁠＼⁠あ⁠い (NHK 2nd) | affection (esp. parental); love | - |
 | 事案 | じあん￣ (三⁠省⁠堂, 新⁠明⁠解) | concern | - |
 | じいさん・爺さん | じ＼いさん (NHK, 三⁠省⁠堂) | grandfather / male senior-citizen | [Honorifics](HONORIFICS-LIST.md#q47) |
@@ -2219,8 +2219,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 時間を無駄にする | 🚩 じかんをむだにする (REVIEW ACCENT)<br><sub>時間 じ⁠か⁠ん⁠￣ (all four) · 無駄 む⁠だ⁠￣ (all four) · する す⁠る⁠￣ (all four)</sub> | to waste time | [Forms of する](VERB-FORMS-2.md#f1) |
 | 自我 <sub>じが</sub> | じ＼が (all four) | ego / self | - |
 | じき・直 | じき￣ (all four) | soon; in a moment; before long / nearby; close | - |
-| 時期 <sub>じき</sub> | じ＼き (all four) | time; season; period | [Same kana](SAME-SOUND.md#k105) |
-| 次期 <sub>じき</sub> | じ＼き (all four) | next term; next period / next version; next release | [Same kana](SAME-SOUND.md#k105) |
+| 時期 <sub>じき</sub> | じ＼き (all four) | time; season; period | [Same kana](SAME-SOUND.md#k106) |
+| 次期 <sub>じき</sub> | じ＼き (all four) | next term; next period / next version; next release | [Same kana](SAME-SOUND.md#k106) |
 | 直々 | じきじき￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / じ⁠き⁠＼⁠じ⁠き (大⁠辞⁠泉) | in person; personally; directly | [Several are right](DICTIONARIES-DISAGREE.md#d493) |
 | 直筆 | じきひつ￣ (all four) | one's own handwriting; autograph | - |
 | 時給 | じきゅう￣ (all four) | hourly pay; hourly wage | - |
@@ -2234,8 +2234,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 事故 <sub>じこ</sub> | じ＼こ (all four) | accident; incident; trouble / circumstances; reasons | - |
 | 自己 <sub>じこ</sub> | じ＼こ (all four) | self; oneself | - |
 | 事項 | じ＼こう (NHK, 三⁠省⁠堂, 新⁠明⁠解) / じ⁠こ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | matter; item; facts | [Several are right](DICTIONARIES-DISAGREE.md#d584) |
-| 時刻 <sub>じこく</sub> | じ＼こく (all four) | time; (the) hour / favourable time; opportunity; chance | [Same kana](SAME-SOUND.md#k291) |
-| 自国 | じこく￣ (all four) / じ⁠＼⁠こ⁠く (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | one's own country | [Same kana](SAME-SOUND.md#k291) |
+| 時刻 <sub>じこく</sub> | じ＼こく (all four) | time; (the) hour / favourable time; opportunity; chance | [Same kana](SAME-SOUND.md#k297) |
+| 自国 | じこく￣ (all four) / じ⁠＼⁠こ⁠く (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | one's own country | [Same kana](SAME-SOUND.md#k297) |
 | 時刻表 | じこくひょう￣ (all four) | timetable; schedule | [Suffixes](SUFFIXES-LIST-3.md#s2055) |
 | 自己嫌悪 <sub>じこけんお</sub> | じこけ＼んお (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | self-hatred; self-abhorrence | - |
 | 自己主張 <sub>じこしゅちょう</sub> | じ⁠こ⁠し⁠ゅ⁠＼⁠ち⁠ょ⁠う (NHK, 三⁠省⁠堂) | self-assertion | - |
@@ -2245,7 +2245,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 自己破産 <sub>じこはさん</sub> | じこは＼さん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | personal bankruptcy | - |
 | 自己満足 <sub>じこまんぞく</sub> | じこま＼んぞく (大⁠辞⁠泉) | self-satisfaction; (self-)complacency | - |
 | 事故る <sub>じこる</sub> | じこ＼る (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | to have an accident (esp. traffic accident) | [like 飲む](VERB-FORMS.md#m1) · [Suffixes](SUFFIXES-LIST-3.md#s2339) |
-| 自業自得 | じごう￣ じ⁠と⁠く⁠￣ (NHK, 新⁠明⁠解) / じ⁠ご⁠う⁠じ⁠と⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / じ⁠＼⁠ご⁠う じ⁠と⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / じ⁠ご⁠＼⁠う じ⁠と⁠く⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) | paying for one's mistakes | - |
+| 自業自得 | じごうじとく￣ (大⁠辞⁠泉, 三⁠省⁠堂) / じ⁠ご⁠う⁠￣ じ⁠と⁠く⁠￣ (NHK, 新⁠明⁠解) / じ⁠＼⁠ご⁠う じ⁠と⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / じ⁠ご⁠＼⁠う じ⁠と⁠く⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) | paying for one's mistakes | - |
 | 地獄 | じごく＼ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / じ⁠ご⁠く⁠￣ (新⁠明⁠解) | hell; misery; nightmare / hell realm; Naraka | [Several are right](DICTIONARIES-DISAGREE.md#d15) |
 | 地獄に落ちる | 🚩 じごくにおちる (REVIEW ACCENT)<br><sub>地獄 じ⁠ご⁠く⁠＼ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) · 落ちる お⁠ち⁠＼⁠る (all four)</sub> | to go to hell; to fall into hell | [Forms of 落ちる](VERB-FORMS-2.md#f69) |
 | 時差 <sub>じさ</sub> | じ＼さ (all four) | time difference | - |
@@ -2257,18 +2257,18 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 自在 | じざい￣ (all four) | being able to do as one pleases / pothook | - |
 | 自室 | じしつ￣ (all four) | one's own room | - |
 | 磁石 <sub>じしゃく</sub> | じ＼しゃく (all four) | magnet / compass | - |
-| 自主 <sub>じしゅ</sub> | じ＼しゅ (all four) | independence; autonomy; self-reliance | [Same kana](SAME-SOUND.md#k283) |
-| 自首 | じしゅ￣ (all four) | surrender (to the authorities) | [Same kana](SAME-SOUND.md#k283) |
-| 次週 <sub>じしゅう</sub> | じ＼しゅう (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | next week | [Prefixes](PREFIXES-LIST.md#p0250) · [Same kana](SAME-SOUND.md#k247) |
-| 自習 | じしゅう￣ (all four) | self-study; teaching oneself / studying by oneself (at school) while the teacher is absent | [Same kana](SAME-SOUND.md#k247) |
+| 自主 <sub>じしゅ</sub> | じ＼しゅ (all four) | independence; autonomy; self-reliance | [Same kana](SAME-SOUND.md#k289) |
+| 自首 | じしゅ￣ (all four) | surrender (to the authorities) | [Same kana](SAME-SOUND.md#k289) |
+| 次週 <sub>じしゅう</sub> | じ＼しゅう (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | next week | [Prefixes](PREFIXES-LIST.md#p0250) · [Same kana](SAME-SOUND.md#k251) |
+| 自習 | じしゅう￣ (all four) | self-study; teaching oneself / studying by oneself (at school) while the teacher is absent | [Same kana](SAME-SOUND.md#k251) |
 | 自粛 | じしゅく￣ (all four) | self-restraint; voluntary restraint | - |
 | 自主的 | じしゅてき￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | independent; autonomous; voluntary | - |
 | 辞書 <sub>じしょ</sub> | じ＼しょ (all four) | dictionary; lexicon | - |
 | 事象 | じしょう￣ (all four) | event; phenomenon; matter | - |
 | 自称 | じしょう￣ (all four) | self-proclaimed; self-professed / professing oneself to be | - |
-| 地震 | じしん￣ (all four) | earthquake | [Same kana](SAME-SOUND.md#k25) |
-| 自信 | じしん￣ (all four) | self-confidence; confidence (in oneself) | [Same kana](SAME-SOUND.md#k25) |
-| 自身 <sub>じしん</sub> | じ＼しん (all four) | (one's) self; oneself; yourself | [Honorifics](HONORIFICS-NO-ACCENT.md#h1656) · [Same kana](SAME-SOUND.md#k25) |
+| 地震 | じしん￣ (all four) | earthquake | [Same kana](SAME-SOUND.md#k26) |
+| 自信 | じしん￣ (all four) | self-confidence; confidence (in oneself) | [Same kana](SAME-SOUND.md#k26) |
+| 自身 <sub>じしん</sub> | じ＼しん (all four) | (one's) self; oneself; yourself | [Honorifics](HONORIFICS-NO-ACCENT.md#h1656) · [Same kana](SAME-SOUND.md#k26) |
 | 自信作 | 🚩 じしんさく (REVIEW ACCENT)<br><sub>自信 じ⁠し⁠ん⁠￣ (all four) + ～⁠作 ＼⁠さ⁠く (NHK)</sub> | work of art the creator has confidence in | [Suffixes](SUFFIXES-LIST-2.md#s1355) |
 | 自信たっぷり | 🚩 じしんたっぷり (REVIEW ACCENT)<br><sub>自信 じ⁠し⁠ん⁠￣ (all four) + ～⁠たっぷり た⁠っ⁠ぷ⁠＼⁠り (大⁠辞⁠泉, 新⁠明⁠解)</sub> | confident; full of confidence; cocky | [Suffixes](SUFFIXES-LIST-2.md#s0558) |
 | 自信満々 <sub>じしんまんまん</sub> | じしん￣ ま⁠ん⁠ま⁠ん⁠￣ (NHK) | full of confidence | - |
@@ -2427,8 +2427,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 時点 | じ＼てん (all four) / じ⁠て⁠ん⁠￣ (NHK 2nd) | point in time; occasion | - |
 | 自転車 | じて＼んしゃ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / じ⁠て⁠ん⁠し⁠ゃ⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | bicycle; bike | [Nouns](../NOUNS.md#h) · [Suffixes](SUFFIXES-LIST-2.md#s1437) · [Several are right](DICTIONARIES-DISAGREE.md#d37) |
 | ジト目 | 🚩 ジトめ￣ (大⁠辞⁠林) | (stare or glare with) scornful eyes | - |
-| 児童 <sub>じどう</sub> | じ＼どう (all four) | children; juvenile | [Same kana](SAME-SOUND.md#k292) |
-| 自動 | じどう￣ (all four) | automatic / intransitive verb | [Same kana](SAME-SOUND.md#k292) |
+| 児童 <sub>じどう</sub> | じ＼どう (all four) | children; juvenile | [Same kana](SAME-SOUND.md#k298) |
+| 自動 | じどう￣ (all four) | automatic / intransitive verb | [Same kana](SAME-SOUND.md#k298) |
 | 自動運転 <sub>じどううんてん</sub> | じ⁠ど⁠う⁠う⁠＼⁠ん⁠て⁠ん (大⁠辞⁠泉) | automatic operation (machine) | [Suffixes](SUFFIXES-LIST-1.md#s2453) |
 | 自動車 | じど＼うしゃ (all four) / じ⁠ど⁠う⁠し⁠ゃ⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | car; automobile; motorcar | - |
 | 自動的 | じどうてき￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | automatic | - |
@@ -2451,8 +2451,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 持病 | じびょう￣ (all four) | chronic disease; chronic illness / bad habit; intractable habit | - |
 | 自負 <sub>じふ</sub> | じ＼ふ (all four) | pride; self-confidence | - |
 | ジブリ | ジ＼ブリ (UniDic) | Ghibli (Studio) | [Names](../NAMES.md#co) |
-| 時分 | じ＼ぶん (all four) / じ⁠ぶ⁠ん⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | time; hour; season / suitable time; opportunity; chance | [Same kana](SAME-SOUND.md#k222) |
-| 自分 | じぶん￣ (all four) | myself; yourself; oneself / I; me | [Honorifics](HONORIFICS-LIST.md#h0093) · [Same kana](SAME-SOUND.md#k222) |
+| 時分 | じ＼ぶん (all four) / じ⁠ぶ⁠ん⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | time; hour; season / suitable time; opportunity; chance | [Same kana](SAME-SOUND.md#k226) |
+| 自分 | じぶん￣ (all four) | myself; yourself; oneself / I; me | [Honorifics](HONORIFICS-LIST.md#h0093) · [Same kana](SAME-SOUND.md#k226) |
 | 自分勝手 <sub>じぶんかって</sub> | じぶんか＼って (all four) | selfishness; egotism; egoism | - |
 | 自分自身 <sub>じぶんじしん</sub> | じぶんじ＼しん (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | oneself; myself | [Suffixes](SUFFIXES-LIST-2.md#s0464) |
 | 自分で | 🚩 じぶんで (REVIEW ACCENT)<br><sub>自分 じ⁠ぶ⁠ん⁠￣ (all four); で stays high after a flat word</sub> | by myself; in person; by oneself | [Nouns](../NOUNS.md#n3) |
@@ -2622,10 +2622,10 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 住宅街 <sub>じゅうたくがい</sub> | じ⁠ゅ⁠う⁠た⁠く⁠＼⁠が⁠い (NHK, 新⁠明⁠解) | residential area | [Suffixes](SUFFIXES-LIST-1.md#s0022) |
 | 住宅ローン <sub>じゅうたくローン</sub> | じ⁠ゅ⁠う⁠た⁠く⁠ロ⁠＼⁠ー⁠ン (NHK, 新⁠明⁠解) | housing loan; mortgage | - |
 | 絨毯 <sub>じゅうたん</sub> | じゅ＼うたん (all four) | carpet; rug; runner | - |
-| 十代 <sub>じゅうだい</sub> | じゅ＼うだい (all four) | the teens (10-19); teenage / the tenth generation | [Counters](../COUNTERS.md#q184) · [Same kana](SAME-SOUND.md#k106) |
+| 十代 <sub>じゅうだい</sub> | じゅ＼うだい (all four) | the teens (10-19); teenage / the tenth generation | [Counters](../COUNTERS.md#q184) · [Same kana](SAME-SOUND.md#k107) |
 | 十台 <sub>じゅうだい</sub> | じゅ＼うだい (NHK) | 10: counter for machines and vehicles | [Counters (～台)](COUNTERS-LIST.md#c0280) |
 | 十題 <sub>じゅうだい</sub> | じゅ＼うだい (NHK) | 10: counter for questions (on a test) | [Counters (～題)](COUNTERS-LIST.md#c0281) |
-| 重大 | じゅうだい￣ (all four) | serious; important; significant | [Same kana](SAME-SOUND.md#k106) |
+| 重大 | じゅうだい￣ (all four) | serious; important; significant | [Same kana](SAME-SOUND.md#k107) |
 | 十代目 | じゅうだいめ＼ (NHK) | 10: nth generation | [Counters (～代目)](COUNTERS-LIST.md#c0282) |
 | 十段 <sub>じゅうだん</sub> | じゅ＼うだん (NHK, 大⁠辞⁠泉) | 10: step; stair; rung / dan (degree of advanced proficiency in martial arts, go, shogi, etc.) | [Counters (～段)](COUNTERS-LIST.md#c0284) |
 | 縦断 | じゅうだん￣ (all four) | running through (north-south) / cutting vertically | - |
@@ -2738,8 +2738,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 需要 | じゅよう￣ (all four) | demand; need | - |
 | ジュラシック | 🚩 ジュラシ＼ック (大⁠辞⁠林) | Jurassic | - |
 | 受話器 <sub>じゅわき</sub> | じゅわ＼き (all four) | (telephone) receiver | - |
-| 純 <sub>じゅん</sub> | じゅ＼ん (all four) | innocent; chaste; naive / pure; unmixed; genuine | [Same kana](SAME-SOUND.md#k89) · [Prefixes](PREFIXES-LIST.md#p0262) |
-| 順 | じゅん￣ (all four) | order; turn; sorting / obedient; docile; submissive | [Same kana](SAME-SOUND.md#k89) |
+| 純 <sub>じゅん</sub> | じゅ＼ん (all four) | innocent; chaste; naive / pure; unmixed; genuine | [Same kana](SAME-SOUND.md#k90) · [Prefixes](PREFIXES-LIST.md#p0262) |
+| 順 | じゅん￣ (all four) | order; turn; sorting / obedient; docile; submissive | [Same kana](SAME-SOUND.md#k90) |
 | 順位 <sub>じゅんい</sub> | じゅ＼んい (all four) | order; rank; position (e.g. in a race) | - |
 | 巡回 | じゅんかい￣ (all four) | going around; patrol; round | - |
 | 循環 | じゅんかん￣ (all four) | circulation; rotation; cycle | - |
@@ -2770,17 +2770,17 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ジュース | ジュ＼ース (all four) | juice / soft drink (usu. fruit-based) / deuce | - |
 | 自由 <sub>じゆう</sub> | じゆ＼う (all four) | freedom; liberty | - |
 | 自由時間 | 🚩 じゆうじかん (REVIEW ACCENT)<br><sub>自由 じ⁠ゆ⁠＼⁠う (all four) + ～⁠時間 じ⁠＼⁠か⁠ん (NHK, 大⁠辞⁠泉)</sub> | free time; time at leisure | [Suffixes](SUFFIXES-LIST-2.md#s0457) |
-| 自由自在 <sub>じゆうじざい</sub> | じゆ＼う じ⁠ざ⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / じ⁠ゆ⁠＼⁠う⁠じ⁠ざ⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | free; unrestricted | [Several are right](DICTIONARIES-DISAGREE.md#d400) |
+| 自由自在 <sub>じゆうじざい</sub> | じゆ＼うじざい (大⁠辞⁠泉, 三⁠省⁠堂) / じ⁠ゆ⁠＼⁠う じ⁠ざ⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | free; unrestricted | [Several are right](DICTIONARIES-DISAGREE.md#d400) |
 | 自由席 <sub>じゆうせき</sub> | じゆ＼うせき (NHK, 新⁠明⁠解) | unreserved seat; non-reserved seat | [Suffixes](SUFFIXES-LIST-2.md#s1593) |
 | 自由に | 🚩 じゆうに (REVIEW ACCENT)<br><sub>自由 じ⁠ゆ⁠＼⁠う (all four); に stays low after the drop</sub> | freely; at liberty; at will | [Nouns](../NOUNS.md#n2) |
 | ジョイント | ジョイント￣ (all four) | joint | - |
-| 嬢 <sub>じょう</sub> | じょ＼う (all four) | unmarried woman / Miss | [Honorifics](HONORIFICS-LIST.md#h0412) · [Same kana](SAME-SOUND.md#k145) · [Suffixes](SUFFIXES-LIST-2.md#s1524) |
+| 嬢 <sub>じょう</sub> | じょ＼う (all four) | unmarried woman / Miss | [Honorifics](HONORIFICS-LIST.md#h0412) · [Same kana](SAME-SOUND.md#k146) · [Suffixes](SUFFIXES-LIST-2.md#s1524) |
 | 帖 | じょ＼う (NHK, 新⁠明⁠解) / じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | folding book / counter for units of paper and nori (48 pages of Mino paper; 20 pages of hanshi; 10 sheets of nori) | [Several are right](DICTIONARIES-DISAGREE.md#d249) · [Counters](COUNTERS-LIST.md#c0228) |
-| 情 | じょう￣ (all four) | feelings; emotion; sentiment / compassion; sympathy | [Same kana](SAME-SOUND.md#k145) |
-| 条 <sub>じょう</sub> | じょ＼う (NHK, 三⁠省⁠堂, 新⁠明⁠解) | article (in a document); clause; section / counter for lines, stripes, streaks, rays, etc. | [Same kana](SAME-SOUND.md#k145) · [Counters](COUNTERS-LIST.md#c0221) |
+| 情 | じょう￣ (all four) | feelings; emotion; sentiment / compassion; sympathy | [Same kana](SAME-SOUND.md#k146) |
+| 条 <sub>じょう</sub> | じょ＼う (NHK, 三⁠省⁠堂, 新⁠明⁠解) | article (in a document); clause; section / counter for lines, stripes, streaks, rays, etc. | [Same kana](SAME-SOUND.md#k146) · [Counters](COUNTERS-LIST.md#c0221) |
 | 状 | じょう￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / じ⁠ょ⁠＼⁠う (新⁠明⁠解) | letter; correspondence / form; shape; appearance | [Several are right](DICTIONARIES-DISAGREE.md#d237) |
 | 畳 <sub>じょう; also read たたみ</sub> | 🚩 じょう (REVIEW ACCENT) | tatami mat (esp. as a measure of room size, either 1.82 sqm or 1.54 sqm) | [Counters](COUNTERS-LIST.md#c0222) |
-| 錠 | じょう￣ (all four) / じ⁠ょ⁠＼⁠う (大⁠辞⁠泉) | じょう￣: lock; padlock<br>じょ＼う: tablet; pill | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0403) · [Same kana](SAME-SOUND.md#k145) · [Counters](COUNTERS-LIST.md#c0223) |
+| 錠 | じょう￣ (all four) / じ⁠ょ⁠＼⁠う (大⁠辞⁠泉) | じょう￣: lock; padlock<br>じょ＼う: tablet; pill | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0403) · [Same kana](SAME-SOUND.md#k146) · [Counters](COUNTERS-LIST.md#c0223) |
 | 上位 <sub>じょうい</sub> | じょ＼うい (all four) | superior (in rank); top; ranking / higher order (e.g. byte) | - |
 | 上映 | じょうえい￣ (all four) | screening (a movie); showing | - |
 | 常温 | じょうおん￣ (all four) | normal temperature; room temperature / constant temperature; fixed temperature | - |
@@ -2830,8 +2830,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 状態 | じょうたい￣ (all four) | state; condition; situation | - |
 | 上体を起こす | 🚩 じょうたいをおこす (REVIEW ACCENT)<br><sub>上体 じ⁠ょ⁠う⁠た⁠い⁠￣ (all four) · 起こす お⁠こ⁠＼⁠す (all four)</sub> | to straighten up; to sit upright | [Forms of 起こす](VERB-FORMS-2.md#f242) |
 | 上達 | じょうたつ￣ (all four) | improvement (e.g. in skill, ability) / communication of opinions of the general populace to those of high rank | - |
-| 上段 | じょうだん￣ (all four) | upper tier; upper section; upper deck / place of honor; place of honour | [Same kana](SAME-SOUND.md#k210) |
-| 冗談 <sub>じょうだん</sub> | じょうだ＼ん (all four) | joke; jest; funny story | [Honorifics](HONORIFICS-LIST.md#h2182) · [Same kana](SAME-SOUND.md#k210) |
+| 上段 | じょうだん￣ (all four) | upper tier; upper section; upper deck / place of honor; place of honour | [Same kana](SAME-SOUND.md#k213) |
+| 冗談 <sub>じょうだん</sub> | じょうだ＼ん (all four) | joke; jest; funny story | [Honorifics](HONORIFICS-LIST.md#h2182) · [Same kana](SAME-SOUND.md#k213) |
 | 冗談じゃない | 🚩 じょうだんじゃない (REVIEW ACCENT)<br><sub>冗談 じ⁠ょ⁠う⁠だ⁠＼⁠ん (all four) · ない な⁠＼⁠い (all four)</sub> | it's no joke; gimme a break! | [Forms of ない](ADJECTIVE-FORMS.md#f20) |
 | 冗談抜きで | 🚩 じょうだんぬきで (REVIEW ACCENT)<br><sub>冗談 じ⁠ょ⁠う⁠だ⁠＼⁠ん (all four)</sub> | seriously; no kidding; joking aside | - |
 | 冗談めかして | 🚩 じょうだんめかして (REVIEW ACCENT) | jokingly; in the form of a joke | - |
@@ -2848,8 +2848,8 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 上半身を起こす | 🚩 じょうはんしんをおこす (REVIEW ACCENT)<br><sub>上半身 じ⁠ょ⁠う⁠は⁠＼⁠ん⁠し⁠ん (all four) · 起こす お⁠こ⁠＼⁠す (all four)</sub> | to sit up | [Forms of 起こす](VERB-FORMS-2.md#f242) |
 | 乗馬 | じょうば￣ (all four) / じ⁠ょ⁠＼⁠う⁠ば (新⁠明⁠解) | じょうば￣: horse riding; horseback riding / mount; riding horse; saddle horse<br>じょ＼うば: mount; riding horse; saddle horse | [Accent by use](ACCENT-BY-USE-LIST-1.md#u0174) |
 | 上品 <sub>じょうひん</sub> | じょうひ＼ん (all four) | elegant; refined; polished / high-quality goods; first-class article | [Honorifics](HONORIFICS-LIST.md#h2165) |
-| 丈夫 | じょうぶ￣ (all four) | healthy; robust; strong | [Same kana](SAME-SOUND.md#k240) |
-| 上部 <sub>じょうぶ</sub> | じょ＼うぶ (all four) | top part; surface | [Same kana](SAME-SOUND.md#k240) |
+| 丈夫 | じょうぶ￣ (all four) | healthy; robust; strong | [Same kana](SAME-SOUND.md#k244) |
+| 上部 <sub>じょうぶ</sub> | じょ＼うぶ (all four) | top part; surface | [Same kana](SAME-SOUND.md#k244) |
 | 成仏 <sub>じょうぶつ</sub> | じょ＼うぶつ (all four) | attaining enlightenment / going to heaven; resting in peace | - |
 | 城壁 | じょうへき￣ (all four) | castle wall; town walls; defensive wall | - |
 | 譲歩 <sub>じょうほ</sub> | じょ＼うほ (all four) | concession; conciliation; compromise | - |

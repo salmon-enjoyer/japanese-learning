@@ -74,7 +74,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ラインナップ | ラインナ＼ップ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | line-up (of players, products, etc.) | - |
 | ラウンジ | ラ＼ウンジ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ラ⁠ウ⁠ン⁠ジ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | lounge / hostess club | [Several are right](DICTIONARIES-DISAGREE.md#d22) |
 | ラウンド | ラウンド￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解, 新⁠選⁠国⁠語) / ラ⁠＼⁠ウ⁠ン⁠ド (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd, 新⁠選⁠国⁠語) | ラウンド￣: round / round (of a competition) / round (of talks, esp. multilateral trade negotiations)<br>ラ＼ウンド: round (of a competition) / round (of talks, esp. multilateral trade negotiations) | [Accent by use](ACCENT-BY-USE-LIST-2.md#u1003) |
-| 楽 | らく＼ (all four) / ら⁠＼⁠く (all four) | らく＼: comfort; ease; relief / easy; simple; without trouble<br>ら＼く: final day (of a tournament) / raku pottery | [Honorifics](HONORIFICS-LIST.md#h0122) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0262) |
+| 楽 | らく＼ (all four) / ら⁠＼⁠く (all four) | らく＼: comfort; ease; relief / easy; simple; without trouble<br>ら＼く: final day (of a tournament) / raku pottery | [Nouns](../NOUNS.md#a) · [Honorifics](HONORIFICS-LIST.md#h0122) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0262) |
 | 楽園 | らくえん￣ (all four) | paradise; Eden | - |
 | 落書き | らくがき￣ (all four) | scrawl; scribble; graffiti | [Suffixes](SUFFIXES-LIST-1.md#s0243) |
 | 落語 | らくご￣ (all four) | rakugo; traditional Japanese comic storytelling | [Nouns](../NOUNS.md#c) |
@@ -147,7 +147,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | ランダム | ラ＼ンダム (all four) | random / random sampling | - |
 | ランチ | ラ＼ンチ (all four) | lunch / (Western-style) single-plate lunch set | - |
 | ランド | 🚩 ラ＼ンド (大⁠辞⁠林) | land | - |
-| ランドセル | ランド＼セル (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ラ⁠ン⁠ド⁠セ⁠＼⁠ル (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | randoseru; firm-sided leather (or synthetic leather) backpack used by elementary school children | [Several are right](DICTIONARIES-DISAGREE.md#d217) |
+| ランドセル | ランドセ＼ル (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ラ⁠ン⁠ド⁠＼⁠セ⁠ル (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | randoseru; firm-sided leather (or synthetic leather) backpack used by elementary school children | [Several are right](DICTIONARIES-DISAGREE.md#d217) |
 | ランドマーク | ランドマ＼ーク (NHK, 三⁠省⁠堂, 新⁠明⁠解) | landmark | - |
 | ランナー | ラ＼ンナー (all four) | runner | - |
 | 乱入 | らんにゅう￣ (all four) | intrusion; bursting into; barging into | - |
@@ -214,7 +214,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 理想 | りそう￣ (all four) | ideal; ideals | - |
 | 理想的 | りそうてき￣ (all four) | ideal | - |
 | 利息 | りそく￣ (all four) | interest (on a loan, deposit etc.) | - |
-| リゾット | リ＼ゾット (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / リ⁠ゾ⁠＼⁠ッ⁠ト (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) | risotto | [Several are right](DICTIONARIES-DISAGREE.md#d356) |
+| リゾット | リゾ＼ット (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / リ⁠＼⁠ゾ⁠ッ⁠ト (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | risotto | [Several are right](DICTIONARIES-DISAGREE.md#d356) |
 | リゾート | リゾ＼ート (all four) | resort | - |
 | リゾート地 | 🚩 リゾートち (REVIEW ACCENT) | resort (spot) | - |
 | リタイア | リタ＼イア (all four) | retirement / retiring (from a race, match, etc.) | - |
@@ -225,7 +225,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 律する | りっす＼る (all four) / り⁠っ⁠す⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | to judge (on the basis of) / to control; to discipline (oneself) | - |
 | 立体 | りったい￣ (all four) | solid body; three-dimensional object / multi-storey car park | - |
 | リッチ | リ＼ッチ (all four) | rich; wealthy; affluent / rich (flavour) | - |
-| 立地 | りっち￣ (all four) | choosing a site (e.g. for industry) / standpoint; position | [Same kana](SAME-SOUND.md#k138) |
+| 立地 | りっち￣ (all four) | choosing a site (e.g. for industry) / standpoint; position | [Same kana](SAME-SOUND.md#k139) |
 | リットル | リットル￣ (all four) | litre; liter | [Counters](COUNTERS-LIST.md#c0583) |
 | 立派 | りっぱ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | splendid; fine; handsome / praiseworthy; creditable; worthy | [Honorifics](HONORIFICS-NO-ACCENT.md#h1795) |
 | リップ | リ＼ップ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | lip / lip balm; lip salve; chapstick | - |
@@ -241,7 +241,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | リハ | リ＼ハ (三⁠省⁠堂) | rehearsal / rehabilitation | - |
 | リハビリ | リハビリ￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | rehabilitation | - |
 | リハーサル | リハ＼ーサル (all four) / リ⁠ハ⁠ー⁠サ⁠ル⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | rehearsal | - |
-| リバウンド | リバウンド￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / リ⁠バ⁠＼⁠ウ⁠ン⁠ド (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) | rebound / relapse after a diet | [Prefixes](PREFIXES-LIST.md#p1175) · [Several are right](DICTIONARIES-DISAGREE.md#d113) |
+| リバウンド | リバ＼ウンド (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / リ⁠バ⁠ウ⁠ン⁠ド⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | rebound / relapse after a diet | [Prefixes](PREFIXES-LIST.md#p1175) · [Several are right](DICTIONARIES-DISAGREE.md#d113) |
 | リバース | リ＼バース (三⁠省⁠堂) | reverse; moving in reverse / rewinding (a tape, etc.) | - |
 | リヒテンシュタイン | リ⁠ヒ⁠テ⁠ン⁠シ⁠ュ⁠タ⁠＼⁠イ⁠ン (NHK) | Liechtenstein | - |
 | リビング | リ＼ビング (all four) | living room / living; lifestyle | - |
@@ -349,12 +349,12 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | リリー | リ＼リー (三⁠省⁠堂) | lily | - |
 | リリース | リリ＼ース (NHK, 三⁠省⁠堂, 新⁠明⁠解) | release (of a film, product, etc.) / release; liberation; setting free | - |
 | 履歴 | りれき￣ (all four) | personal history; background; career / log; record; history | - |
-| 履歴書 | りれきしょ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / り⁠れ⁠き⁠し⁠ょ⁠＼ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) | personal history document | [Several are right](DICTIONARIES-DISAGREE.md#d384) |
+| 履歴書 | りれきしょ＼ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / り⁠れ⁠き⁠し⁠ょ⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | personal history document | [Several are right](DICTIONARIES-DISAGREE.md#d384) |
 | 理論 | り＼ろん (all four) / り⁠ろ⁠ん⁠￣ (大⁠辞⁠泉 2nd) | theory | - |
 | リン・りん <sub>also written 燐</sub> | リ＼ン (all four)<br>🚩 リン (REVIEW ACCENT) | リ＼ン: phosphorus (P)<br>リン: ring (sound); ding | - |
 | 凛・凜 | り＼ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / り⁠ん⁠￣ (大⁠辞⁠泉 2nd) | cold; frigid; bracing / dignified; distinguished; refined | - |
 | 輪郭 | りんかく￣ (all four) | contour; outline; silhouette / summary; outline; sketch | - |
-| 臨機応変 <sub>りんきおうへん</sub> | り＼んき お⁠う⁠へ⁠ん⁠￣ (NHK, 新⁠明⁠解) / り⁠＼⁠ん⁠き⁠お⁠う⁠へ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | adapting oneself to the requirements of the moment | [Several are right](DICTIONARIES-DISAGREE.md#d381) |
+| 臨機応変 <sub>りんきおうへん</sub> | り⁠＼⁠ん⁠き⁠お⁠う⁠へ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / り⁠＼⁠ん⁠き お⁠う⁠へ⁠ん⁠￣ (NHK, 新⁠明⁠解) | adapting oneself to the requirements of the moment | [Several are right](DICTIONARIES-DISAGREE.md#d381) |
 | 林業 <sub>りんぎょう</sub> | り＼んぎょう (all four) | forestry | - |
 | リンク | リ＼ンク (all four)<br>リンク￣ (大⁠辞⁠泉 2nd) | リ＼ンク: link; linking; linkage / link; hyperlink / (ice) rink<br>リンク￣: link; linking; linkage / link; hyperlink | - |
 | リンク集 | 🚩 リンクしゅう (REVIEW ACCENT)<br><sub>リンク リ⁠＼⁠ン⁠ク (all four) + ～⁠集 ＼⁠し⁠ゅ⁠う (NHK, NotOrange)</sub> | link collection | [Suffixes](SUFFIXES-LIST-2.md#s1450) |
@@ -479,7 +479,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | レジ | レ＼ジ (all four) | (cash) register / checkout (counter); cashier | - |
 | レジェンド | レ＼ジェンド (NHK, 三⁠省⁠堂, 新⁠明⁠解) / レ⁠ジ⁠ェ⁠＼⁠ン⁠ド (NHK 2nd) | (living) legend; icon / legend; folklore; tradition | - |
 | レジャー | レ＼ジャー (all four) | leisure | - |
-| レス | レス￣ (大⁠辞⁠泉) / レ⁠＼⁠ス (三⁠省⁠堂) | reply; response | - |
+| レス | レ＼ス (三⁠省⁠堂) / レ⁠ス⁠￣ (大⁠辞⁠泉) | reply; response | - |
 | レスキュー | レ＼スキュー (NHK, 三⁠省⁠堂) | rescue | - |
 | レストラン | レ＼ストラン (all four) | restaurant (esp. Western-style) | - |
 | レスラー | レ＼スラー (all four) | wrestler (esp. a professional wrestler) | - |
@@ -529,7 +529,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 連合 | れんごう￣ (all four) | union; combination; alliance / association | - |
 | 連鎖 | れ＼んさ (all four) / れ⁠ん⁠さ⁠￣ (大⁠辞⁠泉 2nd) | chain; series; connection / linkage | - |
 | 連載 | れんさい￣ (all four) | serialization; serialisation | - |
-| 連射 | れんしゃ￣ (NHK) / れ⁠＼⁠ん⁠し⁠ゃ (NHK 2nd, 三⁠省⁠堂) | rapid firing; continuous firing | - |
+| 連射 | れ＼んしゃ (NHK 2nd, 三⁠省⁠堂) / れ⁠ん⁠し⁠ゃ⁠￣ (NHK) | rapid firing; continuous firing | - |
 | 練習 | れんしゅう￣ (all four) | practice; training; drill | - |
 | 連勝 | れんしょう￣ (all four) | consecutive victories | - |
 | レンジ | レ＼ンジ (all four) / レ⁠ン⁠ジ⁠￣ (大⁠辞⁠泉 2nd) | microwave oven / range; stove; cooker | - |
@@ -596,7 +596,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 牢屋 | ろうや＼ (all four) | jail; gaol; jailhouse | [Nouns](../NOUNS.md#a) |
 | 労力 <sub>ろうりょく</sub> | ろ＼うりょく (all four) | labour; labor; effort | - |
 | ろく <sub>also written 碌, 陸</sub> | ろく￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | satisfactory; decent; good | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0964) |
-| 六 | ろく＼ (all four) | six; 6 | [Counters](../COUNTERS.md#q26) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0964) · [Same kana](SAME-SOUND.md#k91) |
+| 六 | ろく＼ (all four) | six; 6 | [Counters](../COUNTERS.md#q26) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0964) · [Same kana](SAME-SOUND.md#k92) |
 | 六位 <sub>ろくい</sub> | ろく＼い (NHK) | 6: rank; place (e.g. first place) / decimal place | [Counters (～位)](COUNTERS-LIST.md#c0012) |
 | 六ウォン <sub>ろくウォン</sub> | ろくウォ＼ン (NHK) | 6: won (currency of North Korea and South Korea) | [Counters (～ウォン)](COUNTERS-LIST.md#c0587) |
 | 六円 | ろくえん￣ (NHK) / ろ⁠く⁠＼⁠え⁠ん (NHK 2nd) | 6: yen (currency of Japan) | [Counters (～円)](COUNTERS-LIST.md#c0548) |
@@ -765,7 +765,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 露天風呂 | ろてんぶ＼ろ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ろ⁠て⁠ん⁠ぶ⁠ろ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | open-air bath; rotenburo; rotemburo | [Suffixes](SUFFIXES-LIST-3.md#s2438) |
 | ロト | 🚩 ロト (REVIEW ACCENT) | lottery; lotto | - |
 | ロビー | ロ＼ビー (all four) | lobby; lounge | - |
-| ロフト | ロフト￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ロ⁠＼⁠フ⁠ト (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | loft | [Several are right](DICTIONARIES-DISAGREE.md#d150) |
+| ロフト | ロ＼フト (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ロ⁠フ⁠ト⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | loft | [Several are right](DICTIONARIES-DISAGREE.md#d150) |
 | ロボ | ロ＼ボ (三⁠省⁠堂, 新⁠明⁠解) | robot / robotics | - |
 | ロボット | ロ＼ボット (all four) / ロ⁠ボ⁠＼⁠ッ⁠ト (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | robot / (mere) puppet; pawn; figurehead | - |
 | ロマン <sub>also written 浪漫</sub> | ロ＼マン (all four) | (nigh) impossible dream / romance (e.g. Arthurian romances) | - |

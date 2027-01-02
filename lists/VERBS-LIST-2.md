@@ -523,7 +523,7 @@
 | 見上げる | みあげる￣ (all four) / み⁠あ⁠げ⁠＼⁠る (NHK 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f657)</sub> | to look up at; to raise one's eyes / to look up to; to admire; to respect |
 | 見当たる | みあたる￣ (all four) / み⁠あ⁠た⁠＼⁠る (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to be found |
 | 見誤る | みあやま＼る (all four) / み⁠あ⁠や⁠ま⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to mistake (for something or someone else) |
-| 見合わせる | みあわせ＼る (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / み⁠あ⁠わ⁠せ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f880)</sub> | to exchange glances / to postpone; to put off; to withhold |
+| 見合わせる | みあわせる￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠あ⁠わ⁠せ⁠＼⁠る (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f880)</sub> | to exchange glances / to postpone; to put off; to withhold |
 | 見出す・見いだす | みいだ＼す (all four) / み⁠い⁠だ⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to find out; to discover; to notice / to select; to pick out |
 | 見入る | みい＼る (all four) / み⁠い⁠る⁠￣ (NHK 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to gaze (at); to stare intently (at) / to fascinate; to enchant; to possess |
 | 魅入る | みい＼る (all four) / み⁠い⁠る⁠￣ (NHK 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to fascinate; to enchant; to possess |
@@ -532,7 +532,7 @@
 | 見える <sub>みえる</sub> | みえ＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f28)</sub> | to be seen; to be visible / to look; to seem; to appear |
 | 見送る | みおくる￣ (all four) / み⁠お⁠く⁠＼⁠る (NHK 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f508)</sub> | to see (someone) off; to escort / to postpone; to put off; to shelve |
 | 見落とす | みおと＼す (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / み⁠お⁠と⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br><sub>[Forms](VERB-FORMS-2.md#f786)</sub> | to overlook; to fail to notice |
-| 見覚える | みおぼえ＼る (NHK, 新⁠明⁠解 2nd) / み⁠お⁠ぼ⁠え⁠る⁠￣ (NHK 2nd, 新⁠明⁠解)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to remember; to recollect; to recognize |
+| 見覚える | みおぼえる￣ (NHK 2nd, 新⁠明⁠解) / み⁠お⁠ぼ⁠え⁠＼⁠る (NHK, 新⁠明⁠解 2nd)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to remember; to recollect; to recognize |
 | 見下ろす | みおろす￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠お⁠ろ⁠＼⁠す (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f806)</sub> | to overlook; to command a view of / to despise; to look down on |
 | 見返す | みかえす￣ (all four) / み⁠か⁠＼⁠え⁠す (NHK 2nd) / み⁠か⁠え⁠＼⁠す (新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1) / [入る](VERB-FORMS-2.md#f12)</sub> | to look (stare) back at (someone) / to look at again; to re-examine |
 | 磨き上げる <sub>みがきあげる</sub> | みがきあげ＼る (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to polish up; to shine up |
@@ -562,7 +562,7 @@
 | 見せびらかす <sub>みせびらかす</sub> | みせびらか＼す (all four)<br><sub>[Forms](VERB-FORMS-2.md#f856)</sub> | to show off; to flaunt |
 | 見せる <sub>みせる</sub> | みせ＼る (all four)<br><sub>[Forms](VERB-FORMS-2.md#f45)</sub> | to show; to display / to make (something or someone) look ... |
 | 魅せる <sub>みせる</sub> | みせ＼る (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br><sub>[like 食べる](VERB-FORMS.md#m1)</sub> | to charm; to bewitch; to enchant |
-| 見損なう | みそこなう￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / み⁠そ⁠こ⁠な⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to misjudge; to mistake; to misread / to misjudge (someone); to overestimate |
+| 見損なう | みそこな＼う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / み⁠そ⁠こ⁠な⁠う⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to misjudge; to mistake; to misread / to misjudge (someone); to overestimate |
 | 満たす <sub>みたす</sub> | みた＼す (all four)<br><sub>[Forms](VERB-FORMS-2.md#f534)</sub> | to satisfy (conditions, one's appetite, etc.) / to fill (e.g. a cup); to pack; to supply |
 | 乱す <sub>みだす</sub> | みだ＼す (all four)<br><sub>[Forms](VERB-FORMS-2.md#f752)</sub> | to throw into disorder; to disarrange |
 | 見立てる | みたて＼る (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / み⁠た⁠て⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to (see and) choose; to select / to diagnose (as) |
@@ -590,7 +590,7 @@
 | 見直す | みなおす￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠な⁠お⁠＼⁠す (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to look at again / to re-examine (policy, estimate, plan, etc.) |
 | みなぎる・漲る | みなぎ＼る (all four) / み⁠な⁠ぎ⁠る⁠￣ (大⁠辞⁠泉 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to rise high (of water); to overflow / to be filled with (emotion, energy, etc.) |
 | 見なす | みなす￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠な⁠＼⁠す (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f808)</sub> | to regard (as); to consider (to be) |
-| 見習う | みならう￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / み⁠な⁠ら⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to follow (someone's) example / to learn (by observation) |
+| 見習う | みなら＼う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / み⁠な⁠ら⁠う⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to follow (someone's) example / to learn (by observation) |
 | 見慣れる | みなれる￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠な⁠れ⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉)<br><sub>[like 漬ける, 食べる](VERB-FORMS.md#m1)</sub> | to get used to seeing |
 | 見抜く | みぬ＼く (all four) / み⁠ぬ⁠く⁠￣ (NHK 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to see through |
 | 見抜ける | 🚩 みぬける (REVIEW ACCENT) | to see through; to be able to discern |
@@ -601,7 +601,7 @@
 | 見張る | みはる￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠は⁠＼⁠る (大⁠辞⁠泉)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to stand watch; to stand guard / to open (one's eyes) wide |
 | 見開く | みひら＼く (all four) / み⁠ひ⁠ら⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to open (one's eyes) wide |
 | 見舞う | みま＼う (all four) / み⁠ま⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f824)</sub> | to visit and comfort or console / to attack; to hit; to strike |
-| 見間違える | みまちがえ＼る (NHK) / み⁠ま⁠ち⁠が⁠＼⁠え⁠る (NHK 2nd) / み⁠ま⁠ち⁠が⁠え⁠る⁠￣ (NHK 3rd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to misperceive visually; to misread |
+| 見間違える | みまちがえ＼る (NHK) / み⁠ま⁠ち⁠が⁠え⁠る⁠￣ (NHK 3rd) / み⁠ま⁠ち⁠が⁠＼⁠え⁠る (NHK 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to misperceive visually; to misread |
 | 見守る | みまもる￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠ま⁠も⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to watch over; to keep watch over / to watch intently; to stare; to gaze |
 | 見回す | みまわす￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠ま⁠わ⁠＼⁠す (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to look around; to survey |
 | 見回る | みまわる￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠ま⁠わ⁠＼⁠る (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like 盛る, 飲む](VERB-FORMS.md#m1)</sub> | to make one's rounds; to patrol |
@@ -852,7 +852,7 @@
 | 読み上げる | よみあげ＼る (all four) / よ⁠み⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 食べる, 漬ける](VERB-FORMS.md#m1)</sub> | to read out; to read aloud; to call out / to finish reading; to read through |
 | 読み終わる | よみおわ＼る (NHK, 新⁠明⁠解) / よ⁠み⁠お⁠わ⁠る⁠￣ (NHK 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to finish reading; to read through |
 | 読み返す | よみか＼えす (all four) / よ⁠み⁠か⁠え⁠す⁠￣ (NHK 2nd, 大⁠辞⁠泉 3rd) / よ⁠み⁠か⁠え⁠＼⁠す (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 入る](VERB-FORMS-2.md#f12) / [盛る, 飲む](VERB-FORMS.md#m1)</sub> | to reread; to read again |
-| 蘇る・甦る | よみが＼える (all four) / よ⁠み⁠が⁠え⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 3rd) / よ⁠み⁠が⁠え⁠＼⁠る (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[Forms](VERB-FORMS-2.md#f684)</sub> | to be resurrected; to be resuscitated / to be recalled (e.g. memories) |
+| 蘇る・甦る | よみが＼える (all four) / よ⁠み⁠が⁠え⁠＼⁠る (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / よ⁠み⁠が⁠え⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 3rd)<br><sub>[Forms](VERB-FORMS-2.md#f684)</sub> | to be resurrected; to be resuscitated / to be recalled (e.g. memories) |
 | 読み込む | よみこ＼む (NHK, 三⁠省⁠堂, 新⁠明⁠解) / よ⁠み⁠こ⁠む⁠￣ (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to read thoroughly; to read repeatedly / to read (extra meaning) into (something) |
 | 読み取る | よみと＼る (all four) / よ⁠み⁠と⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 飲む, 盛る](VERB-FORMS.md#m1)</sub> | to read and understand; to take in / to sense from external cues |
 | 読む <sub>よむ</sub> | よ＼む (all four)<br><sub>[Forms](VERB-FORMS-2.md#f106)</sub> | to read / to recite (e.g. a sutra); to chant |
@@ -1156,7 +1156,7 @@
 | カッとなる | 🚩 カッとなる (REVIEW ACCENT)<br><sub>カッと カ⁠ッ⁠と⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) · なる な⁠＼⁠る (all four)</sub><br><sub>[Forms of なる](VERB-FORMS-2.md#f4)</sub> | to flare up; to fly into a rage |
 | 合点がいく | 🚩 がてんがいく (REVIEW ACCENT) | to understand; to make out |
 | 可能にする | 🚩 かのうにする (REVIEW ACCENT)<br><sub>可能 か⁠の⁠う⁠￣ (all four) · する す⁠る⁠￣ (all four)</sub><br><sub>[Forms of する](VERB-FORMS-2.md#f1)</sub> | to allow; to enable; to make possible |
-| 頭を振る | 🚩 かぶりをふる (REVIEW ACCENT)<br><sub>頭 か⁠ぶ⁠り⁠＼ (NHK, 新⁠明⁠解 2nd) / か⁠ぶ⁠り⁠￣ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / か⁠＼⁠ぶ⁠り (大⁠辞⁠泉) · 振る ふ⁠る⁠￣ (all four)</sub><br><sub>[Forms of 振る](VERB-FORMS-2.md#f123)</sub> | to shake one's head (in denial) |
+| 頭を振る | 🚩 かぶりをふる (REVIEW ACCENT)<br><sub>頭 か⁠ぶ⁠り⁠￣ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / か⁠ぶ⁠り⁠＼ (NHK, 新⁠明⁠解 2nd) / か⁠＼⁠ぶ⁠り (大⁠辞⁠泉) · 振る ふ⁠る⁠￣ (all four)</sub><br><sub>[Forms of 振る](VERB-FORMS-2.md#f123)</sub> | to shake one's head (in denial) |
 | から成る <sub>からなる</sub> | から な⁠＼⁠る (成る: all four)<br><sub>[Forms of 成る](VERB-FORMS-2.md#f4)</sub> | consists of; comprises; is made up of |
 | 体を動かす | 🚩 からだをうごかす (REVIEW ACCENT)<br><sub>体 か⁠ら⁠だ⁠￣ (all four) · 動かす う⁠ご⁠か⁠＼⁠す (all four)</sub><br><sub>[Forms of 動かす](VERB-FORMS-2.md#f282)</sub> | to do physical exercise |
 | 体を起こす | 🚩 からだをおこす (REVIEW ACCENT)<br><sub>体 か⁠ら⁠だ⁠￣ (all four) · 起こす お⁠こ⁠＼⁠す (all four)</sub><br><sub>[Forms of 起こす](VERB-FORMS-2.md#f242)</sub> | to rise; to raise up; to straighten up |

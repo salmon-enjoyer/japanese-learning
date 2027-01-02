@@ -1065,7 +1065,7 @@
 | 強気 | つよき￣ (all four) / つ⁠よ⁠き⁠＼ (NHK 2nd) | confident; assured; self-assured / bullish |
 | 強さ <sub>つよさ</sub> | つ＼よさ (NHK, 新⁠明⁠解) | strength; power |
 | 強み | つよみ＼ (all four) | forte; strong point |
-| 面 <sub>つら; also read めん</sub> | つら＼ (all four) / ～つ⁠ら⁠￣ (三⁠省⁠堂) / ～づ⁠ら⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | つら＼: face; mug / surface<br>～つ⁠ら⁠￣: 横っ面 (よこっつら): side of the face<br>～づ⁠ら⁠￣: looking like a ...; acting as if a ... |
+| 面 <sub>つら; also read めん</sub> | つら＼ (all four) / ～つ⁠ら⁠￣ (三⁠省⁠堂) / ～づ⁠ら⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | つら＼: face; mug / surface<br>～つ⁠ら⁠￣: surface / 横っ面 (よこっつら): side of the face<br>～づ⁠ら⁠￣: looking like a ...; acting as if a ... |
 | ヅラ | ヅラ￣ (大⁠辞⁠泉, 三⁠省⁠堂) | wig; hairpiece (esp. to cover hair loss) |
 | 辛さ | つらさ￣ (NHK, 新⁠明⁠解) / つ⁠ら⁠＼⁠さ (NHK 2nd) / つ⁠＼⁠ら⁠さ (新⁠明⁠解 2nd) | pain; bitterness |
 | つらら <sub>also written 氷柱</sub> | つらら⁠￣ (all four) | icicle |

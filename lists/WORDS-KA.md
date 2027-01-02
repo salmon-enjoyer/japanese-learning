@@ -821,7 +821,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | かぶりつく <sub>also written 齧り付く, 噛り付く</sub> | かぶりつ＼く (all four) | to bite into; to sink one's teeth into | [like 飲む](VERB-FORMS.md#m1) |
 | 頭を振る | 🚩 かぶりをふる (REVIEW ACCENT)<br><sub>頭 か⁠ぶ⁠り⁠＼ (NHK, 新⁠明⁠解 2nd) / か⁠ぶ⁠り⁠￣ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / か⁠＼⁠ぶ⁠り (大⁠辞⁠泉) · 振る ふ⁠る⁠￣ (all four)</sub> | to shake one's head (in denial) | [Forms of 振る](VERB-FORMS-2.md#f123) |
 | 被る・かぶる | かぶ＼る (all four) | to put on (one's head); to wear / to overlap (e.g. sound or color) | [Forms](VERB-FORMS-2.md#f168) |
-| カプ | 🚩 カプ (REVIEW ACCENT) | shipping | - |
+| カプ | 🚩 カプ (REVIEW ACCENT) | shipping; pairing of characters in a romantic relationship (in fan fiction, manga, etc.) | - |
 | カプセル | カ＼プセル (all four) | capsule | - |
 | カプセルホテル | カ⁠プ⁠セ⁠ル⁠ホ⁠＼⁠テ⁠ル (NHK, 三⁠省⁠堂, 新⁠明⁠解) | capsule hotel | - |
 | 壁 | かべ￣ (all four) | wall; partition / barrier; obstacle; hindrance | - |

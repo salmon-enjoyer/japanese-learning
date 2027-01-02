@@ -958,7 +958,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 洗顔 | せんがん￣ (all four) | face-washing | - |
 | 先客 | せんきゃく￣ (all four) | the preceding visitor | - |
 | センキュー | 🚩 センキュー (REVIEW ACCENT)<br><sub>サンキュー サ⁠＼⁠ン⁠キ⁠ュ⁠ー (all four)</sub> | thank you; thanks | - |
-| 占拠 <sub>せんきょ</sub> | せ＼んきょ (all four) | occupation | - |
+| 占拠 <sub>せんきょ</sub> | せ＼んきょ (all four) | occupation; taking and maintaining exclusive control (of a location) | - |
 | 選挙 <sub>せんきょ</sub> | せ＼んきょ (all four) | election | - |
 | 戦況 | せんきょう￣ (all four) | war situation; progress of a battle | - |
 | 専業 | せんぎょう￣ (all four) | special occupation; principal occupation | - |

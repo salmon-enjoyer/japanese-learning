@@ -393,7 +393,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | 強み | つよみ＼ (all four) | forte; strong point | [Nouns](../NOUNS.md#a) · [Suffixes](SUFFIXES-LIST-3.md#s2219) |
 | 強め | つよめ￣ (NHK) / つ⁠よ⁠め⁠＼ (NHK 2nd) | somewhat strong; fairly strong | [Suffixes](SUFFIXES-LIST-3.md#s0009) |
 | 強める <sub>つよめる</sub> | つよめ＼る (all four) | to strengthen; to emphasize | [like 食べる](VERB-FORMS.md#m1) |
-| 面 <sub>つら; also read めん</sub> | つら＼ (all four) / ～つ⁠ら⁠￣ (三⁠省⁠堂) / ～づ⁠ら⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | つら＼: face; mug / surface<br>～つ⁠ら⁠￣: 横っ面 (よこっつら): side of the face<br>～づ⁠ら⁠￣: looking like a ...; acting as if a ... | [Nouns](../NOUNS.md#a) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0851) |
+| 面 <sub>つら; also read めん</sub> | つら＼ (all four) / ～つ⁠ら⁠￣ (三⁠省⁠堂) / ～づ⁠ら⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | つら＼: face; mug / surface<br>～つ⁠ら⁠￣: surface / 横っ面 (よこっつら): side of the face<br>～づ⁠ら⁠￣: looking like a ...; acting as if a ... | [Nouns](../NOUNS.md#a) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0851) |
 | 辛い・つらい <sub>つらい; also read からい</sub> | つらい￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / つ⁠ら⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / ～づ⁠ら⁠＼⁠い (三⁠省⁠堂) | つらい￣ / つ⁠ら⁠＼⁠い: painful; bitter; heart-breaking / tough; difficult<br>～づ⁠ら⁠＼⁠い: difficult to ... (physically or emotionally) | [Forms](ADJECTIVE-FORMS.md#f41) · [Accent by use](ACCENT-BY-USE-LIST-2.md#u0214) |
 | 辛さ | つらさ￣ (NHK, 新⁠明⁠解) / つ⁠ら⁠＼⁠さ (NHK 2nd) / つ⁠＼⁠ら⁠さ (新⁠明⁠解 2nd) | pain; bitterness | - |
 | 連なる <sub>つらなる</sub> | つらな＼る (all four) | to extend; to stretch out / to attend; to participate in | [like 飲む](VERB-FORMS.md#m1) |

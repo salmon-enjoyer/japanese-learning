@@ -608,7 +608,7 @@
 | 株 | かぶ￣ (all four) | stock; share / stump |
 | かぶ・カブ <sub>also written 蕪</sub> | かぶ￣ (all four) | turnip (Brassica rapa) |
 | 下部 <sub>かぶ</sub> | か⁠＼⁠ぶ (all four) | lower part; substructure / subordinate (office) |
-| カプ | 🚩 カプ (REVIEW ACCENT) | shipping |
+| カプ | 🚩 カプ (REVIEW ACCENT) | shipping; pairing of characters in a romantic relationship (in fan fiction, manga, etc.) |
 | カフェ | カ＼フェ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | café; cafe; coffeehouse |
 | カフェイン | カフェ＼イン (all four) | caffeine |
 | カフェオレ | カフェオレ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / カ⁠フ⁠ェ⁠オ⁠＼⁠レ (NHK 2nd, 新⁠明⁠解 2nd) | café au lait |

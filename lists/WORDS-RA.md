@@ -504,7 +504,7 @@ All other endings are on the pages [Verbs](../VERBS.md#auxiliaries), [Adjectives
 | レトロ | レ＼トロ (all four) | retro; nostalgic; old-fashioned | - |
 | レバー | レ＼バー (all four) | liver / lever / joystick | - |
 | レパートリー | レパ＼ートリー (all four) | repertoire; repertory | - |
-| レビュー | レ＼ビュー (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / レ⁠ビ⁠ュ⁠＼⁠ー (大⁠辞⁠泉, 新⁠明⁠解 2nd) | レ＼ビュー: review / revue<br>レビュ＼ー: review | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0975) |
+| レビュー | レ＼ビュー (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / レ⁠ビ⁠ュ⁠＼⁠ー (大⁠辞⁠泉, 新⁠明⁠解 2nd) | レ＼ビュー: review / revue<br>レビュ＼ー: review | [Accent by use](ACCENT-BY-USE-LIST-2.md#u0975) |
 | レフト | レ＼フト (all four) | left / left field; left fielder | - |
 | レプリカ | レプ＼リカ (all four) / レ⁠プ⁠リ⁠カ⁠￣ (大⁠辞⁠泉 2nd) | replica | - |
 | レベル | レ＼ベル (all four) / レ⁠ベ⁠ル⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | level; standard; grade / level (amount or quantity) | - |

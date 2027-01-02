@@ -2677,7 +2677,7 @@
 | 前戯 <sub>ぜんぎ</sub> | ぜ＼んぎ (三⁠省⁠堂) | (sexual) foreplay |
 | 先客 | せんきゃく￣ (all four) | the preceding visitor |
 | 選挙 <sub>せんきょ</sub> | せ＼んきょ (all four) | election |
-| 占拠 <sub>せんきょ</sub> | せ＼んきょ (all four) | occupation |
+| 占拠 <sub>せんきょ</sub> | せ＼んきょ (all four) | occupation; taking and maintaining exclusive control (of a location) |
 | 戦況 | せんきょう￣ (all four) | war situation; progress of a battle |
 | 専業 | せんぎょう⁠￣ (all four) | special occupation; principal occupation |
 | 鮮魚店 <sub>せんぎょてん</sub> | せんぎょ＼てん (NHK) | fish dealer; fresh fish retailer |

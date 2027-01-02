@@ -69,7 +69,7 @@
 | <a name="p0881"></a>エード～ | エード<br>alone: 🚩 エ⁠＼⁠ー⁠ド (大⁠辞⁠林) | -ade (e.g. orangeade) | 三⁠省⁠堂 |
 | <a name="p0540"></a>おい～・負い～ | おい | extra (afterwards); additional; more | JMdict |
 | <a name="p0542"></a>お家～ | おうち<br>alone: お⁠う⁠ち⁠￣ (三⁠省⁠堂) | (my) home | 三⁠省⁠堂 |
-| <a name="p1221"></a>大い～・おおい | おおい | greater (of equal court ranks); upper; senior *(archaic)* | 大⁠辞⁠泉 |
+| <a name="p1221"></a>大い～・おおい | おおい<br>alone: お⁠＼⁠お⁠い (大⁠辞⁠泉) | greater (of equal court ranks); upper; senior *(archaic)* | 大⁠辞⁠泉 |
 | <a name="p0543"></a>大き～ | おおき | greater (of equal court ranks); upper; senior | JMdict, 大⁠辞⁠泉 |
 | <a name="p0546"></a>大御～・おおむ | おおむ | august (in ref. to the emperor or the gods); imperial; divine | 大⁠辞⁠泉 |
 | <a name="p0547"></a>大御～・おおん | おおん | august (in ref. to the emperor or the gods); imperial; divine | 大⁠辞⁠泉 |
@@ -134,7 +134,7 @@
 | <a name="p0942"></a>シス～ | シス | cis | JMdict |
 | <a name="p0019"></a>しゃ～ | しゃ | — | 大⁠辞⁠泉 |
 | <a name="p0644"></a>咬𠺕吧～ | じゃがたら<br>alone: ジ⁠ャ⁠ガ⁠タ⁠ラ⁠￣ (NHK, 三⁠省⁠堂) | Java | JMdict |
-| <a name="p1227"></a>釈～・しゃく | しゃく | — | 新⁠選⁠国⁠語 |
+| <a name="p1227"></a>釈～・しゃく | しゃく<br>alone: し⁠ゃ⁠＼⁠く (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | 新⁠選⁠国⁠語 |
 | <a name="p0631"></a>斜交～ | しゃこう | oblique | JMdict |
 | <a name="p0632"></a>車付き～ | しゃつき | wheeled; having wheels | JMdict |
 | <a name="p0645"></a>十数～ | じゅうすう | ten-odd; a dozen or so | JMdict, 大⁠辞⁠泉, 三⁠省⁠堂<br>said before a counter: 十数人 (大⁠辞⁠泉, 三⁠省⁠堂), 十数メートル (大⁠辞⁠泉) |

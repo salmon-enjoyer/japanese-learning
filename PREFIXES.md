@@ -28,8 +28,8 @@ Each trend is counted over all words that the dictionaries print. A word follows
 | What happens | All printed words | Examples |
 |---|---|---|
 | **Before a word of 3 or more kana** (大 + 成功): the drop comes after the first kana of that word, or where that word drops alone | 3,191 of 3,713 (86%) | 小学校 し⁠ょ⁠う⁠が⁠＼⁠っ⁠こ⁠う <sub>all four</sub><br>リアクション リ⁠ア⁠＼⁠ク⁠シ⁠ョ⁠ン <sub>all four</sub> / リ⁠ア⁠ク⁠シ⁠ョ⁠ン⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd</sub><br>新幹線 し⁠ん⁠か⁠＼⁠ん⁠せ⁠ん <sub>all four</sub> |
-| **Before 1 or 2 kana** (本 + 物): flat, but far from always. Look at the row of the prefix | 2,688 of 4,039 (67%) | 相席 あ⁠い⁠せ⁠き⁠￣ <sub>all four</sub><br>大量 た⁠い⁠り⁠ょ⁠う⁠￣ <sub>all four</sub><br>本物 ほ⁠ん⁠も⁠の⁠￣ <sub>all four</sub> |
-| **Verbs** (取り + 出す): the drop comes before the last kana | 721 of 890 (81%) | 手放す て⁠ば⁠な⁠＼⁠す <sub>all four</sub><br>取り出す と⁠り⁠だ⁠＼⁠す <sub>all four</sub> / と⁠り⁠だ⁠す⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd</sub><br>引っ張る ひ⁠っ⁠ぱ⁠＼⁠る <sub>all four</sub> |
+| **Before 1 or 2 kana** (本 + 物): flat, but far from always. Look at the row of the prefix | 2,683 of 4,036 (66%) | 相席 あ⁠い⁠せ⁠き⁠￣ <sub>all four</sub><br>大量 た⁠い⁠り⁠ょ⁠う⁠￣ <sub>all four</sub><br>本物 ほ⁠ん⁠も⁠の⁠￣ <sub>all four</sub> |
+| **Verbs** (取り + 出す): the drop comes before the last kana | 721 of 889 (81%) | 手放す て⁠ば⁠な⁠＼⁠す <sub>all four</sub><br>取り出す と⁠り⁠だ⁠＼⁠す <sub>all four</sub> / と⁠り⁠だ⁠す⁠￣ <sub>NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd</sub><br>引っ張る ひ⁠っ⁠ぱ⁠＼⁠る <sub>all four</sub> |
 | **い-adjectives** (物 + 凄い): the drop comes before the last kana | 122 of 140 (87%) | 分かりやすい わ⁠か⁠り⁠や⁠す⁠＼⁠い <sub>NHK, 三⁠省⁠堂, 新⁠明⁠解</sub><br>物凄い も⁠の⁠す⁠ご⁠＼⁠い <sub>all four</sub><br>分かりにくい わ⁠か⁠り⁠に⁠く⁠＼⁠い <sub>NHK, 新⁠明⁠解</sub> |
 
 **Some exceptions:**

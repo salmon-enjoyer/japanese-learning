@@ -238,4 +238,4 @@ You can copy, change and share this guide under the licence [CC BY-SA 4.0](LICEN
 
 The licence covers the text and the tables that were written for this guide. The English meanings from JMdict already have the same licence. It doesn’t cover what comes from the dictionaries, books and guides in [Sources](SOURCES.md), such as their accents, rules and example sentences. Those belong to their publishers and authors.
 
-**Last updated:** January 1st, 2027
+**Last updated:** January 2nd, 2027

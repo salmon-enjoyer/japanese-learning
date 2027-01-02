@@ -92,7 +92,7 @@ More: [The basics](WORD-ACCENT.md) · [Listening tests](RESOURCES-TOKYO-BEN.md#2
 
 ### 2. Nouns: count the kana
 
-If you don’t know a noun, its length is the best guess: most nouns of four kana are flat (69%, [loanwords](NOUNS.md#loanwords-外来語) less often), and most nouns of two kana drop after the first one (60%). These three groups are the safest:
+If you don’t know a noun, its length is the best guess: most nouns of four kana are flat (69%, [loanwords](NOUNS.md#loanwords-外来語) less often), and most nouns of two kana drop after the first one (59%). These three groups are the safest:
 
 | The noun | Where it drops | How many | Examples |
 |---|---|---|---|
@@ -213,6 +213,7 @@ Read these pages in this order:
 | — | Nothing in the sources. |
 | 🚩 REVIEW ACCENT | No source prints this accent, so it still has to be checked. |
 | 🚩 with (大⁠辞⁠林) | Only this dictionary has the accent, so it still has to be checked. |
+| 🚩 with (Wadoku) | The accent is from Wadoku, a Japanese–German dictionary, so it still has to be checked. |
 
 The dictionaries after an accent are the ones that print it. If you see two accents, both are right, so use the first one, unless a note says when each is used. Everything is standard (Tokyo) Japanese.
 

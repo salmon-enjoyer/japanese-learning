@@ -34,6 +34,7 @@ Every accent, reading, meaning and example in this guide comes from one of these
 | NHK日本語発音アクセント新辞典, appendix (付録) | The tables of every particle, verb and adjective form | All read, pp. 1–8 only in part |
 | 大⁠辞⁠泉 第二版 | Accent by use, honorifics, accents in compounds | Searched completely |
 | 大⁠辞⁠林 第四版 (bilingual edition) | Accents of common words for which no other dictionary here prints one, and accent notes. Each has 🚩 and (大⁠辞⁠林), because it still has to be checked. | Searched completely. Its English is AI-translated and isn't used. |
+| [Wadoku](https://www.wadoku.de) | Accents of some polite words, and of example words for suffixes. Each has 🚩 and (Wadoku), because it still has to be checked. | Its pitch accent file was searched completely |
 | [UniDic](https://clrd.ninjal.ac.jp/unidic/) 2025.12 — NINJAL (Yomitan edition “UniDic Extra”) | Names only: the accents of family names, first names, companies and places, and the counts for the family names. It was made for computer programs. | Looked up by a program. It has the same accent as the 新⁠明⁠解 accent dictionary for 233 of 252 (92%) family names and for 100 of 101 first names, and as NHK for 2,518 of 2,834 places. The family names whose accent the Yomitan edition took from another website are left out. |
 | 三⁠省⁠堂国語辞典 第八版 (bilingual edition and accent data) | Accent by use, honorifics | Searched completely. Its English is AI-translated and isn't used. |
 | 新⁠明⁠解国語辞典 第八版 (dictionary and accent data) | Accent by use, honorifics | Searched completely |

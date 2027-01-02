@@ -4,7 +4,7 @@
 
 [⬅ Back to the front page](../README.md) · ❤️ [Support me](https://www.patreon.com/cw/salmon_enjoyer)
 
-🔎 **Look up a word:** [あ](../lists/WORDS-A.md) · [か](../lists/WORDS-KA.md) · [さ](../lists/WORDS-SA.md) · [た](../lists/WORDS-TA.md) · [な](../lists/WORDS-NA.md) · [は](../lists/WORDS-HA.md) · [ま](../lists/WORDS-MA.md) · [や](../lists/WORDS-YA.md) · [ら](../lists/WORDS-RA.md) · [わ](../lists/WORDS-WA.md)
+🔎 **Look up a word:** [あ–い](../lists/WORDS-A.md) · [う–お](../lists/WORDS-U.md) · [か–き](../lists/WORDS-KA.md) · [く–こ](../lists/WORDS-KU.md) · [さ–し](../lists/WORDS-SA.md) · [す–そ](../lists/WORDS-SU.md) · [た–ち](../lists/WORDS-TA.md) · [つ–と](../lists/WORDS-TSU.md) · [な–の](../lists/WORDS-NA.md) · [は–ひ](../lists/WORDS-HA.md) · [ふ–ほ](../lists/WORDS-FU.md) · [ま–も](../lists/WORDS-MA.md) · [や–よ](../lists/WORDS-YA.md) · [ら–ろ](../lists/WORDS-RA.md) · [わ–ん](../lists/WORDS-WA.md)
 
 How each sound is made, the rhythm of Japanese, and how sounds change next to each other. This page is archived while the guide is about pitch. Its two sections about pitch, 2.4 and 3.2, are also on the page [Word accent: the basics](../WORD-ACCENT.md).
 

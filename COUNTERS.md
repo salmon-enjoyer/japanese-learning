@@ -12,7 +12,7 @@
 - A longer counter usually drops after its own first kana.<br>三時間 さ⁠ん⁠じ⁠＼⁠か⁠ん <sub>NHK</sub>
 - The word alone can have another accent.<br>時間 じ⁠か⁠ん⁠￣ <sub>all four</sub>
 
-**All 556 counters with an accent** are in the [full list](lists/COUNTERS-LIST.md), in kana order, with all [number words](lists/COUNTERS-LIST.md#number-words). Another 173 [have no printed accent yet](lists/COUNTERS-NO-ACCENT.md). This page has the rules.
+**All 557 counters with an accent** are in the [full list](lists/COUNTERS-LIST.md), in kana order, with all [number words](lists/COUNTERS-LIST.md#number-words). Another 174 [have no printed accent yet](lists/COUNTERS-NO-ACCENT.md). This page has the rules.
 
 **How to read it:** ＼ the pitch drops right after this kana; at the start of an ending or a counter (～員 ＼⁠い⁠ん), right before it · ￣ flat, no drop
 
@@ -680,5 +680,5 @@ These counters have a different accent for different things. Numbers 1 to 5 show
 
 | List | What’s in it |
 |---|---|
-| [All counters](lists/COUNTERS-LIST.md) | 556 counters and units, the most common first: accent, meaning, 3 examples, every sound change and exception. Then all number words. |
-| [No accent yet](lists/COUNTERS-NO-ACCENT.md) | 173 counters that no source gives an accent for |
+| [All counters](lists/COUNTERS-LIST.md) | 557 counters and units, in kana order: accent, meaning, 3 examples, every sound change and exception. Then all number words. |
+| [No accent yet](lists/COUNTERS-NO-ACCENT.md) | 174 counters that no source gives an accent for |

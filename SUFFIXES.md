@@ -98,7 +98,5 @@ Suffixes by their first accent:
 
 | List | What’s in it |
 |---|---|
-| [All suffixes, part 1](lists/SUFFIXES-LIST-1.md) | 1,313 suffixes: the 20,000 most common places, with all meanings and every exception |
-| [All suffixes, part 2](lists/SUFFIXES-LIST-1.md) | 423 less common suffixes, among the first 40,000 of one of the two lists |
-| [All suffixes, part 3](lists/SUFFIXES-LIST-1.md) | 1,050 rare suffixes: a bigger number, or none |
+| [All suffixes](lists/SUFFIXES-LIST-1.md) | 2,786 suffixes in kana order, with all meanings and every exception |
 | [No accent yet](lists/SUFFIXES-NO-ACCENT.md) | 301 suffixes without any accent in the sources |

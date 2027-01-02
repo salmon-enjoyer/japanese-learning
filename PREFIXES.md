@@ -102,5 +102,5 @@ Each trend is counted over all words that the dictionaries print. A word follows
 
 | List | What’s in it |
 |---|---|
-| [All prefixes](lists/PREFIXES-LIST.md) | 996 prefixes with an accent, or with a printed word that shows how it is said, the most common first |
+| [All prefixes](lists/PREFIXES-LIST.md) | 996 prefixes with an accent, or with a printed word that shows how it is said, in kana order |
 | [No accent yet](lists/PREFIXES-NO-ACCENT.md) | 227 prefixes without any accent in the sources |

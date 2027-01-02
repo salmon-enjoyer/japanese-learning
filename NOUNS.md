@@ -859,7 +859,7 @@ Some long words are said as two, each with its own accent.
 | Object + action: 結果発表, 自動車販売 | Who or what does it + action: 当局発表, 景気後退 |
 | Description + action: 全国販売, 一時帰国 | Anything + 禁止, 中止, 防止, 改正, 独占, 開催, 獲得: 撮影禁止 |
 
-You hear 問題解決 both ways. You used to hear 感染拡大 as one word too, but now nearly everyone says it as two.
+You hear 問題解決 both ways. You used to hear 感染拡大 as one word too, but now nearly everyone says it as two. NHK prints 再発防止 both ways:<br>さ⁠い⁠は⁠つ⁠￣・ぼ⁠う⁠し⁠￣ / さ⁠い⁠は⁠つ⁠ぼ⁠＼⁠う⁠し
 
 ### Very long compounds
 

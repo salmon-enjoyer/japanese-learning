@@ -112,7 +112,7 @@ Loanwords normally take neither, with a few exceptions such as おタバコ and 
 
 | List | What’s in it |
 |---|---|
-| [All honorifics](lists/HONORIFICS-LIST.md) | 1,280 words with an accent, by prefix, the most common first |
+| [All honorifics](lists/HONORIFICS-LIST.md) | 1,280 words with an accent, by prefix, in kana order |
 | [No accent yet](lists/HONORIFICS-NO-ACCENT.md) | 892 words without an accent in the four dictionaries. Most are old words from 大⁠辞⁠泉. |
 
 Words such as お水 or お決まり, whose accent depends on the meaning, are also in [Accent by use](ACCENT-BY-USE.md).

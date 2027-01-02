@@ -43,7 +43,7 @@ If you don’t know which page you need, see [What do you want to know?](WORD-AC
 | **[Verbs](VERBS.md)** | 買う, 食べる, and what follows: 食べて, 食べます, 食べたい, 食べやすい, 食べ出す |
 | **[Adverbs and other words](OTHER-WORDS.md)** | もし, ごろごろ, これ, 誰, うん, ありがとう |
 | **[Honorifics](HONORIFICS.md)** | お茶, ご飯, いらっしゃる, お先に失礼します (2,172 words with お, ご, み, おん and ぎょ) |
-| **[Counters](COUNTERS.md)** | 三匹, 二十日 (729 counters, 270 number words) |
+| **[Counters](COUNTERS.md)** | 三匹, 二十日 (731 counters, 270 number words) |
 | **[Prefixes](PREFIXES.md)** | 不⁠～, 大⁠～, 今週 (1,223 entries) |
 | **[Suffixes](SUFFIXES.md)** | ～⁠員, ～⁠的, ～⁠さん (3,090 entries) |
 | **[Names](NAMES.md)** | 田中, 太郎, 渋谷, 山田太郎 (844 family names) |
@@ -57,7 +57,7 @@ If you don’t know which page you need, see [What do you want to know?](WORD-AC
 
 **To look things up:** the [full lists](lists/README.md) have every entry. They are in kana order. [Sources](SOURCES.md) says where everything comes from. <!-- [Pronunciation](archive/PRONUNCIATION.md) (sounds and rhythm) is archived for now. -->
 
-**The full lists:** [prefixes](lists/PREFIXES-LIST.md) (996) · [suffixes](lists/SUFFIXES-LIST-1.md) (2,786) · [counters](lists/COUNTERS-LIST.md) (556) · [honorifics](lists/HONORIFICS-LIST.md) (1,280) · [accent by use](lists/ACCENT-BY-USE-LIST-1.md) (1,007) · [nouns](lists/NOUNS-LIST-1.md) (14,886) · [verbs](lists/VERBS-LIST-1.md) (3,840) · [adjectives](lists/ADJECTIVES-LIST.md) (2,099)
+**The full lists:** [prefixes](lists/PREFIXES-LIST.md) (996) · [suffixes](lists/SUFFIXES-LIST-1.md) (2,786) · [counters](lists/COUNTERS-LIST.md) (557) · [honorifics](lists/HONORIFICS-LIST.md) (1,280) · [accent by use](lists/ACCENT-BY-USE-LIST-1.md) (1,007) · [nouns](lists/NOUNS-LIST-1.md) (14,886) · [verbs](lists/VERBS-LIST-1.md) (3,840) · [adjectives](lists/ADJECTIVES-LIST.md) (2,099)
 
 **To find one word,** use the word index. It has 22,002 words with their pitch and meaning, and 3,092 marked **🚩 REVIEW ACCENT**, because no dictionary here prints their pitch. Open the page with its first kana and press Ctrl+F (⌘F on a Mac): [あ–い](lists/WORDS-A.md) · [う–お](lists/WORDS-U.md) · [か–き](lists/WORDS-KA.md) · [く–こ](lists/WORDS-KU.md) · [さ–し](lists/WORDS-SA.md) · [す–そ](lists/WORDS-SU.md) · [た–ち](lists/WORDS-TA.md) · [つ–と](lists/WORDS-TSU.md) · [な–の](lists/WORDS-NA.md) · [は–ひ](lists/WORDS-HA.md) · [ふ–ほ](lists/WORDS-FU.md) · [ま–も](lists/WORDS-MA.md) · [や–よ](lists/WORDS-YA.md) · [ら–ろ](lists/WORDS-RA.md) · [わ–ん](lists/WORDS-WA.md)
 

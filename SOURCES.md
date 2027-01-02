@@ -106,7 +106,7 @@ All other endings without a printed accent say 🚩 REVIEW ACCENT. Endings of on
 
 ## Still missing
 
-- **Accents:** [173 counters](lists/COUNTERS-NO-ACCENT.md), [227 prefixes](lists/PREFIXES-NO-ACCENT.md), [301 suffixes](lists/SUFFIXES-NO-ACCENT.md), [892 honorifics](lists/HONORIFICS-NO-ACCENT.md) have no printed accent in any source (207 of the honorifics: only in 大⁠辞⁠林, with 🚩).
+- **Accents:** [174 counters](lists/COUNTERS-NO-ACCENT.md), [227 prefixes](lists/PREFIXES-NO-ACCENT.md), [301 suffixes](lists/SUFFIXES-NO-ACCENT.md), [892 honorifics](lists/HONORIFICS-NO-ACCENT.md) have no printed accent in any source (207 of the honorifics: only in 大⁠辞⁠林, with 🚩).
 - **Rules of the accent dictionary 新⁠明⁠解日本語アクセント辞典** that are not used yet: compounds of three or more words (rule 17; pp. 27–28), classical verbs (文語; rule 42; p. 58), Chinese-origin sound words (rules 56, 58; pp. 70–71), words that end in a sound word (rule 59; p. 72), adverbs with endings and repeated adverbs (rules 67–69; pp. 76–78), particles after adverbs and question words (rule 76; p. 89), auxiliaries after sound words (rule 85; p. 97), and the list of phrase types (文節一覧; p. 116). Used only in part so far: one-kanji counters (rules 34, 35; pp. 46–50), loosely joined verbs and adjectives (rules 49, 54; pp. 63, 69), classical adjectives (rule 51; pp. 64–66), particles after sound words and auxiliaries (rules 75, 78; pp. 88, 90), and the table with every form of each auxiliary (rule 89, 表14; pp. 99–101).
 - **日本語のイントネーション (郡):** more on narrowing and focus (§3.1, p. 55; §3.2, p. 68).
 - **Names:** UniDic has 118,602 names with an accent. The page [Names](NAMES.md) shows only some of them.

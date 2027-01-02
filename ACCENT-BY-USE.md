@@ -86,8 +86,7 @@ These words have a drop as an adverb and are flat in another use. Sound words do
 
 | List | What’s in it |
 |---|---|
-| [All words, part 1](lists/ACCENT-BY-USE-LIST-1.md) | 598 common words, with what every dictionary says |
-| [All words, part 2](lists/ACCENT-BY-USE-LIST-1.md) | 409 less common words, the most common first |
+| [All words](lists/ACCENT-BY-USE-LIST-1.md) | 1,007 words in kana order, with what every dictionary says |
 | [One counter, two accents](COUNTERS.md#one-counter-two-accents) | 組, 段, 着, 点 and other counters whose accent depends on what you count |
 
 <sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典, 新⁠選⁠国⁠語辞典; notes with 🚩: 大⁠辞⁠林. Meanings: JMdict.</sub>

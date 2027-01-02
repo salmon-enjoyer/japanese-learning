@@ -4,14 +4,14 @@
 
 [⬅ Back to the front page](README.md) · ❤️ [Support me](https://www.patreon.com/cw/salmon_enjoyer)
 
-🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
+🔎 **Look up a word:** [あ–い](lists/WORDS-A.md) · [う–お](lists/WORDS-U.md) · [か–き](lists/WORDS-KA.md) · [く–こ](lists/WORDS-KU.md) · [さ–し](lists/WORDS-SA.md) · [す–そ](lists/WORDS-SU.md) · [た–ち](lists/WORDS-TA.md) · [つ–と](lists/WORDS-TSU.md) · [な–の](lists/WORDS-NA.md) · [は–ひ](lists/WORDS-HA.md) · [ふ–ほ](lists/WORDS-FU.md) · [ま–も](lists/WORDS-MA.md) · [や–よ](lists/WORDS-YA.md) · [ら–ろ](lists/WORDS-RA.md) · [わ–ん](lists/WORDS-WA.md)
 
 **The main rule:** さん, くん and ちゃん don’t change the pitch of a name. (Accents: UniDic. The rule: NotOrange)
 
 - 田中 た⁠な⁠か⁠￣ → 田中さん た⁠な⁠か⁠さ⁠ん⁠￣
 - 佐藤 さ⁠＼⁠と⁠う → 佐藤さん さ⁠＼⁠と⁠う⁠さ⁠ん
 
-For the name itself, its length and its last kanji help you guess. The common ones are in a [list](#the-common-family-names).
+For the name itself, its length and its last kanji help you guess. Many names are in a [list](#the-common-family-names).
 
 **On this page:**
 
@@ -26,7 +26,7 @@ For the name itself, its length and its last kanji help you guess. The common on
 <details><summary>The other signs</summary>
 
 - ⚠ no source prints an accent
-- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
+- **🚩 REVIEW ACCENT** no source prints its accent, so it still has to be checked
 - (UniDic) = the accent of a name, from UniDic, a dictionary made for computer programs
 - — nothing in the sources.
 - The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
@@ -73,7 +73,7 @@ The numbers count all names. An ending has a pitch here only if at least 80% of 
 
 - **Drop after the third kana:**<br>若林 わ⁠か⁠ば⁠＼⁠や⁠し · 大林 お⁠お⁠ば⁠＼⁠や⁠し · 平林 ひ⁠ら⁠ば⁠＼⁠や⁠し<br>The last kanji: ～⁠林 63/63
 
-Names with ～⁠本 and 4 kana mostly drop after the second kana, but the most common ones are flat: 山本, 松本, 橋本, 坂本. The 新⁠明⁠解 accent dictionary calls the whole group mostly flat.
+Names with ～⁠本 and 4 kana mostly drop after the second kana, but some well-known ones are flat: 山本, 松本, 橋本, 坂本. The 新⁠明⁠解 accent dictionary calls the whole group mostly flat.
 
 新⁠明⁠解 also has a pitch for some of the endings under “No clear rule”. With 3 kana, ～⁠木 and ～⁠田 (だ) are mostly flat, and ～⁠田 (た) mostly drops after the first kana. With 4 kana, ～⁠上 is mostly flat, and ～⁠原 mostly drops after the second kana.
 
@@ -914,6 +914,8 @@ If the name has a drop, the drop stays, and the ending is low. If the name is fl
 
 **Titles:** 社長, 部長, 課長, 校長 and 首相 are flat. 先生 せ⁠ん⁠せ⁠＼⁠い, 選手 せ⁠＼⁠ん⁠し⁠ゅ, 店長 て⁠＼⁠ん⁠ち⁠ょ⁠う, 大統領 だ⁠い⁠と⁠＼⁠う⁠り⁠ょ⁠う, 大臣 だ⁠＼⁠い⁠じ⁠ん, 大使 た⁠＼⁠い⁠し and 博士 は⁠＼⁠か⁠せ have a drop. (all four)
 
+NHK (pp. 49–50) gives a title after one person’s name an accent of its own:<br>高橋氏 た⁠か⁠＼⁠は⁠し し⁠＼ · 高橋博士 た⁠か⁠＼⁠は⁠し は⁠＼⁠く⁠し<br>After the name of a clan, 氏 joins the name:<br>徳川氏 と⁠く⁠が⁠わ⁠＼⁠し
+
 NotOrange (“Other Tidbits”) has the same rule for さん, くん, ちゃん and 様:<br>田中 た⁠な⁠か⁠￣ → 田中さん た⁠な⁠か⁠さ⁠ん⁠￣<br>For words like 皆さん and お母さん, see [Suffixes](SUFFIXES.md).
 
 <sub>Source: 新⁠明⁠解 rule 94 (pp. 108–109) · 田中: UniDic</sub>
@@ -970,8 +972,8 @@ After い the drop stays right before ～⁠市:<br>東海市 と⁠う⁠か⁠
 
 ### Other places in Japan
 
-- **Flat (70):**<br>札幌 さ⁠っ⁠ぽ⁠ろ⁠￣ · 横浜 よ⁠こ⁠は⁠ま⁠￣ · 博多 は⁠か⁠た⁠￣ · 別府 べ⁠っ⁠ぷ⁠￣ · 所沢 と⁠こ⁠ろ⁠ざ⁠わ⁠￣ · 箱根 は⁠こ⁠ね⁠￣ · 伊豆 い⁠ず⁠￣ · 湘南 し⁠ょ⁠う⁠な⁠ん⁠￣ · 鎌倉 か⁠ま⁠く⁠ら⁠￣ · 渋谷 し⁠ぶ⁠や⁠￣ · 原宿 は⁠ら⁠じ⁠ゅ⁠く⁠￣ · 羽田 は⁠ね⁠だ⁠￣ · 東海 と⁠う⁠か⁠い⁠￣ · 横須賀 よ⁠こ⁠す⁠か⁠￣ · 浅草 あ⁠さ⁠く⁠さ⁠￣ · 函館 は⁠こ⁠だ⁠て⁠￣ · 大久保 お⁠お⁠く⁠ぼ⁠￣ · 銀座 ぎ⁠ん⁠ざ⁠￣ · 江戸 え⁠ど⁠￣ · 小松 こ⁠ま⁠つ⁠￣ · お台場 お⁠だ⁠い⁠ば⁠￣ · 中野 な⁠か⁠の⁠￣ · 江の島 え⁠の⁠し⁠ま⁠￣ · 小田原 お⁠だ⁠わ⁠ら⁠￣ · 伊東 い⁠と⁠う⁠￣ · 祇園 ぎ⁠お⁠ん⁠￣ · 東北 と⁠う⁠ほ⁠く⁠￣ · 六本木 ろ⁠っ⁠ぽ⁠ん⁠ぎ⁠￣ · 品川 し⁠な⁠が⁠わ⁠￣ · 町田 ま⁠ち⁠だ⁠￣ · 梅田 う⁠め⁠だ⁠￣ · 上野 う⁠え⁠の⁠￣ · 益子 ま⁠し⁠こ⁠￣ · 富士宮 ふ⁠じ⁠の⁠み⁠や⁠￣ · 北陸 ほ⁠く⁠り⁠く⁠￣ · 五島 ご⁠と⁠う⁠￣ · 岸和田 き⁠し⁠わ⁠だ⁠￣ · 川崎 か⁠わ⁠さ⁠き⁠￣ · 日の出 ひ⁠の⁠で⁠￣ · 赤羽 あ⁠か⁠ば⁠ね⁠￣ · 小倉 こ⁠く⁠ら⁠￣ · 相馬 そ⁠う⁠ま⁠￣ · 築地 つ⁠き⁠じ⁠￣ · 陸奥 み⁠ち⁠の⁠く⁠￣ · 新宿 し⁠ん⁠じ⁠ゅ⁠く⁠￣ · 山田 や⁠ま⁠だ⁠￣ · 甲府 こ⁠う⁠ふ⁠￣ · 松江 ま⁠つ⁠え⁠￣ · 大塚 お⁠お⁠つ⁠か⁠￣ · 水戸 み⁠と⁠￣ · 代々木 よ⁠よ⁠ぎ⁠￣ · 世田谷 せ⁠た⁠が⁠や⁠￣ · 杉並 す⁠ぎ⁠な⁠み⁠￣ · 江戸川 え⁠ど⁠が⁠わ⁠￣ · 三鷹 み⁠た⁠か⁠￣ · 晴海 は⁠る⁠み⁠￣ · 千住 せ⁠ん⁠じ⁠ゅ⁠￣ · 麻布 あ⁠ざ⁠ぶ⁠￣ · 練馬 ね⁠り⁠ま⁠￣ · 荻窪 お⁠ぎ⁠く⁠ぼ⁠￣ · 桜島 さ⁠く⁠ら⁠じ⁠ま⁠￣ · 日暮里 に⁠っ⁠ぽ⁠り⁠￣ · 国立 く⁠に⁠た⁠ち⁠￣ · 両国 り⁠ょ⁠う⁠ご⁠く⁠￣ · 神田 か⁠ん⁠だ⁠￣ · 日比谷 ひ⁠び⁠や⁠￣ · 三田 み⁠た⁠￣ · 四谷 よ⁠つ⁠や⁠￣ · 代官山 だ⁠い⁠か⁠ん⁠や⁠ま⁠￣ · アメ村 あ⁠め⁠む⁠ら⁠￣
-- **Drop after the first kana (44):**<br>関西 か⁠＼⁠ん⁠さ⁠い · 九州 き⁠ゅ⁠＼⁠う⁠し⁠ゅ⁠う · 名古屋 な⁠＼⁠ご⁠や · 灘 な⁠＼⁠だ · 富士山 ふ⁠＼⁠じ⁠さ⁠ん · 神戸 こ⁠＼⁠う⁠べ · 熱海 あ⁠＼⁠た⁠み · 関東 か⁠＼⁠ん⁠と⁠う · 阪神 は⁠＼⁠ん⁠し⁠ん · 仙台 せ⁠＼⁠ん⁠だ⁠い · 淡路 あ⁠＼⁠わ⁠じ · 出雲 い⁠＼⁠ず⁠も · 富士 ふ⁠＼⁠じ · 十勝 と⁠＼⁠か⁠ち · 那覇 な⁠＼⁠は · 早稲田 わ⁠＼⁠せ⁠だ · 日光 に⁠＼⁠っ⁠こ⁠う · 蒲田 か⁠＼⁠ま⁠た · 伊勢 い⁠＼⁠せ · 成田 な⁠＼⁠り⁠た · 加賀 か⁠＼⁠が · 大子 だ⁠＼⁠い⁠ご · 高円寺 こ⁠＼⁠う⁠え⁠ん⁠じ · 小樽 お⁠＼⁠た⁠る · 恵比寿 え⁠＼⁠び⁠す · 鹿島 か⁠＼⁠し⁠ま · 明石 あ⁠＼⁠か⁠し · 海老名 え⁠＼⁠び⁠な · 富良野 ふ⁠＼⁠ら⁠の · 伊賀 い⁠＼⁠が · 本州 ほ⁠＼⁠ん⁠し⁠ゅ⁠う · 阿蘇 あ⁠＼⁠そ · 大津 お⁠＼⁠お⁠つ · 陸奥 む⁠＼⁠つ · 目黒 め⁠＼⁠ぐ⁠ろ · 逗子 ず⁠＼⁠し · 津軽 つ⁠＼⁠が⁠る · 萩 は⁠＼⁠ぎ · 巣鴨 す⁠＼⁠が⁠も · 宇治 う⁠＼⁠じ · 呉 く⁠＼⁠れ · 千代田 ち⁠＼⁠よ⁠だ · ハウステンボス ハ⁠＼⁠ウ⁠ス⁠テ⁠ン⁠ボ⁠ス · 比布 ぴ⁠＼⁠っ⁠ぷ
+- **Flat (77):**<br>札幌 さ⁠っ⁠ぽ⁠ろ⁠￣ · 横浜 よ⁠こ⁠は⁠ま⁠￣ · 博多 は⁠か⁠た⁠￣ · 別府 べ⁠っ⁠ぷ⁠￣ · 所沢 と⁠こ⁠ろ⁠ざ⁠わ⁠￣ · 箱根 は⁠こ⁠ね⁠￣ · 伊豆 い⁠ず⁠￣ · 湘南 し⁠ょ⁠う⁠な⁠ん⁠￣ · 鎌倉 か⁠ま⁠く⁠ら⁠￣ · 渋谷 し⁠ぶ⁠や⁠￣ · 原宿 は⁠ら⁠じ⁠ゅ⁠く⁠￣ · 羽田 は⁠ね⁠だ⁠￣ · 東海 と⁠う⁠か⁠い⁠￣ · 横須賀 よ⁠こ⁠す⁠か⁠￣ · 浅草 あ⁠さ⁠く⁠さ⁠￣ · 函館 は⁠こ⁠だ⁠て⁠￣ · 大久保 お⁠お⁠く⁠ぼ⁠￣ · 銀座 ぎ⁠ん⁠ざ⁠￣ · 江戸 え⁠ど⁠￣ · 小松 こ⁠ま⁠つ⁠￣ · お台場 お⁠だ⁠い⁠ば⁠￣ · 中野 な⁠か⁠の⁠￣ · 江の島 え⁠の⁠し⁠ま⁠￣ · 小田原 お⁠だ⁠わ⁠ら⁠￣ · 伊東 い⁠と⁠う⁠￣ · 祇園 ぎ⁠お⁠ん⁠￣ · 東北 と⁠う⁠ほ⁠く⁠￣ · 六本木 ろ⁠っ⁠ぽ⁠ん⁠ぎ⁠￣ · 品川 し⁠な⁠が⁠わ⁠￣ · 町田 ま⁠ち⁠だ⁠￣ · 梅田 う⁠め⁠だ⁠￣ · 上野 う⁠え⁠の⁠￣ · 益子 ま⁠し⁠こ⁠￣ · 富士宮 ふ⁠じ⁠の⁠み⁠や⁠￣ · 北陸 ほ⁠く⁠り⁠く⁠￣ · 五島 ご⁠と⁠う⁠￣ · 岸和田 き⁠し⁠わ⁠だ⁠￣ · 川崎 か⁠わ⁠さ⁠き⁠￣ · 日の出 ひ⁠の⁠で⁠￣ · 赤羽 あ⁠か⁠ば⁠ね⁠￣ · 小倉 こ⁠く⁠ら⁠￣ · 相馬 そ⁠う⁠ま⁠￣ · 沼田 ぬ⁠ま⁠た⁠￣ · 築地 つ⁠き⁠じ⁠￣ · 西山 に⁠し⁠や⁠ま⁠￣ · 八王子 は⁠ち⁠お⁠う⁠じ⁠￣ · 大宮 お⁠お⁠み⁠や⁠￣ · 宇都宮 う⁠つ⁠の⁠み⁠や⁠￣ · 天神 て⁠ん⁠じ⁠ん⁠￣ · 陸奥 み⁠ち⁠の⁠く⁠￣ · 島田 し⁠ま⁠だ⁠￣ · 新宿 し⁠ん⁠じ⁠ゅ⁠く⁠￣ · 山田 や⁠ま⁠だ⁠￣ · 甲府 こ⁠う⁠ふ⁠￣ · 松江 ま⁠つ⁠え⁠￣ · 大塚 お⁠お⁠つ⁠か⁠￣ · 水戸 み⁠と⁠￣ · 代々木 よ⁠よ⁠ぎ⁠￣ · 世田谷 せ⁠た⁠が⁠や⁠￣ · 杉並 す⁠ぎ⁠な⁠み⁠￣ · 江戸川 え⁠ど⁠が⁠わ⁠￣ · 三鷹 み⁠た⁠か⁠￣ · 晴海 は⁠る⁠み⁠￣ · 千住 せ⁠ん⁠じ⁠ゅ⁠￣ · 麻布 あ⁠ざ⁠ぶ⁠￣ · 練馬 ね⁠り⁠ま⁠￣ · 荻窪 お⁠ぎ⁠く⁠ぼ⁠￣ · 桜島 さ⁠く⁠ら⁠じ⁠ま⁠￣ · 日暮里 に⁠っ⁠ぽ⁠り⁠￣ · 国立 く⁠に⁠た⁠ち⁠￣ · 両国 り⁠ょ⁠う⁠ご⁠く⁠￣ · 神田 か⁠ん⁠だ⁠￣ · 日比谷 ひ⁠び⁠や⁠￣ · 三田 み⁠た⁠￣ · 四谷 よ⁠つ⁠や⁠￣ · 代官山 だ⁠い⁠か⁠ん⁠や⁠ま⁠￣ · アメ村 あ⁠め⁠む⁠ら⁠￣
+- **Drop after the first kana (52):**<br>関西 か⁠＼⁠ん⁠さ⁠い · 九州 き⁠ゅ⁠＼⁠う⁠し⁠ゅ⁠う · 名古屋 な⁠＼⁠ご⁠や · 灘 な⁠＼⁠だ · 富士山 ふ⁠＼⁠じ⁠さ⁠ん · 神戸 こ⁠＼⁠う⁠べ · 熱海 あ⁠＼⁠た⁠み · 関東 か⁠＼⁠ん⁠と⁠う · 阪神 は⁠＼⁠ん⁠し⁠ん · 仙台 せ⁠＼⁠ん⁠だ⁠い · 淡路 あ⁠＼⁠わ⁠じ · 出雲 い⁠＼⁠ず⁠も · 富士 ふ⁠＼⁠じ · 十勝 と⁠＼⁠か⁠ち · 那覇 な⁠＼⁠は · 早稲田 わ⁠＼⁠せ⁠だ · 日光 に⁠＼⁠っ⁠こ⁠う · 蒲田 か⁠＼⁠ま⁠た · 伊勢 い⁠＼⁠せ · 成田 な⁠＼⁠り⁠た · 北斗 ほ⁠＼⁠く⁠と · 加賀 か⁠＼⁠が · 大子 だ⁠＼⁠い⁠ご · 高円寺 こ⁠＼⁠う⁠え⁠ん⁠じ · 小樽 お⁠＼⁠た⁠る · 恵比寿 え⁠＼⁠び⁠す · 鹿島 か⁠＼⁠し⁠ま · 明石 あ⁠＼⁠か⁠し · 海老名 え⁠＼⁠び⁠な · 富良野 ふ⁠＼⁠ら⁠の · 伊賀 い⁠＼⁠が · 本州 ほ⁠＼⁠ん⁠し⁠ゅ⁠う · 大野 お⁠＼⁠お⁠の · 越中 え⁠＼⁠っ⁠ち⁠ゅ⁠う · 信州 し⁠＼⁠ん⁠し⁠ゅ⁠う · 近畿 き⁠＼⁠ん⁠き · 阿蘇 あ⁠＼⁠そ · 大津 お⁠＼⁠お⁠つ · 新橋 し⁠＼⁠ん⁠ば⁠し · 陸奥 む⁠＼⁠つ · 丹波 た⁠＼⁠ん⁠ば · 伊予 い⁠＼⁠よ · 目黒 め⁠＼⁠ぐ⁠ろ · 逗子 ず⁠＼⁠し · 津軽 つ⁠＼⁠が⁠る · 萩 は⁠＼⁠ぎ · 巣鴨 す⁠＼⁠が⁠も · 宇治 う⁠＼⁠じ · 呉 く⁠＼⁠れ · 千代田 ち⁠＼⁠よ⁠だ · ハウステンボス ハ⁠＼⁠ウ⁠ス⁠テ⁠ン⁠ボ⁠ス · 比布 ぴ⁠＼⁠っ⁠ぷ
 - **Drop after the third kana (20):**<br>日本 に⁠っ⁠ぽ⁠＼⁠ん · 甲子園 こ⁠う⁠し⁠＼⁠え⁠ん · 瀬戸内海 せ⁠と⁠な⁠＼⁠い⁠か⁠い · 旭川 あ⁠さ⁠ひ⁠＼⁠か⁠わ · 苫小牧 と⁠ま⁠こ⁠＼⁠ま⁠い · 浜名湖 は⁠ま⁠な⁠＼⁠こ · 桂浜 か⁠つ⁠ら⁠＼⁠は⁠ま · 北九州 き⁠た⁠き⁠ゅ⁠＼⁠う⁠し⁠ゅ⁠う · 宝塚 た⁠か⁠ら⁠＼⁠づ⁠か · 西表 い⁠り⁠お⁠＼⁠も⁠て · 駿河湾 す⁠る⁠が⁠＼⁠わ⁠ん · ユーコン川 ゆ⁠ー⁠こ⁠＼⁠ん⁠が⁠わ · 大洗 お⁠お⁠あ⁠＼⁠ら⁠い · 八丈島 は⁠ち⁠じ⁠ょ⁠＼⁠う⁠じ⁠ま · 上高地 か⁠み⁠こ⁠＼⁠う⁠ち · 秋葉原 あ⁠き⁠は⁠＼⁠ば⁠ら · 高野山 こ⁠う⁠や⁠＼⁠さ⁠ん · 池袋 い⁠け⁠ぶ⁠＼⁠く⁠ろ · 東尋坊 と⁠う⁠じ⁠＼⁠ん⁠ぼ⁠う · 幌加内 ほ⁠ろ⁠か⁠＼⁠な⁠い
 - **Drop after the second kana (17):**<br>日本 に⁠ほ⁠＼⁠ん · 軽井沢 か⁠る⁠＼⁠い⁠ざ⁠わ · 金沢 か⁠な⁠＼⁠ざ⁠わ · 松山 ま⁠つ⁠＼⁠や⁠ま · 福山 ふ⁠く⁠＼⁠や⁠ま · 赤坂 あ⁠か⁠＼⁠さ⁠か · 浜松 は⁠ま⁠＼⁠ま⁠つ · 盛岡 も⁠り⁠＼⁠お⁠か · 松阪 ま⁠つ⁠＼⁠さ⁠か · 立山 た⁠て⁠＼⁠や⁠ま · 船橋 ふ⁠な⁠＼⁠ば⁠し · 天草 あ⁠ま⁠＼⁠く⁠さ · 高松 た⁠か⁠＼⁠ま⁠つ · 青山 あ⁠お⁠＼⁠や⁠ま · 今治 い⁠ま⁠＼⁠ば⁠り · 板橋 い⁠た⁠＼⁠ば⁠し · 阿佐ヶ谷 あ⁠さ⁠＼⁠が⁠や
 - **Drop after the fourth kana (3):**<br>津軽海峡 つ⁠が⁠る⁠か⁠＼⁠い⁠き⁠ょ⁠う · 道後温泉 ど⁠う⁠ご⁠お⁠＼⁠ん⁠せ⁠ん · 白川郷 し⁠ら⁠か⁠わ⁠＼⁠ご⁠う

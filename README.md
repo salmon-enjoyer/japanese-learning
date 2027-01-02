@@ -11,7 +11,7 @@ Pronunciation, vocabulary and grammar in one place.
 </div>
 
 > [!WARNING]
-> 🚧 **This site is under construction and a lot of it needs to be verified. It was made from a large AI scrape of pitch accent resources.** Please be aware of that, and DM or ping me on Discord if you notice a mistake. Anything on the main pages (such as colloquial words) will be manually verified.
+> 🚧 **This site is under construction and a lot of it needs to be verified. It was made from a large AI scrape of pitch accent resources.** Please be aware of that, and DM or ping me on Discord if you notice a mistake. Anything on the main pages will be manually verified.
 
 ## What’s here
 
@@ -43,11 +43,11 @@ If you don’t know which page you need, see [What do you want to know?](WORD-AC
 | **[Verbs](VERBS.md)** | 買う, 食べる, and what follows: 食べて, 食べます, 食べたい, 食べやすい, 食べ出す |
 | **[Adverbs and other words](OTHER-WORDS.md)** | もし, ごろごろ, これ, 誰, うん, ありがとう |
 | **[Honorifics](HONORIFICS.md)** | お茶, ご飯, いらっしゃる, お先に失礼します (2,172 words with お, ご, み, おん and ぎょ) |
-| **[Counters](COUNTERS.md)** | 三匹, 二十日 (641 counters, 270 number words) |
-| **[Prefixes](PREFIXES.md)** | 不⁠～, 大⁠～, 今週 (1,214 entries) |
-| **[Suffixes](SUFFIXES.md)** | ～⁠員, ～⁠的, ～⁠さん (2,282 entries) |
+| **[Counters](COUNTERS.md)** | 三匹, 二十日 (729 counters, 270 number words) |
+| **[Prefixes](PREFIXES.md)** | 不⁠～, 大⁠～, 今週 (1,223 entries) |
+| **[Suffixes](SUFFIXES.md)** | ～⁠員, ～⁠的, ～⁠さん (3,090 entries) |
 | **[Names](NAMES.md)** | 田中, 太郎, 渋谷, 山田太郎 (844 family names) |
-| **[Accent by use](ACCENT-BY-USE.md)** | One word, two accents: 一番 and 一番大きい (937 words) |
+| **[Accent by use](ACCENT-BY-USE.md)** | One word, two accents: 一番 and 一番大きい (1,007 words) |
 
 ### Sentence pitch
 
@@ -55,9 +55,11 @@ If you don’t know which page you need, see [What do you want to know?](WORD-AC
 |---|---|
 | **[Sentence pitch](SENTENCES.md)** | What happens when words come together, questions, ね and よ, reading aloud |
 
-**To look things up:** the [full lists](lists/README.md) have every entry. Most begin with the most common words. [Sources](SOURCES.md) says where everything comes from. <!-- [Pronunciation](archive/PRONUNCIATION.md) (sounds and rhythm) is archived for now. -->
+**To look things up:** the [full lists](lists/README.md) have every entry. They are in kana order. [Sources](SOURCES.md) says where everything comes from. <!-- [Pronunciation](archive/PRONUNCIATION.md) (sounds and rhythm) is archived for now. -->
 
-**To find one word,** use the word index. It has 17,616 words with their pitch and meaning, and 1,902 marked **🚩 REVIEW ACCENT**, because no dictionary here prints their pitch. Open the page for the row of its first kana and press Ctrl+F (⌘F on a Mac): [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
+**The full lists:** [prefixes](lists/PREFIXES-LIST.md) (996) · [suffixes](lists/SUFFIXES-LIST-1.md) (2,786) · [counters](lists/COUNTERS-LIST.md) (556) · [honorifics](lists/HONORIFICS-LIST.md) (1,280) · [accent by use](lists/ACCENT-BY-USE-LIST-1.md) (1,007) · [nouns](lists/NOUNS-LIST-1.md) (14,886) · [verbs](lists/VERBS-LIST-1.md) (3,840) · [adjectives](lists/ADJECTIVES-LIST.md) (2,099)
+
+**To find one word,** use the word index. It has 22,002 words with their pitch and meaning, and 3,092 marked **🚩 REVIEW ACCENT**, because no dictionary here prints their pitch. Open the page with its first kana and press Ctrl+F (⌘F on a Mac): [あ–い](lists/WORDS-A.md) · [う–お](lists/WORDS-U.md) · [か–き](lists/WORDS-KA.md) · [く–こ](lists/WORDS-KU.md) · [さ–し](lists/WORDS-SA.md) · [す–そ](lists/WORDS-SU.md) · [た–ち](lists/WORDS-TA.md) · [つ–と](lists/WORDS-TSU.md) · [な–の](lists/WORDS-NA.md) · [は–ひ](lists/WORDS-HA.md) · [ふ–ほ](lists/WORDS-FU.md) · [ま–も](lists/WORDS-MA.md) · [や–よ](lists/WORDS-YA.md) · [ら–ろ](lists/WORDS-RA.md) · [わ–ん](lists/WORDS-WA.md)
 
 - **What to type:** the dictionary form, in kanji or kana: 食べる for 食べました and 食べたい, 高い for 高くない. The link **Forms** in its row shows them. Numbers in kanji: 三匹, not 3匹.
 - **For an auxiliary itself** (～ます, から, ～⁠かもしれない), see [Verbs](VERBS.md#auxiliaries), [Adjectives](ADJECTIVES.md#auxiliaries) and [Nouns](NOUNS.md#auxiliaries). Endings like ～⁠的 are on [Suffixes](SUFFIXES.md), names on [Names](NAMES.md), even with an ending: [田中さん](NAMES.md#さん-くん-先生), [横浜市](NAMES.md#with-an-ending).
@@ -67,7 +69,7 @@ If you don’t know which page you need, see [What do you want to know?](WORD-AC
 
 The only thing you need to know about a word is where the pitch drops. **＼** means that it drops right after this kana. **￣** means that the word is flat: it has no drop. Sometimes the pitch is the only difference: 雨 あ⁠＼⁠め is rain, 飴 あ⁠め⁠￣ is candy.
 
-The rules here help with the words people say most. A word is “common” here if it is among the 20,000 most common words of our two [frequency lists](SOURCES.md#the-numbers). The percentage after a rule says how many common words follow it.
+The percentage after a rule says how many of the [words we counted](SOURCES.md#how-the-lists-were-made) follow it.
 
 The accents come from four dictionaries: NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. The small line at the end of each part says which of them print its accents.
 
@@ -90,39 +92,35 @@ More: [The basics](WORD-ACCENT.md) · [Listening tests](RESOURCES-TOKYO-BEN.md#2
 
 ### 2. Nouns: count the kana
 
-If you don’t know a noun, its length is the best guess: most nouns of four kana are flat (68%, [loanwords](NOUNS.md#loanwords-外来語) less often), and most nouns of two kana drop after the first one (58%). These three groups are the safest:
+If you don’t know a noun, its length is the best guess: most nouns of four kana are flat (69%, [loanwords](NOUNS.md#loanwords-外来語) less often), and most nouns of two kana drop after the first one (60%). These three groups are the safest:
 
 | The noun | Where it drops | How many | Examples |
 |---|---|---|---|
 | Two kanji, four kana | Flat | 81% | 本当 ほ⁠ん⁠と⁠う⁠￣, 一応 い⁠ち⁠お⁠う⁠￣ |
 | Katakana, two or three kana | After the first kana | 83% | ロ⁠＼⁠ケ, カ⁠＼⁠ー⁠ド |
-| Two kanji, two kana | After the first kana | 76% | 今日 き⁠ょ⁠＼⁠う, 無理 む⁠＼⁠り |
+| Two kanji, two kana | After the first kana | 77% | 今日 き⁠ょ⁠＼⁠う, 無理 む⁠＼⁠り |
 
 More: [Nouns](NOUNS.md)<br><sub>Accents: all four dictionaries.</sub>
 
-### 3. The words people say most
+### 3. Pointing and question words
 
 - **これ, それ, あれ and words like them are flat:**<br>こ⁠れ⁠￣ · こ⁠こ⁠￣ · こ⁠の⁠￣ · そ⁠れ⁠￣ · あ⁠の⁠￣ · そ⁠の⁠￣ · あ⁠れ⁠￣ · そ⁠ん⁠な⁠￣ · こ⁠ん⁠な⁠￣ (but こ⁠っ⁠ち⁠＼, そ⁠っ⁠ち⁠＼)
 - **Question words drop after the first kana:**<br>何 な⁠＼⁠に · 誰 だ⁠＼⁠れ · ど⁠＼⁠こ · ど⁠＼⁠れ
 
-Most other words have no rule, so learn them one by one. The most common ones:
+Most other words have no rule, so learn them one by one.
 
-- **Flat:**<br>俺 お⁠れ⁠￣ · 感じ か⁠ん⁠じ⁠￣ · 私 わ⁠た⁠し⁠￣ · 全然 ぜ⁠ん⁠ぜ⁠ん⁠￣ · 自分 じ⁠ぶ⁠ん⁠￣ · 本当 ほ⁠ん⁠と⁠う⁠￣ · 本当に ほ⁠ん⁠と⁠う⁠に⁠￣ · 絶対 ぜ⁠っ⁠た⁠い⁠￣ · ほ⁠ん⁠ま⁠￣ · 時間 じ⁠か⁠ん⁠￣ · ち⁠ゃ⁠ん⁠と⁠￣ · 動画 ど⁠う⁠が⁠￣ · ず⁠っ⁠と⁠￣ · そ⁠し⁠て⁠￣ · 顔 か⁠お⁠￣ · め⁠ち⁠ゃ⁠く⁠ち⁠ゃ⁠￣ · 普通 ふ⁠つ⁠う⁠￣ · 最初 さ⁠い⁠し⁠ょ⁠￣
-- **After the first kana:**<br>で⁠＼⁠も · 今 い⁠＼⁠ま · 僕 ぼ⁠＼⁠く · だ⁠＼⁠か⁠ら · 今日 き⁠ょ⁠＼⁠う · ま⁠＼⁠あ · や⁠＼⁠つ · 全部 ぜ⁠＼⁠ん⁠ぶ · ま⁠＼⁠だ · 今回 こ⁠＼⁠ん⁠か⁠い · 目 め⁠＼ · だ⁠＼⁠っ⁠て · 店長 て⁠＼⁠ん⁠ち⁠ょ⁠う · 最後 さ⁠＼⁠い⁠ご · ま⁠＼⁠ず · さ⁠＼⁠っ⁠き · も⁠＼⁠っ⁠と · た⁠＼⁠だ
-- **Later:**<br>こ⁠と⁠＼ · 時 と⁠き⁠＼ · 大丈夫 だ⁠い⁠じ⁠ょ⁠＼⁠う⁠ぶ · や⁠っ⁠ぱ⁠＼⁠り · 服 ふ⁠く⁠＼ · ダ⁠メ⁠＼ · 次 つ⁠ぎ⁠＼ · 皆さん み⁠な⁠＼⁠さ⁠ん · 話 は⁠な⁠し⁠＼ · 部屋 へ⁠や⁠＼ · 方 か⁠た⁠＼ · 初めて は⁠じ⁠＼⁠め⁠て · 一人 ひ⁠と⁠＼⁠り · と⁠り⁠あ⁠＼⁠え⁠ず · 日本 に⁠ほ⁠＼⁠ん · し⁠か⁠＼⁠も · 男 お⁠と⁠こ⁠＼ · お父さん お⁠と⁠＼⁠う⁠さ⁠ん
-
-Common words like 一番, 前 and みんな are not in these lists. Their pitch depends on their use. See [Accent by use](ACCENT-BY-USE.md).
+The pitch of 一番, 前 and みんな depends on their use. See [Accent by use](ACCENT-BY-USE.md).
 
 More: [Pointing and question words](OTHER-WORDS.md#pointing-and-question-words) · [The word index](lists/README.md)<br><sub>Accents: all four dictionaries, but 誰 in NHK, 三⁠省⁠堂, 新⁠明⁠解; 本当に, ほんま in 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解.</sub>
 
 ### 4. Verbs: flat, or a drop before the last kana
 
-Most common verbs (68%) drop right before their last kana. Others (21%) are flat. Only 36 drop one kana earlier, for example 入る は⁠＼⁠い⁠る, 帰る か⁠＼⁠え⁠る, 参る ま⁠＼⁠い⁠る. For nearly all of the rest, the dictionaries don’t agree.
+Most verbs (70%) drop right before their last kana. Others (18%) are flat. Only 54 drop one kana earlier, for example 入る は⁠＼⁠い⁠る, 帰る か⁠＼⁠え⁠る, 参る ま⁠＼⁠い⁠る. For nearly all of the rest, the dictionaries don’t agree.
 
 - **With a drop:**<br>思う お⁠も⁠＼⁠う · な⁠＼⁠る · 見る み⁠＼⁠る · 来る く⁠＼⁠る · 出る で⁠＼⁠る · 分かる わ⁠か⁠＼⁠る · で⁠き⁠＼⁠る · 食べる た⁠べ⁠＼⁠る · 待つ ま⁠＼⁠つ · 出す だ⁠＼⁠す · 作る つ⁠く⁠＼⁠る · 持つ も⁠＼⁠つ · 見える み⁠え⁠＼⁠る · 頑張る が⁠ん⁠ば⁠＼⁠る · 飲む の⁠＼⁠む · 取る と⁠＼⁠る
 - **Flat:**<br>す⁠る⁠￣ · 言う い⁠う⁠￣ · や⁠る⁠￣ · 行く い⁠く⁠￣ · い⁠る⁠￣ · 使う つ⁠か⁠う⁠￣ · 買う か⁠う⁠￣ · 聞く き⁠く⁠￣ · 終わる お⁠わ⁠る⁠￣ · 入れる い⁠れ⁠る⁠￣ · 知る し⁠る⁠￣ · 減らす へ⁠ら⁠す⁠￣ · 置く お⁠く⁠￣ · 捨てる す⁠て⁠る⁠￣ · や⁠め⁠る⁠￣ · い⁠た⁠だ⁠く⁠￣
 
-If a verb is not in the [list of the common flat ones](VERBS.md#the-common-flat-verbs), it probably has a drop.
+If a verb is not in the [list of the common flat ones](VERBS.md#flat-verbs), it probably has a drop.
 
 | | Flat: 買う かう⁠￣ | With a drop: 食べる たべ⁠＼⁠る |
 |---|---|---|
@@ -138,8 +136,8 @@ More: [Verbs](VERBS.md) · [what follows a verb](VERBS.md#auxiliaries)<br><sub>A
 
 ### 5. い-adjectives: mostly a drop before い
 
-- **With a drop** (81%): す⁠ご⁠＼⁠い · 怖い こ⁠わ⁠＼⁠い · ヤ⁠バ⁠＼⁠い · 楽しい た⁠の⁠し⁠＼⁠い · 面白い お⁠も⁠し⁠ろ⁠＼⁠い · 高い た⁠か⁠＼⁠い · か⁠わ⁠い⁠＼⁠い · 強い つ⁠よ⁠＼⁠い
-- **Flat:** only 35 common ones, so learn them. The first 14:<br>お⁠い⁠し⁠い⁠￣ · 危ない あ⁠ぶ⁠な⁠い⁠￣ · い⁠け⁠な⁠い⁠￣ · 優しい や⁠さ⁠し⁠い⁠￣ · 甘い あ⁠ま⁠い⁠￣ · 遅い お⁠そ⁠い⁠￣ · 軽い か⁠る⁠い⁠￣ · 重い お⁠も⁠い⁠￣ · 赤い あ⁠か⁠い⁠￣ · 明るい あ⁠か⁠る⁠い⁠￣ · き⁠つ⁠い⁠￣ · 遠い と⁠お⁠い⁠￣ · 悲しい か⁠な⁠し⁠い⁠￣ · 怪しい あ⁠や⁠し⁠い⁠￣<br>Younger speakers often give flat adjectives a drop too, but not in front of a noun.
+- **With a drop** (82%): す⁠ご⁠＼⁠い · 怖い こ⁠わ⁠＼⁠い · ヤ⁠バ⁠＼⁠い · 楽しい た⁠の⁠し⁠＼⁠い · 面白い お⁠も⁠し⁠ろ⁠＼⁠い · 高い た⁠か⁠＼⁠い · か⁠わ⁠い⁠＼⁠い · 強い つ⁠よ⁠＼⁠い
+- **Flat:** here are 14 of them: お⁠い⁠し⁠い⁠￣ · 危ない あ⁠ぶ⁠な⁠い⁠￣ · い⁠け⁠な⁠い⁠￣ · 優しい や⁠さ⁠し⁠い⁠￣ · 甘い あ⁠ま⁠い⁠￣ · 遅い お⁠そ⁠い⁠￣ · 軽い か⁠る⁠い⁠￣ · 重い お⁠も⁠い⁠￣ · 赤い あ⁠か⁠い⁠￣ · 明るい あ⁠か⁠る⁠い⁠￣ · き⁠つ⁠い⁠￣ · 遠い と⁠お⁠い⁠￣ · 悲しい か⁠な⁠し⁠い⁠￣ · 怪しい あ⁠や⁠し⁠い⁠￣. Younger speakers often give flat adjectives a drop too, but not in front of a noun.
 - **～⁠かった and ～⁠くて** have a drop with every い-adjective, even with the flat ones:<br>重い お⁠も⁠＼⁠か⁠っ⁠た · お⁠も⁠＼⁠く⁠て · 高い た⁠＼⁠か⁠か⁠っ⁠た or た⁠か⁠＼⁠か⁠っ⁠た · た⁠＼⁠か⁠く⁠て or た⁠か⁠＼⁠く⁠て (NHK)
 
 More: [Adjectives](ADJECTIVES.md)<br><sub>Accents: all four dictionaries. ～⁠かった and ～⁠くて: NHK, entries 重い and 高い.</sub>
@@ -154,8 +152,8 @@ More: [what follows a noun](NOUNS.md#auxiliaries), [a verb](VERBS.md#auxiliaries
 
 ### 7. Long words: the last part decides
 
-- **A last part of 3 or more kana** (～休み, ～⁠学校): the drop comes after the first kana of that part, or where the part drops alone.<br>夏休み な⁠つ⁠や⁠＼⁠す⁠み · 小学校 し⁠ょ⁠う⁠が⁠＼⁠っ⁠こ⁠う (85%)
-- **Word endings** have their own accent. ～⁠機 makes the pitch drop right before it:<br>飛行機 ひ⁠こ⁠＼⁠う⁠き<br>～⁠的 makes the word flat:<br>積極的 せ⁠っ⁠き⁠ょ⁠く⁠て⁠き⁠￣<br>Most words follow their ending (90%)
+- **A last part of 3 or more kana** (～休み, ～⁠学校): the drop comes after the first kana of that part, or where the part drops alone.<br>夏休み な⁠つ⁠や⁠＼⁠す⁠み · 小学校 し⁠ょ⁠う⁠が⁠＼⁠っ⁠こ⁠う (86%)
+- **Word endings** have their own accent. ～⁠機 makes the pitch drop right before it:<br>飛行機 ひ⁠こ⁠＼⁠う⁠き<br>～⁠的 makes the word flat:<br>積極的 せ⁠っ⁠き⁠ょ⁠く⁠て⁠き⁠￣<br>Most words follow their ending (89%)
 - **Prefix + a word of 3 or more kana:** the drop comes after the first kana of that word, or where that word drops alone.<br>不自然 ふ⁠し⁠＼⁠ぜ⁠ん (85%)<br>But 大好き だ⁠＼⁠い⁠す⁠き and 大嫌い だ⁠＼⁠い⁠き⁠ら⁠い.
 - **The drop can’t come right after ん, っ, ー or a long vowel.** It moves one kana earlier:<br>ひ⁠こ⁠＼⁠う⁠き, not ひ⁠こ⁠う⁠＼⁠き
 
@@ -172,8 +170,8 @@ More: [Counters](COUNTERS.md#how-do-i-count-this)<br><sub>Accents: all four dict
 
 ### 9. お and ご
 
-- **Most words with お or ご** become flat.<br>店 み⁠せ⁠＼ → お店 お⁠み⁠せ⁠￣ (NHK, 大⁠辞⁠泉) (60%)
-- **If the word drops after its first kana,** the drop stays there.<br>父さん と⁠＼⁠う⁠さ⁠ん → お父さん お⁠と⁠＼⁠う⁠さ⁠ん (67%)
+- **Most words with お or ご** become flat.<br>店 み⁠せ⁠＼ → お店 お⁠み⁠せ⁠￣ (NHK, 大⁠辞⁠泉) (59%)
+- **If the word drops after its first kana,** the drop stays there.<br>父さん と⁠＼⁠う⁠さ⁠ん → お父さん お⁠と⁠＼⁠う⁠さ⁠ん (68%)
 
 More: [Honorifics](HONORIFICS.md)<br><sub>Accents: all four dictionaries.</sub>
 
@@ -210,11 +208,11 @@ Read these pages in this order:
 | ￣ | Flat: no drop. |
 | (all four) | NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解 all print this accent. |
 | (大⁠辞⁠泉 2nd) | This dictionary prints the accent too, but as its second one. |
+| (新⁠選⁠国⁠語) | A fifth dictionary, for the few accents that the four don’t have. |
 | ⚠ | The word exists, but no source prints its accent. |
 | — | Nothing in the sources. |
 | 🚩 REVIEW ACCENT | No source prints this accent, so it still has to be checked. |
 | 🚩 with (大⁠辞⁠林) | Only this dictionary has the accent, so it still has to be checked. |
-| 🚩 after a number | This word is probably less common than its number says: [the numbers](SOURCES.md#the-numbers). |
 
 The dictionaries after an accent are the ones that print it. If you see two accents, both are right, so use the first one, unless a note says when each is used. Everything is standard (Tokyo) Japanese.
 
@@ -228,7 +226,7 @@ Thanks to everyone who contributed recommendations, resources and explanations.
 | **Everyone else** | k3zi (kezi) · NotOrange · Kuuuube · Xyth · Darius Jahandarie · Zealous · Isaac · mattuwu · kazuchin · suzu · rock |
 | **Inspiration** | Thank you to the Usagi Chan Pronunciation Guide for being an inspiration. |
 
-Accents: NHK日本語発音アクセント新辞典, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典, 新⁠明⁠解日本語アクセント辞典, books by Vance and 郡, and guides by NotOrange, Tofugu and kezi. Names: [UniDic](https://clrd.ninjal.ac.jp/unidic/). English: [JMdict](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) by the [EDRDG](https://www.edrdg.org/), used under its [licence](https://www.edrdg.org/edrdg/licence.html). Word frequency: two lists of [Jiten](https://jiten.moe) ([more](SOURCES.md#the-numbers)). The full list, and what still has to be checked, is in **[Sources](SOURCES.md)**.
+Accents: NHK日本語発音アクセント新辞典, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典, 新⁠選⁠国⁠語辞典, 新⁠明⁠解日本語アクセント辞典, books by Vance and 郡, and guides by NotOrange, Tofugu and kezi. Names: [UniDic](https://clrd.ninjal.ac.jp/unidic/). English: [JMdict](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) by the [EDRDG](https://www.edrdg.org/), used under its [licence](https://www.edrdg.org/edrdg/licence.html). Choice of words: two lists of [Jiten](https://jiten.moe). The full list, and what still has to be checked, is in **[Sources](SOURCES.md)**.
 
 ## Licence
 
@@ -238,6 +236,6 @@ You can copy, change and share this guide under the licence [CC BY-SA 4.0](LICEN
 - Say what you changed.
 - Put your version under the same licence.
 
-The licence covers the text and the tables that were written for this guide. The English meanings from JMdict and the numbers from Jiten already have the same licence. It doesn’t cover what comes from the dictionaries, books and guides in [Sources](SOURCES.md), such as their accents, rules and example sentences. Those belong to their publishers and authors.
+The licence covers the text and the tables that were written for this guide. The English meanings from JMdict already have the same licence. It doesn’t cover what comes from the dictionaries, books and guides in [Sources](SOURCES.md), such as their accents, rules and example sentences. Those belong to their publishers and authors.
 
 **Last updated:** January 1st, 2027

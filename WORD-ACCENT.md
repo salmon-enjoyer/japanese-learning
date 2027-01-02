@@ -4,7 +4,7 @@
 
 [⬅ Back to the front page](README.md) · ❤️ [Support me](https://www.patreon.com/cw/salmon_enjoyer)
 
-🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
+🔎 **Look up a word:** [あ–い](lists/WORDS-A.md) · [う–お](lists/WORDS-U.md) · [か–き](lists/WORDS-KA.md) · [く–こ](lists/WORDS-KU.md) · [さ–し](lists/WORDS-SA.md) · [す–そ](lists/WORDS-SU.md) · [た–ち](lists/WORDS-TA.md) · [つ–と](lists/WORDS-TSU.md) · [な–の](lists/WORDS-NA.md) · [は–ひ](lists/WORDS-HA.md) · [ふ–ほ](lists/WORDS-FU.md) · [ま–も](lists/WORDS-MA.md) · [や–よ](lists/WORDS-YA.md) · [ら–ろ](lists/WORDS-RA.md) · [わ–ん](lists/WORDS-WA.md)
 
 **The main rule:** every word is flat (￣) or has one drop (＼). The pitch is high before ＼ and low after it, even in the particle that follows. (Accents: NHK)
 
@@ -42,7 +42,7 @@
 | What does お or ご change? | Most words become flat: お店 お⁠み⁠せ⁠￣. | [Honorifics](HONORIFICS.md) |
 | What does an ending like ～的 change? | Every ending has its own pitch, and most words follow it. | [Suffixes](SUFFIXES.md) |
 | What does a beginning like 不～ change? | Before a word of three kana or more, the drop usually comes after the first kana of that word. | [Prefixes](PREFIXES.md) |
-| How do I say hello, thank you or sorry? | Each phrase has its own pitch: ありがとう あ⁠り⁠＼⁠が⁠と⁠う. | [Little words](OTHER-WORDS.md#little-words-うん-はい-へえ-感動詞), [Polite phrases](HONORIFICS.md#polite-phrases) |
+| How do I say hello, thank you or sorry? | Each phrase has its own pitch: ありがとう あ⁠り⁠＼⁠が⁠と⁠う. | [Little words](OTHER-WORDS.md#little-words-うん-はい-へえ-感動詞), [Polite phrases](lists/HONORIFICS-LIST.md#polite-phrases) |
 | How do I say a name? | Names have their own rules. The most common family names are in a list. | [Names](NAMES.md) |
 | Which words differ only in pitch? | 橋 は⁠し⁠＼ is a bridge, 箸 は⁠＼⁠し are chopsticks. | [Same kana](lists/SAME-SOUND.md) |
 | Why does a word have two accents? | Sometimes both are right. Sometimes the meaning or the place in the sentence decides. | [Accent by use](ACCENT-BY-USE.md) |
@@ -89,7 +89,7 @@ A noun has one more possible pattern than its number of kana. A 3-kana noun has 
 | 神 か⁠＼⁠み | 紙 か⁠み⁠＼ | 髪 か⁠み⁠＼ |
 | 鮭 さ⁠＼⁠け | 酒 さ⁠け⁠￣ | |
 
-More pairs are in the list [Same kana, another pitch](lists/SAME-SOUND.md). Some words are also written the same, for example バ⁠イ⁠ト⁠￣ (part-time job) and バ⁠＼⁠イ⁠ト (byte). They are in the table [Two words with one spelling](ACCENT-BY-USE.md#two-words-with-one-spelling).
+More pairs are in the list [Same kana, another pitch](lists/SAME-SOUND.md). Some words are also written the same, for example バ⁠イ⁠ト⁠￣ (part-time job) and バ⁠＼⁠イ⁠ト (byte). They are in the table [Accent by use](ACCENT-BY-USE.md).
 
 <sub>Source: Tofugu Pronunciation, “Same Spelling, Different Pitch” · 郡 §1.2–1.3 (pp. 5, 7–8). Accents: NHK.</sub>
 

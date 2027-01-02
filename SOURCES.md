@@ -4,7 +4,7 @@
 
 [⬅ Back to the front page](README.md) · ❤️ [Support me](https://www.patreon.com/cw/salmon_enjoyer)
 
-🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
+🔎 **Look up a word:** [あ–い](lists/WORDS-A.md) · [う–お](lists/WORDS-U.md) · [か–き](lists/WORDS-KA.md) · [く–こ](lists/WORDS-KU.md) · [さ–し](lists/WORDS-SA.md) · [す–そ](lists/WORDS-SU.md) · [た–ち](lists/WORDS-TA.md) · [つ–と](lists/WORDS-TSU.md) · [な–の](lists/WORDS-NA.md) · [は–ひ](lists/WORDS-HA.md) · [ふ–ほ](lists/WORDS-FU.md) · [ま–も](lists/WORDS-MA.md) · [や–よ](lists/WORDS-YA.md) · [ら–ろ](lists/WORDS-RA.md) · [わ–ん](lists/WORDS-WA.md)
 
 Every accent, reading, meaning and example in this guide comes from one of these sources. The source is next to it, under its table or at the end of the page. If no source prints an accent, the page says **🚩 REVIEW ACCENT** and shows none.
 
@@ -37,6 +37,7 @@ Every accent, reading, meaning and example in this guide comes from one of these
 | [UniDic](https://clrd.ninjal.ac.jp/unidic/) 2025.12 — NINJAL (Yomitan edition “UniDic Extra”) | Names only: the accents of family names, first names, companies and places, and the counts for the family names. It was made for computer programs. | Looked up by a program. It has the same accent as the 新⁠明⁠解 accent dictionary for 233 of 252 (92%) family names and for 100 of 101 first names, and as NHK for 2,518 of 2,834 places. The family names whose accent the Yomitan edition took from another website are left out. |
 | 三⁠省⁠堂国語辞典 第八版 (bilingual edition and accent data) | Accent by use, honorifics | Searched completely. Its English is AI-translated and isn't used. |
 | 新⁠明⁠解国語辞典 第八版 (dictionary and accent data) | Accent by use, honorifics | Searched completely |
+| 新⁠選⁠国⁠語辞典 第十版 | The few accents that none of the four dictionaries above has | Searched completely |
 | [JMdict](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) — EDRDG | English meanings; which words are counters, prefixes, suffixes and honorifics | Every entry scanned for those labels; meanings looked up word by word |
 | NHK pitch file (nhk_yomitan_meta v1.4: NHK日本語発音アクセント新辞典 accents in Yomitan form) | Checking the NHK accents copied from the dictionary | All 133,102 accents compared by code with the dictionary text |
 | 大⁠辞⁠泉+ pitch file (大⁠辞⁠泉 accents corrected by 武陵桃源, in Yomitan form) | Checking the 大⁠辞⁠泉 accents; when it disagrees with the 大⁠辞⁠泉 text, the text is used | All 107,793 accents compared by code with the dictionary text |
@@ -47,9 +48,7 @@ Every accent, reading, meaning and example in this guide comes from one of these
 
 | Source | Used for | Status |
 |---|---|---|
-| [Jiten](https://jiten.moe) word frequency lists: 日常 (everyday talk in shows) and Global (all texts on Jiten) | [The numbers](#the-numbers) and the order on every page | Every word looked up by a program |
-| [BCCWJ frequency dictionary](https://github.com/toasted-nutbread/yomichan-bccwj-frequency-dictionary) — toasted-nutbread and Kuuube, made from the [BCCWJ word lists](https://clrd.ninjal.ac.jp/bccwj/en/freq-list.html) of the National Institute for Japanese Language and Linguistics (NINJAL) | For words that the two lists cut up: how much of 本 is the counter and not the book. Also for the 🚩. No number on the site comes from it | Every ending, prefix and counter counted by a program |
-| Frequency lists in Yomitan form: [TUBELEX](https://github.com/naist-nlp/tubelex) (subtitles on YouTube), “Youtube” (JA Freq Youtube V3) and CC100 (web pages; made by xydustc) | Only for the 🚩: which numbers of 日常 are probably too high ([the numbers](#the-numbers)) | Every word of the first 20,000 looked up by a program |
+| [Jiten](https://jiten.moe), two word lists | They decided which words are in the [word index](#the-word-index) | Every word looked up by a program |
 | Counter checklist | A list of counters, where each accent came from, and what still needs checking | All 351 rows compared with the counters in the guide |
 | [Tokyo-ben Pronunciation & Pitch Accent Resources](RESOURCES-TOKYO-BEN.md) | More places to learn from | Its links have not been gone through yet |
 
@@ -79,32 +78,17 @@ All of these mistakes were corrected, and every page was searched for the same k
 
 In the NHK file used here, 2,393 entries were completed by the maker of the file. So an accent that only NHK prints is a little less certain than one that several dictionaries print.
 
-## The numbers
-
-The numbers under an entry show how common it is: a small number is a common word. They are places in two frequency lists of [Jiten](https://jiten.moe): 日常, the list of everyday talk, and the list of all texts on Jiten. Every page puts the most spoken entries first, so the order follows 日常.
-
-- **“日常 264”** = place 264 in everyday talk. **“Jiten 32,220”** = place 32,220 in the list of all texts (相席). If one of the two lines is missing, that list doesn’t have the entry.
-- **“Common only in Jiten”** = among the first 20,000 of Jiten, but not of 日常: 年頃 is 日常 20,241, Jiten 3,963. These entries come after the others.
-- **“Common” and “colloquial”** = among the first 20,000 of one of the two lists. For suffixes it is the first 10,000, because GitHub can’t show a longer table. All counters on Tofugu’s list are there too, whatever their number.
-- **A counter, prefix or suffix counts with all its words together.** ～⁠回 is 日常 141, Jiten 432: together, 一回, ３回, 何回 and the others are as common as the word at that place. Sometimes the lists split a word, and then they have the ending by itself (本 from 二本). A third list, BCCWJ, was used to count how much of that is the ending and not another word (本, “book”).
-- **A word has the numbers of its most common spelling.** すぐ, 直ぐ and スグ are one word. Only 166 spellings with another meaning or feeling count separately: 聞く is 日常 176, Jiten 63, and 聴く is 日常 2,245, Jiten 2,715. An entry with two of them shows the numbers of both.
-- **A word in brackets** is the reading the numbers belong to. 明日 has its numbers as あした. If another reading is common too, it shows the same numbers with あした in brackets (明日: あす). A rare reading has its own numbers (明日: みょうにち).
-- **🚩 after the number of 日常** = probably less common than it says. Some words are high in 日常 only because one show or channel says them all the time. A word gets the flag if every other list has it at least three times further back: Jiten, YouTube, TUBELEX, CC100 and BCCWJ. If the others have it only in pieces (高 + 評価), only Jiten counts, and it must have the word seven times further back. 相席 is 264 in 日常, and the others would put it at about 52,000. 1,042 of the first 20,000 words have the flag. An ending gets it if it is common only because of such words: ～⁠席 (相席). The flag doesn’t change the number or the order.
-- **No number** means that neither list has the word.
-- A number counts a word with all its meanings: 一番 is “number one”, but also “most”. A number never decides which accent is right.
-
 ## The word index
 
-The word index has a fixed list of 17,928 common words, and 166 spellings that count separately. They were chosen on 29 December 2026: the most common words of the two lists, words of news, work and daily life (行政, 薬局), and small grammar words such as けど.
+The word index has 22,970 words with their pitch and meaning, in kana order. Two word lists of Jiten decided which words are in it. Endings and particles have their own pages.
 
 ## How the lists were made
 
 - **The words** are the ones a source calls a counter, prefix or suffix, and every word with お, ご, み, おん or ぎょ in the four dictionaries.
 - **An accent counts** only when a dictionary prints it for this very word or use, not for a look-alike or a place name.
-- **The colloquial words** on the topic pages are the ones that are common in one of the two lists ([the numbers](#the-numbers)). The page Counters also has all counters of Tofugu’s list.
-- **The examples of a prefix or suffix** are the three most common words that follow its accent, and every word that breaks it. A word counts only if the rest of it is a whole word: 最先端, not 最高. Units of time (翌日) and short names of countries (対米) count too, and so do the two-kanji words of a prefix that has no longer ones (亡父). For counters: three common number words, and every sound change and exception.
-- **The trends** are counted twice, with the common words and with all printed words. The words were read by eye before they were counted.
-- **Tofugu’s list** = the first four groups of [Tofugu’s counter page](https://www.tofugu.com/japanese/japanese-counters-list/). All 271 of them are on the page [Counters](COUNTERS.md), even the less common ones. 23 of them have no number word in the two lists. They have the numbers of the word alone, as in 樽 (日常 11,268, Jiten 19,184).
+- **The examples of a prefix or suffix** are three words that follow its accent, and every word that breaks it. A word counts only if the rest of it is a whole word: 最先端, not 最高. Units of time (翌日) and short names of countries (対米) count too, and so do the two-kanji words of a prefix that has no longer ones (亡父). For counters: three common number words, and every sound change and exception.
+- **The trends** of prefixes, suffixes, counters and honorifics are counted over all printed words, and the rules for nouns, verbs and adjectives over about 21,900 everyday words of the word index. The words were read by eye before they were counted.
+- **Tofugu’s list** = the first four groups of [Tofugu’s counter page](https://www.tofugu.com/japanese/japanese-counters-list/). All 271 of them are on the page [Counters](COUNTERS.md).
 - **“26 of 30 printed words are flat”** under 🚩 REVIEW ACCENT is only a count: no source prints the accent of the suffix itself. Such a count needs at least 10 printed words, and at least 80% must agree. A word agrees only if every dictionary that prints it has this accent first.
 
 ## Accents from the accent book
@@ -116,13 +100,13 @@ The word index has a fixed list of 17,928 common words, and 166 spellings that c
 
 All other endings without a printed accent say 🚩 REVIEW ACCENT. Endings of one kanji with a Chinese reading (～庫, ～⁠民) get an accent only if the book names them, because each of them has its own.
 
-**Counters:** 65 counters and numbers have their accent from the same appendix. The book names twenty of them: オンス, 単位, 段落, 町歩, 掴み, 摘み, 手, 言, 文字, 厘, 千, 万, and 二百 to 九百. The others follow its rule for their kind: loanwords of 3 or 4 kana (rule 37) and words of two kanji (rule 36). In NHK’s table of counters, at least nine in ten of each kind do the same. A loanword gets this accent only if the word alone has its drop on the first kana.
+**Counters:** 113 counters and numbers have their accent from the same appendix. The book names twenty of them: オンス, 単位, 段落, 町歩, 掴み, 摘み, 手, 言, 文字, 厘, 千, 万, and 二百 to 九百. The others follow its rule for their kind: loanwords of 3 or 4 kana (rule 37) and words of two kanji (rule 36). In NHK’s table of counters, at least nine in ten of each kind do the same. A loanword gets this accent only if the word alone has its drop on the first kana.
 
 **Older people** say verbs such as ～⁠始める flat after a verb with a drop. Younger people make the pitch drop before the last kana, as in the table (rule 45).
 
 ## Still missing
 
-- **Accents:** [138 counters](lists/COUNTERS-NO-ACCENT.md), [222 prefixes](lists/PREFIXES-NO-ACCENT.md), [294 suffixes](lists/SUFFIXES-NO-ACCENT.md), [905 honorifics](lists/HONORIFICS-NO-ACCENT.md) have no printed accent in any source (95 of the honorifics: only in 大⁠辞⁠林, with 🚩).
+- **Accents:** [173 counters](lists/COUNTERS-NO-ACCENT.md), [227 prefixes](lists/PREFIXES-NO-ACCENT.md), [301 suffixes](lists/SUFFIXES-NO-ACCENT.md), [892 honorifics](lists/HONORIFICS-NO-ACCENT.md) have no printed accent in any source (207 of the honorifics: only in 大⁠辞⁠林, with 🚩).
 - **Rules of the accent dictionary 新⁠明⁠解日本語アクセント辞典** that are not used yet: compounds of three or more words (rule 17; pp. 27–28), classical verbs (文語; rule 42; p. 58), Chinese-origin sound words (rules 56, 58; pp. 70–71), words that end in a sound word (rule 59; p. 72), adverbs with endings and repeated adverbs (rules 67–69; pp. 76–78), particles after adverbs and question words (rule 76; p. 89), auxiliaries after sound words (rule 85; p. 97), and the list of phrase types (文節一覧; p. 116). Used only in part so far: one-kanji counters (rules 34, 35; pp. 46–50), loosely joined verbs and adjectives (rules 49, 54; pp. 63, 69), classical adjectives (rule 51; pp. 64–66), particles after sound words and auxiliaries (rules 75, 78; pp. 88, 90), and the table with every form of each auxiliary (rule 89, 表14; pp. 99–101).
 - **日本語のイントネーション (郡):** more on narrowing and focus (§3.1, p. 55; §3.2, p. 68).
-- **Names:** UniDic has 118,602 names with an accent. The page [Names](NAMES.md) shows only common ones.
+- **Names:** UniDic has 118,602 names with an accent. The page [Names](NAMES.md) shows only some of them.

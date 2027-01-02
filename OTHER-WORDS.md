@@ -4,7 +4,7 @@
 
 [⬅ Back to the front page](README.md) · ❤️ [Support me](https://www.patreon.com/cw/salmon_enjoyer)
 
-🔎 **Look up a word:** [あ](lists/WORDS-A.md) · [か](lists/WORDS-KA.md) · [さ](lists/WORDS-SA.md) · [た](lists/WORDS-TA.md) · [な](lists/WORDS-NA.md) · [は](lists/WORDS-HA.md) · [ま](lists/WORDS-MA.md) · [や](lists/WORDS-YA.md) · [ら](lists/WORDS-RA.md) · [わ](lists/WORDS-WA.md)
+🔎 **Look up a word:** [あ–い](lists/WORDS-A.md) · [う–お](lists/WORDS-U.md) · [か–き](lists/WORDS-KA.md) · [く–こ](lists/WORDS-KU.md) · [さ–し](lists/WORDS-SA.md) · [す–そ](lists/WORDS-SU.md) · [た–ち](lists/WORDS-TA.md) · [つ–と](lists/WORDS-TSU.md) · [な–の](lists/WORDS-NA.md) · [は–ひ](lists/WORDS-HA.md) · [ふ–ほ](lists/WORDS-FU.md) · [ま–も](lists/WORDS-MA.md) · [や–よ](lists/WORDS-YA.md) · [ら–ろ](lists/WORDS-RA.md) · [わ–ん](lists/WORDS-WA.md)
 
 **The main rule:** most words on this page are flat or drop inside the word. They almost never drop at the end. Little words like へえ are a separate case. (新⁠明⁠解 rule 60, p. 73)
 
@@ -15,7 +15,6 @@
 <details><summary>The other signs</summary>
 
 - ⚠ no source prints an accent
-- **🚩 REVIEW ACCENT** a common word, but no source prints its accent, so it still has to be checked
 - — nothing in the sources.
 - The dictionaries after an accent are the ones that print it; “2nd” = that dictionary lists it second, “by use” = it depends on the meaning.
 - “All four” = NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.
@@ -29,14 +28,14 @@
 | Adverb | All adverbs (新明解) | Common adverbs, without sound words | Examples |
 |---|---|---|---|
 | 2 kana | Almost all drop after the first kana | After the first kana: 24 of 26 (92%) | ど⁠＼⁠う<br>ま⁠＼⁠あ<br>ま⁠＼⁠だ |
-| 3 kana | Often drop after the first kana | After the first kana: 56 of 104 (54%) | な⁠＼⁠ん⁠で<br>も⁠＼⁠っ⁠と<br>ど⁠＼⁠う⁠ぞ |
-|  |  | Flat: 33 of 104 (32%) | ず⁠っ⁠と⁠￣<br>別に べ⁠つ⁠に⁠￣<br>だ⁠い⁠ぶ⁠￣ |
-| 4 kana | Mostly flat | Flat: 83 of 197 (42%) | 全然 ぜ⁠ん⁠ぜ⁠ん⁠￣<br>絶対 ぜ⁠っ⁠た⁠い⁠￣<br>め⁠ち⁠ゃ⁠く⁠ち⁠ゃ⁠￣ |
-|  |  | After the first kana: 56 of 197 (28%) | と⁠＼⁠に⁠か⁠く<br>何とか な⁠＼⁠ん⁠と⁠か<br>本来 ほ⁠＼⁠ん⁠ら⁠い |
+| 3 kana | Often drop after the first kana | After the first kana: 68 of 122 (56%) | な⁠＼⁠ん⁠で<br>も⁠＼⁠っ⁠と<br>ど⁠＼⁠う⁠ぞ |
+|  |  | Flat: 36 of 122 (30%) | ず⁠っ⁠と⁠￣<br>別に べ⁠つ⁠に⁠￣<br>だ⁠い⁠ぶ⁠￣ |
+| 4 kana | Mostly flat | Flat: 100 of 236 (42%) | 全然 ぜ⁠ん⁠ぜ⁠ん⁠￣<br>絶対 ぜ⁠っ⁠た⁠い⁠￣<br>め⁠ち⁠ゃ⁠く⁠ち⁠ゃ⁠￣ |
+|  |  | After the first kana: 61 of 236 (26%) | と⁠＼⁠に⁠か⁠く<br>何とか な⁠＼⁠ん⁠と⁠か<br>本来 ほ⁠＼⁠ん⁠ら⁠い |
 
 Adverbs whose accent depends on the use, like 多分, aren’t counted here. They are on the page [Accent by use](ACCENT-BY-USE.md).
 
-A word is “common” here if it is among the 20,000 most common words of our two [frequency lists](SOURCES.md#the-numbers). A word counts as following a rule only if every dictionary that has the word prints that accent first.
+The rules are counted over everyday words of the [word index](SOURCES.md#the-word-index). A word counts as following a rule only if every dictionary that has the word prints that accent first.
 
 <sub>Source: 新⁠明⁠解 rule 61 (p. 73). Common adverbs: counted from NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.</sub>
 
@@ -65,8 +64,8 @@ Younger speakers may keep the drop. (新⁠明⁠解) More words of this kind ar
 | な-adjectives in ～か, 4 or more | Drop after the third kana from the end | 賑やか に⁠ぎ⁠＼⁠や⁠か<br>Not 柔らか や⁠わ⁠ら⁠＼⁠か and 暖か あ⁠た⁠た⁠＼⁠か |
 | 4 kana with っ or ん, ending in り | Drop after the third kana | う⁠っ⁠か⁠＼⁠り<br>が⁠っ⁠か⁠＼⁠り<br>ぼ⁠ん⁠や⁠＼⁠り<br>の⁠ん⁠び⁠＼⁠り |
 
-- **Repeated words** such as どんどん: 140 of 160 (88%) common ones drop after the first kana when they stand alone or before と. ど⁠＼⁠ん⁠ど⁠ん · そ⁠＼⁠ろ⁠そ⁠ろ · ま⁠＼⁠だ⁠ま⁠だ · そ⁠＼⁠も⁠そ⁠も · ド⁠＼⁠キ⁠ド⁠キ · わ⁠＼⁠ざ⁠わ⁠ざ<br>These don’t, in any dictionary: な⁠か⁠な⁠か⁠￣ · い⁠よ⁠＼⁠い⁠よ · め⁠ち⁠ゃ⁠め⁠ち⁠ゃ⁠￣ · た⁠ま⁠た⁠ま⁠￣ · ほ⁠ぼ⁠ほ⁠ぼ⁠￣ · そ⁠こ⁠＼⁠そ⁠こ · ま⁠た⁠＼⁠ま⁠た · ま⁠す⁠＼⁠ま⁠す · よ⁠く⁠よ⁠く⁠￣ · 伸び伸び の⁠び⁠の⁠＼⁠び · ま⁠じ⁠ま⁠＼⁠じ · い⁠や⁠い⁠や⁠＼ · や⁠す⁠や⁠＼⁠す<br>The dictionaries disagree about these: そうそう, だんだん, ただただ, ガチャガチャ, ピチピチ, ボーボー, ぴちゃぴちゃ
-- **Words with っ or ん that end in り:** 61 of 61 (100%) common ones drop after the third kana.<br>や⁠っ⁠ぱ⁠＼⁠り · し⁠っ⁠か⁠＼⁠り · び⁠っ⁠く⁠＼⁠り · ゆ⁠っ⁠く⁠＼⁠り · す⁠っ⁠き⁠＼⁠り · た⁠っ⁠ぷ⁠＼⁠り · ド⁠ッ⁠キ⁠＼⁠リ · は⁠っ⁠き⁠＼⁠り
+- **Repeated words** such as どんどん: 187 of 217 (86%) drop after the first kana when they stand alone or before と. ど⁠＼⁠ん⁠ど⁠ん · そ⁠＼⁠ろ⁠そ⁠ろ · ま⁠＼⁠だ⁠ま⁠だ · そ⁠＼⁠も⁠そ⁠も · ド⁠＼⁠キ⁠ド⁠キ · わ⁠＼⁠ざ⁠わ⁠ざ<br>These don’t, in any dictionary: な⁠か⁠な⁠か⁠￣ · い⁠よ⁠＼⁠い⁠よ · め⁠ち⁠ゃ⁠め⁠ち⁠ゃ⁠￣ · た⁠ま⁠た⁠ま⁠￣ · ほ⁠ぼ⁠ほ⁠ぼ⁠￣ · そ⁠こ⁠＼⁠そ⁠こ · ま⁠た⁠＼⁠ま⁠た · ま⁠す⁠＼⁠ま⁠す · よ⁠く⁠よ⁠く⁠￣ · 伸び伸び の⁠び⁠の⁠＼⁠び · ま⁠じ⁠ま⁠＼⁠じ · な⁠み⁠な⁠＼⁠み · あ⁠り⁠あ⁠＼⁠り · い⁠や⁠い⁠や⁠＼ · や⁠す⁠や⁠＼⁠す · み⁠す⁠み⁠す⁠￣ · の⁠う⁠の⁠＼⁠う<br>The dictionaries disagree about these: そうそう, だんだん, ただただ, ガチャガチャ, ピチピチ, ボーボー, カクカク, ごくごく, カタカタ, ひくひく, ひしひし, ズタズタ, ぴちゃぴちゃ
+- **Words with っ or ん that end in り:** 82 of 82 (100%) drop after the third kana.<br>や⁠っ⁠ぱ⁠＼⁠り · し⁠っ⁠か⁠＼⁠り · び⁠っ⁠く⁠＼⁠り · ゆ⁠っ⁠く⁠＼⁠り · す⁠っ⁠き⁠＼⁠り · た⁠っ⁠ぷ⁠＼⁠り · ド⁠ッ⁠キ⁠＼⁠リ · は⁠っ⁠き⁠＼⁠り
 
 <sub>Source: 新⁠明⁠解 rules 55 (pp. 69–70), 57 (pp. 70–71). Accents: NHK. The numbers are counted from NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.</sub>
 
@@ -112,18 +111,18 @@ Conjunctions usually keep the accent of the word they come from. (新⁠明⁠�
 
 | Where it drops | Common conjunctions |
 |---|---|
-| After the first kana | け⁠＼⁠ど · で⁠＼⁠も · だ⁠＼⁠か⁠ら · じ⁠ゃ⁠＼⁠あ · だ⁠＼⁠っ⁠て · だ⁠＼⁠っ⁠た⁠ら · で⁠＼⁠す⁠か⁠ら · だ⁠＼⁠け⁠ど · だ⁠＼⁠が · け⁠＼⁠れ⁠ど · な⁠＼⁠の⁠に · て⁠＼⁠か · さ⁠＼⁠て · と⁠＼⁠は⁠い⁠え · で⁠＼⁠す⁠け⁠ど · も⁠＼⁠し⁠く⁠は · つ⁠＼⁠か · で⁠＼⁠す⁠が · た⁠＼⁠だ⁠し · な⁠＼⁠ぜ⁠な⁠ら · 兼 け⁠＼⁠ん · は⁠＼⁠た⁠ま⁠た · だ⁠＼⁠か⁠ら⁠と⁠い⁠っ⁠て · か⁠＼⁠つ |
-| Later | し⁠か⁠＼⁠も · そ⁠れ⁠で⁠＼⁠は · そ⁠し⁠た⁠＼⁠ら · し⁠か⁠＼⁠し · そ⁠れ⁠じ⁠ゃ⁠＼⁠あ · と⁠こ⁠ろ⁠＼⁠で · そ⁠れ⁠で⁠＼⁠も · そ⁠れ⁠と⁠＼⁠も · と⁠こ⁠ろ⁠＼⁠が · も⁠っ⁠と⁠＼⁠も · そ⁠れ⁠に⁠し⁠て⁠＼⁠も · 次に つ⁠ぎ⁠＼⁠に · と言っても と⁠い⁠っ⁠て⁠＼⁠も · そ⁠れ⁠な⁠＼⁠ら · ゆ⁠え⁠＼⁠に · そ⁠れ⁠な⁠＼⁠の⁠に · そ⁠う⁠し⁠た⁠＼⁠ら · す⁠な⁠＼⁠わ⁠ち · ま⁠た⁠＼⁠は · 反面 は⁠ん⁠め⁠＼⁠ん · あ⁠る⁠＼⁠い⁠は · い⁠ず⁠れ⁠に⁠せ⁠＼⁠よ · そ⁠れ⁠ど⁠＼⁠こ⁠ろ⁠か |
-| Flat | そ⁠し⁠て⁠￣ · ち⁠な⁠み⁠に⁠￣ · そ⁠れ⁠で⁠￣ · ん⁠で⁠￣ · こ⁠う⁠し⁠て⁠￣ · そ⁠れ⁠と⁠￣ · そ⁠ん⁠で⁠￣ · その代わり そ⁠の⁠か⁠わ⁠り⁠￣ · そ⁠れ⁠に⁠￣ · そ⁠れ⁠か⁠ら⁠￣ · 加えて く⁠わ⁠え⁠て⁠￣ · そ⁠う⁠し⁠て⁠￣ · そ⁠れ⁠で⁠い⁠て⁠￣ · お⁠ま⁠け⁠に⁠￣ · そ⁠れ⁠ゆ⁠え⁠￣ · よ⁠っ⁠て⁠￣ · そ⁠の⁠く⁠せ⁠￣ |
-| The dictionaries disagree | 及び お⁠＼⁠よ⁠び (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / お⁠よ⁠び⁠￣ (NHK 2nd, 三⁠省⁠堂 by use, 新⁠明⁠解) |
+| After the first kana | け⁠＼⁠ど · で⁠＼⁠も · だ⁠＼⁠か⁠ら · じ⁠ゃ⁠＼⁠あ · だ⁠＼⁠っ⁠て · だ⁠＼⁠っ⁠た⁠ら · で⁠＼⁠す⁠か⁠ら · だ⁠＼⁠け⁠ど · だ⁠＼⁠が · け⁠＼⁠れ⁠ど · な⁠＼⁠の⁠に · て⁠＼⁠か · さ⁠＼⁠て · と⁠＼⁠は⁠い⁠え · で⁠＼⁠す⁠け⁠ど · も⁠＼⁠し⁠く⁠は · つ⁠＼⁠か · で⁠＼⁠す⁠が · た⁠＼⁠だ⁠し · な⁠＼⁠ぜ⁠な⁠ら · 兼 け⁠＼⁠ん · は⁠＼⁠た⁠ま⁠た · だ⁠＼⁠か⁠ら⁠と⁠い⁠っ⁠て · だ⁠＼⁠け⁠れ⁠ど⁠も · だ⁠＼⁠の⁠に · さ⁠＼⁠れ⁠ど · か⁠＼⁠く⁠し⁠て · か⁠＼⁠つ |
+| Later | し⁠か⁠＼⁠も · そ⁠れ⁠で⁠＼⁠は · そ⁠し⁠た⁠＼⁠ら · し⁠か⁠＼⁠し · そ⁠れ⁠じ⁠ゃ⁠＼⁠あ · と⁠こ⁠ろ⁠＼⁠で · そ⁠れ⁠で⁠＼⁠も · そ⁠れ⁠と⁠＼⁠も · と⁠こ⁠ろ⁠＼⁠が · も⁠っ⁠と⁠＼⁠も · そ⁠れ⁠に⁠し⁠て⁠＼⁠も · 次に つ⁠ぎ⁠＼⁠に · と言っても と⁠い⁠っ⁠て⁠＼⁠も · そ⁠れ⁠な⁠＼⁠ら · ゆ⁠え⁠＼⁠に · そ⁠れ⁠な⁠＼⁠の⁠に · そ⁠う⁠し⁠た⁠＼⁠ら · す⁠な⁠＼⁠わ⁠ち · と⁠＼⁠す⁠る⁠＼⁠と · ま⁠た⁠＼⁠は · い⁠ず⁠れ⁠に⁠し⁠て⁠＼⁠も · 反面 は⁠ん⁠め⁠＼⁠ん · あ⁠る⁠＼⁠い⁠は · そ⁠ん⁠な⁠＼⁠ら · そ⁠れ⁠だ⁠け⁠＼⁠に · い⁠ず⁠れ⁠に⁠せ⁠＼⁠よ · そ⁠れ⁠ど⁠＼⁠こ⁠ろ⁠か |
+| Flat | そ⁠し⁠て⁠￣ · ち⁠な⁠み⁠に⁠￣ · そ⁠れ⁠で⁠￣ · ん⁠で⁠￣ · こ⁠う⁠し⁠て⁠￣ · そ⁠れ⁠と⁠￣ · そ⁠ん⁠で⁠￣ · その代わり そ⁠の⁠か⁠わ⁠り⁠￣ · そ⁠れ⁠に⁠￣ · そ⁠れ⁠か⁠ら⁠￣ · 加えて く⁠わ⁠え⁠て⁠￣ · そ⁠う⁠し⁠て⁠￣ · そ⁠れ⁠で⁠い⁠て⁠￣ · お⁠ま⁠け⁠に⁠￣ · そ⁠れ⁠ゆ⁠え⁠￣ · よ⁠っ⁠て⁠￣ · そ⁠の⁠う⁠え⁠￣ · そ⁠の⁠く⁠せ⁠￣ |
+| The dictionaries disagree | 及び お⁠＼⁠よ⁠び (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / お⁠よ⁠び⁠￣ (NHK 2nd, 三⁠省⁠堂 by use, 新⁠明⁠解)<br>さ⁠＼⁠も な⁠＼⁠い⁠と (三⁠省⁠堂, 新⁠明⁠解) / さ⁠＼⁠も⁠な⁠い⁠と (大⁠辞⁠泉) |
 
 <sub>Counted from NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解.</sub>
 
 ## Little words: うん, はい, へえ (感動詞)
 
-These are the 93 common ones that a dictionary prints with an accent. わあ is here too, but no dictionary prints its accent. Other polite phrases, such as お願いします and お邪魔します, are on the page [Honorifics](HONORIFICS.md#polite-phrases).
+These are 94 that a dictionary prints with an accent. Other polite phrases, such as お願いします and お邪魔します, are on the page [Honorifics](lists/HONORIFICS-LIST.md#polite-phrases).
 
-- **Reactions** mostly drop after the first kana: 22 of 30.
+- **Reactions** mostly drop after the first kana: 23 of 31.
 - **Greetings and set phrases** mostly don’t: only 7 of 51 do.
 - **Phrases that end in ます** drop after ま, like every verb with ます. Only 三⁠省⁠堂 has another accent for 恐れ入ります.
 
@@ -199,7 +198,7 @@ Intonation often changes them, above all short ones that show a feeling. Called 
 |  | <a name="q66"></a>えっ | え⁠＼⁠っ (新⁠明⁠解) | huh?; what?; eh!; oh! |
 |  | <a name="q67"></a>へえ | へ⁠え⁠￣ (新⁠明⁠解) | oh, yes?; really? |
 |  | <a name="q68"></a>まあ | ま⁠＼⁠あ (all four) | oh!; oh dear!; oh, my!; wow!; goodness gracious!; good heavens! |
-|  | <a name="q69"></a>わあ | 🚩 わあ (REVIEW ACCENT) | wow!; oh!; eek!; gee! |
+|  | <a name="q69"></a>わあ | わ⁠＼⁠あ (新⁠選⁠国⁠語) | wow!; oh!; eek!; gee! |
 |  | <a name="q70"></a>あら | あ⁠＼⁠ら (all four) | oh!; ah!; oh no |
 |  | <a name="q71"></a>おや | お⁠や⁠＼ (大⁠辞⁠泉, 新⁠明⁠解 2nd) / お⁠＼⁠や (大⁠辞⁠泉 2nd, 新⁠明⁠解) | oh!; oh?; my! |
 |  | <a name="q72"></a>おっと | お⁠＼⁠っ⁠と (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | uh-oh; oops; sorry |
@@ -226,4 +225,4 @@ Intonation often changes them, above all short ones that show a feeling. Called 
 |  | <a name="q93"></a>さて | さ⁠＼⁠て (all four) | well; now; then |
 |  | <a name="q94"></a>やれやれ | や⁠＼⁠れ⁠や⁠れ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / や⁠＼⁠れ や⁠＼⁠れ (NHK 2nd, 大⁠辞⁠泉) | oh!; ah!; oh dear!; good grief!; dear me!; thank God! |
 
-<sub>Accents: NHK, 大⁠辞⁠泉, 三⁠省⁠堂 and 新⁠明⁠解. Meanings: JMdict.</sub>
+<sub>Accents: NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 and 新⁠選⁠国⁠語. Meanings: JMdict.</sub>

@@ -104,7 +104,7 @@
 | 薄い | うすい￣ (all four) / う⁠す⁠＼⁠い (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[Forms](ADJECTIVE-FORMS.md#f67)</sub> | thin (of an object) / pale; light; faint |
 | 薄汚い | うすぎたな＼い (all four) / う⁠す⁠ぎ⁠た⁠な⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like うまい, 甘い](ADJECTIVE-FORMS.md#m1)</sub> | filthy; dirty (looking); drab |
 | 薄気味悪い <sub>うすきみわるい</sub> | う⁠す⁠き⁠み⁠わ⁠る⁠＼⁠い (大⁠辞⁠泉, 三⁠省⁠堂)<br><sub>[like うまい](ADJECTIVE-FORMS.md#m1)</sub> | weird; eerie; uncanny |
-| 薄暗い | うすぐらい￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠す⁠ぐ⁠ら⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[Forms](ADJECTIVE-FORMS.md#f145)</sub> | dim; gloomy |
+| 薄暗い | うすぐら＼い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠す⁠ぐ⁠ら⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[Forms](ADJECTIVE-FORMS.md#f145)</sub> | dim; gloomy |
 | 薄っぺらい | うすっぺらい￣ (三⁠省⁠堂)<br><sub>[like 甘い](ADJECTIVE-FORMS.md#m1)</sub> | very thin; flimsy; cheap |
 | 疑わしい | うたがわし＼い (all four) / う⁠た⁠が⁠わ⁠し⁠い⁠￣ (NHK 2nd, 新⁠明⁠解 2nd)<br><sub>[like うまい, 甘い](ADJECTIVE-FORMS.md#m1)</sub> | doubtful; questionable; uncertain |
 | 美しい <sub>うつくしい</sub> | うつくし＼い (all four)<br><sub>[Forms](ADJECTIVE-FORMS.md#f68)</sub> | beautiful; pretty; lovely |
@@ -147,7 +147,7 @@
 | 大人っぽい | おとなっぽ＼い (新⁠選⁠国⁠語)<br><sub>大人 お⁠と⁠な⁠￣ (all four) + ～⁠っぽい っ⁠ぽ⁠＼⁠い (NotOrange, 新⁠明⁠解 rule 96)</sub><br><sub>[like 酸っぱい](ADJECTIVE-FORMS.md#f109)</sub> | grown-up (manner, etc.); mature; adult |
 | おびただしい <sub>also written 夥しい</sub> | おびただし＼い (all four)<br><sub>[like うまい](ADJECTIVE-FORMS.md#m1)</sub> | large number; innumerable; great many |
 | おぼつかない <sub>also written 覚束ない</sub> | おぼつかない￣ (all four) / お⁠ぼ⁠つ⁠か⁠な⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[like 甘い](ADJECTIVE-FORMS.md#m1) / [もったいない](ADJECTIVE-FORMS.md#f42)</sub> | uncertain; doubtful; unpromising / unreliable; unsteady; insecure |
-| おめでたい <sub>also written お目出度い</sub> | おめでたい￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / お⁠め⁠で⁠た⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br><sub>[like 甘い, うまい](ADJECTIVE-FORMS.md#m1)</sub> | (matter) for congratulations / naive; too good-natured; gullible |
+| おめでたい <sub>also written お目出度い</sub> | おめでた＼い (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / お⁠め⁠で⁠た⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br><sub>[like うまい, 甘い](ADJECTIVE-FORMS.md#m1)</sub> | (matter) for congratulations / naive; too good-natured; gullible |
 | 重い | おもい￣ (all four) / お⁠も⁠＼⁠い (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[Forms](ADJECTIVE-FORMS.md#f39)</sub> | heavy; weighty / heavy (feeling); depressed; gloomy |
 | 思いがけない <sub>おもいがけない</sub> | お⁠も⁠い⁠が⁠け⁠＼⁠な⁠い (all four) / お⁠も⁠い⁠が⁠け⁠な⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[Forms](ADJECTIVE-FORMS.md#f178)</sub> | unexpected; contrary to expectations |
 | 重々しい <sub>おもおもしい</sub> | おもおもし＼い (all four)<br><sub>[like うまい](ADJECTIVE-FORMS.md#m1)</sub> | serious; grave; dignified |
@@ -408,7 +408,7 @@
 | 根強い <sub>ねづよい</sub> | ねづよ＼い (all four)<br><sub>[like うまい](ADJECTIVE-FORMS.md#m1)</sub> | firmly rooted; deep-seated |
 | 粘り強い <sub>ねばりづよい</sub> | ねばりづよ＼い (all four)<br><sub>[like うまい](ADJECTIVE-FORMS.md#m1)</sub> | tenacious; persevering; persistent / sticky |
 | 眠い | ねむい￣ (all four) / ね⁠む⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br><sub>[Forms](ADJECTIVE-FORMS.md#f78)</sub> | sleepy; drowsy; somnolent |
-| 眠たい | ねむた＼い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ね⁠む⁠た⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br><sub>[Forms](ADJECTIVE-FORMS.md#f113)</sub> | sleepy; drowsy |
+| 眠たい | ねむたい￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ね⁠む⁠た⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br><sub>[Forms](ADJECTIVE-FORMS.md#f113)</sub> | sleepy; drowsy |
 | 残り少ない <sub>のこりすくない</sub> | の⁠こ⁠り⁠す⁠く⁠な⁠＼⁠い (all four)<br><sub>[like もったいない](ADJECTIVE-FORMS.md#f42)</sub> | having little left; having few remaining |
 | 望ましい | のぞまし＼い (all four) / の⁠ぞ⁠ま⁠し⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd)<br><sub>[Forms](ADJECTIVE-FORMS.md#f179)</sub> | desirable; hoped for; preferable |
 | 飲みやすい <sub>のみやすい</sub> | のみやす＼い (NHK table)<br><sub>[like うまい](ADJECTIVE-FORMS.md#m1)</sub> | easy to drink; easy to swallow |
@@ -726,7 +726,7 @@
 | どうにもならない | 🚩 どうにもならない (REVIEW ACCENT)<br><sub>どうにも ど⁠＼⁠う⁠に⁠も (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) · ならない な⁠ら⁠＼⁠な⁠い (all four)</sub> | hopeless; futile; no use |
 | どこにもない | 🚩 どこにもない (REVIEW ACCENT)<br><sub>どこ ど⁠＼⁠こ (all four) · ない な⁠＼⁠い (all four)</sub><br><sub>[Forms of ない](ADJECTIVE-FORMS.md#f20)</sub> | nowhere |
 | どころではない <sub>also written 所ではない</sub> | 🚩 どころではない (REVIEW ACCENT) | not the time for; not the place for / far more than; nowhere near just |
-| 突拍子もない | と⁠っ⁠ぴ⁠ょ⁠う⁠し⁠も⁠な⁠＼⁠い (大⁠辞⁠泉) / と⁠っ⁠ぴ⁠ょ⁠う⁠し⁠も⁠な⁠い⁠￣ (三⁠省⁠堂)<br><sub>[like もったいない](ADJECTIVE-FORMS.md#f42) / [甘い](ADJECTIVE-FORMS.md#m1)</sub> | astounding; tremendous; wild |
+| 突拍子もない | と⁠っ⁠ぴ⁠ょ⁠う⁠し⁠も⁠な⁠い⁠￣ (三⁠省⁠堂) / と⁠っ⁠ぴ⁠ょ⁠う⁠し⁠も⁠な⁠＼⁠い (大⁠辞⁠泉)<br><sub>[like 甘い](ADJECTIVE-FORMS.md#m1) / [もったいない](ADJECTIVE-FORMS.md#f42)</sub> | astounding; tremendous; wild |
 | とてつもない <sub>also written 途轍もない</sub> | とてつもな＼い (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br><sub>[like もったいない](ADJECTIVE-FORMS.md#f42)</sub> | extravagant; absurd; unbelievable / enormous; tremendous; extraordinary |
 | 途方もない <sub>とほうもない</sub> | とほうもな＼い (三⁠省⁠堂)<br><sub>[like もったいない](ADJECTIVE-FORMS.md#f42)</sub> | extraordinary; preposterous; outrageous |
 | 取り返しのつかない | 🚩 とりかえしのつかない (REVIEW ACCENT)<br><sub>取り返し と⁠り⁠か⁠え⁠し⁠￣ (all four) · つかない つ⁠か⁠＼⁠な⁠い (NHK)</sub><br><sub>[Forms of 付く](VERB-FORMS-2.md#f56)</sub> | cannot be undone |
@@ -776,7 +776,7 @@
 | 必要ない | 🚩 ひつようない (REVIEW ACCENT)<br><sub>必要 ひ⁠つ⁠よ⁠う⁠￣ (all four) · ない な⁠＼⁠い (all four)</sub><br><sub>[Forms of ない](ADJECTIVE-FORMS.md#f20)</sub> | unnecessary; not needed; not necessary |
 | 比ではない | 🚩 ひではない (REVIEW ACCENT)<br><sub>比 ひ⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) · ない な⁠＼⁠い (all four)</sub><br><sub>[Forms of ない](ADJECTIVE-FORMS.md#f20)</sub> | being no match for |
 | 人聞きの悪い | 🚩 ひとぎきのわるい (REVIEW ACCENT)<br><sub>人聞き ひ⁠と⁠ぎ⁠き⁠￣ (all four) · 悪い わ⁠る⁠＼⁠い (all four)</sub><br><sub>[Forms of 悪い](ADJECTIVE-FORMS.md#f16)</sub> | disreputable; scandalous; disgraceful |
-| 一筋縄ではいかない | 🚩 ひとすじなわではいかない (REVIEW ACCENT)<br><sub>一筋縄 ひ⁠と⁠す⁠じ⁠な⁠わ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ひ⁠と⁠す⁠じ⁠＼⁠な⁠わ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) · いかない い⁠か⁠な⁠い⁠￣ (NHK)</sub><br><sub>[Forms of 行く](VERB-FORMS-2.md#f7)</sub> | not straightforward |
+| 一筋縄ではいかない | 🚩 ひとすじなわではいかない (REVIEW ACCENT)<br><sub>一筋縄 ひ⁠と⁠す⁠じ⁠＼⁠な⁠わ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ひ⁠と⁠す⁠じ⁠な⁠わ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) · いかない い⁠か⁠な⁠い⁠￣ (NHK)</sub><br><sub>[Forms of 行く](VERB-FORMS-2.md#f7)</sub> | not straightforward |
 | ひとたまりもない <sub>also written 一溜まりもない</sub> | 🚩 ひとたまりもない (REVIEW ACCENT) | unable to put up any resistance |
 | 暇がない・暇が無い | 🚩 ひまがない (REVIEW ACCENT)<br><sub>暇 ひ⁠ま⁠￣ (all four) · ない な⁠＼⁠い (all four)</sub><br><sub>[Forms of ない](ADJECTIVE-FORMS.md#f20)</sub> | busy; having no time (for) |
 | 分が悪い | 🚩 ぶがわるい (REVIEW ACCENT) | at a disadvantage |
@@ -914,12 +914,12 @@
 | 偉大 | いだい￣ (all four) | great; grand; magnificent |
 | 一時的 | いちじてき￣ (all four) | temporary; transitory; short-lived |
 | 一途 <sub>いちず</sub> | いち＼ず (all four) | single-minded; intent; determined |
-| 一目瞭然 | いち＼もく り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (NHK, 新⁠明⁠解) / い⁠ち⁠＼⁠も⁠く⁠り⁠ょ⁠う⁠ぜ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠ち⁠も⁠く⁠￣ り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (NHK 2nd) / い⁠ち⁠も⁠く⁠り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (大⁠辞⁠泉 2nd) | obvious; (as) clear as day; plain to see |
+| 一目瞭然 | い⁠ち⁠＼⁠も⁠く⁠り⁠ょ⁠う⁠ぜ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠ち⁠＼⁠も⁠く り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (NHK, 新⁠明⁠解) / い⁠ち⁠も⁠く⁠り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (大⁠辞⁠泉 2nd) / い⁠ち⁠も⁠く⁠￣ り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (NHK 2nd) | obvious; (as) clear as day; plain to see |
 | 一様 | いちよう￣ (all four) | uniform; equal; even / common; ordinary; usual |
 | 一律 | いちりつ⁠￣ (all four) | uniform; even; across-the-board |
 | 一級 | いっきゅう⁠￣ (all four) | one grade; first-class; primary |
 | 一生懸命 <sub>いっしょうけんめい</sub> | い⁠っ⁠し⁠ょ⁠う⁠け⁠＼⁠ん⁠め⁠い (all four) | very hard; with utmost effort |
-| 一心不乱 <sub>いっしんふらん</sub> | いっし＼ん ふ⁠ら⁠ん⁠￣ (NHK, 新⁠明⁠解) / い⁠っ⁠し⁠＼⁠ん⁠ふ⁠ら⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | wholeheartedly; with heart and soul |
+| 一心不乱 <sub>いっしんふらん</sub> | い⁠っ⁠し⁠＼⁠ん⁠ふ⁠ら⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠っ⁠し⁠＼⁠ん ふ⁠ら⁠ん⁠￣ (NHK, 新⁠明⁠解) | wholeheartedly; with heart and soul |
 | いっぱいいっぱい <sub>also written 一杯一杯, 一杯々々</sub> | い⁠っ⁠ぱ⁠い⁠い⁠＼⁠っ⁠ぱ⁠い (三⁠省⁠堂, 新⁠明⁠解) | to the limit; to the fullest extent / one cup after another; cup by cup |
 | 一般的 | いっぱんてき￣ (all four) | general; popular; common |
 | 一方的 | いっぽうてき￣ (all four) | one-sided; unilateral; arbitrary |
@@ -951,7 +951,7 @@
 | 淫乱 | いんらん￣ (all four) | debauched; lewd; lascivious |
 | イージー | イ＼ージー (all four) | easy |
 | 迂闊 | うかつ￣ (all four) | careless; thoughtless; stupid |
-| 受け身 | うけみ＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠け⁠み⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠け⁠＼⁠み (NHK 3rd, 大⁠辞⁠泉 3rd) | the defensive / passive attitude; passivity; passiveness |
+| 受け身 | うけみ￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠け⁠み⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠け⁠＼⁠み (NHK 3rd, 大⁠辞⁠泉 3rd) | the defensive / passive attitude; passivity; passiveness |
 | 後ろ向き | うしろむき￣ (all four) | back-facing; backwards / backward-looking; retrogressive |
 | 嘘のよう | 🚩 うそのよう (REVIEW ACCENT)<br><sub>嘘 ウ⁠＼⁠ソ (all four) · よう よ⁠＼⁠う (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)</sub> | hard-to-believe; unbelievable |
 | 内気 | うちき⁠￣ (all four) | shy; bashful; timid |
@@ -1067,7 +1067,7 @@
 | 活発 | かっぱつ￣ (all four) | lively; active; vigorous |
 | 家庭的 | かていてき￣ (NHK, 新⁠明⁠解) | family-oriented; familial |
 | 過度 <sub>かど</sub> | か＼ど (all four) | excessive; immoderate |
-| 悲しげ | かなしげ￣ (NHK, 新⁠明⁠解 3rd) / か⁠な⁠し⁠＼⁠げ (NHK 2nd, 新⁠明⁠解) / か⁠な⁠し⁠げ⁠＼ (新⁠明⁠解 2nd) | seeming sad |
+| 悲しげ | かなし＼げ (NHK 2nd, 新⁠明⁠解) / か⁠な⁠し⁠げ⁠￣ (NHK, 新⁠明⁠解 3rd) / か⁠な⁠し⁠げ⁠＼ (新⁠明⁠解 2nd) | seeming sad |
 | かなり | か＼なり (all four) / か⁠＼ な⁠＼⁠り (新⁠明⁠解) | か＼なり: considerably; fairly; quite<br>か＼ な⁠＼⁠り: — (してもよろしい) |
 | 可能 | かのう￣ (all four) | possible; potential; practicable |
 | 過敏 | かびん￣ (all four) | nervousness; oversensitivity |
@@ -1083,7 +1083,7 @@
 | 軽やか <sub>かろやか</sub> | かろ＼やか (all four) | light; easy; non-serious |
 | 可愛げ | かわいげ￣ (NHK, 三⁠省⁠堂) / か⁠わ⁠い⁠＼⁠げ (NHK 2nd) | charm (e.g. of an innocent child) |
 | かわいそう・可哀想 <sub>also written 可哀相</sub> | かわいそ＼う (all four) | poor; pitiable; pathetic |
-| 簡易 | かんい￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / か⁠＼⁠ん⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | simple; simplified / easy; plain |
+| 簡易 | か＼んい (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / か⁠ん⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | simple; simplified / easy; plain |
 | 感覚的 | かんかくてき￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | sensible; sensuous; intuitive |
 | カンカン | カンカン￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / カ⁠＼⁠ン⁠カ⁠ン (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) | カンカン￣: extremely angry; furious; enraged / fiercely (shine); blazingly; intensely / merrily (burn away); red-hot<br>カ＼ンカン: fiercely (shine); blazingly; intensely / merrily (burn away); red-hot |
 | 簡潔 | かんけつ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | concise; brief; succinct |
@@ -1174,12 +1174,12 @@
 | 空虚 <sub>くうきょ</sub> | く＼うきょ (all four) | emptiness; hollowness; vacancy / inanity; pointlessness; meaninglessness |
 | 偶然 | ぐうぜん￣ (all four) | coincidence; chance; accident / by chance; unexpectedly; accidentally |
 | 空腹 | くうふく￣ (all four) | empty stomach; hunger |
-| くしゃくしゃ | くしゃくしゃ￣ (all four) / く⁠＼⁠し⁠ゃ⁠く⁠し⁠ゃ (all four) / く⁠し⁠ゃ⁠＼⁠く⁠し⁠ゃ (NHK 2nd, 新⁠明⁠解 2nd) | くしゃくしゃ￣ (with だ or な, with に): crumpled; rumpled; wrinkled<br>く＼しゃくしゃ (as an adverb): crumpled; rumpled; wrinkled / to be annoyed; to be irritated / noisily (chewing)<br>くしゃ＼くしゃ (as an adverb): crumpled; rumpled; wrinkled / to be annoyed; to be irritated |
-| ぐしゃぐしゃ | ぐしゃぐしゃ￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / ぐ⁠＼⁠し⁠ゃ⁠ぐ⁠し⁠ゃ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | soggy; soaked; drenched / crushed (out of shape); crumpled<br>ぐしゃぐしゃ￣: with だ or な<br>ぐ＼しゃぐしゃ: as an adverb |
+| くしゃくしゃ | く＼しゃくしゃ (all four) / く⁠し⁠ゃ⁠く⁠し⁠ゃ⁠￣ (all four) / く⁠し⁠ゃ⁠＼⁠く⁠し⁠ゃ (NHK 2nd, 新⁠明⁠解 2nd) | く＼しゃくしゃ (as an adverb): crumpled; rumpled; wrinkled / to be annoyed; to be irritated / noisily (chewing)<br>くしゃくしゃ￣ (with だ or な, with に): crumpled; rumpled; wrinkled<br>くしゃ＼くしゃ (as an adverb): crumpled; rumpled; wrinkled / to be annoyed; to be irritated |
+| ぐしゃぐしゃ | ぐ＼しゃぐしゃ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) / ぐ⁠し⁠ゃ⁠ぐ⁠し⁠ゃ⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | soggy; soaked; drenched / crushed (out of shape); crumpled<br>ぐ＼しゃぐしゃ: as an adverb<br>ぐしゃぐしゃ￣: with だ or な |
 | グズ・愚図 | グ＼ズ (all four) | dullard; indecisive person |
 | 具体的 | ぐたいてき￣ (all four) | concrete; definite; specific |
 | くたくた | くたくた￣ (all four) / く⁠＼⁠た⁠く⁠た (NHK, 三⁠省⁠堂, 新⁠明⁠解) / く⁠た⁠＼⁠く⁠た (NHK 2nd, 新⁠明⁠解 2nd) | くたくた￣: exhausted; worn out; dead tired / battered (esp. of clothing); worn out<br>く＼たくた / く⁠た⁠＼⁠く⁠た: (boiling) to a pulp; to a mash |
-| ぐちゃぐちゃ | ぐちゃぐちゃ￣ (all four) / ぐ⁠＼⁠ち⁠ゃ⁠ぐ⁠ち⁠ゃ (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 by use) | sloppy; untidy; in a disarray / pulpy; soppy<br>ぐちゃぐちゃ￣: with だ or な<br>ぐ＼ちゃぐちゃ: as an adverb |
+| ぐちゃぐちゃ | ぐ＼ちゃぐちゃ (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 by use) / ぐ⁠ち⁠ゃ⁠ぐ⁠ち⁠ゃ⁠￣ (all four) | sloppy; untidy; in a disarray / pulpy; soppy<br>ぐ＼ちゃぐちゃ: as an adverb<br>ぐちゃぐちゃ￣: with だ or な |
 | 屈強 | くっきょう￣ (all four) | robust; brawny; muscular |
 | 屈辱的 | 🚩 く⁠つ⁠じ⁠ょ⁠く⁠て⁠き⁠￣ (大⁠辞⁠林) | humiliating |
 | グラグラ | グ＼ラグラ (all four) / グ⁠ラ⁠グ⁠ラ⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | グ＼ラグラ (as an adverb): wobbling; tottering; shaking / wavering (e.g. over a decision)<br>グラグラ￣ (with だ or な): wobbling; tottering; shaking |
@@ -1265,7 +1265,7 @@
 | 好都合 <sub>こうつごう</sub> | こうつ＼ごう (all four) | convenient; favorable; favourable |
 | 公的 | こうてき⁠￣ (all four) | public; official |
 | 高等 | こうとう￣ (all four) | high class; high grade |
-| 荒唐無稽 | こうとう￣ む⁠け⁠い⁠￣ (NHK, 新⁠明⁠解) / こ⁠う⁠と⁠う⁠む⁠け⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | absurd; nonsensical; preposterous |
+| 荒唐無稽 | こ⁠う⁠と⁠う⁠む⁠け⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / こ⁠う⁠と⁠う⁠￣ む⁠け⁠い⁠￣ (NHK, 新⁠明⁠解) | absurd; nonsensical; preposterous |
 | 広範囲 <sub>こうはんい</sub> | こうは＼んい (all four) | extensive; vast range; wide scope |
 | 好評 | こうひょう￣ (all four) | favorable reception; good reputation |
 | 幸福 | こうふく￣ (all four) | happiness; well-being; joy |
@@ -1290,7 +1290,7 @@
 | 個人的 | こじんてき￣ (all four) | personal; individual; private |
 | 個性的 | こせいてき￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | individual; distinctive; unique |
 | 姑息 | こそく￣ (all four) | underhanded; unfair / makeshift; stopgap |
-| ごちゃごちゃ | ごちゃごちゃ￣ (all four) / ご⁠＼⁠ち⁠ゃ⁠ご⁠ち⁠ゃ (all four) | ごちゃごちゃ￣ (with だ or な): messy; confused; chaotic<br>ご＼ちゃごちゃ (as an adverb): messy; confused; chaotic / in a nagging manner |
+| ごちゃごちゃ | ご＼ちゃごちゃ (all four) / ご⁠ち⁠ゃ⁠ご⁠ち⁠ゃ⁠￣ (all four) | ご＼ちゃごちゃ (as an adverb): messy; confused; chaotic / in a nagging manner<br>ごちゃごちゃ￣ (with だ or な): messy; confused; chaotic |
 | 滑稽 | こっけい￣ (all four) | funny; comical; humorous / ridiculous; silly; absurd |
 | 小粒 | こつぶ￣ (all four) | small (of a grain or berry, etc.) / small (in stature) |
 | ご丁寧 | 🚩 ごていねい (REVIEW ACCENT)<br><sub>丁寧 て⁠＼⁠い⁠ね⁠い (all four)</sub> | polite; courteous; civil / careful; close; thorough |
@@ -1345,7 +1345,7 @@
 | 雑多 | ざった￣ (all four) | miscellaneous; mixed; unorganized |
 | 殺伐 | さつばつ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | brutal (atmosphere, society, etc.) |
 | 殺風景 <sub>さっぷうけい</sub> | さっぷ＼うけい (all four) | dreary; bleak; monotonous / tasteless; unrefined |
-| 寂しげ | さびしげ＼ (新⁠明⁠解) / さ⁠び⁠し⁠げ⁠￣ (新⁠明⁠解 2nd) / さ⁠び⁠し⁠＼⁠げ (新⁠明⁠解 3rd) | seeming lonely |
+| 寂しげ | さびしげ＼ (新⁠明⁠解) / さ⁠び⁠し⁠＼⁠げ (新⁠明⁠解 3rd) / さ⁠び⁠し⁠げ⁠￣ (新⁠明⁠解 2nd) | seeming lonely |
 | サブリミナル | サブリ＼ミナル (NHK, 三⁠省⁠堂, 新⁠明⁠解) / サ⁠ブ⁠リ⁠ミ⁠＼⁠ナ⁠ル (NHK 2nd) | subliminal |
 | 様々 <sub>さまざま</sub> | さま＼ざま (all four) / さ⁠ま⁠ざ⁠＼⁠ま (NHK 2nd) | various; varied; diverse |
 | さよう・左様 <sub>also written 然様</sub> | さよう￣ (all four) | so; like that / that's right; indeed |
@@ -1366,7 +1366,7 @@
 | じき・直 | じき￣ (all four) | soon; in a moment; before long / nearby; close |
 | 刺激的 | しげきてき￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | stimulating; exciting; provocative |
 | 至高 | しこう￣ (all four) | supreme; sublime; highest |
-| 自業自得 | じごう￣ じ⁠と⁠く⁠￣ (NHK, 新⁠明⁠解) / じ⁠ご⁠う⁠じ⁠と⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / じ⁠＼⁠ご⁠う じ⁠と⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / じ⁠ご⁠＼⁠う じ⁠と⁠く⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) | paying for one's mistakes |
+| 自業自得 | じごうじとく￣ (大⁠辞⁠泉, 三⁠省⁠堂) / じ⁠ご⁠う⁠￣ じ⁠と⁠く⁠￣ (NHK, 新⁠明⁠解) / じ⁠＼⁠ご⁠う じ⁠と⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / じ⁠ご⁠＼⁠う じ⁠と⁠く⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) | paying for one's mistakes |
 | 自己満足 <sub>じこまんぞく</sub> | じこま＼んぞく (大⁠辞⁠泉) | self-satisfaction; (self-)complacency |
 | 自在 | じざい￣ (all four) | being able to do as one pleases / pothook |
 | 自主的 | じしゅてき￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | independent; autonomous; voluntary |
@@ -1405,10 +1405,10 @@
 | 邪魔 | じゃま￣ (all four) | hindrance; obstacle; nuisance / to visit (someone's home) |
 | ジャンボ | ジャ＼ンボ (all four) | jumbo; jumbo-sized / jumbo jet |
 | 自由 <sub>じゆう</sub> | じゆ＼う (all four) | freedom; liberty |
-| 自由自在 <sub>じゆうじざい</sub> | じゆ＼う じ⁠ざ⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / じ⁠ゆ⁠＼⁠う⁠じ⁠ざ⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | free; unrestricted |
 | 醜悪 | しゅうあく￣ (all four) | ugly; unsightly; hideous |
 | 縦横無尽 <sub>じゅうおうむじん</sub> | じゅうお＼う む⁠じ⁠ん⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / じ⁠ゅ⁠う⁠お⁠＼⁠う⁠む⁠じ⁠ん (三⁠省⁠堂) / じ⁠ゅ⁠う⁠お⁠う⁠￣ む⁠じ⁠ん⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | freely; right and left; as one pleases |
 | 重厚 | じゅうこう￣ (all four) | profound; deep; grave |
+| 自由自在 <sub>じゆうじざい</sub> | じゆ＼うじざい (大⁠辞⁠泉, 三⁠省⁠堂) / じ⁠ゆ⁠＼⁠う じ⁠ざ⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | free; unrestricted |
 | 従順 | じゅうじゅん￣ (all four) | obedient; submissive; docile |
 | 重大 | じゅうだい￣ (all four) | serious; important; significant |
 | 重点的 | じ⁠ゅ⁠う⁠て⁠ん⁠て⁠き⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | prioritized; focused; concentrated |
@@ -1547,8 +1547,8 @@
 | 絶好 | ぜっこう￣ (all four) | best; ideal; perfect |
 | 絶好調 <sub>ぜっこうちょう</sub> | ぜ⁠っ⁠こ⁠＼⁠う⁠ち⁠ょ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解) | in perfect form; going swimmingly |
 | 切実 | せつじつ￣ (all four) | earnest; sincere; acute / pressing; urgent; serious |
-| 絶体絶命 | ぜったい￣ ぜ⁠つ⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) / ぜ⁠っ⁠た⁠い⁠ぜ⁠つ⁠め⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | desperate situation with no escape |
 | 絶大 | ぜつだい￣ (all four) | tremendous; immense; enormous |
+| 絶体絶命 | ぜ⁠っ⁠た⁠い⁠ぜ⁠つ⁠め⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / ぜ⁠っ⁠た⁠い⁠￣ ぜ⁠つ⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) | desperate situation with no escape |
 | 絶対的 | ぜったいてき￣ (all four) | absolute |
 | 絶望的 | ぜつぼうてき￣ (新⁠明⁠解) | desperate; hopeless |
 | 絶妙 | ぜつみょう￣ (all four) | exquisite; superb; perfect |
@@ -1594,7 +1594,7 @@
 | 大規模 <sub>だいきぼ</sub> | だいき＼ぼ (all four) | large-scale |
 | 大嫌い <sub>だいきらい</sub> | だ＼いきらい (all four) | hating; strongly disliking |
 | 退屈 | たいくつ￣ (all four) | tedious; boring; dull / to feel bored; to get bored (with) |
-| 大事 | だいじ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / だ⁠い⁠じ⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / だ⁠＼⁠い⁠じ (all four) | だいじ￣ / だ⁠い⁠じ⁠＼: important; serious; crucial / valuable; precious<br>だ＼いじ: serious matter; major incident / great undertaking; great enterprise |
+| 大事 | だいじ＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / だ⁠い⁠じ⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / だ⁠＼⁠い⁠じ (all four) | だいじ＼ / だ⁠い⁠じ⁠￣: important; serious; crucial / valuable; precious<br>だ＼いじ: serious matter; major incident / great undertaking; great enterprise |
 | 対照的 | た⁠い⁠し⁠ょ⁠う⁠て⁠き⁠￣ (all four) | contrastive |
 | 大丈夫 <sub>だいじょうぶ</sub> | だいじょ＼うぶ (all four) | all right; OK; okay / safe; secure; sound |
 | 大好き <sub>だいすき</sub> | だ＼いすき (all four) | liking very much |
@@ -1629,8 +1629,8 @@
 | 伊達 | だて￣ (all four) / だ⁠て⁠＼ (NHK 2nd) | elegance; dandyism; sophistication / affectation; showing off |
 | 妥当 | だとう￣ (all four) | valid; proper; right |
 | 他人行儀 <sub>たにんぎょうぎ</sub> | た⁠に⁠ん⁠ぎ⁠ょ⁠＼⁠う⁠ぎ (all four) | ceremonious |
-| 楽しげ | たのし＼げ (NHK, 新⁠明⁠解 2nd) / た⁠の⁠し⁠げ⁠￣ (NHK 2nd, 新⁠明⁠解) / た⁠の⁠し⁠げ⁠＼ (新⁠明⁠解 3rd) | happy; cheerful; pleasant |
-| 楽しみ | たのし＼み (all four) / た⁠の⁠し⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) / た⁠の⁠し⁠み⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) | enjoyment; pleasure; amusement / anticipation; looking forward to |
+| 楽しげ | たのしげ￣ (NHK 2nd, 新⁠明⁠解) / た⁠の⁠し⁠＼⁠げ (NHK, 新⁠明⁠解 2nd) / た⁠の⁠し⁠げ⁠＼ (新⁠明⁠解 3rd) | happy; cheerful; pleasant |
+| 楽しみ | たのし＼み (all four) / た⁠の⁠し⁠み⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / た⁠の⁠し⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | enjoyment; pleasure; amusement / anticipation; looking forward to |
 | タフ | タ＼フ (all four) | tough |
 | 多忙 | たぼう￣ (all four) | being very busy; busyness |
 | たま <sub>also written 偶, 適</sub> | たま⁠￣ (all four) | occasional; infrequent; rare |
@@ -1646,7 +1646,7 @@
 | 段違い <sub>だんちがい</sub> | だんち＼がい (all four) | wildly different (in ability, strength, etc.) / of different heights; uneven |
 | 単調 | たんちょう￣ (all four) | monotony; monotone; dullness / monotone; monotonic |
 | 端的 | たんてき￣ (all four) | frank; direct; plain |
-| 単刀直入 | たんとう￣ ち⁠ょ⁠く⁠に⁠ゅ⁠う⁠￣ (NHK, 新⁠明⁠解) / た⁠ん⁠と⁠う⁠ち⁠ょ⁠く⁠に⁠ゅ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | straight to the point; point-blank |
+| 単刀直入 | た⁠ん⁠と⁠う⁠ち⁠ょ⁠く⁠に⁠ゅ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / た⁠ん⁠と⁠う⁠￣ ち⁠ょ⁠く⁠に⁠ゅ⁠う⁠￣ (NHK, 新⁠明⁠解) | straight to the point; point-blank |
 | 単独 | たんどく￣ (all four) | sole; single; solo / independence; singleness; singularity |
 | 丹念 <sub>たんねん</sub> | た＼んねん (all four) | painstaking; careful; meticulous |
 | 堪能 | たんのう￣ (all four) | enjoying to the full; full satisfaction / proficient; skilled; skillful |
@@ -1686,7 +1686,7 @@
 | 罪 <sub>つみ</sub> | つ＼み (all four) | crime; sin; wrongdoing / penalty; sentence; punishment |
 | 強気 | つよき￣ (all four) / つ⁠よ⁠き⁠＼ (NHK 2nd) | confident; assured; self-assured / bullish |
 | 強め | つよめ￣ (NHK) / つ⁠よ⁠め⁠＼ (NHK 2nd) | somewhat strong; fairly strong |
-| ツルツル | ツルツル￣ (all four) / ツ⁠＼⁠ル⁠ツ⁠ル (all four) | ツルツル￣ (with だ or な): smooth; shiny; slick / slippery; greasy<br>ツ＼ルツル (as an adverb): smooth; shiny; slick / slippery; greasy / slurping (noodles) |
+| ツルツル | ツ＼ルツル (all four) / ツ⁠ル⁠ツ⁠ル⁠￣ (all four) | ツ＼ルツル (as an adverb): smooth; shiny; slick / slippery; greasy / slurping (noodles)<br>ツルツル￣ (with だ or な): smooth; shiny; slick / slippery; greasy |
 | ツンデレ | ツンデレ￣ (大⁠辞⁠泉, 三⁠省⁠堂) | normally being cold but at some prompt suddenly becoming lovestruck |
 | 手荒 | てあら￣ (all four) | violent; rough |
 | ディア | 🚩 ディア (REVIEW ACCENT) | dear |
@@ -1695,7 +1695,7 @@
 | 手一杯 <sub>ていっぱい</sub> | てい＼っぱい (all four) | having one's hands full |
 | 丁寧 <sub>ていねい</sub> | て＼いねい (all four) | polite; courteous; civil / careful; close; thorough |
 | 手薄 | てうす￣ (all four) | shorthanded; short of hands; undermanned / insufficient (stock, money, etc.) |
-| テカテカ | テカテカ⁠￣ (all four) / テ⁠＼⁠カテカ (all four) | gleaming; shining; glistening<br>テカテカ⁠￣: with だ or な<br>テ⁠＼⁠カテカ: as an adverb |
+| テカテカ | テ⁠＼⁠カテカ (all four) / テカテカ⁠￣ (all four) | gleaming; shining; glistening<br>テ⁠＼⁠カテカ: as an adverb<br>テカテカ⁠￣: with だ or な |
 | 手軽 | てがる￣ (all four) | easy; simple; informal |
 | 的確 | てきかく￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | accurate; precise; exact |
 | 適宜 <sub>てきぎ</sub> | て⁠＼⁠きぎ (all four) | suitable; appropriate; fitting / appropriately; accordingly; as required |
@@ -1753,7 +1753,7 @@
 | トロトロ | トロトロ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ト⁠＼⁠ロ⁠ト⁠ロ (all four) | トロトロ￣: sticky; syrupy; pulpy<br>ト＼ロトロ: weakly (of a flame); gently (e.g. boil) / dozing off; napping |
 | ドロドロ | ドロドロ￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂 by use, 新⁠明⁠解) / ド⁠＼⁠ロ⁠ド⁠ロ (all four) | ドロドロ￣ (with だ or な, as a noun): viscous; mushy; pulpy / muddy; dirty (with oil, grease, etc.)<br>ド＼ロドロ (as an adverb): viscous; mushy; pulpy / muddy; dirty (with oil, grease, etc.) / to be in an ugly state (of emotions, relations, etc.) |
 | 鈍感 | どんかん￣ (all four) | thickheaded; insensitive; dull |
-| ドンピシャ | ド＼ンピシャ (大⁠辞⁠泉, 新⁠明⁠解 2nd) / ド⁠ン⁠ピ⁠シ⁠ャ⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解) / ド⁠ン⁠ピ⁠シ⁠ャ⁠＼ (三⁠省⁠堂) | right on; dead on; fitting to a T |
+| ドンピシャ | ドンピシャ￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解) / ド⁠＼⁠ン⁠ピ⁠シ⁠ャ (大⁠辞⁠泉, 新⁠明⁠解 2nd) / ド⁠ン⁠ピ⁠シ⁠ャ⁠＼ (三⁠省⁠堂) | right on; dead on; fitting to a T |
 | 貪欲 | どんよく￣ (all four) | greedy; avaricious; covetous |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
@@ -1791,7 +1791,7 @@
 | にわか <sub>also written 俄</sub> | に＼わか (all four) / に⁠わ⁠か⁠￣ (大⁠辞⁠泉) | に＼わか: sudden; abrupt; unexpected / impromptu skit<br>にわか￣: impromptu skit |
 | 任意 | に＼んい (all four) / に⁠ん⁠い⁠￣ (NHK 2nd) | optional; voluntary; arbitrary |
 | 人間的 | にんげんてき￣ (all four) | human; human-like; as a person |
-| ぬるぬる | ぬるぬる￣ (all four) / ぬ⁠＼⁠る⁠ぬ⁠る (all four) | ぬるぬる￣ (as a noun): slimy; slippery; greasy<br>ぬ＼るぬる (as an adverb): slimy; slippery; greasy / smoothly (of CGI movements, video streaming, etc.) |
+| ぬるぬる | ぬ＼るぬる (all four) / ぬ⁠る⁠ぬ⁠る⁠￣ (all four) | ぬ＼るぬる (as an adverb): slimy; slippery; greasy / smoothly (of CGI movements, video streaming, etc.)<br>ぬるぬる￣ (as a noun): slimy; slippery; greasy |
 | ネガティブ | ネ＼ガティブ (all four) | negative (e.g. thinking) / negative |
 | 熱心 <sub>ねっしん</sub> | ね＼っしん (all four) / ね⁠っ⁠し⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | zealous; enthusiastic; ardent |
 | 熱烈 | ねつれつ￣ (all four) | ardent; passionate; vehement |
@@ -1836,7 +1836,7 @@
 | 早め | はやめ￣ (all four) / は⁠や⁠＼⁠め (三⁠省⁠堂) / は⁠や⁠め⁠＼ (NHK 2nd) | はやめ￣: early; a little earlier than usual / a little faster than usual<br>はや＼め: — (as a noun: 情報をはやく手に入れて見ること／人) |
 | バラバラ | バラバラ￣ (all four) / バ⁠＼⁠ラ⁠バ⁠ラ (all four) | バラバラ￣: scattered; disperse; loose<br>バ＼ラバラ: in drops; rustling |
 | パラレル | パ＼ラレル (all four) | parallel / parallel skiing |
-| パリパリ | パリパリ￣ (all four) / パ⁠＼⁠リ⁠パ⁠リ (all four) | パリパリ￣ (as a noun, or with だ or な): crispy; crunchy / spirited; energetic; vigorous / brand-new and high quality (clothing)<br>パ＼リパリ (as an adverb): crispy; crunchy / tearing; ripping; cracking |
+| パリパリ | パ＼リパリ (all four) / パ⁠リ⁠パ⁠リ⁠￣ (all four) | パ＼リパリ (as an adverb): crispy; crunchy / tearing; ripping; cracking<br>パリパリ￣ (as a noun, or with だ or な): crispy; crunchy / spirited; energetic; vigorous / brand-new and high quality (clothing) |
 | はるか・遥か・遙か | は＼るか (all four) | far away; far off; far / long ago; long before |
 | バレバレ | バレバレ￣ (三⁠省⁠堂) | obvious (e.g. of a lie); transparent |
 | 晴れやか <sub>はれやか</sub> | はれ＼やか (all four) | clear (e.g. sky); bright / cheerful; radiant (e.g. expression) |
@@ -1852,7 +1852,7 @@
 | パーフェクト | パ＼ーフェクト (all four) / パ⁠ー⁠フ⁠ェ⁠＼⁠ク⁠ト (NHK 2nd, 新⁠明⁠解 2nd) | perfect / perfect game |
 | 非現実的 <sub>ひげんじつてき</sub> | ひ＼ げ⁠ん⁠じ⁠つ⁠て⁠き⁠￣ (新⁠明⁠解) | unrealistic; impractical; infeasible |
 | 控えめ | ひかえめ￣ (all four) / ひ⁠か⁠え⁠め⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | moderate; reserved; modest |
-| ピカピカ | ピカピカ￣ (all four) / ピ⁠＼⁠カ⁠ピ⁠カ (all four) / ピ⁠カ⁠＼⁠ピ⁠カ (NHK 2nd, 新⁠明⁠解 2nd) | ピカピカ￣ (with だ or な): with a glitter; with a sparkle / brand new; shiny and new<br>ピ＼カピカ / ピ⁠カ⁠＼⁠ピ⁠カ (as an adverb): with a glitter; with a sparkle |
+| ピカピカ | ピ＼カピカ (all four) / ピ⁠カ⁠＼⁠ピ⁠カ (NHK 2nd, 新⁠明⁠解 2nd) / ピ⁠カ⁠ピ⁠カ⁠￣ (all four) | ピ＼カピカ / ピ⁠カ⁠＼⁠ピ⁠カ (as an adverb): with a glitter; with a sparkle<br>ピカピカ￣ (with だ or な): with a glitter; with a sparkle / brand new; shiny and new / cleaned (of a plate, etc.); finished |
 | 卑怯 <sub>ひきょう</sub> | ひきょ＼う (all four) / ひ⁠＼⁠き⁠ょ⁠う (新⁠明⁠解 2nd) | cowardly; craven / unfair; mean; sneaky |
 | 卑屈 | ひくつ￣ (all four) | servile; subservient; obsequious |
 | 低め | ひくめ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ひ⁠く⁠め⁠＼ (NHK 2nd) | lowish; somewhat low; on the low side |
@@ -1860,7 +1860,7 @@
 | 久々 | ひさびさ￣ (all four) / ひ⁠さ⁠＼⁠び⁠さ (NHK 2nd) | (in a) long time; long time (ago) |
 | 悲惨 | ひさん￣ (all four) | disastrous; tragic; miserable |
 | 微弱 | びじゃく￣ (all four) | feeble; faint; weak |
-| ビジュアル | ビジュアル￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ビ⁠＼⁠ジ⁠ュ⁠ア⁠ル (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | visual / looks (of a person); physical appearance |
+| ビジュアル | ビ＼ジュアル (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ビ⁠ジ⁠ュ⁠ア⁠ル⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | visual / looks (of a person); physical appearance |
 | 非情 | ひじょう￣ (all four) | cold-hearted; callous; unfeeling / insentient (objects); insensate |
 | 非常識 <sub>ひじょうしき</sub> | ひじょ＼うしき (all four) | lack of common sense; thoughtlessness |
 | ビショビショ | ビショビショ￣ (all four) / ビ⁠＼⁠シ⁠ョ⁠ビ⁠シ⁠ョ (all four) | ビショビショ￣: soaked; drenched; sopping<br>ビ＼ショビショ: incessantly (raining); drizzling |
@@ -1929,7 +1929,7 @@
 | 不可思議 <sub>ふかしぎ</sub> | ふか＼しぎ (all four) | mystery; something inexplicable; wonder / unfathomable (of a Buddha's abilities) |
 | 不格好 <sub>ぶかっこう</sub> | ぶか＼っこう (all four) | unshapely; ill-formed; misshapen / awkward; clumsy |
 | 不可能 <sub>ふかのう</sub> | ふか＼のう (all four) | impossible |
-| ふかふか・フカフカ | ふかふか￣ (all four) / ふ⁠＼⁠か⁠ふ⁠か (all four) / ふ⁠か⁠＼⁠ふ⁠か (NHK 2nd, 新⁠明⁠解 2nd) | soft (and fluffy) (e.g. bed, bread, baked potato)<br>ふかふか￣: with だ or な<br>ふ＼かふか / ふ⁠か⁠＼⁠ふ⁠か: as an adverb |
+| ふかふか・フカフカ | ふ＼かふか (all four) / ふ⁠か⁠＼⁠ふ⁠か (NHK 2nd, 新⁠明⁠解 2nd) / ふ⁠か⁠ふ⁠か⁠￣ (all four) | soft (and fluffy) (e.g. bed, bread, baked potato)<br>ふ＼かふか / ふ⁠か⁠＼⁠ふ⁠か: as an adverb<br>ふかふか￣: with だ or な |
 | 不完全 <sub>ふかんぜん</sub> | ふか＼んぜん (all four) | imperfect; incomplete; faulty |
 | 不機嫌 <sub>ふきげん</sub> | ふき＼げん (all four) | pout; displeasure; ill humor |
 | 不規則 <sub>ふきそく</sub> | ふき＼そく (all four) / ふ⁠き⁠そ⁠＼⁠く (NHK 2nd) | irregular; unsystematic; unsteady |
@@ -1999,7 +1999,7 @@
 | プライベート | プライベ＼ート (all four) / プ⁠ラ⁠＼⁠イ⁠ベ⁠ー⁠ト (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | private / personal life; (one's) privacy |
 | 不埒 | ふ＼らち (all four) / ふ⁠ら⁠ち⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | lawless; outrageous; insolent |
 | フラット | フラ＼ット (all four) | flat; level; even / flat (e.g. in 10 seconds flat); exactly |
-| フラフラ・ふらふら | フラフラ￣ (all four) / フ⁠＼⁠ラ⁠フ⁠ラ (all four) | フラフラ￣ (with だ or な): unsteadily (e.g. on one's feet); shakily<br>フ＼ラフラ (as an adverb): unsteadily (e.g. on one's feet); shakily / wavering (in one's mind); unsteadily / aimlessly; unconsciously; whimsically |
+| フラフラ・ふらふら | フ＼ラフラ (all four) / フ⁠ラ⁠フ⁠ラ⁠￣ (all four) | フ＼ラフラ (as an adverb): unsteadily (e.g. on one's feet); shakily / wavering (in one's mind); unsteadily<br>フラフラ￣ (with だ or な): unsteadily (e.g. on one's feet); shakily |
 | ブラブラ・ぶらぶら | ブ＼ラブラ (all four) / ブ⁠ラ⁠ブ⁠ラ⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | ブ＼ラブラ (as an adverb): dangling; swaying; swinging / (walking) leisurely; aimlessly<br>ブラブラ￣ (with だ or な): dangling; swaying; swinging |
 | フランク | フラ＼ンク (all four) | frank; candid |
 | 不利 <sub>ふり</sub> | ふ＼り (all four) | disadvantage; handicap |
@@ -2021,7 +2021,7 @@
 | 平均的 | へいきんてき￣ (新⁠明⁠解) | average; ordinary; normal |
 | 平行 | へいこう⁠￣ (all four) | parallelism; running parallel (to, with) / running concurrently |
 | 平静 | へいせい￣ (all four) | calm; peace; serenity / composure; equanimity; presence of mind |
-| 平坦 | へいたん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / へ⁠い⁠た⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | even; flat; level / calm; peaceful; uneventful |
+| 平坦 | へいた＼ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / へ⁠い⁠た⁠ん⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) | even; flat; level / calm; peaceful; uneventful |
 | 平凡 | へいぼん￣ (all four) | ordinary; common; commonplace |
 | 平和 | へいわ￣ (all four) | peace; harmony |
 | 平和的 | 🚩 へいわてき (REVIEW ACCENT) | peaceful |
@@ -2030,7 +2030,7 @@
 | 下手 | へた＼ (all four) | unskillful; poor; awkward / imprudent; untactful |
 | ベタ | ベ＼タ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | clichéd; hackneyed; corny / all over; filled in; solid |
 | 下手くそ | へたくそ＼ (all four) / へ⁠た⁠く⁠そ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | unskilled; clumsy; lousy *(derogatory)* |
-| ベタベタ | ベタベタ￣ (all four) / ベ⁠＼⁠タ⁠ベ⁠タ (all four) | ベタベタ￣ (with だ or な): sticky<br>ベ＼タベタ (as an adverb): sticky / clinging (e.g. of a person) / thickly (e.g. painted) |
+| ベタベタ | ベ＼タベタ (all four) / ベ⁠タ⁠ベ⁠タ⁠￣ (all four) | ベ＼タベタ (as an adverb): sticky / clinging (e.g. of a person)<br>ベタベタ￣ (with だ or な): sticky / clichéd; hackneyed |
 | ヘタレ | ヘタレ￣ (大⁠辞⁠泉, 三⁠省⁠堂) / ヘ⁠タ⁠レ⁠＼ (大⁠辞⁠泉 2nd) | incompetence; laziness; worthlessness / good-for-nothing; loser; weakling |
 | ぺったんこ | ぺった⁠＼⁠んこ (三省堂) | crushed flat; flattened; squashed / flat-chested girl |
 | 別途 | べ⁠＼⁠っと (NHK, 大辞泉, 三省堂, 新明解 2nd) / べっと⁠￣ (NHK 2nd, 大辞泉 2nd, 新明解) | separate; special; another / separately |
@@ -2038,8 +2038,8 @@
 | ヘトヘト | ヘトヘト￣ (all four) | completely exhausted; dead tired |
 | べとべと | べ＼とべと (all four) / べ⁠と⁠べ⁠と⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | sticky<br>べ＼とべと: as an adverb<br>べとべと￣: with だ or な |
 | ヘビー | ヘ＼ビー (all four) | heavy |
-| べらべら | べらべら￣ (all four) / べ⁠＼⁠ら⁠べ⁠ら (all four) | non-stop talking; speaking indiscreetly / thin; flimsy<br>べらべら￣: with だ or な<br>べ＼らべら: as an adverb |
-| ペラペラ | ペラペラ￣ (all four) / ペ⁠＼⁠ラ⁠ペ⁠ラ (all four) | ペラペラ￣ (with だ or な): fluently (speaking a foreign language) / thin (paper, cloth, etc.); flimsy; weak<br>ペ＼ラペラ (as an adverb): fluently (speaking a foreign language) / incessantly (speaking); glibly / thin (paper, cloth, etc.); flimsy; weak |
+| べらべら | べ＼らべら (all four) / べ⁠ら⁠べ⁠ら⁠￣ (all four) | non-stop talking; speaking indiscreetly / thin; flimsy<br>べ＼らべら: as an adverb<br>べらべら￣: with だ or な |
+| ペラペラ | ペ＼ラペラ (all four) / ペ⁠ラ⁠ペ⁠ラ⁠￣ (all four) | ペ＼ラペラ (as an adverb): fluently (speaking a foreign language) / incessantly (speaking); glibly / thin (paper, cloth, etc.); flimsy; weak<br>ペラペラ￣ (with だ or な): fluently (speaking a foreign language) / thin (paper, cloth, etc.); flimsy; weak |
 | ヘルシー | ヘ＼ルシー (all four) | healthy |
 | 変 <sub>へん</sub> | へ＼ん (all four) | strange; odd; peculiar / unexpected |
 | 便利 <sub>べんり</sub> | べ＼んり (all four) | convenient; handy; useful |
@@ -2060,7 +2060,7 @@
 | ほのか <sub>also written 仄か</sub> | ほ＼のか (all four) | faint; indistinct; dim |
 | ほやほや | ほやほや￣ (all four) / ほ⁠＼⁠や⁠ほ⁠や (大⁠辞⁠泉, 新⁠明⁠解) | ほやほや￣ (as a noun, or with だ or な): hot (e.g. from the oven) / fresh (e.g. out of university)<br>ほ＼やほや (as an adverb): hot (e.g. from the oven) |
 | ボリューミー | ボリュ＼ーミー (大⁠辞⁠泉, 三⁠省⁠堂) | voluminous (hair, clothing, etc.) |
-| ボロボロ・ぼろぼろ | ボロボロ￣ (all four) / ボ⁠＼⁠ロ⁠ボ⁠ロ (all four) | ボロボロ￣: worn-out; ragged; tattered / crumbling; dry and crumbly<br>ボ＼ロボロ: crumbling; dry and crumbly / falling (in drops or clumps); scattering |
+| ボロボロ・ぼろぼろ | ボロボロ￣ (all four) / ボ⁠＼⁠ロ⁠ボ⁠ロ (all four) | ボロボロ￣: worn-out; ragged; tattered / crumbling; dry and crumbly / (physically or mentally) worn-out<br>ボ＼ロボロ: crumbling; dry and crumbly / falling (in drops or clumps); scattering |
 | ポロポロ・ぽろぽろ | ポ＼ロポロ (all four) / ポ⁠ロ⁠ポ⁠ロ⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | ポ＼ロポロ: in large drops<br>ポロポロ￣: ぼろぼろ: crumbling; dry and crumbly |
 | 本格的 | ほんかくてき￣ (all four) | genuine; real; authentic / full-scale; full-blown; all-out |
 | 本気 | ほんき￣ (all four) | seriousness; earnestness; sincerity / sanity; normal state of mind |
@@ -2090,7 +2090,7 @@
 | マジ・まじ・マヂ | マ＼ジ (三⁠省⁠堂, 新⁠明⁠解) | serious; not joking; straight / really?; seriously?; for real? |
 | 真面目 | まじめ￣ (all four) | serious; earnest; sober / honest; sincere |
 | まずまず | ま＼ずまず (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ま⁠ず⁠ま⁠＼⁠ず (大⁠辞⁠泉) | tolerable; passable; adequate |
-| 間近 | まぢか￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ま⁠＼⁠ぢ⁠か (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | near; close (to); nearby / (drawing) near; approaching; almost here |
+| 間近 | ま＼ぢか (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ま⁠ぢ⁠か⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | near; close (to); nearby / (drawing) near; approaching; almost here |
 | 真っ赤 | まっか＼ (all four) | bright red; deep red; flushed (of face) / downright (e.g. lie); complete; utter |
 | 真っ赤っか | まっかっか＼ (大⁠辞⁠泉) | very bright red; deep red / downright (e.g. lie); complete; utter |
 | 真っ暗 <sub>まっくら</sub> | まっく＼ら (all four) | pitch-dark; pitch-black; completely dark / very bleak (future); utterly hopeless |
@@ -2162,7 +2162,7 @@
 | 無抵抗 <sub>むていこう</sub> | むて＼いこう (all four) | nonresistance |
 | 無敵 | むてき￣ (all four) | invincible; unrivaled; unrivalled |
 | 無頓着 <sub>むとんちゃく</sub> | むと＼んちゃく (NHK, 三⁠省⁠堂, 新⁠明⁠解) | indifferent; unconcerned; nonchalant |
-| 無念 | む＼ねん (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / む⁠ね⁠ん⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | regret; chagrin; mortification / freedom from obstructive thoughts |
+| 無念 | むねん￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / む⁠＼⁠ね⁠ん (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | regret; chagrin; mortification / freedom from obstructive thoughts |
 | 無能 | むのう￣ (all four) | incompetence; inefficiency; inability / incompetent person |
 | 無反応 <sub>むはんのう</sub> | むは＼んのう (NHK, 三⁠省⁠堂) | unresponsive; reactionless |
 | 無表情 <sub>むひょうじょう</sub> | む⁠ひ⁠ょ⁠＼⁠う⁠じ⁠ょ⁠う (all four) / む⁠ひ⁠ょ⁠う⁠じ⁠ょ⁠＼⁠う (NHK 2nd) | lack of expression; lack of emotion |
@@ -2234,7 +2234,7 @@
 | 有効 | ゆうこう￣ (all four) | valid; effective / yuko (judo) |
 | 友好的 | ゆうこうてき￣ (新⁠明⁠解) | friendly; amicable |
 | 優秀 | ゆうしゅう￣ (all four) | superior; excellent; brilliant |
-| 優柔不断 | ゆうじゅう￣ ふ⁠だ⁠ん⁠￣ (NHK, 新⁠明⁠解) / ゆ⁠う⁠じ⁠ゅ⁠う⁠ふ⁠だ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | indecisive; irresolute; shilly-shally |
+| 優柔不断 | ゆ⁠う⁠じ⁠ゅ⁠う⁠ふ⁠だ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / ゆ⁠う⁠じ⁠ゅ⁠う⁠￣ ふ⁠だ⁠ん⁠￣ (NHK, 新⁠明⁠解) | indecisive; irresolute; shilly-shally |
 | 有数 | ゆうすう￣ (all four) | prominent; eminent; leading |
 | 優勢 | ゆうせい￣ (all four) | superiority; superior power |
 | 雄大 | ゆうだい￣ (all four) | grand; magnificent; majestic |
@@ -2300,7 +2300,7 @@
 | 良好 | りょうこう￣ (all four) | good; fine; excellent |
 | 良心的 | り⁠ょ⁠う⁠し⁠ん⁠て⁠き⁠￣ (all four) | conscientious; reasonable (e.g. price) |
 | 料理上手 | 🚩 りょうりじょうず (REVIEW ACCENT)<br><sub>料理 り⁠ょ⁠＼⁠う⁠り (all four) + 上手 じ⁠ょ⁠う⁠ず⁠＼ (all four)</sub> | being good at cooking; good cook |
-| 臨機応変 <sub>りんきおうへん</sub> | り＼んき お⁠う⁠へ⁠ん⁠￣ (NHK, 新⁠明⁠解) / り⁠＼⁠ん⁠き⁠お⁠う⁠へ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | adapting oneself to the requirements of the moment |
+| 臨機応変 <sub>りんきおうへん</sub> | り⁠＼⁠ん⁠き⁠お⁠う⁠へ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / り⁠＼⁠ん⁠き お⁠う⁠へ⁠ん⁠￣ (NHK, 新⁠明⁠解) | adapting oneself to the requirements of the moment |
 | リーズナブル | リ＼ーズナブル (all four) | reasonable (price, fee, fare, rate, etc.) / reasonable (judgment, policy, response, etc.) |
 | ルーズ | ル＼ーズ (all four) | careless (with something, esp. time, money, promises, etc.) / loose-fitting; relaxed-fit; baggy |
 | レア | レ＼ア (all four) | rare; uncommon; unusual / rare; lightly cooked |

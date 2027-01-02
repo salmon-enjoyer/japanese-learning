@@ -126,7 +126,7 @@
 | ランタン | ランタ＼ン (all four) / ラ⁠＼⁠ン⁠タ⁠ン (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | lantern |
 | ランチ | ラ＼ンチ (all four) | lunch / (Western-style) single-plate lunch set |
 | ランド | 🚩 ラ＼ンド (大⁠辞⁠林) | land |
-| ランドセル | ランド＼セル (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ラ⁠ン⁠ド⁠セ⁠＼⁠ル (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | randoseru; firm-sided leather (or synthetic leather) backpack used by elementary school children |
+| ランドセル | ランドセ＼ル (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ラ⁠ン⁠ド⁠＼⁠セ⁠ル (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | randoseru; firm-sided leather (or synthetic leather) backpack used by elementary school children |
 | ランドマーク | ランドマ＼ーク (NHK, 三⁠省⁠堂, 新⁠明⁠解) | landmark |
 | ランナー | ラ＼ンナー (all four) | runner |
 | 乱入 | らんにゅう￣ (all four) | intrusion; bursting into; barging into |
@@ -175,7 +175,7 @@
 | リセール | リセ＼ール (新⁠選⁠国⁠語) | resale |
 | 理想 | りそう￣ (all four) | ideal; ideals |
 | 利息 | りそく⁠￣ (all four) | interest (on a loan, deposit etc.) |
-| リゾット | リ＼ゾット (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / リ⁠ゾ⁠＼⁠ッ⁠ト (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) | risotto |
+| リゾット | リゾ＼ット (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / リ⁠＼⁠ゾ⁠ッ⁠ト (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | risotto |
 | リゾート | リゾ＼ート (all four) | resort |
 | リゾート地 | 🚩 リゾートち (REVIEW ACCENT) | resort (spot) |
 | リタイア | リタ＼イア (all four) | retirement / retiring (from a race, match, etc.) |
@@ -197,7 +197,7 @@
 | 理念 <sub>りねん</sub> | り＼ねん (all four) | (Platonic) ideal (of how things ought to be, e.g. human rights) |
 | リノベーション | リ⁠ノ⁠ベ⁠＼⁠ー⁠シ⁠ョ⁠ン (NHK, 三⁠省⁠堂, 新⁠明⁠解) | renovation |
 | リハ | リ＼ハ (三⁠省⁠堂) | rehearsal / rehabilitation |
-| リバウンド | リバウンド￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / リ⁠バ⁠＼⁠ウ⁠ン⁠ド (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) | rebound / relapse after a diet |
+| リバウンド | リバ＼ウンド (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / リ⁠バ⁠ウ⁠ン⁠ド⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | rebound / relapse after a diet |
 | リハビリ | リハビリ￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | rehabilitation |
 | リハーサル | リハ＼ーサル (all four) / リ⁠ハ⁠ー⁠サ⁠ル⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | rehearsal |
 | リバース | リ＼バース (三⁠省⁠堂) | reverse; moving in reverse / rewinding (a tape, etc.) |
@@ -298,10 +298,10 @@
 | リリー | リ＼リー (三⁠省⁠堂) | lily |
 | リリース | リリ＼ース (NHK, 三⁠省⁠堂, 新⁠明⁠解) | release (of a film, product, etc.) / release; liberation; setting free |
 | 履歴 | りれき￣ (all four) | personal history; background; career / log; record; history |
-| 履歴書 | りれきしょ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / り⁠れ⁠き⁠し⁠ょ⁠＼ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) | personal history document |
+| 履歴書 | りれきしょ＼ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / り⁠れ⁠き⁠し⁠ょ⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | personal history document |
 | 理論 | り＼ろん (all four) / り⁠ろ⁠ん⁠￣ (大⁠辞⁠泉 2nd) | theory |
 | 輪郭 | りんかく￣ (all four) | contour; outline; silhouette / summary; outline; sketch |
-| 臨機応変 <sub>りんきおうへん</sub> | り＼んき お⁠う⁠へ⁠ん⁠￣ (NHK, 新⁠明⁠解) / り⁠＼⁠ん⁠き⁠お⁠う⁠へ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | adapting oneself to the requirements of the moment |
+| 臨機応変 <sub>りんきおうへん</sub> | り⁠＼⁠ん⁠き⁠お⁠う⁠へ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / り⁠＼⁠ん⁠き お⁠う⁠へ⁠ん⁠￣ (NHK, 新⁠明⁠解) | adapting oneself to the requirements of the moment |
 | 林業 <sub>りんぎょう</sub> | り⁠＼⁠んぎょう (all four) | forestry |
 | リンク | リ＼ンク (all four)<br>リンク￣ (大⁠辞⁠泉 2nd) | リ＼ンク: link; linking; linkage / link; hyperlink / (ice) rink<br>リンク￣: link; linking; linkage / link; hyperlink |
 | リング | リ＼ング (all four) | ring / arena; ring |
@@ -396,7 +396,7 @@
 | レシピ | レ＼シピ (all four) | recipe / (medical) prescription |
 | レジャー | レ＼ジャー (all four) | leisure |
 | レシート | レシ＼ート (all four) / レ⁠シ⁠ー⁠ト⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | receipt; cash-register slip |
-| レス | レス￣ (大⁠辞⁠泉) / レ⁠＼⁠ス (三⁠省⁠堂) | reply; response |
+| レス | レ＼ス (三⁠省⁠堂) / レ⁠ス⁠￣ (大⁠辞⁠泉) | reply; response |
 | レスキュー | レ＼スキュー (NHK, 三⁠省⁠堂) | rescue |
 | レストラン | レ＼ストラン (all four) | restaurant (esp. Western-style) |
 | レスラー | レ＼スラー (all four) | wrestler (esp. a professional wrestler) |
@@ -444,7 +444,7 @@
 | 連載 | れんさい￣ (all four) | serialization; serialisation |
 | レンジ | レ＼ンジ (all four) / レ⁠ン⁠ジ⁠￣ (大⁠辞⁠泉 2nd) | microwave oven / range; stove; cooker |
 | 連日 | れんじつ￣ (all four) | day after day; every day |
-| 連射 | れんしゃ￣ (NHK) / れ⁠＼⁠ん⁠し⁠ゃ (NHK 2nd, 三⁠省⁠堂) | rapid firing; continuous firing |
+| 連射 | れ＼んしゃ (NHK 2nd, 三⁠省⁠堂) / れ⁠ん⁠し⁠ゃ⁠￣ (NHK) | rapid firing; continuous firing |
 | 練習 | れんしゅう￣ (all four) | practice; training; drill |
 | 連勝 | れんしょう￣ (all four) | consecutive victories |
 | レンズ | レ＼ンズ (all four) | lens |
@@ -539,7 +539,7 @@
 | 露天風呂 | ろてんぶ＼ろ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ろ⁠て⁠ん⁠ぶ⁠ろ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | open-air bath; rotenburo; rotemburo |
 | ロト | 🚩 ロト (REVIEW ACCENT) | lottery; lotto |
 | ロビー | ロ＼ビー (all four) | lobby; lounge |
-| ロフト | ロフト￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ロ⁠＼⁠フ⁠ト (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | loft |
+| ロフト | ロ＼フト (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ロ⁠フ⁠ト⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | loft |
 | ロボ | ロ＼ボ (三⁠省⁠堂, 新⁠明⁠解) | robot / robotics |
 | ロボット | ロ＼ボット (all four) / ロ⁠ボ⁠＼⁠ッ⁠ト (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | robot / (mere) puppet; pawn; figurehead |
 | ロマン <sub>also written 浪漫</sub> | ロ＼マン (all four) | (nigh) impossible dream / romance (e.g. Arthurian romances) |

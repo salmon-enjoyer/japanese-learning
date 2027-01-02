@@ -39,7 +39,7 @@ Each accent has its meaning and its use next to it, with the dictionary that pri
 |---|---|---|---|
 | <a name="u0002"></a>ああ | あ⁠あ⁠￣ | like that; so | 「ああ言う」 (NHK)<br>adverb: あのよう (三⁠省⁠堂)<br>adverb: 話し手・聞き手から離れて存在し、両者が共に認め得る事象や状態を指し示す様子 「なるほどああやって砂金を採るのか」 (新⁠明⁠解) |
 |  | あ⁠＼⁠あ |  | before は / も / だ 「ああも高いとは」 (三⁠省⁠堂)<br>before だ (新⁠明⁠解) |
-|  | For every use it lists: あ⁠あ⁠￣ (大⁠辞⁠泉) |  | ああ (ah!; oh!; alas!) is another word: あ⁠＼⁠あ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>Set phrases: ああだこうだ あ⁠あ⁠だ⁠こ⁠＼⁠う⁠だ (大⁠辞⁠泉) / あ⁠＼⁠あ⁠だ こ⁠＼⁠う⁠だ (大⁠辞⁠泉 2nd, 三⁠省⁠堂) |
+|  | For every use it lists: あ⁠あ⁠￣ (大⁠辞⁠泉) |  | ああ (ah!; oh!; alas!) is another word: あ⁠＼⁠あ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>Set phrases: ああだこうだ あ⁠＼⁠あ⁠だ こ⁠＼⁠う⁠だ (大⁠辞⁠泉 2nd, 三⁠省⁠堂) / あ⁠あ⁠だ⁠こ⁠＼⁠う⁠だ (大⁠辞⁠泉) |
 | <a name="u0611"></a>上がり目<br>あがりめ | あ⁠が⁠り⁠＼⁠め | eyes slanted upward | 目じりのほうがつり上がった目 (三⁠省⁠堂) |
 |  | あ⁠が⁠り⁠め⁠￣ | rising tendency | 上がりはじめるところ／とき 「物価の上がり目」 (三⁠省⁠堂) |
 |  | For every use it lists: あ⁠が⁠り⁠め⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) |  |  |
@@ -1012,7 +1012,7 @@ Each accent has its meaning and its use next to it, with the dictionary that pri
 |  | For every use it lists: ゲ⁠＼⁠ー⁠ム (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) |  |  |
 | <a name="u0003"></a>こう・斯う | こ⁠＼⁠う | in this way; like this; so; thus / this (much); so | 「こうだ」 (NHK)<br>before は / も / だ 「こうも雨が続くとは」 (三⁠省⁠堂)<br>before だ, は, と, で, も (新⁠明⁠解) |
 |  | こ⁠う⁠￣ | in this way; like this; so; thus / this (much); so / uh; er; mm; well | 「こうする」 (NHK)<br>adverb: このよう (三⁠省⁠堂)<br>interjection: うまく言えないときなど、間にはさむことば 「何かこう、もやもやするね」 (三⁠省⁠堂)<br>adverb: 話し手に近いと意識される所で観察される事象や状態を、話し手自身の主体的な立場から指し示す様子を表わす 「こう見れば、人の顔に思えるだろ」 (新⁠明⁠解)<br>directly before a verb or adjective 「こうする、こういう」 (新⁠明⁠解)<br>interjection: 適当な言葉を思いつかない時に、つなぎとして言う言葉 「こう、なんだか落ち着かない気がする」 (新⁠明⁠解) |
-|  | For every use it lists: こ⁠う⁠￣ (大⁠辞⁠泉) |  | こ⁠う⁠￣ spoken, one meaning (三⁠省⁠堂)<br>Set phrases: ああだこうだ あ⁠あ⁠だ⁠こ⁠＼⁠う⁠だ (大⁠辞⁠泉) / あ⁠＼⁠あ⁠だ こ⁠＼⁠う⁠だ (大⁠辞⁠泉 2nd, 三⁠省⁠堂) |
+|  | For every use it lists: こ⁠う⁠￣ (大⁠辞⁠泉) |  | こ⁠う⁠￣ spoken, one meaning (三⁠省⁠堂)<br>Set phrases: ああだこうだ あ⁠＼⁠あ⁠だ こ⁠＼⁠う⁠だ (大⁠辞⁠泉 2nd, 三⁠省⁠堂) / あ⁠あ⁠だ⁠こ⁠＼⁠う⁠だ (大⁠辞⁠泉) |
 | <a name="u0551"></a>こう・劫 | こ⁠＼⁠う | kalpa (eon, aeon) | きわめて長い時間 「劫を経る」 (新⁠明⁠解) |
 |  | こ⁠う⁠￣ / こ⁠＼⁠う | ko; position that allows for eternal capture and recapture of the same stones | 互いに一手ずつ間を置いて取ろうと争う形 (新⁠明⁠解) |
 |  | For every use it lists: こ⁠＼⁠う (NHK, 三⁠省⁠堂)<br>こ⁠う⁠￣ (NHK 2nd) |  |  |

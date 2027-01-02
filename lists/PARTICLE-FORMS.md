@@ -188,7 +188,7 @@ The accent of every particle after nouns of each type, joined particles, like �
 | Word |         Accent         |                     Meaning                     |                           Examples and notes                           |
 |---|---|---|---|
 | <a name="s0816"></a>～みたい | み⁠＼⁠た⁠い (NHK table) | -like; sort of; similar to; resembling | after words of every kind (NHK): page [Nouns](../NOUNS.md#auxiliaries) |
-| <a name="s2247"></a>～も | ⚠ も | too; also; in addition; as well; (not) either (in a negative sentence) / even; as much as; as many as; as far as; as long as; no less than; no fewer than | いつも い⁠＼⁠つ⁠も (all four)<br>何も ([by use](ACCENT-BY-USE-LIST-2.md#u0010)) な⁠＼⁠に⁠も (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / な⁠に⁠も⁠￣ (all four)<br>誰も ([by use](ACCENT-BY-USE-LIST-2.md#u0078)) だ⁠れ⁠も⁠￣ (NHK, 三⁠省⁠堂 as an adverb) / だ⁠＼⁠れ⁠も (NHK 2nd, 三⁠省⁠堂) |
+| <a name="s2247"></a>～も | ⚠ も | too; also; in addition; as well; (not) either (in a negative sentence) / even; as much as; as many as; as far as; as long as; no less than; no fewer than | いつも い⁠＼⁠つ⁠も (all four)<br>何も ([by use](ACCENT-BY-USE-LIST-2.md#u0010)) な⁠に⁠も⁠￣ (all four) / な⁠＼⁠に⁠も (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>誰も ([by use](ACCENT-BY-USE-LIST-2.md#u0078)) だ⁠れ⁠も⁠￣ (NHK, 三⁠省⁠堂 as an adverb) / だ⁠＼⁠れ⁠も (NHK 2nd, 三⁠省⁠堂) |
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -441,7 +441,7 @@ The accent of every particle after nouns of each type, joined particles, like �
 | <a name="g398"></a>でしかない | 🚩 でしかない (REVIEW ACCENT)<br><sub>しか し⁠＼⁠か (NHK) · ない な⁠＼⁠い (all four)</sub> | is nothing but; is nothing more than; is only | 友達でしかない<br>夢でしかない |
 | <a name="g495"></a>も同然だ | も ど⁠う⁠ぜ⁠ん⁠￣ だ (同然: all four) | just like; (virtually) no different from | 他人も同然だ<br>家族も同然だ |
 | <a name="g248"></a>にしろ | 🚩 にしろ (REVIEW ACCENT)<br><sub>し⁠ろ⁠￣ (三⁠省⁠堂)</sub> | though; even if; whether ... or ... | 仕事にしろ<br>雨にしろ |
-| <a name="g423"></a>と相まって | と あ⁠＼⁠い ま⁠＼⁠っ⁠て (相まって: NHK) / と あ⁠＼⁠い⁠ま⁠っ⁠て (相まって: NHK 2nd, 大⁠辞⁠泉) | coupled with; together | 才能と相まって<br>努力と相まって |
+| <a name="g423"></a>と相まって | と あ⁠＼⁠い⁠ま⁠っ⁠て (相まって: NHK 2nd, 大⁠辞⁠泉) / と あ⁠＼⁠い ま⁠＼⁠っ⁠て (相まって: NHK) | coupled with; together | 才能と相まって<br>努力と相まって |
 | <a name="g406"></a>なしに | 🚩 なしに (REVIEW ACCENT) | without | 連絡なしに<br>許可なしに |
 | <a name="g432"></a>としては | 🚩 としては (REVIEW ACCENT) | as (for); for; in the capacity of | 学生としては<br>先生としては |
 | <a name="g486"></a>はともかく | は と⁠＼⁠も⁠か⁠く (ともかく: all four) | apart from ...; setting ... aside | 値段はともかく<br>デザインはともかく |

@@ -67,7 +67,7 @@
 | 愛知県 <sub>あいちけん</sub> | あいち＼けん (NHK, 大⁠辞⁠泉) | Aichi prefecture (Chūbu area) |
 | 愛着 | あいちゃく￣ (all four) | attachment (esp. to things); love |
 | あいつ | あいつ￣ (all four) | he; she; that guy *(derogatory)* / that; that one; that thing |
-| 相槌 | あいづち￣ (all four) / あ⁠い⁠づ⁠ち⁠＼ (NHK 2nd) / あ⁠い⁠づ⁠＼⁠ち (NHK 3rd, 新⁠明⁠解 2nd) | aizuchi; backchanneling / two smiths hammering at an object in turn |
+| 相槌 | あいづち￣ (all four) / あ⁠い⁠づ⁠＼⁠ち (NHK 3rd, 新⁠明⁠解 2nd) / あ⁠い⁠づ⁠ち⁠＼ (NHK 2nd) | aizuchi; backchanneling / two smiths hammering at an object in turn |
 | あいつら <sub>also written あいつ等</sub> | 🚩 あいつら (REVIEW ACCENT)<br><sub>あいつ あ⁠い⁠つ⁠￣ (all four) + ～⁠等 ＼⁠ら (NotOrange, 新⁠明⁠解 rule 94)</sub> | they; those guys; those fellows *(derogatory)* |
 | 相手 | あいて＼ (all four) | companion; partner; company / other party; addressee; counterparty |
 | アイデア | ア＼イデア (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ア⁠イ⁠デ⁠＼⁠ア (NHK 2nd, 新⁠明⁠解) | idea |
@@ -165,7 +165,7 @@
 | アクリル | アクリル￣ (all four) / ア⁠＼⁠ク⁠リ⁠ル (新⁠明⁠解 2nd) | acrylic (esp. fibre or resin) |
 | 明け方 | あけがた￣ (all four) | dawn; daybreak |
 | あげく・挙句・挙げ句 | あげく￣ (all four) | after (a long process); at the end of / last line (of a renga) |
-| 挙句の果て | あげくのはて⁠￣ (大辞泉) / あげくのはて⁠＼ (大辞泉 2nd, 三省堂) | finally; in the end; after all that |
+| 挙句の果て | あげくのはて⁠＼ (大辞泉 2nd, 三省堂) / あげくのはて⁠￣ (大辞泉) | finally; in the end; after all that |
 | 開けっ放し | あけっぱなし￣ (all four) | leaving open; leaving ajar / outspoken; frank |
 | アゲハチョウ <sub>also written 揚羽蝶</sub> | アゲハ＼チョウ (all four) / ア⁠ゲ⁠ハ⁠チ⁠ョ⁠ウ⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | swallowtail butterfly (esp. the citrus swallowtail butterfly, Papilio xuthus) |
 | アケビ | アケビ⁠￣ (all four) | chocolate-vine (Akebia quinata) / fruit of the akebia |
@@ -196,7 +196,7 @@
 | 足音 | あしお＼と (all four) / あ⁠し⁠お⁠と⁠＼ (NHK 2nd) | (sound of) footsteps / sense or sign that something is approaching |
 | 悪しき <sub>あしき</sub> | あ＼しき (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | bad; evil |
 | 足首 <sub>あしくび</sub> | あし＼くび (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / あ⁠し⁠く⁠＼⁠び (NHK 2nd, 新⁠明⁠解) | ankle |
-| 足腰 <sub>あしこし</sub> | あし＼こし (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / あ⁠し⁠こ⁠＼⁠し (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) | legs and loins; lower body / foundations; underpinnings |
+| 足腰 <sub>あしこし</sub> | あしこ＼し (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / あ⁠し⁠＼⁠こ⁠し (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | legs and loins; lower body / foundations; underpinnings |
 | アジサイ <sub>also written 紫陽花</sub> | アジサイ⁠￣ (all four) / アジ⁠＼⁠サイ (NHK 2nd, 新明解 2nd) | bigleaf hydrangea (Hydrangea macrophylla) |
 | 足先 | あしさき￣ (NHK, 三⁠省⁠堂) / あ⁠し⁠さ⁠き⁠＼ (NHK 2nd) | part of the feet from the ankles to the tips of the toes |
 | アシスタント | アシ＼スタント (all four) | assistant |
@@ -283,7 +283,7 @@
 | 後押し <sub>あとおし</sub> | あと＼おし (all four) | pushing; support; backing / pushing from behind (a cart, etc.) |
 | あとがき <sub>also written 後書き</sub> | あとがき￣ (all four) | afterword; postscript |
 | 後片付け <sub>あとかたづけ</sub> | あとか＼たづけ (all four) / あ⁠と⁠か⁠た⁠＼⁠づ⁠け (NHK 2nd, 新⁠明⁠解 2nd) | tidying up; clearing up; cleaning up |
-| 後先 <sub>あとさき</sub> | あと＼さき (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / あ⁠＼⁠と⁠さ⁠き (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | front and rear; before and after / order; sequence |
+| 後先 <sub>あとさき</sub> | あ＼とさき (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / あ⁠と⁠＼⁠さ⁠き (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | front and rear; before and after / order; sequence |
 | 後始末 <sub>あとしまつ</sub> | あとし＼まつ (all four) | settlement (of a matter); sorting out / cleaning up afterwards |
 | 後ずさり <sub>あとずさり</sub> | あとず＼さり (all four) | stepping back; drawing back |
 | 跡継ぎ <sub>あとつぎ</sub> | あと＼つぎ (all four) / あ⁠と⁠つ⁠＼⁠ぎ (新⁠明⁠解 2nd) | heir; inheritor / successor |
@@ -614,7 +614,7 @@
 | 意識 <sub>いしき</sub> | い＼しき (all four) | consciousness / becoming aware (of); awareness; sense |
 | 意識不明 <sub>いしきふめい</sub> | い＼しき ふ⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) / い⁠＼⁠し⁠き⁠ふ⁠め⁠い (三⁠省⁠堂) | (state of) unconsciousness |
 | 異次元 <sub>いじげん</sub> | いじ＼げん (NHK, 三⁠省⁠堂) | different dimension |
-| 石ころ | いしこ＼ろ (all four) / い⁠し⁠こ⁠ろ⁠￣ (NHK 2nd) / い⁠し⁠こ⁠ろ⁠＼ (新⁠明⁠解 2nd) | (small) stone; rock; pebble |
+| 石ころ | いしこ＼ろ (all four) / い⁠し⁠こ⁠ろ⁠＼ (新⁠明⁠解 2nd) / い⁠し⁠こ⁠ろ⁠￣ (NHK 2nd) | (small) stone; rock; pebble |
 | 礎 | いしずえ￣ (all four) / い⁠し⁠ず⁠え⁠＼ (NHK 2nd) | foundation stone; cornerstone |
 | 意思疎通 | 🚩 いしそつう (REVIEW ACCENT) | (reciprocal) communication |
 | 石畳 <sub>いしだたみ</sub> | いしだ＼たみ (all four) | stone paving; cobble paving; sett / stone steps |
@@ -738,9 +738,9 @@
 | 一ミリ <sub>いちミリ</sub> | いち＼ミリ (NHK, 三⁠省⁠堂) | (not even) an inch |
 | 一名 | いち＼めい (all four) / い⁠ち⁠め⁠い⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | いち＼めい: one person<br>いちめい￣: another name; nickname; alias |
 | 一面 | いちめん￣ (all four) / い⁠ち⁠＼⁠め⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | いちめん￣: the whole surface / one aspect; one side / one broad, flat object<br>いち＼めん: one aspect; one side / one broad, flat object |
-| 一網打尽 | い⁠ち⁠＼⁠も⁠う⁠だ⁠じ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠ち⁠＼⁠も⁠う だ⁠じ⁠ん⁠￣ (NHK) / い⁠ち⁠も⁠う⁠￣ だ⁠じ⁠ん⁠￣ (NHK 2nd, 新⁠明⁠解) / い⁠ち⁠も⁠う⁠だ⁠じ⁠ん⁠￣ (大⁠辞⁠泉 2nd) / い⁠ち⁠も⁠＼⁠う だ⁠じ⁠ん⁠￣ (新⁠明⁠解 2nd) | round-up (e.g. of criminals) |
-| 一目瞭然 | いち＼もく り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (NHK, 新⁠明⁠解) / い⁠ち⁠＼⁠も⁠く⁠り⁠ょ⁠う⁠ぜ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠ち⁠も⁠く⁠￣ り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (NHK 2nd) / い⁠ち⁠も⁠く⁠り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (大⁠辞⁠泉 2nd) | obvious; (as) clear as day; plain to see |
+| 一網打尽 | い⁠ち⁠＼⁠も⁠う⁠だ⁠じ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠ち⁠も⁠う⁠￣ だ⁠じ⁠ん⁠￣ (NHK 2nd, 新⁠明⁠解) / い⁠ち⁠＼⁠も⁠う だ⁠じ⁠ん⁠￣ (NHK) / い⁠ち⁠も⁠う⁠だ⁠じ⁠ん⁠￣ (大⁠辞⁠泉 2nd) / い⁠ち⁠も⁠＼⁠う だ⁠じ⁠ん⁠￣ (新⁠明⁠解 2nd) | round-up (e.g. of criminals) |
 | 一目散 <sub>いちもくさん</sub> | いちも＼くさん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | running at full speed |
+| 一目瞭然 | い⁠ち⁠＼⁠も⁠く⁠り⁠ょ⁠う⁠ぜ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠ち⁠＼⁠も⁠く り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (NHK, 新⁠明⁠解) / い⁠ち⁠も⁠く⁠り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (大⁠辞⁠泉 2nd) / い⁠ち⁠も⁠く⁠￣ り⁠ょ⁠う⁠ぜ⁠ん⁠￣ (NHK 2nd) | obvious; (as) clear as day; plain to see |
 | 一問 <sub>いちもん</sub> | いち⁠＼⁠もん (NHK, 新明解) | one question |
 | 一文字 | いちも＼んじ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / い⁠ち⁠も⁠ん⁠じ⁠￣ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) | straight line; beeline |
 | 一夜 <sub>いちや</sub> | いち＼や (all four) | one night; all night; overnight |
@@ -794,7 +794,7 @@
 | 逸材 | いつざい￣ (all four) | outstanding talent |
 | 一昨年 | いっさくねん⁠￣ (all four) / いっさく⁠＼⁠ねん (NHK 2nd, 新明解 2nd) | year before last |
 | 一冊 | いっさつ＼ (NHK) / い⁠っ⁠さ⁠つ⁠￣ (NHK as an adverb) | one copy (of a book, magazine, etc.)<br>いっさつ＼: as a noun<br>いっさつ￣: as an adverb |
-| 一式 | いっしき＼ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / い⁠っ⁠し⁠き⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | いっしき＼ (as a noun): (complete) set; outfit; kit<br>いっしき￣ (as an adverb): (complete) set; outfit; kit / all; everything |
+| 一式 | いっしき￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / い⁠っ⁠し⁠き⁠＼ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | いっしき￣ (as an adverb): (complete) set; outfit; kit / all; everything<br>いっしき＼ (as a noun): (complete) set; outfit; kit |
 | 一室 | いっしつ￣ (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解) / い⁠っ⁠し⁠つ⁠＼ (NHK, 新⁠明⁠解 2nd) | one room<br>いっしつ￣: as an adverb<br>いっしつ＼: as a noun |
 | 一種 <sub>いっしゅ</sub> | い＼っしゅ (all four) | a kind; a sort; a variety / of sorts; something of a; a sort of |
 | 一首 <sub>いっしゅ</sub> | い⁠＼⁠っしゅ (all four) | one tanka; one poem |
@@ -809,11 +809,11 @@
 | 一勝 | いっしょう￣ (NHK, 三⁠省⁠堂) | one win; one victory |
 | 一生懸命 <sub>いっしょうけんめい</sub> | い⁠っ⁠し⁠ょ⁠う⁠け⁠＼⁠ん⁠め⁠い (all four) | very hard; with utmost effort |
 | 一色 | いっしょく＼ (all four) / い⁠っ⁠し⁠ょ⁠く⁠￣ (NHK, 新⁠明⁠解 as an adverb) | いっしょく＼ (as a noun): one color / one tendency / one kind<br>いっしょく￣ (as an adverb): one color / one tendency |
-| 一触即発 | いっしょく￣ そ⁠く⁠は⁠つ⁠￣ (NHK, 新⁠明⁠解) / い⁠っ⁠し⁠ょ⁠く⁠そ⁠く⁠は⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | critical (touch and go) situation |
 | 一食 | いっしょく⁠＼ (NHK) | one meal |
+| 一触即発 | い⁠っ⁠し⁠ょ⁠く⁠そ⁠く⁠は⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠っ⁠し⁠ょ⁠く⁠￣ そ⁠く⁠は⁠つ⁠￣ (NHK, 新⁠明⁠解) | critical (touch and go) situation |
 | 一心 <sub>いっしん</sub> | いっし＼ん (all four) | one mind / wholeheartedness; one's whole heart |
-| 一心不乱 <sub>いっしんふらん</sub> | いっし＼ん ふ⁠ら⁠ん⁠￣ (NHK, 新⁠明⁠解) / い⁠っ⁠し⁠＼⁠ん⁠ふ⁠ら⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | wholeheartedly; with heart and soul |
 | 一身 <sub>いっしん</sub> | いっし＼ん (all four) | oneself; one's body |
+| 一心不乱 <sub>いっしんふらん</sub> | い⁠っ⁠し⁠＼⁠ん⁠ふ⁠ら⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / い⁠っ⁠し⁠＼⁠ん ふ⁠ら⁠ん⁠￣ (NHK, 新⁠明⁠解) | wholeheartedly; with heart and soul |
 | 一睡 | いっすい￣ (all four) | wink of sleep; snooze; doze |
 | 一世 | い＼っせい (all four) / い⁠っ⁠せ⁠い⁠￣ (all four) | い＼っせい: generation; lifetime / the first (e.g. Elizabeth I)<br>いっせい￣: the age; the day |
 | 一斉 | いっせい￣ (all four) | simultaneous; all at once |
@@ -952,7 +952,7 @@
 | 意欲 <sub>いよく</sub> | い＼よく (all four) | will; desire; eagerness |
 | 依頼 | いらい￣ (all four) | request; commission / dependence; reliance |
 | 依頼人 | いらいにん￣ (新⁠明⁠解) | client; requester |
-| イライラ <sub>also written 苛々</sub> | イライラ￣ (all four) / イ⁠＼⁠ラ⁠イ⁠ラ (all four) | to get irritated; to get annoyed<br>イライラ￣: as a noun<br>イ＼ライラ: as an adverb |
+| イライラ <sub>also written 苛々</sub> | イ＼ライラ (all four) / イ⁠ラ⁠イ⁠ラ⁠￣ (all four) | to get irritated; to get annoyed<br>イ＼ライラ: as an adverb<br>イライラ￣: as a noun |
 | イラスト | イラスト￣ (all four) | illustration; picture; sketch |
 | イラストレーター | イ⁠ラ⁠ス⁠ト⁠レ⁠＼⁠ー⁠タ⁠ー (all four) | illustrator |
 | 苛立ち | いらだち￣ (NHK, 新⁠明⁠解) | irritation; annoyance; frustration |
@@ -977,7 +977,7 @@
 | 色違い <sub>いろちがい</sub> | いろち＼がい (NHK, 三⁠省⁠堂) | variation in color (colour) |
 | 彩り | いろどり￣ (all four) / い⁠ろ⁠ど⁠り⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | coloring; colouring; coloration / color scheme; colour scheme |
 | いろは | いろ＼は (all four) | traditional ordering of the Japanese syllabary / fundamentals; the ABCs of ... |
-| 色味 | いろ＼み (大⁠辞⁠泉) / い⁠ろ⁠み⁠￣ (三⁠省⁠堂) / い⁠ろ⁠み⁠＼ (大⁠辞⁠泉 2nd) | shade; tone; tinge |
+| 色味 | いろみ￣ (三⁠省⁠堂) / い⁠ろ⁠＼⁠み (大⁠辞⁠泉) / い⁠ろ⁠み⁠＼ (大⁠辞⁠泉 2nd) | shade; tone; tinge |
 | 囲炉裏 | いろり￣ (all four) | sunken hearth; sunken fireplace |
 | 異論 | いろん￣ (all four) | different opinion; objection |
 | 岩 | いわ＼ (all four) | rock; boulder / crag |
@@ -1088,12 +1088,12 @@
 | 受け答え | うけこたえ￣ (all four) | reply; response; answer |
 | 受付 | うけつけ￣ (all four) | reception (desk); information desk |
 | 受け取り | うけとり￣ (all four) | receiving; receipt |
-| 受け身 | うけみ＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠け⁠み⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠け⁠＼⁠み (NHK 3rd, 大⁠辞⁠泉 3rd) | the defensive / passive attitude; passivity; passiveness |
+| 受け身 | うけみ￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠け⁠み⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠け⁠＼⁠み (NHK 3rd, 大⁠辞⁠泉 3rd) | the defensive / passive attitude; passivity; passiveness |
 | 動き | うごき＼ (all four) | movement; move; motion / trend; development; change |
 | ウサギ・うさぎ・兎 | ウサギ￣ (all four) | rabbit; hare; coney |
 | 牛 | うし￣ (all four) | cattle (Bos taurus); cow; bull / beef |
 | 牛追い | うしおい￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠し⁠お⁠＼⁠い (NHK 2nd) | cattle droving / drover; cowpoke; cowpuncher |
-| 氏神 | うじがみ￣ (all four) / う⁠じ⁠＼⁠が⁠み (NHK 2nd, 新⁠明⁠解 2nd) / う⁠じ⁠が⁠＼⁠み (NHK 3rd, 新⁠明⁠解 3rd) | patron god; tutelar deity |
+| 氏神 | うじがみ￣ (all four) / う⁠じ⁠が⁠＼⁠み (NHK 3rd, 新⁠明⁠解 3rd) / う⁠じ⁠＼⁠が⁠み (NHK 2nd, 新⁠明⁠解 2nd) | patron god; tutelar deity |
 | 後ろ | うしろ￣ (all four) | back; behind; rear |
 | 後ろ姿 <sub>うしろすがた</sub> | うしろす＼がた (all four) | (a person's) appearance from behind |
 | 後ろ盾 | うしろだて￣ (all four) | backing; support; backer / shield that protects one's back |
@@ -1106,7 +1106,7 @@
 | ウズラ <sub>also written 鶉</sub> | ウズラ￣ (all four) | quail / Japanese quail (Coturnix japonica) |
 | 右折 | うせつ￣ (all four) | turning to the right; right turn |
 | ウソ・嘘・噓 | ウ＼ソ (all four) | lie; fib; falsehood / no way!; unbelievable!; really?! |
-| 有象無象 <sub>うぞうむぞう</sub> | うぞ＼う む⁠ぞ⁠＼⁠う (NHK, 三⁠省⁠堂) / う⁠ぞ⁠う⁠￣ む⁠ぞ⁠う⁠￣ (NHK 2nd, 新⁠明⁠解) / う⁠ぞ⁠＼⁠う⁠む⁠ぞ⁠う (大⁠辞⁠泉) / う⁠ぞ⁠う⁠む⁠＼⁠ぞ⁠う (NHK 3rd, 大⁠辞⁠泉 2nd) / う⁠ぞ⁠＼⁠う む⁠ぞ⁠う⁠￣ (新⁠明⁠解 2nd) | mob; the masses; rabble / all things in nature; the whole creation |
+| 有象無象 <sub>うぞうむぞう</sub> | うぞ＼う む⁠ぞ⁠＼⁠う (NHK, 三⁠省⁠堂) / う⁠ぞ⁠＼⁠う⁠む⁠ぞ⁠う (大⁠辞⁠泉) / う⁠ぞ⁠う⁠￣ む⁠ぞ⁠う⁠￣ (NHK 2nd, 新⁠明⁠解) / う⁠ぞ⁠う⁠む⁠＼⁠ぞ⁠う (NHK 3rd, 大⁠辞⁠泉 2nd) / う⁠ぞ⁠＼⁠う む⁠ぞ⁠う⁠￣ (新⁠明⁠解 2nd) | mob; the masses; rabble / all things in nature; the whole creation |
 | ウソつき・嘘つき | ウソ＼つき (all four) | liar; fibber / lying |
 | 歌 | うた＼ (all four) | song; singing / classical Japanese poem (esp. tanka) |
 | 疑い | うたがい￣ (all four) | doubt; question; uncertainty |
@@ -1125,11 +1125,11 @@
 | 宇宙船 | うちゅうせん￣ (all four) | spaceship |
 | 宇宙飛行士 <sub>うちゅうひこうし</sub> | う⁠ち⁠ゅ⁠う⁠ひ⁠こ⁠＼⁠う⁠し (all four) | astronaut |
 | うちら | うち＼ら (三⁠省⁠堂) | we; us / I; me |
-| 打つ手 <sub>うつて</sub> | う＼つ て⁠＼ (三⁠省⁠堂, 新⁠明⁠解 2nd) / う⁠＼⁠つ⁠て (新⁠明⁠解) | way to do (something) |
 | うつ・鬱 <sub>also written 欝</sub> | う⁠＼⁠つ (all four) | depression; low spirits / luxuriant (of vegetation) |
 | 美しさ <sub>うつくしさ</sub> | うつくし＼さ (新⁠明⁠解) / う⁠つ⁠く⁠＼⁠し⁠さ (新⁠明⁠解 2nd) | beauty |
 | 写し | うつし＼ (all four) | copy; duplicate; facsimile / cc (on e-mails); carbon copy |
 | 訴え | うった＼え (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠っ⁠た⁠え⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | lawsuit; complaint |
+| 打つ手 <sub>うつて</sub> | う＼つて (新⁠明⁠解) / う⁠＼⁠つ て⁠＼ (三⁠省⁠堂, 新⁠明⁠解 2nd) | way to do (something) |
 | うってつけ <sub>also written 打ってつけ</sub> | うってつけ￣ (all four) | ideal; perfect; most suitable |
 | ウッド | ウ＼ッド (NHK, 三⁠省⁠堂, 新⁠明⁠解) / ウ⁠ッ⁠ド⁠￣ (新⁠明⁠解 2nd) | wood / wood (club) |
 | ウッドデッキ | ウッドデ＼ッキ (三⁠省⁠堂) | wood deck; wooden deck |
@@ -1139,7 +1139,7 @@
 | 虚ろ | うつろ￣ (all four) | cavity; hollow; void / hollow (voice, smile, etc.) |
 | 器 | うつわ￣ (all four) | bowl; vessel; container / ability; capacity; calibre |
 | 腕 | うで＼ (all four) | arm / ability; skill; talent |
-| 腕組み | うでぐみ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 3rd) / う⁠で⁠ぐ⁠＼⁠み (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠で⁠ぐ⁠み⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) | folding one's arms |
+| 腕組み | うでぐ＼み (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / う⁠で⁠ぐ⁠み⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 3rd) / う⁠で⁠ぐ⁠み⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) | folding one's arms |
 | 腕時計 <sub>うでどけい</sub> | うでど＼けい (all four) | wristwatch; watch |
 | 腕前 | うでまえ￣ (all four) / う⁠で⁠ま⁠＼⁠え (NHK 2nd, 新⁠明⁠解 2nd) | ability; skill; facility |
 | 腕枕 <sub>うでまくら</sub> | うでま＼くら (NHK, 三⁠省⁠堂, 新⁠明⁠解) | using one's arms as a pillow |
@@ -1338,7 +1338,7 @@
 | エリア | エ＼リア (all four) / エ⁠リ⁠ア⁠￣ (大⁠辞⁠泉 2nd) | area |
 | エリサン <sub>also written えり蚕</sub> | 🚩 エリサン (REVIEW ACCENT) | eri silkmoth (Samia cynthia ricini) |
 | 襟元 | えりもと￣ (all four) / え⁠り⁠も⁠＼⁠と (NHK 2nd, 大⁠辞⁠泉 2nd) / え⁠り⁠も⁠と⁠＼ (NHK 3rd) | (around the) neck; nape / collar (at the front of a coat, kimono, etc.) |
-| エリンギ | エリンギ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / エ⁠リ⁠＼⁠ン⁠ギ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | king trumpet mushroom (Pleurotus eryngii) |
+| エリンギ | エリ＼ンギ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / エ⁠リ⁠ン⁠ギ⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | king trumpet mushroom (Pleurotus eryngii) |
 | エリート | エリ＼ート (all four) | elite |
 | ＬＡ | 🚩 エルエー (REVIEW ACCENT) | Los Angeles; LA |
 | エルフ | エ＼ルフ (新⁠明⁠解) | elf |
@@ -1515,7 +1515,7 @@
 | 大通り <sub>おおどおり</sub> | おおど＼おり (all four) | main street; avenue; boulevard |
 | 大荷物 | 🚩 おおにもつ (REVIEW ACCENT)<br><sub>荷物 に⁠＼⁠も⁠つ (all four)</sub> | large amount of baggage; bulky baggage |
 | 大人数 <sub>おおにんずう</sub> | おおに＼んずう (all four) | large number of people |
-| 大野 | お＼おの (NHK) / お⁠お⁠の⁠￣ (新⁠明⁠解) | お＼おの / お⁠お⁠の⁠￣: large field<br>お＼おの: family name / place name |
+| 大野 | おおの￣ (新⁠明⁠解)<br>お＼おの (UniDic, NHK) | おおの￣: large field<br>お＼おの: family name / place name |
 | 大葉 | おおば￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | beefsteak plant; perilla / megaphylls; large leaf |
 | 大場 | おおば⁠￣ (UniDic) | family name |
 | 大橋 <sub>おおはし</sub> | お＼おはし (NHK) | large bridge; big bridge |
@@ -1678,7 +1678,7 @@
 | 汚染 | おせん￣ (all four) | pollution; contamination |
 | お膳立て | おぜんだて￣ (all four) | setting the table; laying the table / setting up; getting one's ducks in a row |
 | お葬式 | おそうしき￣ (大⁠辞⁠泉) | funeral |
-| 遅く | おそく＼ (三⁠省⁠堂) / お⁠そ⁠く⁠￣ (新⁠明⁠解)<br><sub>[Forms of 遅い](ADJECTIVE-FORMS.md#f37)</sub> | late / slowly |
+| 遅く | おそく￣ (新⁠明⁠解) / お⁠そ⁠く⁠＼ (三⁠省⁠堂)<br><sub>[Forms of 遅い](ADJECTIVE-FORMS.md#f37)</sub> | late / slowly |
 | おそば <sub>also written お側, お傍</sub> | おそ⁠＼⁠ば (NHK, 大辞泉, 新明解) / おそば⁠￣ (NHK 2nd) | near; close; beside / attendant; retainer; vassal |
 | お粗末 <sub>おそまつ</sub> | おそ＼まつ (all four) | poor; lame; ill-prepared |
 | 遅め | 🚩 おそめ￣ (大⁠辞⁠林) | a little late; somewhat late; latish / a little slow; somewhat slow |

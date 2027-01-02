@@ -24,7 +24,7 @@ Every entry of the guide, in kana order. The honorifics are grouped by prefix fi
 | [ADJECTIVE-FORMS](ADJECTIVE-FORMS.md) | every auxiliary after an adjective |
 | [PARTICLE-FORMS](PARTICLE-FORMS.md) | every auxiliary after a noun |
 | [STRONGEST-ENDINGS](STRONGEST-ENDINGS.md) | 234 endings that at least 95% of the words follow |
-| [SAME-SOUND](SAME-SOUND.md) | 304 groups of words with the same kana and another pitch |
+| [SAME-SOUND](SAME-SOUND.md) | 310 groups of words with the same kana and another pitch |
 | [DICTIONARIES-DISAGREE](DICTIONARIES-DISAGREE.md) | 901 common words with more than one right accent |
 | NOUNS-LIST: [page 1](NOUNS-LIST-1.md) · [page 2](NOUNS-LIST-2.md) · [page 3](NOUNS-LIST-3.md) · [page 4](NOUNS-LIST-4.md) · [page 5](NOUNS-LIST-5.md) · [page 6](NOUNS-LIST-6.md) | 14,886 nouns |
 | VERBS-LIST: [page 1](VERBS-LIST-1.md) · [page 2](VERBS-LIST-2.md) | 3,840 verbs and phrases with a verb |

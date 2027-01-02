@@ -203,7 +203,7 @@
 | 概要欄 | 🚩 がいようらん (REVIEW ACCENT)<br><sub>概要 が⁠い⁠よ⁠う⁠￣ (all four) + ～⁠欄 ＼⁠ら⁠ん (NotOrange)</sub> | description box (e.g. on a website) |
 | 傀儡 | かいらい￣ (all four) | puppet; marionette / puppet (person, organization, government, etc.) |
 | 外来 | がいらい⁠￣ (all four) | foreign; imported / outpatient; outpatient care |
-| 快楽 | かいらく￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / か⁠＼⁠い⁠ら⁠く (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) | pleasure |
+| 快楽 | か＼いらく (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / か⁠い⁠ら⁠く⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | pleasure |
 | 乖離 <sub>かいり</sub> | か⁠＼⁠いり (all four) | divergence; alienation; deviation |
 | 怪力 | かいりき￣ (all four) | superhuman strength |
 | 改良 | かいりょう￣ (all four) | improvement; reform |
@@ -573,10 +573,10 @@
 | 神奈川県 <sub>かながわけん</sub> | かながわ＼けん (大⁠辞⁠泉) | Kanagawa Prefecture (Kanto area) |
 | 金具 | かなぐ⁠￣ (all four) | metal fittings; metal fixtures |
 | 金沢 <sub>かなざわ</sub> | かな＼ざわ (NHK, 大⁠辞⁠泉) | Kanazawa (city in Ishikawa) |
-| 悲しげ | かなしげ￣ (NHK, 新⁠明⁠解 3rd) / か⁠な⁠し⁠＼⁠げ (NHK 2nd, 新⁠明⁠解) / か⁠な⁠し⁠げ⁠＼ (新⁠明⁠解 2nd) | seeming sad |
-| 悲しさ | かな＼しさ (NHK) / か⁠な⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解) / か⁠な⁠し⁠さ⁠￣ (NHK 3rd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | sadness; sorrow; grief |
+| 悲しげ | かなし＼げ (NHK 2nd, 新⁠明⁠解) / か⁠な⁠し⁠げ⁠￣ (NHK, 新⁠明⁠解 3rd) / か⁠な⁠し⁠げ⁠＼ (新⁠明⁠解 2nd) | seeming sad |
+| 悲しさ | かな＼しさ (NHK) / か⁠な⁠し⁠さ⁠￣ (NHK 3rd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / か⁠な⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解) | sadness; sorrow; grief |
 | 金縛り | かなしばり￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / か⁠な⁠し⁠＼⁠ば⁠り (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | binding hand and foot / sleep paralysis |
-| 悲しみ・哀しみ | かなしみ￣ (all four) / か⁠な⁠し⁠み⁠＼ (NHK 2nd) / か⁠な⁠し⁠＼⁠み (NHK 3rd) | sadness; sorrow; grief |
+| 悲しみ・哀しみ | かなしみ￣ (all four) / か⁠な⁠し⁠＼⁠み (NHK 3rd) / か⁠な⁠し⁠み⁠＼ (NHK 2nd) | sadness; sorrow; grief |
 | かなた・彼方 | か＼なた (all four) | beyond; across; the other side |
 | カナダ | カ＼ナダ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | Canada |
 | 要 | かなめ￣ (all four) | pivot / vital point; cornerstone; keystone |
@@ -775,15 +775,15 @@
 | 巻 <sub>かん</sub> | か＼ん (all four) | volume (of book); reel (of film) / scroll (of books or paintings) |
 | 館 <sub>かん; also read やかた</sub> | か＼ん (大⁠辞⁠泉, 三⁠省⁠堂) | (large) building; public building; hall |
 | 貫 <sub>かん</sub> | か＼ん (大⁠辞⁠泉, 三⁠省⁠堂) | kan (obs. unit of weight, approx. 3.75 kg, 8.3 lb) / kan (obs. unit of currency, equiv. to 1000 mon in the Edo period; col. 10 mon in the Meiji period) |
-| 寒 | かん￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / か⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | midwinter; cold season |
+| 寒 | か＼ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / か⁠ん⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) | midwinter; cold season |
 | 観 <sub>かん</sub> | か＼ん (all four) | look; appearance / spectacle; sight |
 | 管 <sub>かん</sub> | か＼ん (all four) | pipe; tube / wind instrument |
 | 官 <sub>かん</sub> | か＼ん (all four) | government; government service / government post; government official |
-| 間一髪 <sub>かんいっぱつ</sub> | か＼ん い⁠っ⁠ぱ⁠つ⁠＼ (NHK, 新⁠明⁠解) / か⁠＼⁠ん⁠い⁠っ⁠ぱ⁠つ (大⁠辞⁠泉, 三⁠省⁠堂) | close call; narrow escape / narrowly; just in time |
 | がん <sub>also written 癌</sub> | が＼ん (all four) | cancer |
 | 雁 <sub>がん</sub> | が⁠＼⁠ん (all four) | wild goose |
 | 勘案 | かんあん⁠￣ (all four) | taking into consideration |
-| 簡易 | かんい￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / か⁠＼⁠ん⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | simple; simplified / easy; plain |
+| 簡易 | か＼んい (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / か⁠ん⁠い⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | simple; simplified / easy; plain |
+| 間一髪 <sub>かんいっぱつ</sub> | か＼んいっぱつ (大⁠辞⁠泉, 三⁠省⁠堂) / か⁠＼⁠ん い⁠っ⁠ぱ⁠つ⁠＼ (NHK, 新⁠明⁠解) | close call; narrow escape / narrowly; just in time |
 | 感化 <sub>かんか</sub> | か＼んか (all four) | influence (on someone); inspiration |
 | 看過 <sub>かんか</sub> | か＼んか (all four) | overlooking; turning a blind eye |
 | 眼下 <sub>がんか</sub> | が＼んか (all four) | under one's eyes; below one's eyes |
@@ -915,7 +915,7 @@
 | カンパチ <sub>also written 間八, 勘八</sub> | カンパチ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | greater amberjack (Seriola dumerili) |
 | 缶バッジ | 🚩 かんバッジ (REVIEW ACCENT)<br><sub>缶 か⁠＼⁠ん (all four) + バッジ バ⁠ッ⁠ジ⁠￣ (all four)</sub> | tin badge; button badge; button pin |
 | カンパニー | カ＼ンパニー (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | company (i.e. business) |
-| 頑張り | がんばり￣ (NHK, 新⁠明⁠解) / が⁠ん⁠ば⁠＼⁠り (NHK 2nd, 新⁠明⁠解 3rd) / が⁠ん⁠ば⁠り⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) | tenacity; endurance |
+| 頑張り | がんばり￣ (NHK, 新⁠明⁠解) / が⁠ん⁠ば⁠り⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) / が⁠ん⁠ば⁠＼⁠り (NHK 2nd, 新⁠明⁠解 3rd) | tenacity; endurance |
 | 看板 | かんばん￣ (all four) | signboard; sign; billboard / draw; attraction; feature |
 | 甲板 <sub>かんぱん; also read こうはん</sub> | かんぱん￣ (all four) / か⁠ん⁠ぱ⁠＼⁠ん (NHK 2nd) | deck (of a ship) |
 | 岩盤浴 <sub>がんばんよく</sub> | がんば＼んよく (三⁠省⁠堂, 新⁠明⁠解) | stone sauna |
@@ -1088,7 +1088,7 @@
 | 奇声 | きせい￣ (all four) | strange voice |
 | 犠牲 | ぎせい￣ (all four) | sacrifice / victim (esp. someone killed); casualty |
 | 犠牲者 <sub>ぎせいしゃ</sub> | ぎせ＼いしゃ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | victim (esp. someone killed); casualty |
-| 奇跡 | きせ＼き (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / き⁠＼⁠せ⁠き (NHK 2nd, 大⁠辞⁠泉) / き⁠せ⁠き⁠￣ (NHK 3rd, 新⁠明⁠解) | miracle; wonder; marvel |
+| 奇跡 | きせ＼き (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / き⁠せ⁠き⁠￣ (NHK 3rd, 新⁠明⁠解) / き⁠＼⁠せ⁠き (NHK 2nd, 大⁠辞⁠泉) | miracle; wonder; marvel |
 | 軌跡 | きせき￣ (all four) | tire track / traces of a person or thing |
 | 季節 <sub>きせつ</sub> | き＼せつ (all four) / き⁠せ⁠＼⁠つ (NHK 2nd, 新⁠明⁠解 2nd) | season; time of year |
 | 気絶 | きぜつ￣ (all four) | faint; fainting; losing consciousness |
@@ -1120,7 +1120,7 @@
 | 喫煙所 | 🚩 きつえんじょ (REVIEW ACCENT)<br><sub>喫煙 き⁠つ⁠え⁠ん⁠￣ (all four) + ～⁠所 じ⁠ょ⁠￣ (NHK)</sub> | smoking area; smoking corner |
 | 気遣い <sub>きづかい</sub> | きづ＼かい (all four) | consideration; concern; fear |
 | きっかけ | きっかけ￣ (all four) | chance; start; opportunity / cause; reason; excuse |
-| 気づき・気付き | きづき＼ (大⁠辞⁠泉) / き⁠づ⁠き⁠￣ (三⁠省⁠堂) | awareness; realization; noticing |
+| 気づき・気付き | きづき￣ (三⁠省⁠堂) / き⁠づ⁠き⁠＼ (大⁠辞⁠泉) | awareness; realization; noticing |
 | キック | キ＼ック (all four) | kick |
 | キックボクシング | キ⁠ッ⁠ク⁠ボ⁠＼⁠ク⁠シ⁠ン⁠グ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | kickboxing; kick-boxing |
 | キックボード | 🚩 キックボ＼ード (大⁠辞⁠林)<br><sub>キック キ⁠＼⁠ッ⁠ク (all four) + ボード ボ⁠ー⁠ド⁠￣ (all four)</sub> | kick scooter; push scooter |
@@ -1177,7 +1177,7 @@
 | 基盤 | きばん￣ (all four) | base; basis; foundation / bedrock |
 | 忌避 <sub>きひ</sub> | き＼ひ (all four) | evasion; avoidance; shirking / recusation (of a judge) |
 | 機微 <sub>きび</sub> | き＼び (all four) | subtleties; niceties; fine points / subtle; sensitive |
-| 厳しさ <sub>きびしさ</sub> | きび＼しさ (NHK, 新⁠明⁠解 2nd) / き⁠び⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解) | severity; strictness; intensity |
+| 厳しさ <sub>きびしさ</sub> | きびし＼さ (NHK 2nd, 新⁠明⁠解) / き⁠び⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) | severity; strictness; intensity |
 | 気品 | きひん￣ (all four) | elegance; refinement; grace / aroma |
 | 機敏 | きびん￣ (all four) | quick; prompt; alert |
 | 寄付 <sub>きふ</sub> | き＼ふ (all four) | contribution; donation |
@@ -1400,7 +1400,7 @@
 | 教室 | きょうしつ￣ (all four) | classroom; lecture room / department (in a university) |
 | 強者 <sub>きょうしゃ</sub> | きょ＼うしゃ (all four) | strong person; the strong; the powerful |
 | 業者 <sub>ぎょうしゃ</sub> | ぎょ＼うしゃ (all four) | trader; dealer; businessperson / fellow trader; people in the same trade |
-| 教授 | きょ＼うじゅ (all four) / き⁠ょ⁠う⁠じ⁠ゅ⁠￣ (all four) | きょ＼うじゅ (as an ending, as a noun): professor / teaching; instruction<br>きょうじゅ￣ (as a noun): professor |
+| 教授 | きょうじゅ￣ (all four) / き⁠ょ⁠＼⁠う⁠じ⁠ゅ (all four) | きょうじゅ￣ (as a noun): professor<br>きょ＼うじゅ (as an ending, as a noun): professor / teaching; instruction |
 | 享受 <sub>きょうじゅ</sub> | きょ＼うじゅ (all four) | enjoyment (of freedom, beauty, etc.) |
 | 業種 | ぎょうしゅ⁠￣ (all four) / ぎょ⁠＼⁠うしゅ (NHK 2nd, 新明解 2nd) | type of industry |
 | 教習 | きょうしゅう￣ (all four) | training; instruction |
@@ -1459,7 +1459,7 @@
 | 恐竜 | きょうりゅう￣ (all four) | dinosaur |
 | 協力 | きょうりょく￣ (all four) | cooperation; collaboration; help |
 | 強力 | きょうりょく￣ (all four) | powerful; strong |
-| 協力者 <sub>きょうりょくしゃ</sub> | き⁠ょ⁠う⁠り⁠ょ⁠＼⁠く⁠し⁠ゃ (NHK, 新⁠明⁠解 2nd) / き⁠ょ⁠う⁠り⁠ょ⁠く⁠＼⁠し⁠ゃ (新⁠明⁠解) | collaborator; cooperator; coworker |
+| 協力者 <sub>きょうりょくしゃ</sub> | き⁠ょ⁠う⁠り⁠ょ⁠く⁠＼⁠し⁠ゃ (新⁠明⁠解) / き⁠ょ⁠う⁠り⁠ょ⁠＼⁠く⁠し⁠ゃ (NHK, 新⁠明⁠解 2nd) | collaborator; cooperator; coworker |
 | 強烈 | きょうれつ￣ (all four) | strong; intense; severe |
 | 行列 | ぎょうれつ￣ (all four) | line; queue; procession / matrix |
 | 許可 <sub>きょか</sub> | きょ＼か (all four) | permission; approval; authorization |
@@ -1663,7 +1663,7 @@
 | 愚行 | ぐこう￣ (all four) | foolish act; folly |
 | 草 | くさ＼ (all four) | grass; weed; herb / LOL; haha |
 | 具材 | ぐざい￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | material; ingredient |
-| 草刈り | くさか＼り (all four) / く⁠さ⁠か⁠り⁠￣ (NHK 2nd) / く⁠さ⁠か⁠り⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) | mowing; mower |
+| 草刈り | くさか＼り (all four) / く⁠さ⁠か⁠り⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) / く⁠さ⁠か⁠り⁠￣ (NHK 2nd) | mowing; mower |
 | 草木 <sub>くさき; also read そうもく</sub> | くさ＼き (all four) | plants; vegetation |
 | 臭み | くさみ＼ (all four) / く⁠さ⁠み⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | bad smell / affectation; fulsomeness |
 | 草むら | くさむら￣ (all four) | the grass |
@@ -1747,7 +1747,7 @@
 | くびれ <sub>also written 括れ</sub> | くびれ￣ (NHK, 三⁠省⁠堂) / く⁠び⁠れ⁠＼ (NHK 2nd) | constriction; narrow part (in middle) / waist (esp. of a woman) |
 | 首輪 | くびわ￣ (all four) | (animal) collar / necklace; choker |
 | 工夫 | くふう￣ (all four) | devising (a way); contriving; inventing / device; design; idea |
-| 区分 | く⁠＼⁠ぶん (NHK, 大辞泉 2nd, 三省堂, 新明解 2nd) / くぶん⁠￣ (NHK 2nd, 大辞泉, 新明解) | division; section; demarcation / classification; sorting; grouping |
+| 区分 | くぶん⁠￣ (NHK 2nd, 大辞泉, 新明解) / く⁠＼⁠ぶん (NHK, 大辞泉 2nd, 三省堂, 新明解 2nd) | division; section; demarcation / classification; sorting; grouping |
 | 区別 <sub>くべつ</sub> | く＼べつ (all four) | distinction; differentiation |
 | クボタ | ク＼ボタ (UniDic) | Kubota |
 | くぼみ・窪み <sub>also written 凹み</sub> | くぼみ⁠￣ (NHK, 大辞泉, 新明解) | hollow; cavity; dent |
@@ -1825,9 +1825,9 @@
 | グリーン車 <sub>グリーンしゃ</sub> | グリ＼ーンしゃ (NHK, 新⁠明⁠解 2nd) / グ⁠リ⁠ー⁠＼⁠ン⁠し⁠ゃ (NHK 2nd, 新⁠明⁠解) / グ⁠リ⁠ー⁠ン⁠＼⁠し⁠ゃ (新⁠明⁠解 3rd) | green car (Japan Railway's 1st class) |
 | グル | グ＼ル (all four) | accomplice; conspirator; cohort |
 | 狂い | くるい＼ (大⁠辞⁠泉, 新⁠明⁠解 by use) / く⁠る⁠＼⁠い (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ～ぐ⁠＼⁠る⁠い (三⁠省⁠堂, 新⁠明⁠解) | くるい＼: madness; insanity<br>くる＼い: irregularity; deviation<br>～ぐ⁠＼⁠る⁠い: fanaticism; fanatic; enthusiast |
-| 苦しさ <sub>くるしさ</sub> | くる＼しさ (NHK, 新⁠明⁠解 2nd) / く⁠る⁠し⁠＼⁠さ (NHK 2nd, 新⁠明⁠解) | pain; anguish; distress |
+| 苦しさ <sub>くるしさ</sub> | くるし＼さ (NHK 2nd, 新⁠明⁠解) / く⁠る⁠＼⁠し⁠さ (NHK, 新⁠明⁠解 2nd) | pain; anguish; distress |
 | 苦し紛れ <sub>くるしまぎれ</sub> | くるしま＼ぎれ (all four) | (out of) desperation; (as a) last resort |
-| 苦しみ | くるしみ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / く⁠る⁠し⁠み⁠＼ (NHK 2nd) / く⁠る⁠し⁠＼⁠み (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | pain; anguish; distress |
+| 苦しみ | くるしみ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / く⁠る⁠し⁠＼⁠み (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / く⁠る⁠し⁠み⁠＼ (NHK 2nd) | pain; anguish; distress |
 | 車 | くるま￣ (all four) | car; automobile; vehicle / wheel; castor; caster |
 | 車いす・車椅子 <sub>くるまいす</sub> | くるま⁠＼⁠いす (all four) | wheelchair |
 | 車えび <sub>くるまえび</sub> | くるま⁠＼⁠えび (all four) | kuruma prawn (Marsupenaeus japonicus) |
@@ -2154,7 +2154,7 @@
 | 言及 | げんきゅう￣ (all four) | reference; allusion |
 | 研究室 <sub>けんきゅうしつ</sub> | け⁠ん⁠き⁠ゅ⁠＼⁠う⁠し⁠つ (NHK, 新⁠明⁠解) | laboratory / seminar room |
 | 研究者 <sub>けんきゅうしゃ</sub> | け⁠ん⁠き⁠ゅ⁠＼⁠う⁠し⁠ゃ (NHK, 新⁠明⁠解) | researcher |
-| 研究所 | け⁠ん⁠き⁠ゅ⁠う⁠じ⁠ょ⁠￣ (NHK) / け⁠ん⁠き⁠ゅ⁠う⁠じ⁠ょ⁠＼ (NHK 2nd, 新⁠明⁠解) | research institute |
+| 研究所 | け⁠ん⁠き⁠ゅ⁠う⁠じ⁠ょ⁠＼ (NHK 2nd, 新⁠明⁠解) / け⁠ん⁠き⁠ゅ⁠う⁠じ⁠ょ⁠￣ (NHK) | research institute |
 | 謙虚 <sub>けんきょ</sub> | け＼んきょ (all four) | modest; humble |
 | 元凶 | げんきょう￣ (all four) | ringleader; main culprit / main cause; source |
 | 現金 <sub>げんきん</sub> | げんき＼ん (all four) | cash; ready money; money on hand / mercenary; self-interested; calculating |
@@ -2479,7 +2479,6 @@
 | 高度 <sub>こうど</sub> | こ＼うど (all four) | altitude; height; elevation / high-degree; high-grade; advanced |
 | 硬度 <sub>こうど</sub> | こ＼うど (all four) | hardness; solidity |
 | 高等 | こうとう￣ (all four) | high class; high grade |
-| 荒唐無稽 | こうとう￣ む⁠け⁠い⁠￣ (NHK, 新⁠明⁠解) / こ⁠う⁠と⁠う⁠む⁠け⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | absurd; nonsensical; preposterous |
 | 口頭 | こうとう⁠￣ (all four) | oral; verbal; spoken |
 | 高騰 | こうとう⁠￣ (all four) | sharp rise (in prices); steep rise |
 | 行動 | こうどう￣ (all four) | action; conduct; behaviour |
@@ -2487,6 +2486,7 @@
 | 強盗 | ごうとう￣ (all four) | robber; mugger / robbery; burglary |
 | 合同 | ごうどう￣ (all four) | combination; union; joining / combined; joint; united |
 | 後頭部 <sub>こうとうぶ</sub> | こうと＼うぶ (NHK, 大⁠辞⁠泉) | back of head |
+| 荒唐無稽 | こ⁠う⁠と⁠う⁠む⁠け⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / こ⁠う⁠と⁠う⁠￣ む⁠け⁠い⁠￣ (NHK, 新⁠明⁠解) | absurd; nonsensical; preposterous |
 | 行動力 <sub>こうどうりょく</sub> | こ⁠う⁠ど⁠＼⁠う⁠り⁠ょ⁠く (新⁠明⁠解) | ability to take action |
 | 高得点 | 🚩 こうとくてん (REVIEW ACCENT)<br><sub>得点 と⁠く⁠て⁠ん⁠￣ (all four)</sub> | high score |
 | 校内 <sub>こうない</sub> | こ＼うない (all four) | within a school |
@@ -2711,7 +2711,7 @@
 | 午前中 | ごぜんちゅう￣ (NHK) | in the morning; during the morning |
 | 小僧 <sub>こぞう</sub> | こぞ＼う (all four) | youngster; boy; kid / young Buddhist monk; young bonze |
 | 姑息 | こそく￣ (all four) | underhanded; unfair / makeshift; stopgap |
-| ご足労 | ごそ＼くろう (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ご⁠そ⁠く⁠＼⁠ろ⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ご⁠そ⁠く⁠ろ⁠う⁠￣ (NHK 3rd) | inviting another to one's home, office, etc. |
+| ご足労 | ごそく＼ろう (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ご⁠そ⁠＼⁠く⁠ろ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ご⁠そ⁠く⁠ろ⁠う⁠￣ (NHK 3rd) | inviting another to one's home, office, etc. |
 | 子育て <sub>こそだて</sub> | こそ＼だて (all four) | child rearing; child raising |
 | ご存じ・ご存知 <sub>ごぞんじ</sub> | ごぞ＼んじ (all four) | knowing; being aware (of) / (an) acquaintance |
 | 個体 | こたい￣ (all four) | individual; specimen |
@@ -2930,7 +2930,7 @@
 | コンクリート | コンクリ＼ート (all four) | concrete |
 | コンクール | コンク＼ール (all four) | competition; contest |
 | 今月 | こんげつ￣ (all four) | this month |
-| 根源 | こんげん￣ (NHK, 大⁠辞⁠泉) / こ⁠ん⁠げ⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | root; source; origin |
+| 根源 | こんげ＼ん (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / こ⁠ん⁠げ⁠ん⁠￣ (NHK, 大⁠辞⁠泉) | root; source; origin |
 | 今後 | こんご￣ (all four) | from now on; hereafter |
 | 言語道断 <sub>ごんごどうだん</sub> | ご＼んご ど⁠う⁠だ⁠ん⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ご⁠＼⁠ん⁠ご⁠ど⁠う⁠だ⁠ん (大⁠辞⁠泉 2nd, 三⁠省⁠堂) | outrageous; preposterous; scandalous |
 | 混合 | こんごう￣ (all four) | mixing; mixture; meld / miscegenation |

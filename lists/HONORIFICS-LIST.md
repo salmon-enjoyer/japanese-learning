@@ -6,7 +6,7 @@
 
 🔎 **Look up a word:** [あ–い](WORDS-A.md) · [う–お](WORDS-U.md) · [か–き](WORDS-KA.md) · [く–こ](WORDS-KU.md) · [さ–し](WORDS-SA.md) · [す–そ](WORDS-SU.md) · [た–ち](WORDS-TA.md) · [つ–と](WORDS-TSU.md) · [な–の](WORDS-NA.md) · [は–ひ](WORDS-HA.md) · [ふ–ほ](WORDS-FU.md) · [ま–も](WORDS-MA.md) · [や–よ](WORDS-YA.md) · [ら–ろ](WORDS-RA.md) · [わ–ん](WORDS-WA.md)
 
-1,280 words with an accent, by prefix (お, ご, み, ぎょ, おん) and then in kana order. After them come words with ～さん, ～ちゃん and ～様, other polite words, polite phrases and polite verbs. **To find one word,** press Ctrl+F (⌘F on a Mac) and type it the way it’s written. If it isn’t here, look at the [honorifics without a printed accent](HONORIFICS-NO-ACCENT.md).
+1,280 words with an accent, by prefix (お, ご, み, ぎょ, おん) and then in kana order. After them come words with ～さん, ～ちゃん and ～様, other polite words, polite phrases, polite verbs and polite words without English. **To find one word,** press Ctrl+F (⌘F on a Mac) and type it the way it’s written. If it isn’t here, look at the [honorifics without a printed accent](HONORIFICS-NO-ACCENT.md).
 
 **How to read it:** ＼ the pitch drops right after this kana · ￣ flat, no drop
 
@@ -15,6 +15,7 @@
 - ⚠ no source prints an accent
 - **🚩 REVIEW ACCENT** no source prints its accent, so it still has to be checked
 - 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked
+- 🚩 with (Wadoku) = this accent is from [Wadoku](https://www.wadoku.de), so it still has to be checked
 - “新⁠明⁠解 rule 92” = rule 92 in the appendix of the accent book 新⁠明⁠解日本語アクセント辞典 ([more](../SOURCES.md#accents-from-the-accent-book))
 - — nothing in the sources
 - 🔄 the word has a new meaning
@@ -28,7 +29,7 @@
 
 </details>
 
-**Jump to:** [お: あ row](#お-あ-row-53) (53) · [お: か row](#お-か-row-155) (155) · [お: さ row](#お-さ-row-162) (162) · [お: た row](#お-た-row-213) (213) · [お: な row](#お-な-row-61) (61) · [お: は row](#お-は-row-122) (122) · [お: ま row](#お-ま-row-104) (104) · [お: や row](#お-や-row-39) (39) · [お: ら row](#お-ら-row-12) (12) · [お: わ row](#お-わ-row-8) (8) · [ご: か row](#ご-か-row-242) (242) · [み: あ row](#み-あ-row-14) (14) · [み: か row](#み-か-row-16) (16) · [み: さ row](#み-さ-row-5) (5) · [み: た row](#み-た-row-16) (16) · [み: な row](#み-な-row-2) (2) · [み: は row](#み-は-row-1) (1) · [み: ま row](#み-ま-row-2) (2) · [み: や row](#み-や-row-8) (8) · [ぎょ: か row](#ぎょ-か-row-26) (26) · [おん: あ row](#おん-あ-row-1) (1) · [おん: か row](#おん-か-row-3) (3) · [おん: さ row](#おん-さ-row-3) (3) · [おん: た row](#おん-た-row-5) (5) · [おん: な row](#おん-な-row-1) (1) · [おん: は row](#おん-は-row-1) (1) · [おん: ま row](#おん-ま-row-4) (4) · [おん: ら row](#おん-ら-row-1) (1) · [Words that change meaning](#words-that-change-meaning) · [Words with ～さん, ～ちゃん and ～様](#words-with-さん-ちゃん-and-様) · [Other polite words](#other-polite-words) · [Polite phrases](#polite-phrases) · [Polite verbs](#polite-verbs)
+**Jump to:** [お: あ row](#お-あ-row-53) (53) · [お: か row](#お-か-row-155) (155) · [お: さ row](#お-さ-row-162) (162) · [お: た row](#お-た-row-213) (213) · [お: な row](#お-な-row-61) (61) · [お: は row](#お-は-row-122) (122) · [お: ま row](#お-ま-row-104) (104) · [お: や row](#お-や-row-39) (39) · [お: ら row](#お-ら-row-12) (12) · [お: わ row](#お-わ-row-8) (8) · [ご: か row](#ご-か-row-242) (242) · [み: あ row](#み-あ-row-14) (14) · [み: か row](#み-か-row-16) (16) · [み: さ row](#み-さ-row-5) (5) · [み: た row](#み-た-row-16) (16) · [み: な row](#み-な-row-2) (2) · [み: は row](#み-は-row-1) (1) · [み: ま row](#み-ま-row-2) (2) · [み: や row](#み-や-row-8) (8) · [ぎょ: か row](#ぎょ-か-row-26) (26) · [おん: あ row](#おん-あ-row-1) (1) · [おん: か row](#おん-か-row-3) (3) · [おん: さ row](#おん-さ-row-3) (3) · [おん: た row](#おん-た-row-5) (5) · [おん: な row](#おん-な-row-1) (1) · [おん: は row](#おん-は-row-1) (1) · [おん: ま row](#おん-ま-row-4) (4) · [おん: ら row](#おん-ら-row-1) (1) · [Words that change meaning](#words-that-change-meaning) · [Words with ～さん, ～ちゃん and ～様](#words-with-さん-ちゃん-and-様) · [Other polite words](#other-polite-words) · [Polite phrases](#polite-phrases) · [Polite verbs](#polite-verbs) · [Polite words without English](#polite-words-without-english)
 
 ## お: あ row (53)
 
@@ -106,7 +107,7 @@
 | <a name="h0051"></a>お返し | お⁠か⁠え⁠し⁠￣ (all four) | 返し | か⁠え⁠し⁠＼ (all four) | ➕ return gift; return favour / revenge / change (in a cash transaction)<br>返し alone: reversal; return / return gift; return favour / barb (on a fishing hook) / mixture of soy sauce, sugar and mirin |
 | <a name="h0052"></a>おかえり・お帰り | お⁠か⁠え⁠り⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 帰り | か⁠え⁠り⁠＼ (all four) | ➕ return / welcome home<br>帰り alone: return; coming back |
 | <a name="h0217"></a>おかえりなさい・お帰りなさい | お⁠か⁠え⁠り⁠な⁠さ⁠い⁠￣ (三⁠省⁠堂)<br>お⁠か⁠え⁠り⁠な⁠さ⁠＼⁠い (新⁠明⁠解) | — | — | welcome home |
-| <a name="h0219"></a>おかか | お⁠か⁠＼⁠か (大⁠辞⁠泉)<br>お⁠か⁠か⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | finely chopped katsuobushi, sometimes with soy sauce |
+| <a name="h0219"></a>おかか | お⁠か⁠か⁠￣ (三⁠省⁠堂, 新⁠明⁠解)<br>お⁠か⁠＼⁠か (大⁠辞⁠泉) | — | — | finely chopped katsuobushi, sometimes with soy sauce |
 | <a name="h0218"></a>お母 | お⁠か⁠＼⁠か (大⁠辞⁠泉, 新⁠明⁠解) | 母 | か⁠＼⁠か (大⁠辞⁠泉, 新⁠明⁠解) | mommy; mummy; mama *(archaic)* |
 | <a name="h0220"></a>お抱え | お⁠か⁠か⁠え⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 抱え | か⁠か⁠え⁠￣ (all four) | personal (employee); employed; retained |
 | <a name="h0221"></a>お鏡 | お⁠か⁠が⁠み⁠￣ (NHK, 新⁠明⁠解)<br>お⁠か⁠＼⁠が⁠み (大⁠辞⁠泉) | 鏡 | か⁠が⁠み⁠＼ (all four)<br>か⁠が⁠＼⁠み (NHK 2nd, 新⁠明⁠解 2nd) | mirror-shaped mochi |
@@ -167,7 +168,7 @@
 | <a name="h0265"></a>お気持ち | お⁠き⁠も⁠ち⁠￣ (大⁠辞⁠泉) | 気持ち | き⁠も⁠ち⁠￣ (all four) | feeling; sensation; mood; state of mind / preparedness; readiness; attitude / thought; sentiment; consideration; solicitude; gratitude / small token of appreciation |
 | <a name="h0266"></a>お着物 | お⁠き⁠＼⁠も⁠の (大⁠辞⁠泉) | 着物 | き⁠も⁠の⁠￣ (all four) | kimono; Japanese traditional clothing (esp. full-length) / clothing; clothes |
 | <a name="h0267"></a>お客 | お⁠き⁠ゃ⁠く⁠￣ (NHK, 三⁠省⁠堂) | 客 | き⁠ゃ⁠く⁠￣ (all four) | guest; visitor; customer; client / entertaining guests; invitation (to a gathering) / easy mark; sucker / party; banquet; reception; feast; dinner *(Tosa-ben)* |
-| <a name="h0268"></a>お客様・お客さま | お⁠き⁠ゃ⁠く⁠さ⁠＼⁠ま (NHK, 大⁠辞⁠泉)<br>お⁠き⁠ゃ⁠く⁠さ⁠ま⁠￣ (NHK 2nd)<br>お⁠き⁠ゃ⁠く⁠さ⁠ま⁠＼ (NHK 3rd, 三⁠省⁠堂) | 客 | き⁠ゃ⁠く⁠￣ (all four) | guest; visitor / customer; client; shopper; spectator; audience; tourist; sightseer; passenger |
+| <a name="h0268"></a>お客様・お客さま | お⁠き⁠ゃ⁠く⁠さ⁠＼⁠ま (NHK, 大⁠辞⁠泉)<br>お⁠き⁠ゃ⁠く⁠さ⁠ま⁠＼ (NHK 3rd, 三⁠省⁠堂)<br>お⁠き⁠ゃ⁠く⁠さ⁠ま⁠￣ (NHK 2nd) | 客 | き⁠ゃ⁠く⁠￣ (all four) | guest; visitor / customer; client; shopper; spectator; audience; tourist; sightseer; passenger |
 | <a name="h0269"></a>お客さん | お⁠き⁠ゃ⁠く⁠さ⁠ん⁠￣ (NHK, 新⁠明⁠解) | 客 | き⁠ゃ⁠く⁠￣ (all four) | guest; visitor / customer; client; shopper; spectator; audience; tourist; sightseer; passenger |
 | <a name="h0270"></a>おきゃん・お侠 | お⁠き⁠ゃ⁠＼⁠ん (all four) | 侠 | き⁠ゃ⁠＼⁠ん (三⁠省⁠堂) | pert; tomboyish; impudent; lively; boisterous |
 | <a name="h0271"></a>お灸 | お⁠き⁠ゅ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | 灸 | き⁠ゅ⁠う⁠￣ (all four) | moxibustion / chastisement; scolding |
@@ -328,7 +329,7 @@
 | <a name="h0010"></a>お湿り | お⁠し⁠＼⁠め⁠り (all four)<br>お⁠し⁠め⁠り⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | 湿り | し⁠め⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>し⁠め⁠り⁠＼ (大⁠辞⁠泉) | 🔄 welcome rain (esp. after a dry spell); gentle rain<br>湿り alone: dampness; humidity; moisture |
 | <a name="h0379"></a>お下 | お⁠し⁠も⁠￣ (大⁠辞⁠泉) | 下 | し⁠も⁠＼ (all four) | lower half (of the body, esp. the privates); feces (faeces); urine; menses |
 | <a name="h0059"></a>お釈迦 | お⁠し⁠ゃ⁠か⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠し⁠ゃ⁠＼⁠か (大⁠辞⁠泉) | 釈迦 | し⁠ゃ⁠か⁠￣ (all four)<br>し⁠ゃ⁠＼⁠か (NHK 2nd, 新⁠明⁠解 2nd) | ➕ poorly made article; defective article / Gautama Buddha<br>釈迦 alone: Gautama Buddha; Shakyamuni; the historical Buddha |
-| <a name="h0380"></a>お釈迦様 | お⁠し⁠ゃ⁠か⁠さ⁠＼⁠ま (NHK, 三⁠省⁠堂)<br>お⁠し⁠ゃ⁠か⁠さ⁠ま⁠￣ (NHK 2nd)<br>お⁠し⁠ゃ⁠か⁠さ⁠ま⁠＼ (NHK 3rd) | 釈迦 | し⁠ゃ⁠か⁠￣ (all four)<br>し⁠ゃ⁠＼⁠か (NHK 2nd, 新⁠明⁠解 2nd) | Buddha; Shakyamuni; the historical Buddha (5th century BCE?) |
+| <a name="h0380"></a>お釈迦様 | お⁠し⁠ゃ⁠か⁠さ⁠＼⁠ま (NHK, 三⁠省⁠堂)<br>お⁠し⁠ゃ⁠か⁠さ⁠ま⁠＼ (NHK 3rd)<br>お⁠し⁠ゃ⁠か⁠さ⁠ま⁠￣ (NHK 2nd) | 釈迦 | し⁠ゃ⁠か⁠￣ (all four)<br>し⁠ゃ⁠＼⁠か (NHK 2nd, 新⁠明⁠解 2nd) | Buddha; Shakyamuni; the historical Buddha (5th century BCE?) |
 | <a name="h0381"></a>お酌 | お⁠し⁠ゃ⁠く⁠￣ (all four) | 酌 | し⁠ゃ⁠く⁠￣ (all four) | pouring alcohol / person pouring alcohol for guests or customers (typically a woman) / (apprentice) geisha; dancing girl |
 | <a name="h0382"></a>お写真 | お⁠し⁠ゃ⁠＼⁠し⁠ん (大⁠辞⁠泉) | 写真 | し⁠ゃ⁠し⁠ん⁠￣ (all four) | photograph; photo; picture; photography |
 | <a name="h0060"></a>おしゃべり・お喋り | お⁠し⁠ゃ⁠＼⁠べ⁠り (all four) | 喋り | し⁠ゃ⁠べ⁠り⁠＼ (新⁠明⁠解) | ➕ chattering; talk; idle talk; chat; chitchat; gossip / chatty; talkative; chatterbox; blabbermouth<br>喋り alone: talk; chat |
@@ -404,7 +405,7 @@
 | <a name="h0449"></a>お掃除ロボット | お⁠そ⁠う⁠じ⁠ロ⁠＼⁠ボ⁠ッ⁠ト (大⁠辞⁠泉) | 掃除ロボット | ⚠ そうじロボット | robotic vacuum cleaner; robovac; Roomba |
 | <a name="h0450"></a>お草草さま | お⁠そ⁠う⁠そ⁠う⁠さ⁠ま⁠￣ (NHK)<br>お⁠そ⁠う⁠そ⁠う⁠さ⁠ま⁠＼ (NHK 2nd) | — | — | — |
 | <a name="h0461"></a>お雑煮 | お⁠ぞ⁠う⁠に⁠￣ (NHK, 大⁠辞⁠泉) | 雑煮 | ぞ⁠う⁠に⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ぞ⁠う⁠に⁠＼ (NHK 2nd, 大⁠辞⁠泉) | soup containing rice cakes and vegetables (New Year's dish) |
-| <a name="h0451"></a>お祖師さま | お⁠そ⁠し⁠さ⁠ま⁠＼ (NHK, 三⁠省⁠堂)<br>お⁠そ⁠し⁠さ⁠＼⁠ま (NHK 2nd)<br>お⁠そ⁠＼⁠し⁠さ⁠ま (大⁠辞⁠泉) | 祖師 | そ⁠＼⁠し (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | the founder of our sect (esp. in reference to Nichiren) |
+| <a name="h0451"></a>お祖師さま | お⁠そ⁠し⁠さ⁠ま⁠＼ (NHK, 三⁠省⁠堂)<br>お⁠そ⁠＼⁠し⁠さ⁠ま (大⁠辞⁠泉)<br>お⁠そ⁠し⁠さ⁠＼⁠ま (NHK 2nd) | 祖師 | そ⁠＼⁠し (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | the founder of our sect (esp. in reference to Nichiren) |
 | <a name="h0142"></a>お供え・御供え | お⁠そ⁠な⁠え⁠￣ (all four) | 供え | そ⁠な⁠＼⁠え (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>そ⁠な⁠え⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>そ⁠な⁠え⁠￣ (新⁠明⁠解 3rd) | offering |
 | <a name="h0452"></a>お供えもち | お⁠そ⁠な⁠え⁠＼⁠も⁠ち (新⁠明⁠解)<br>お⁠そ⁠な⁠＼⁠え⁠も⁠ち (新⁠明⁠解 2nd) | 供えもち | そ⁠な⁠え⁠＼⁠も⁠ち (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | offering of mochi rice cakes; mochi rice cakes used as offering |
 | <a name="h0453"></a>お供え物 | お⁠そ⁠な⁠え⁠も⁠の⁠￣ (NHK) | 供え物 | そ⁠な⁠え⁠も⁠の⁠￣ (all four)<br>そ⁠な⁠え⁠も⁠の⁠＼ (NHK 2nd) | offering (e.g. to the gods); votive offering |
@@ -501,7 +502,7 @@
 | <a name="h0525"></a>お茶漬け | お⁠ち⁠ゃ⁠づ⁠け⁠￣ (NHK, 大⁠辞⁠泉) | 茶漬け | ち⁠ゃ⁠づ⁠け⁠￣ (all four) | ochazuke; rice with tea poured on it |
 | <a name="h0524"></a>お茶っ葉 | お⁠ち⁠ゃ⁠っ⁠ぱ⁠￣ (三⁠省⁠堂) | — | — | tea leaves |
 | <a name="h0067"></a>お茶の子 | お⁠ち⁠ゃ⁠の⁠こ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 茶の子 | ち⁠ゃ⁠の⁠こ⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | ➕ easy task; piece of cake; cakewalk; cinch; pushover / cake served with tea; light snack<br>茶の子 alone: cake served with tea; snack / offering or gift given at Buddhist services / light meal taken before breakfast by farmers |
-| <a name="h0526"></a>お茶の子さいさい | お⁠ち⁠ゃ⁠の⁠こ⁠￣ さ⁠い⁠さ⁠い⁠￣ (NHK, 新⁠明⁠解)<br>お⁠ち⁠ゃ⁠の⁠＼⁠こ さ⁠い⁠さ⁠い⁠￣ (新⁠明⁠解 2nd)<br>お⁠ち⁠ゃ⁠の⁠こ⁠さ⁠い⁠さ⁠い⁠￣ (大⁠辞⁠泉) | — | — | easy task; piece of cake; cakewalk; cinch; pushover |
+| <a name="h0526"></a>お茶の子さいさい | お⁠ち⁠ゃ⁠の⁠こ⁠￣ さ⁠い⁠さ⁠い⁠￣ (NHK, 新⁠明⁠解)<br>お⁠ち⁠ゃ⁠の⁠こ⁠さ⁠い⁠さ⁠い⁠￣ (大⁠辞⁠泉)<br>お⁠ち⁠ゃ⁠の⁠＼⁠こ さ⁠い⁠さ⁠い⁠￣ (新⁠明⁠解 2nd) | — | — | easy task; piece of cake; cakewalk; cinch; pushover |
 | <a name="h0527"></a>お茶の間 | お⁠ち⁠ゃ⁠の⁠ま⁠￣ (三⁠省⁠堂) | 茶の間 | ち⁠ゃ⁠の⁠ま⁠￣ (all four) | (Japanese-style) living room |
 | <a name="h0528"></a>お茶ひき | お⁠ち⁠ゃ⁠ひ⁠き⁠￣ (NHK, 大⁠辞⁠泉 2nd)<br>お⁠ち⁠ゃ⁠＼⁠ひ⁠き (大⁠辞⁠泉) | 茶ひき | ⚠ ちゃひき | — |
 | <a name="h0529"></a>お茶坊主 | お⁠ち⁠ゃ⁠ぼ⁠＼⁠う⁠ず (NHK) | 茶坊主 | ち⁠ゃ⁠ぼ⁠＼⁠う⁠ず (all four) | tea-server / flatterer; sycophant |
@@ -571,7 +572,7 @@
 | <a name="h2160"></a>お手拭い・お手ぬぐい | お⁠て⁠＼⁠ぬ⁠ぐ⁠い (新⁠明⁠解 rule 92) | 手ぬぐい | て⁠ぬ⁠ぐ⁠い⁠￣ (all four) | tenugui; (hand) towel (usu. thin cotton cloth) |
 | <a name="h0576"></a>お手の内 | お⁠て⁠の⁠う⁠ち⁠￣ (新⁠明⁠解)<br>お⁠て⁠の⁠＼⁠う⁠ち (新⁠明⁠解 2nd) | 手の内 | て⁠の⁠＼⁠う⁠ち (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>て⁠＼⁠の⁠う⁠ち (NHK 2nd, 新⁠明⁠解)<br>て⁠＼⁠の う⁠ち⁠＼ (大⁠辞⁠泉 2nd) | skill / (in one's) grip; (under one's) control; (in one's) pocket |
 | <a name="h0577"></a>お手の筋 | お⁠て⁠の⁠す⁠＼⁠じ (三⁠省⁠堂, 新⁠明⁠解) | 手の筋 | て⁠の⁠＼⁠す⁠じ (NHK)<br>て⁠＼⁠の⁠す⁠じ (NHK 2nd) | — |
-| <a name="h0578"></a>お手の物 | お⁠て⁠の⁠も⁠の⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br>お⁠て⁠の⁠も⁠の⁠＼ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 手の物 | て⁠＼⁠の⁠も⁠の (新⁠明⁠解) | one's speciality; one's forte; one's strong point |
+| <a name="h0578"></a>お手の物 | お⁠て⁠の⁠も⁠の⁠＼ (NHK 2nd, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠て⁠の⁠も⁠の⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | 手の物 | て⁠＼⁠の⁠も⁠の (新⁠明⁠解) | one's speciality; one's forte; one's strong point |
 | <a name="h0579"></a>お手の物だ | お⁠て⁠の⁠も⁠の⁠だ⁠￣ (NHK)<br>お⁠て⁠の⁠も⁠の⁠＼⁠だ (NHK 2nd) | — | — | お手の物 (おてのもの): one's speciality; one's forte; one's strong point |
 | <a name="h0580"></a>お手拭き | お⁠て⁠＼⁠ふ⁠き (all four) | 手拭き | て⁠ふ⁠き⁠＼ (all four)<br>て⁠ふ⁠き⁠￣ (新⁠明⁠解 2nd) | (hand) towel; handkerchief; paper tissue; napkin; serviette |
 | <a name="h0581"></a>お手本 | お⁠て⁠ほ⁠ん⁠￣ (NHK, 大⁠辞⁠泉) | 手本 | て⁠ほ⁠＼⁠ん (all four) | model; (good) example; exemplar; paragon |
@@ -582,7 +583,7 @@
 | <a name="h0584"></a>お手元金 | お⁠て⁠も⁠と⁠き⁠ん⁠￣ (NHK)<br>お⁠て⁠も⁠と⁠＼⁠き⁠ん (NHK 2nd) | 手元金 | て⁠も⁠と⁠き⁠ん⁠￣ (NHK, 新⁠明⁠解) | privy purse; money used for private purposes by the members of the Imperial family |
 | <a name="h0585"></a>お手盛り | お⁠て⁠も⁠り⁠￣ (all four) | 手盛り | て⁠も⁠り⁠＼ (NHK, 大⁠辞⁠泉, 新⁠明⁠解)<br>て⁠も⁠り⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | making arbitrary decisions which benefit oneself; self-approved plan |
 | <a name="h0586"></a>お手盛り予算 | お⁠て⁠も⁠り⁠よ⁠＼⁠さ⁠ん (新⁠明⁠解) | — | — | お手盛り (おてもり): making arbitrary decisions which benefit oneself; self-approved plan |
-| <a name="h0587"></a>お手柔らか | お⁠て⁠や⁠わ⁠＼⁠ら⁠か (大⁠辞⁠泉)<br>お⁠て⁠や⁠わ⁠ら⁠か⁠￣ (三⁠省⁠堂) | 手柔らか | ⚠ てやわらか | gentle; mild; lenient |
+| <a name="h0587"></a>お手柔らか | お⁠て⁠や⁠わ⁠ら⁠か⁠￣ (三⁠省⁠堂)<br>お⁠て⁠や⁠わ⁠＼⁠ら⁠か (大⁠辞⁠泉) | 手柔らか | ⚠ てやわらか | gentle; mild; lenient |
 | <a name="h0588"></a>お手柔らかに | お⁠て⁠や⁠わ⁠ら⁠か⁠に⁠￣ (NHK, 新⁠明⁠解)<br>お⁠て⁠や⁠わ⁠＼⁠ら⁠か⁠に (NHK 2nd) | — | — | gently; mildly; leniently / don't be too hard on me (us, them); go easy on me |
 | <a name="h0106"></a>お寺 | お⁠て⁠ら⁠￣ (NHK, 大⁠辞⁠泉) | 寺 | て⁠ら⁠＼ (all four) | temple / monk |
 | <a name="h0589"></a>お寺様 | お⁠て⁠ら⁠さ⁠ま⁠＼ (三⁠省⁠堂) | 寺 | て⁠ら⁠＼ (all four) | ➕ monk<br>寺 alone: temple (Buddhist) |
@@ -632,7 +633,7 @@
 | <a name="h0626"></a>お弔い | お⁠と⁠む⁠ら⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 弔い | と⁠む⁠ら⁠い⁠￣ (all four) | funeral; burial / condolence |
 | <a name="h0627"></a>お供 | お⁠と⁠＼⁠も (all four) | 供 | と⁠＼⁠も (all four) | attendant; companion |
 | <a name="h0096"></a>お友達 | お⁠と⁠も⁠だ⁠ち⁠￣ (三⁠省⁠堂) | 友達 | と⁠も⁠だ⁠ち⁠￣ (all four) | friend / child (one does not know); another child; other children |
-| <a name="h0628"></a>お酉様 | お⁠と⁠り⁠さ⁠ま⁠＼ (NHK, 三⁠省⁠堂)<br>お⁠と⁠り⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | 酉 | と⁠り⁠￣ (all four) | 酉の市 (とりのいち): tori-no-ichi (held at Ōtori Shrine on each day of the Rooster in November) |
+| <a name="h0628"></a>お酉様 | お⁠と⁠り⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>お⁠と⁠り⁠さ⁠ま⁠＼ (NHK, 三⁠省⁠堂) | 酉 | と⁠り⁠￣ (all four) | 酉の市 (とりのいち): tori-no-ichi (held at Ōtori Shrine on each day of the Rooster in November) |
 | <a name="h0629"></a>お取り膳 | お⁠と⁠り⁠＼⁠ぜ⁠ん (新⁠明⁠解) | 取り膳 | ⚠ とりぜん | — |
 | <a name="h0630"></a>お取り立て | お⁠と⁠り⁠た⁠て⁠￣ (NHK)<br>お⁠と⁠＼⁠り⁠た⁠て (NHK 2nd) | 取り立て | と⁠り⁠た⁠て⁠￣ (all four) | selection (for a position); exceptional promotion; patronage |
 | <a name="h0631"></a>お取り寄せ | お⁠と⁠り⁠よ⁠せ⁠￣ (三⁠省⁠堂) | 取り寄せ | と⁠り⁠よ⁠せ⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | ordering (online, mail); remote purchasing |
@@ -780,7 +781,7 @@
 | <a name="h0737"></a>お一方 | お⁠ひ⁠と⁠＼⁠か⁠た (大⁠辞⁠泉) | 一方 | ひ⁠と⁠＼⁠か⁠た (三⁠省⁠堂, 新⁠明⁠解) | one person |
 | <a name="h0738"></a>お一つ | お⁠ひ⁠と⁠つ⁠￣ (大⁠辞⁠泉) | 一つ | ひ⁠と⁠＼⁠つ (all four) | one |
 | <a name="h0739"></a>お人よし・お人好し | お⁠ひ⁠と⁠よ⁠し⁠￣ (all four)<br>お⁠ひ⁠と⁠＼⁠よ⁠し (NHK 2nd) | 人好し | ⚠ ひとよし | good-naturedness / good-natured person; credulous person; easy mark; simple soul; soft touch |
-| <a name="h0740"></a>お一人・お独り | お⁠ひ⁠と⁠＼⁠り (NHK)<br>お⁠ひ⁠と⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉) | 一人・独り | ひ⁠と⁠＼⁠り (all four) | one person / being alone; being by oneself / being single; being unmarried / by oneself; alone |
+| <a name="h0740"></a>お一人・お独り | お⁠ひ⁠と⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉)<br>お⁠ひ⁠と⁠＼⁠り (NHK) | 一人・独り | ひ⁠と⁠＼⁠り (all four) | one person / being alone; being by oneself / being single; being unmarried / by oneself; alone |
 | <a name="h0741"></a>お一人様 | お⁠ひ⁠と⁠り⁠さ⁠ま⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 一人 | ひ⁠と⁠＼⁠り (all four) | one person; one customer / unmarried and childless older woman |
 | <a name="h0742"></a>お雛様 | お⁠ひ⁠＼⁠な⁠さ⁠ま (all four) | 雛 | ひ⁠＼⁠な (all four) | display of dolls during Hinamatsuri / Hinamatsuri (March 3); Girls' Festival; Dolls' Festival |
 | <a name="h0743"></a>おひねり・お捻り | お⁠ひ⁠＼⁠ね⁠り (all four)<br>お⁠ひ⁠ね⁠り⁠￣ (NHK 2nd) | 捻り | ひ⁠ね⁠り⁠＼ (all four) | monetary offering (or gift) wrapped in paper |
@@ -823,14 +824,14 @@
 | <a name="h0769"></a>お風呂屋 | お⁠ふ⁠ろ⁠や⁠￣ (NHK) | 風呂屋 | ふ⁠ろ⁠＼⁠や (NHK, 三⁠省⁠堂, 新⁠明⁠解) | public bathhouse |
 | <a name="h0776"></a>おべべ | お⁠べ⁠＼⁠べ (新⁠明⁠解)<br>お⁠べ⁠べ⁠￣ (新⁠明⁠解 2nd) | べべ | べ⁠＼⁠べ (三⁠省⁠堂, 新⁠明⁠解)<br>べ⁠べ⁠￣ (新⁠明⁠解 2nd) | clothes |
 | <a name="h0771"></a>お部屋 | お⁠へ⁠や⁠￣ (NHK, 大⁠辞⁠泉) | 部屋 | へ⁠や⁠＼ (all four) | room / apartment; flat |
-| <a name="h0772"></a>お部屋さま | お⁠へ⁠や⁠さ⁠＼⁠ま (大⁠辞⁠泉)<br>お⁠へ⁠や⁠さ⁠ま⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠へ⁠や⁠さ⁠ま⁠＼ (新⁠明⁠解 2nd) | — | — | — |
+| <a name="h0772"></a>お部屋さま | お⁠へ⁠や⁠さ⁠ま⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠へ⁠や⁠さ⁠＼⁠ま (大⁠辞⁠泉)<br>お⁠へ⁠や⁠さ⁠ま⁠＼ (新⁠明⁠解 2nd) | — | — | — |
 | <a name="h0773"></a>お返事 | お⁠へ⁠ん⁠じ⁠￣ (NHK, 大⁠辞⁠泉) | 返事 | へ⁠ん⁠じ⁠＼ (all four) | reply; answer; response |
 | <a name="h0777"></a>お弁当 | お⁠べ⁠ん⁠と⁠う⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 弁当 | べ⁠ん⁠と⁠＼⁠う (all four) | bento; Japanese box lunch |
 | <a name="h0774"></a>お遍路 | お⁠へ⁠＼⁠ん⁠ろ (NHK, 三⁠省⁠堂) | 遍路 | へ⁠＼⁠ん⁠ろ (all four) | pilgrimage / pilgrim |
 | <a name="h0775"></a>お遍路さん | お⁠へ⁠＼⁠ん⁠ろ⁠さ⁠ん (新⁠明⁠解) | 遍路 | へ⁠＼⁠ん⁠ろ (all four) | pilgrim |
 | <a name="h0781"></a>お坊さん | お⁠ぼ⁠う⁠さ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | 坊さん | ぼ⁠う⁠さ⁠ん⁠￣ (all four) | Buddhist priest; monk / son (of others) |
 | <a name="h0782"></a>お帽子 | お⁠ぼ⁠＼⁠う⁠し (NHK) | 帽子 | ぼ⁠う⁠し⁠￣ (all four) | hat; cap |
-| <a name="h0778"></a>お星様 | お⁠ほ⁠し⁠さ⁠＼⁠ま (大⁠辞⁠泉)<br>お⁠ほ⁠し⁠さ⁠ま⁠￣ (大⁠辞⁠泉 2nd)<br>お⁠ほ⁠し⁠さ⁠ま⁠＼ (三⁠省⁠堂) | 星 | ほ⁠し⁠￣ (all four) | star |
+| <a name="h0778"></a>お星様 | お⁠ほ⁠し⁠さ⁠＼⁠ま (大⁠辞⁠泉)<br>お⁠ほ⁠し⁠さ⁠ま⁠＼ (三⁠省⁠堂)<br>お⁠ほ⁠し⁠さ⁠ま⁠￣ (大⁠辞⁠泉 2nd) | 星 | ほ⁠し⁠￣ (all four) | star |
 | <a name="h0783"></a>お坊ちゃん | お⁠ぼ⁠＼⁠っ⁠ち⁠ゃ⁠ん (三⁠省⁠堂, 新⁠明⁠解) | 坊ちゃん | ぼ⁠＼⁠っ⁠ち⁠ゃ⁠ん (all four) | son (of others); boy; young master / young man innocent of the ways of the world; man of pampered upbringing; greenhorn (from a well-off family); silver-spoon kid |
 | <a name="h0779"></a>お堀 | お⁠ほ⁠り⁠￣ (NHK) | 堀 | ほ⁠り⁠＼ (all four) | moat; fosse |
 | <a name="h0780"></a>お堀端 | お⁠ほ⁠り⁠ば⁠た⁠￣ (NHK) | 堀端 | ほ⁠り⁠ば⁠た⁠￣ (all four) | side of a moat |
@@ -882,7 +883,7 @@
 | <a name="h0813"></a>おみこし・お神輿 | お⁠み⁠＼⁠こ⁠し (all four) | 神輿 | み⁠こ⁠し⁠￣ (all four)<br>み⁠＼⁠こ⁠し (NHK 2nd) | mikoshi; portable Shinto shrine carried through the streets during festivals / lower back; waist; hips |
 | <a name="h0814"></a>お見知りおき | お⁠み⁠し⁠り⁠お⁠き⁠￣ (三⁠省⁠堂) | — | — | pleased to make your acquaintance |
 | <a name="h0078"></a>お水 | お⁠み⁠ず⁠￣ (三⁠省⁠堂 for 「水」の美化語)<br>お⁠み⁠＼⁠ず (三⁠省⁠堂 for 水商売（の人）をかろんじて言うことば) | 水 | み⁠ず⁠￣ (all four) | ➕ water; (drinking) water; (glass of) water / night entertainment business; nightlife worker; hostess / racy; titillating; sexy; suggestive<br>水 alone: water (esp. cool or cold) / fluid (esp. in an animal tissue); liquid / flood; floodwaters / water offered to wrestlers just prior to a bout / break granted to wrestlers engaged in a prolonged bout |
-| <a name="h0815"></a>お水取り | お⁠み⁠ず⁠と⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠み⁠ず⁠と⁠＼⁠り (NHK 2nd)<br>お⁠み⁠ず⁠＼⁠と⁠り (大⁠辞⁠泉, 新⁠明⁠解 2nd) | 水取り | み⁠ず⁠と⁠＼⁠り (大⁠辞⁠泉) | water-drawing ceremony (performed at Tōdaiji on March 13); rite of drawing sacred water |
+| <a name="h0815"></a>お水取り | お⁠み⁠ず⁠と⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠み⁠ず⁠＼⁠と⁠り (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>お⁠み⁠ず⁠と⁠＼⁠り (NHK 2nd) | 水取り | み⁠ず⁠と⁠＼⁠り (大⁠辞⁠泉) | water-drawing ceremony (performed at Tōdaiji on March 13); rite of drawing sacred water |
 | <a name="h0816"></a>お水屋 | お⁠み⁠ず⁠や⁠￣ (新⁠明⁠解) | 水屋 | み⁠ず⁠や⁠￣ (all four) | purificatory font at shrines and temples |
 | <a name="h0817"></a>お店 | お⁠み⁠せ⁠￣ (NHK, 大⁠辞⁠泉) | 店 | み⁠せ⁠＼ (all four) | store; shop; establishment; restaurant |
 | <a name="h0818"></a>お店屋さん | お⁠み⁠せ⁠や⁠さ⁠ん⁠￣ (三⁠省⁠堂) | 店屋 | み⁠せ⁠＼⁠や (all four) | store; shop |
@@ -924,8 +925,8 @@
 | <a name="h0845"></a>お目付け | お⁠め⁠つ⁠け⁠￣ (NHK) | 目付け | め⁠つ⁠け⁠＼ (all four)<br>め⁠つ⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | chaperoning; monitoring someone's behaviour / watchdog; chaperone; watcher |
 | <a name="h0846"></a>お目付役 | お⁠め⁠つ⁠け⁠や⁠く⁠￣ (大⁠辞⁠泉) | 目付役 | め⁠つ⁠け⁠や⁠く⁠￣ (NHK, 新⁠明⁠解)<br>め⁠つ⁠け⁠＼⁠や⁠く (NHK 2nd, 新⁠明⁠解 2nd) | watchdog; chaperone; watcher |
 | <a name="h0847"></a>お目出度 | お⁠め⁠で⁠た⁠￣ (all four) | — | — | matter for congratulation (wedding, pregnancy, birth, etc.); happy event |
-| <a name="h0126"></a>おめでたい・お目出度い | お⁠め⁠で⁠た⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>お⁠め⁠で⁠た⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | 目出度い | め⁠で⁠た⁠＼⁠い (all four) | (matter) for congratulations; worthy of celebration; happy (occasion, ending, etc.); joyous; auspicious / naive; too good-natured; gullible; foolish; simple |
-| <a name="h0848"></a>おめでた婚 | お⁠め⁠で⁠た⁠こ⁠ん⁠￣ (大⁠辞⁠泉)<br>お⁠め⁠で⁠た⁠＼⁠こ⁠ん (三⁠省⁠堂) | — | — | shotgun wedding |
+| <a name="h0126"></a>おめでたい・お目出度い | お⁠め⁠で⁠た⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>お⁠め⁠で⁠た⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | 目出度い | め⁠で⁠た⁠＼⁠い (all four) | (matter) for congratulations; worthy of celebration; happy (occasion, ending, etc.); joyous; auspicious / naive; too good-natured; gullible; foolish; simple |
+| <a name="h0848"></a>おめでた婚 | お⁠め⁠で⁠た⁠＼⁠こ⁠ん (三⁠省⁠堂)<br>お⁠め⁠で⁠た⁠こ⁠ん⁠￣ (大⁠辞⁠泉) | — | — | shotgun wedding |
 | <a name="h0850"></a>おめでとう・お芽出度う | お⁠め⁠で⁠と⁠う⁠￣ (all four) | — | — | congratulations!; well done!; best wishes!; all the best! |
 | <a name="h0849"></a>お目出糖 | お⁠め⁠で⁠と⁠う⁠￣ (大⁠辞⁠泉) | — | — | Japanese sweets made with glutinous rice and azuki bean paste |
 | <a name="h0851"></a>おめでとうございます<br><sub>also written おめでとう御座います</sub> | お⁠め⁠で⁠と⁠う⁠ご⁠ざ⁠い⁠ま⁠＼⁠す (新⁠明⁠解) | — | — | congratulations |
@@ -1129,7 +1130,7 @@
 | <a name="h1413"></a>御前試合 | ご⁠ぜ⁠ん⁠じ⁠＼⁠あ⁠い (NHK, 新⁠明⁠解) | — | — | match attended by the team's owner |
 | <a name="h1414"></a>御膳汁粉・ご膳汁粉 | ご⁠ぜ⁠ん⁠じ⁠＼⁠る⁠こ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | — | — | shiruko made with strained red bean paste |
 | <a name="h1415"></a>御膳そば・ご膳そば | ご⁠ぜ⁠ん⁠そ⁠＼⁠ば (NHK, 三⁠省⁠堂) | — | — | high-quality soba |
-| <a name="h1416"></a>ご足労 | ご⁠そ⁠＼⁠く⁠ろ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ご⁠そ⁠く⁠＼⁠ろ⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>ご⁠そ⁠く⁠ろ⁠う⁠￣ (NHK 3rd) | 足労 | そ⁠く⁠ろ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | inviting another to one's home, office, etc.; the trouble of coming (going) |
+| <a name="h1416"></a>ご足労 | ご⁠そ⁠く⁠＼⁠ろ⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>ご⁠そ⁠＼⁠く⁠ろ⁠う (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ご⁠そ⁠く⁠ろ⁠う⁠￣ (NHK 3rd) | 足労 | そ⁠く⁠ろ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | inviting another to one's home, office, etc.; the trouble of coming (going) |
 | <a name="h0166"></a>ご存じ・ご存知 | ご⁠ぞ⁠＼⁠ん⁠じ (all four) | 存じ | ぞ⁠＼⁠ん⁠じ (大⁠辞⁠泉, 新⁠明⁠解)<br>ぞ⁠ん⁠じ⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 3rd)<br>ぞ⁠ん⁠じ⁠＼ (新⁠明⁠解 2nd) | knowing; being aware (of) / (an) acquaintance |
 | <a name="h1417"></a>ご尊父 | ご⁠そ⁠＼⁠ん⁠ぷ (大⁠辞⁠泉) | 尊父 | そ⁠＼⁠ん⁠ぷ (all four) | your father |
 | <a name="h1418"></a>御体 | ご⁠た⁠い⁠￣ (大⁠辞⁠泉) | 体 | た⁠＼⁠い (NHK, 三⁠省⁠堂, 新⁠明⁠解) | body *(archaic)*<br>体 alone: body; physique; posture |
@@ -1195,17 +1196,17 @@
 | <a name="h1474"></a>ご仏前・御仏前 | ご⁠ぶ⁠つ⁠ぜ⁠ん⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 仏前 | ぶ⁠つ⁠ぜ⁠ん⁠￣ (all four) | before a Buddha or a mortuary tablet / offerings made to Buddha or placed on a mortuary tablet |
 | <a name="h1470"></a>御府内・ご府内 | ご⁠ふ⁠＼⁠な⁠い (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 府内 | ふ⁠＼⁠な⁠い (all four) | within the town limits of Edo *(archaic)* |
 | <a name="h1471"></a>ご不例 | ご⁠ふ⁠れ⁠い⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | 不例 | ふ⁠れ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | indisposition; sickness |
-| <a name="h1475"></a>御幣・ご幣 | ご⁠へ⁠＼⁠い (NHK, 三⁠省⁠堂)<br>ご⁠へ⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | 幣 | へ⁠＼⁠い (NHK, 大⁠辞⁠泉) | staff with plaited paper streamers |
+| <a name="h1475"></a>御幣・ご幣 | ご⁠へ⁠い⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>ご⁠へ⁠＼⁠い (NHK, 三⁠省⁠堂) | 幣 | へ⁠＼⁠い (NHK, 大⁠辞⁠泉) | staff with plaited paper streamers |
 | <a name="h1476"></a>御幣担ぎ・ご幣担ぎ | ご⁠へ⁠い⁠か⁠＼⁠つ⁠ぎ (NHK, 新⁠明⁠解) | — | — | superstition; superstitious person |
 | <a name="h1477"></a>五平餅・御幣餅 | ご⁠へ⁠＼⁠い⁠も⁠ち (NHK) | — | — | skewered sweet rice cakes served with soy sauce and miso |
-| <a name="h1478"></a>御辺 | ご⁠へ⁠ん⁠￣ (三⁠省⁠堂)<br>ご⁠へ⁠＼⁠ん (新⁠明⁠解)<br>ご⁠＼⁠へ⁠ん (新⁠明⁠解 2nd) | 辺 | へ⁠ん⁠￣ (all four) | 🔄 you *(archaic)*<br>辺 alone: area; vicinity; region / side; edge / circumstances |
+| <a name="h1478"></a>御辺 | ご⁠へ⁠＼⁠ん (新⁠明⁠解)<br>ご⁠へ⁠ん⁠￣ (三⁠省⁠堂)<br>ご⁠＼⁠へ⁠ん (新⁠明⁠解 2nd) | 辺 | へ⁠ん⁠￣ (all four) | 🔄 you *(archaic)*<br>辺 alone: area; vicinity; region / side; edge / circumstances |
 | <a name="h1479"></a>ご報 | ご⁠ほ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 報 | ほ⁠う⁠￣ (all four)<br>ほ⁠＼⁠う (新⁠明⁠解 2nd) | information; news; report |
 | <a name="h1486"></a>御坊 | ご⁠＼⁠ぼ⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 坊 | ぼ⁠＼⁠う (all four) | temple; monk's quarters / monk |
 | <a name="h1480"></a>ご報参上 | ご⁠ほ⁠う⁠￣ さ⁠ん⁠じ⁠ょ⁠う⁠￣ (新⁠明⁠解) | — | — | — |
 | <a name="h1481"></a>ご宝前 | ご⁠ほ⁠う⁠ぜ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | 宝前 | ほ⁠う⁠ぜ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — |
 | <a name="h1482"></a>ご褒美 | ご⁠ほ⁠＼⁠う⁠び (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | 褒美 | ほ⁠う⁠び⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ほ⁠う⁠び⁠＼ (大⁠辞⁠泉) | reward; prize / treat; delight; small joy |
 | <a name="h1483"></a>ご芳名 | ご⁠ほ⁠う⁠め⁠い⁠￣ (大⁠辞⁠泉) | 芳名 | ほ⁠う⁠め⁠い⁠￣ (all four) | your name |
-| <a name="h1487"></a>ご母堂 | ご⁠ぼ⁠ど⁠う⁠￣ (大⁠辞⁠泉)<br>ご⁠ぼ⁠＼⁠ど⁠う (新⁠明⁠解) | 母堂 | ぼ⁠＼⁠ど⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ぼ⁠ど⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | (another's) mother |
+| <a name="h1487"></a>ご母堂 | ご⁠ぼ⁠＼⁠ど⁠う (新⁠明⁠解)<br>ご⁠ぼ⁠ど⁠う⁠￣ (大⁠辞⁠泉) | 母堂 | ぼ⁠＼⁠ど⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>ぼ⁠ど⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉) | (another's) mother |
 | <a name="h0116"></a>ご本 | ご⁠ほ⁠＼⁠ん (kezi) | 本 | ほ⁠＼⁠ん (all four) | book |
 | <a name="h1484"></a>ご本尊・御本尊 | ご⁠ほ⁠＼⁠ん⁠ぞ⁠ん (大⁠辞⁠泉) | 本尊 | ほ⁠＼⁠ん⁠ぞ⁠ん (all four) | principal object of worship at a temple (usu. a buddha or bodhisattva); principal image; idol / the man himself; the person at the heart of the matter |
 | <a name="h1485"></a>ご本体 | ご⁠ほ⁠＼⁠ん⁠た⁠い (NHK)<br>ご⁠ほ⁠ん⁠た⁠い⁠￣ (NHK 2nd) | 本体 | ほ⁠＼⁠ん⁠た⁠い (all four) | substance; true form; true character / object of worship (at a shrine, temple, etc.) |
@@ -1256,7 +1257,7 @@
 | <a name="h1526"></a>御利益・ご利益 | ご⁠り⁠＼⁠や⁠く (all four) | 利益 | り⁠＼⁠や⁠く (all four) | divine grace; divine favour; blessing; answer to a prayer / benefit; help |
 | <a name="h1527"></a>御料 | ご⁠＼⁠り⁠ょ⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>ご⁠り⁠ょ⁠＼⁠う (新⁠明⁠解 2nd) | 料 | り⁠ょ⁠＼⁠う (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 🔄 imperial property<br>料 alone: fee; charge; rate / material |
 | <a name="h1528"></a>御陵・ご陵 | ご⁠＼⁠り⁠ょ⁠う (all four) | 陵 | り⁠ょ⁠＼⁠う (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | imperial tomb |
-| <a name="h1529"></a>御霊 | ご⁠り⁠ょ⁠う⁠￣ (大⁠辞⁠泉)<br>ご⁠＼⁠り⁠ょ⁠う (三⁠省⁠堂) | 霊 | り⁠ょ⁠＼⁠う (大⁠辞⁠泉) | spirit of a deceased person / revengeful ghost / ceremony to appease evil gods and the spirits of the dead |
+| <a name="h1529"></a>御霊 | ご⁠＼⁠り⁠ょ⁠う (三⁠省⁠堂)<br>ご⁠り⁠ょ⁠う⁠￣ (大⁠辞⁠泉) | 霊 | り⁠ょ⁠＼⁠う (大⁠辞⁠泉) | spirit of a deceased person / revengeful ghost / ceremony to appease evil gods and the spirits of the dead |
 | <a name="h1530"></a>御領 | ご⁠＼⁠り⁠ょ⁠う (大⁠辞⁠泉) | 領 | り⁠ょ⁠＼⁠う (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | 🔄 land under the control of the imperial household or the shogunate<br>領 alone: territory (of country, feudal domain, etc.) |
 | <a name="h1531"></a>御霊会 | ご⁠り⁠ょ⁠＼⁠う⁠え (新⁠明⁠解) | — | — | ceremony to appease evil gods and the spirits of the dead |
 | <a name="h1532"></a>ご両所 | ご⁠り⁠ょ⁠＼⁠う⁠し⁠ょ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 両所 | り⁠ょ⁠＼⁠う⁠し⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) | — |
@@ -1284,7 +1285,7 @@
 |---|---|---|---|---|
 | <a name="h1818"></a>御灯・御明かし | み⁠あ⁠か⁠し⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>み⁠あ⁠＼⁠か⁠し (NHK 2nd, 大⁠辞⁠泉) | 明かし | あ⁠か⁠し⁠￣ (all four) | lighted lamp (or candle, etc.) provided as a religious offering |
 | <a name="h1819"></a>御軍 | み⁠い⁠＼⁠く⁠さ (NHK) | 軍 | い⁠く⁠さ⁠￣ (all four)<br>い⁠く⁠さ⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | war; battle; campaign; fight |
-| <a name="h1820"></a>御稜威 | み⁠い⁠つ⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>み⁠＼⁠い⁠つ (新⁠明⁠解) | 稜威 | ⚠ いつ | power (of the Emperor); Emperor's might |
+| <a name="h1820"></a>御稜威 | み⁠＼⁠い⁠つ (新⁠明⁠解)<br>み⁠い⁠つ⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | 稜威 | ⚠ いつ | power (of the Emperor); Emperor's might |
 | <a name="h1821"></a>御歌 | み⁠う⁠た⁠￣ (三⁠省⁠堂) | 歌 | う⁠た⁠＼ (all four) | poem by the emperor or a member of the imperial family / poem; song |
 | <a name="h1822"></a>御内 | み⁠う⁠ち⁠￣ (大⁠辞⁠泉) | 内 | う⁠ち⁠￣ (all four)<br>う⁠ち⁠＼ (大⁠辞⁠泉 2nd, 新⁠明⁠解 after a modifier) | inside; within |
 | <a name="h1823"></a>御影 | み⁠え⁠い⁠￣ (NHK)<br>み⁠え⁠＼⁠い (NHK 2nd) | 影 | え⁠＼⁠い (大⁠辞⁠泉) | image (esp. of a deity, buddha, royal, noble, etc.) |
@@ -1424,7 +1425,7 @@
 | <a name="h2061"></a>御府 | ぎ⁠ょ⁠＼⁠ふ (大⁠辞⁠泉) | 府 | ふ⁠＼ (all four) | — |
 | <a name="h2062"></a>御服 | ぎ⁠ょ⁠ふ⁠く⁠￣ (大⁠辞⁠泉) | 服 | ふ⁠く⁠＼ (all four) | clothes (esp. Western clothes); clothing; dress; costume; suit; outfit |
 | <a name="h2063"></a>御物 | ぎ⁠ょ⁠＼⁠ぶ⁠つ (all four)<br>ぎ⁠ょ⁠ぶ⁠つ⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | 物 | ぶ⁠＼⁠つ (三⁠省⁠堂, 新⁠明⁠解) | 🔄 Imperial treasures<br>物 alone: stock; products / goods (esp. stolen); loot; spoils; stuff |
-| <a name="h2064"></a>御名 | ぎ⁠ょ⁠め⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>ぎ⁠ょ⁠＼⁠め⁠い (三⁠省⁠堂, 新⁠明⁠解) | 名 | め⁠＼⁠い (大⁠辞⁠泉) | name of the emperor |
+| <a name="h2064"></a>御名 | ぎ⁠ょ⁠＼⁠め⁠い (三⁠省⁠堂, 新⁠明⁠解)<br>ぎ⁠ょ⁠め⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | 名 | め⁠＼⁠い (大⁠辞⁠泉) | name of the emperor |
 | <a name="h2065"></a>御名御璽 | ぎ⁠ょ⁠＼⁠め⁠い ぎ⁠ょ⁠＼⁠じ (新⁠明⁠解)<br>ぎ⁠ょ⁠め⁠い⁠￣ ぎ⁠ょ⁠＼⁠じ (新⁠明⁠解 2nd) | — | — | privy seal; imperial seal |
 | <a name="h2066"></a>御物 | ぎ⁠ょ⁠＼⁠も⁠つ (新⁠明⁠解) | 物 | ⚠ もつ | 御物 (ぎょぶつ): Imperial treasures |
 | <a name="h2067"></a>御遊 | ぎ⁠ょ⁠ゆ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | 遊 | ゆ⁠＼⁠う (三⁠省⁠堂) | music playing in imperial court |
@@ -1528,7 +1529,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | あまちゃん<br><sub>also written 甘ちゃん</sub> | あ⁠ま⁠ち⁠ゃ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | — | — | softy; pushover; wishy-washy person |
 | 生き神様 | い⁠き⁠が⁠＼⁠み⁠さ⁠ま (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 生き神 | い⁠き⁠が⁠＼⁠み (大⁠辞⁠泉) | living god; saintly person |
 | 一見さん | い⁠ち⁠げ⁠ん⁠さ⁠ん⁠￣ (新⁠明⁠解) | 一見 | い⁠ち⁠げ⁠ん⁠￣ (all four) | first-time customer (of an inn or a restaurant) |
-| <a name="q35"></a>妹さん | 🚩 いもうとさん (REVIEW ACCENT) | 妹 | い⁠も⁠う⁠と⁠＼ (all four) | honorific: younger sister |
+| <a name="q35"></a>妹さん | 🚩 い⁠も⁠う⁠と⁠さ⁠ん⁠￣ (Wadoku) | 妹 | い⁠も⁠う⁠と⁠＼ (all four) | honorific: younger sister |
 | 上様 | う⁠＼⁠え⁠さ⁠ま (NHK by use, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 by use)<br>う⁠え⁠＼⁠さ⁠ま (NHK by use, 新⁠明⁠解 by use) | 上 | う⁠え⁠￣ (all four) | emperor; shogun / honored person (honoured) |
 | うんちゃん<br><sub>also written 運ちゃん</sub> | う⁠＼⁠ん⁠ち⁠ゃ⁠ん (三⁠省⁠堂) | — | — | driver; chauffeur |
 | <a name="q65"></a>偉いさん | え⁠ら⁠い⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解)<br>え⁠ら⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | 偉い | え⁠ら⁠＼⁠い (all four) | big shot; higher-ups |
@@ -1557,7 +1558,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | カミさん<br><sub>also written 上さん</sub> | カ⁠ミ⁠さ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | — | (one's) wife / (someone's) wife |
 | 雷様 | か⁠み⁠な⁠り⁠さ⁠＼⁠ま (新⁠明⁠解)<br>か⁠み⁠な⁠り⁠さ⁠ま⁠＼ (新⁠明⁠解 2nd) | 雷 | か⁠み⁠な⁠＼⁠り (all four)<br>か⁠み⁠な⁠り⁠＼ (NHK 2nd, 新⁠明⁠解 2nd)<br>か⁠み⁠な⁠り⁠￣ (新⁠明⁠解 3rd) | honorific: thunder; god of thunder |
 | かわいこちゃん<br><sub>also written かわい子ちゃん</sub> | か⁠わ⁠い⁠＼⁠こ⁠ち⁠ゃ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | — | — | cutie; sweetie |
-| 観音様 | か⁠ん⁠の⁠ん⁠さ⁠ま⁠＼ (NHK, 新⁠明⁠解 2nd)<br>か⁠ん⁠の⁠ん⁠さ⁠＼⁠ま (NHK 2nd, 新⁠明⁠解) | 観音 | か⁠ん⁠の⁠ん⁠￣ (all four) | Avalokiteshvara (Bodhisattva); Avalokitesvara; Kannon / clitoris |
+| 観音様 | か⁠ん⁠の⁠ん⁠さ⁠＼⁠ま (NHK 2nd, 新⁠明⁠解)<br>か⁠ん⁠の⁠ん⁠さ⁠ま⁠＼ (NHK, 新⁠明⁠解 2nd) | 観音 | か⁠ん⁠の⁠ん⁠￣ (all four) | Avalokiteshvara (Bodhisattva); Avalokitesvara; Kannon / clitoris |
 | <a name="q46"></a>貴様 | き⁠さ⁠ま⁠￣ (all four) | — | — | you; you bastard; you son of a bitch |
 | 禁裏様 | き⁠ん⁠り⁠さ⁠＼⁠ま (新⁠明⁠解)<br>き⁠＼⁠ん⁠り⁠さ⁠ま (新⁠明⁠解 2nd) | 禁裏 | き⁠＼⁠ん⁠り (all four) | the emperor |
 | こいさん | こ⁠い⁠＼⁠さ⁠ん (新⁠明⁠解)<br>こ⁠＼⁠い⁠さ⁠ん (新⁠明⁠解 2nd) | — | — | honorific: youngest daughter (of a good family) |
@@ -1596,7 +1597,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 坊さん | ぼ⁠う⁠さ⁠ん⁠￣ (all four) | 坊 | ぼ⁠＼⁠う (all four) | honorific: Buddhist priest; monk / boy |
 | ぼっちゃま<br><sub>also written 坊ちゃま</sub> | ぼ⁠＼⁠っ⁠ち⁠ゃ⁠ま (新⁠明⁠解) | — | — | honorific: (another's) son; boy; young master / green young man from a well-to-do family |
 | <a name="q75"></a>坊ちゃん | ぼ⁠＼⁠っ⁠ち⁠ゃ⁠ん (all four) | — | — | honorific: (another's) son; boy; young master / green young man from a well-to-do family |
-| 仏様 | ほ⁠と⁠け⁠さ⁠ま⁠＼ (NHK)<br>ほ⁠と⁠け⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉) | 仏 | ほ⁠と⁠け⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>ほ⁠と⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: (a) Buddha / deceased person |
+| 仏様 | ほ⁠と⁠け⁠さ⁠＼⁠ま (NHK 2nd, 大⁠辞⁠泉)<br>ほ⁠と⁠け⁠さ⁠ま⁠＼ (NHK) | 仏 | ほ⁠と⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>ほ⁠と⁠け⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | honorific: (a) Buddha / deceased person |
 | <a name="q64"></a>マスオさん | マ⁠ス⁠オ⁠さ⁠ん⁠￣ (三⁠省⁠堂) | — | — | husband who lives in his wife's family home without taking her surname |
 | ママさん | マ⁠＼⁠マ⁠さ⁠ん (三⁠省⁠堂) | ママ | マ⁠＼⁠マ (all four) | female proprietress (of a bar, etc.) / mother; housewife |
 | <a name="q15"></a>皆様 | み⁠な⁠＼⁠さ⁠ま (NHK, 三⁠省⁠堂, 新⁠明⁠解) | 皆 | み⁠な⁠＼ (all four) | honorific: everyone |
@@ -1619,7 +1620,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 ## Other polite words
 
-513 words. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it is shown next to it.
+517 words. **🚩 REVIEW ACCENT** = no dictionary here prints an accent for the whole word. Then the accent of the word inside it is shown next to it.
 
 | Word | Accent | Meaning |
 |---|---|---|
@@ -1642,7 +1643,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 案下 | あ⁠＼⁠ん⁠か (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): word of respect added to the addressee's name on a letter |
 | 行宮 | あ⁠ん⁠ぐ⁠＼⁠う (all four)<br>あ⁠ん⁠ぐ⁠う⁠￣ (新⁠明⁠解 2nd) | honorific (新⁠明⁠解): temporary lodging built to accommodate an Imperial visit |
 | 頂き物 | い⁠た⁠だ⁠き⁠も⁠の⁠￣ (all four) | humble: present (that one has received); gift |
-| <a name="q100"></a>一名 | い⁠ち⁠め⁠い⁠￣ (NHK by use, 三⁠省⁠堂 for 別名, 新⁠明⁠解 for 正式の名称以外についている名)<br>い⁠ち⁠＼⁠め⁠い (NHK for 別名, 大⁠辞⁠泉, 三⁠省⁠堂 for ひとり, 新⁠明⁠解 for ひとり) | polite: one person / another name; nickname; alias |
+| <a name="q100"></a>一名 | い⁠ち⁠＼⁠め⁠い (NHK for 別名, 大⁠辞⁠泉, 三⁠省⁠堂 for ひとり, 新⁠明⁠解 for ひとり)<br>い⁠ち⁠め⁠い⁠￣ (NHK by use, 三⁠省⁠堂 for 別名, 新⁠明⁠解 for 正式の名称以外についている名) | polite: one person / another name; nickname; alias |
 | 幼様 | 🚩 いとさま (REVIEW ACCENT) | honorific: daughter (of a good family) |
 | 医伯 | い⁠＼⁠は⁠く (大⁠辞⁠泉) | polite: doctor |
 | 妹御 | い⁠も⁠う⁠と⁠＼⁠ご (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>い⁠も⁠う⁠と⁠ご⁠￣ (新⁠明⁠解 2nd) | honorific: (another person's) younger sister |
@@ -1654,7 +1655,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 英魂 | え⁠い⁠こ⁠ん⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | 🚩 honorific (大⁠辞⁠林): departed spirit |
 | 英霊 | え⁠い⁠れ⁠い⁠￣ (all four) | honorific: spirit of the dead (esp. of those killed in war) |
 | 易簀 | え⁠き⁠さ⁠く⁠￣ (新⁠明⁠解) | honorific: the death of a scholar |
-| 閻魔王 | 🚩 えんまおう (REVIEW ACCENT) | honorific: Yamaraja (king of the world of the dead, who judges the dead) |
+| 閻魔王 | 🚩 え⁠ん⁠ま⁠お⁠＼⁠う (Wadoku) | honorific: Yamaraja (king of the world of the dead, who judges the dead) |
 | 閻魔大王 | え⁠ん⁠ま⁠だ⁠い⁠お⁠＼⁠う (NHK)<br>え⁠＼⁠ん⁠ま だ⁠い⁠お⁠＼⁠う (NHK 2nd) | 🚩 honorific (大⁠辞⁠林): Yama; judge of the afterlife |
 | 甥御 | お⁠い⁠ご⁠￣ (NHK, 新⁠明⁠解) | honorific: (another person's) nephew |
 | 翁 | お⁠＼⁠う (all four) | old man; venerable gentleman / honorific: venerable; old; father |
@@ -1680,7 +1681,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 親御 | お⁠や⁠ご⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | honorific: (another's) parents |
 | <a name="q57"></a>恩師 | お⁠＼⁠ん⁠し (all four) | honorific: teacher (to whom one owes a debt of gratitude); mentor |
 | 各位 | か⁠＼⁠く⁠い (all four) | honorific (大⁠辞⁠泉): everyone; each and every one (of you); ladies and gentlemen |
-| 雅兄 | が⁠け⁠い⁠￣ (大⁠辞⁠泉)<br>が⁠＼⁠け⁠い (新⁠明⁠解) | honorific: you |
+| 雅兄 | が⁠＼⁠け⁠い (新⁠明⁠解)<br>が⁠け⁠い⁠￣ (大⁠辞⁠泉) | honorific: you |
 | 下臣 | か⁠＼⁠し⁠ん (大⁠辞⁠泉) | humble (大⁠辞⁠泉): low-rank retainer |
 | <a name="q3"></a>かた・方 | か⁠た⁠＼ (all four) | direction; way / honorific: person; lady; gentleman |
 | <a name="q21"></a>方々 | か⁠た⁠＼⁠が⁠た (all four) | honorific: people; (all) persons; everyone |
@@ -1707,17 +1708,17 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | きかん<br><sub>also written 貴官</sub> | き⁠＼⁠か⁠ん (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠か⁠＼⁠ん (三⁠省⁠堂) | honorific: you |
 | 貴翰 | き⁠か⁠＼⁠ん (NHK, 三⁠省⁠堂)<br>き⁠＼⁠か⁠ん (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠か⁠ん⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | polite: your letter |
 | 貴君 | き⁠＼⁠く⁠ん (all four)<br>き⁠く⁠＼⁠ん (NHK 2nd, 新⁠明⁠解 2nd) | polite: you (primarily used by men in letters to their equals or inferiors) |
-| 貴兄 | き⁠け⁠＼⁠い (NHK, 三⁠省⁠堂)<br>き⁠＼⁠け⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | polite: you |
+| 貴兄 | き⁠＼⁠け⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠け⁠＼⁠い (NHK, 三⁠省⁠堂) | polite: you |
 | 貴見 | き⁠＼⁠け⁠ん (三⁠省⁠堂) | honorific (三⁠省⁠堂): your (esteemed) opinion |
 | 貴校 | き⁠＼⁠こ⁠う (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: (your) school |
 | 貴行 | き⁠＼⁠こ⁠う (三⁠省⁠堂) | honorific: (your) bank |
 | 貴稿 | 🚩 きこう (REVIEW ACCENT) | honorific: your manuscript |
 | 貴国 | き⁠＼⁠こ⁠く (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠こ⁠＼⁠く (NHK 2nd) | honorific: your country |
-| 貴札 | き⁠＼⁠さ⁠つ (大⁠辞⁠泉)<br>き⁠さ⁠つ⁠￣ (新⁠明⁠解)<br>き⁠さ⁠＼⁠つ (新⁠明⁠解 2nd) | honorific: your letter |
+| 貴札 | き⁠さ⁠つ⁠￣ (新⁠明⁠解)<br>き⁠＼⁠さ⁠つ (大⁠辞⁠泉)<br>き⁠さ⁠＼⁠つ (新⁠明⁠解 2nd) | honorific: your letter |
 | 貴姉 | き⁠＼⁠し (NHK, 大⁠辞⁠泉)<br>き⁠し⁠＼ (NHK 2nd) | honorific: your older sister / you |
 | 貴誌 | き⁠＼⁠し (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠し⁠＼ (NHK 2nd) | honorific: your magazine; your journal; your paper |
 | 貴社 | き⁠＼⁠し⁠ゃ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂)<br>き⁠し⁠ゃ⁠＼ (NHK 2nd) | honorific: your company / your shrine |
-| 貴酬 | き⁠＼⁠し⁠ゅ⁠う (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>き⁠し⁠ゅ⁠う⁠￣ (新⁠明⁠解) | humble (新⁠明⁠解): reply (epistolary) |
+| 貴酬 | き⁠し⁠ゅ⁠う⁠￣ (新⁠明⁠解)<br>き⁠＼⁠し⁠ゅ⁠う (大⁠辞⁠泉, 新⁠明⁠解 2nd) | humble (新⁠明⁠解): reply (epistolary) |
 | 貴所 | き⁠＼⁠し⁠ょ (all four)<br>き⁠し⁠ょ⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | honorific: your place; you |
 | きじょ・貴女 | き⁠＼⁠じ⁠ょ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: you / noblewoman; lady |
 | 貴嬢 | き⁠＼⁠じ⁠ょ⁠う (大⁠辞⁠泉) | honorific: you (esp. unmarried women) |
@@ -1727,7 +1728,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 貴息 | き⁠そ⁠く⁠￣ (大⁠辞⁠泉) | honorific: your son |
 | 貴台 | き⁠＼⁠だ⁠い (三⁠省⁠堂, 新⁠明⁠解)<br>き⁠だ⁠い⁠￣ (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): honorific used in company correspondence |
 | 貴宅 | き⁠＼⁠た⁠く (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your house; your home |
-| 北の方 | き⁠た⁠の⁠か⁠た⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 3rd)<br>き⁠た⁠の⁠か⁠た⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠た⁠＼⁠の⁠か⁠た (NHK 3rd)<br>き⁠た⁠の⁠か⁠＼⁠た (新⁠明⁠解 2nd) | honorific: (legal) wife (of a nobleman); lady *(historical)* |
+| 北の方 | き⁠た⁠の⁠か⁠た⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠た⁠の⁠か⁠た⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解 3rd)<br>き⁠た⁠の⁠か⁠＼⁠た (新⁠明⁠解 2nd)<br>き⁠た⁠＼⁠の⁠か⁠た (NHK 3rd) | honorific: (legal) wife (of a nobleman); lady *(historical)* |
 | 北の政所 | き⁠た⁠の⁠ま⁠ん⁠ど⁠＼⁠こ⁠ろ (新⁠明⁠解) | honorific: legal wife of a regent, of the imperial adviser, or of an official at the Grand Council of State |
 | 貴地 | き⁠＼⁠ち (all four)<br>き⁠ち⁠＼ (NHK 2nd) | honorific: your place |
 | 貴店 | き⁠＼⁠て⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your store; your shop |
@@ -1736,6 +1737,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | きほう・貴方 | き⁠＼⁠ほ⁠う (大⁠辞⁠泉, 新⁠明⁠解)<br>き⁠ほ⁠＼⁠う (三⁠省⁠堂, 新⁠明⁠解 2nd) | honorific: your home; your residence / you (referring to one's equal; epistolary style) |
 | 貴名 | き⁠＼⁠め⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | honorific: your name |
 | <a name="q103"></a>卿 | き⁠ょ⁠＼⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: Lord; Sir |
+| 恐悦至極 | 🚩 き⁠ょ⁠う⁠え⁠つ⁠し⁠＼⁠ご⁠く (Wadoku) | humble: extremely delighted |
 | 恐懼 | き⁠ょ⁠＼⁠う⁠く (all four) | honorific (大⁠辞⁠泉): being struck with awe |
 | 恐惶 | き⁠ょ⁠う⁠こ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): respectfully; yours sincerely *(dated)* |
 | 恐惶謹言 | き⁠ょ⁠う⁠こ⁠う⁠￣ き⁠ん⁠げ⁠ん⁠￣ (新⁠明⁠解) | polite (大⁠辞⁠泉): very truly yours; very respectfully yours |
@@ -1743,7 +1745,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | ぎょくしょう・玉章 | ぎ⁠ょ⁠く⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): your letter; excellent composition |
 | 玉体 | ぎ⁠ょ⁠く⁠た⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): the Emperor's person or presence |
 | 玉稿 | ぎ⁠ょ⁠っ⁠こ⁠う⁠￣ (all four) | honorific: your manuscript |
-| 貴覧 | き⁠＼⁠ら⁠ん (大⁠辞⁠泉)<br>き⁠ら⁠ん⁠￣ (新⁠明⁠解) | honorific: your (visual) observation |
+| 貴覧 | き⁠ら⁠ん⁠￣ (新⁠明⁠解)<br>き⁠＼⁠ら⁠ん (大⁠辞⁠泉) | honorific: your (visual) observation |
 | 貴論 | き⁠ろ⁠ん⁠￣ (三⁠省⁠堂) | honorific: your thesis; your paper |
 | 謹賀 | き⁠＼⁠ん⁠が (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | humble: wishes of happiness |
 | 謹白 | き⁠＼⁠ん⁠ぱ⁠く (三⁠省⁠堂) | honorific: yours sincerely; sincerely yours; yours truly |
@@ -1784,7 +1786,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 荊妻 | け⁠い⁠さ⁠い⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble: one's own wife |
 | 下御 | 🚩 げぎょ (REVIEW ACCENT) | polite: dismounting |
 | 献芹 | 🚩 けんきん (REVIEW ACCENT) | humble: (giving a) small present; trifling gift *(archaic)* / pledging loyalty to one's lord *(archaic)* |
-| 厳君 | げ⁠ん⁠く⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd)<br>げ⁠＼⁠ん⁠く⁠ん (新⁠明⁠解) | honorific: your father |
+| 厳君 | げ⁠＼⁠ん⁠く⁠ん (新⁠明⁠解)<br>げ⁠ん⁠く⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific: your father |
 | 賢兄 | け⁠ん⁠け⁠い⁠￣ (all four) | honorific (大⁠辞⁠泉): wise elder brother |
 | 賢察 | け⁠ん⁠さ⁠つ⁠￣ (all four) | honorific (新⁠明⁠解): discernment |
 | 見参 | げ⁠ん⁠ざ⁠ん⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>げ⁠＼⁠ん⁠ざ⁠ん (NHK) | humble (新⁠選⁠国⁠語): seeing; meeting |
@@ -1803,6 +1805,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 高教 | こ⁠う⁠き⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your instructions or suggestions |
 | 高吟 | こ⁠う⁠ぎ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: (another's) poems |
 | こうけん・高見 | こ⁠う⁠け⁠ん⁠￣ (all four) | honorific: your views; your opinion / great idea; excellent idea |
+| 皇后陛下 | 🚩 こ⁠う⁠ご⁠う⁠へ⁠＼⁠い⁠か (Wadoku) | honorific: Her Majesty the Empress |
 | 高札 | こ⁠う⁠さ⁠つ⁠￣ (all four) | honorific: your letter |
 | 高察 | こ⁠う⁠さ⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: superior insight; your idea |
 | 高承 | こ⁠う⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: knowledge; awareness / acknowledgement; compliance; agreement |
@@ -1813,6 +1816,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 高配 | こ⁠う⁠は⁠い⁠￣ (all four) | honorific: (your) consideration; attention; trouble / high dividends; high rate of return |
 | 高批 | こ⁠＼⁠う⁠ひ (大⁠辞⁠泉, 新⁠明⁠解) | 🚩 honorific (大⁠辞⁠林): your valued criticism |
 | <a name="q51"></a>高評 | こ⁠う⁠ひ⁠ょ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): high reputation; your esteemed opinion |
+| 孔夫子 | 🚩 こ⁠う⁠ふ⁠＼⁠う⁠し (Wadoku) | honorific: Confucius |
 | <a name="q91"></a>高名 | こ⁠う⁠め⁠い⁠￣ (all four)<br>こ⁠＼⁠う⁠め⁠い (NHK 2nd) | famous; well-known; renowned / honorific: your name |
 | 光来 | こ⁠う⁠ら⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: your visit; your presence |
 | 高覧 | こ⁠う⁠ら⁠ん⁠￣ (all four) | honorific: (your) perusal; (your) inspection |
@@ -1835,7 +1839,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 候ふ | 🚩 さぶらう (REVIEW ACCENT) | humble: to attend (a person of high rank) / to be; to exist *(archaic)* |
 | さんかた・三方 | さ⁠＼⁠ん⁠か⁠た (三⁠省⁠堂) | honorific: three people / day laborer (e.g. in construction); day labourer |
 | ざんす | ざ⁠＼⁠ん⁠す (新⁠明⁠解) | polite: to be; to exist *(archaic)* / be; is *(archaic)* |
-| 三拝九拝 | さ⁠ん⁠ぱ⁠い⁠￣ き⁠ゅ⁠う⁠は⁠い⁠￣ (NHK, 新⁠明⁠解)<br>さ⁠ん⁠ぱ⁠い⁠き⁠ゅ⁠う⁠は⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | polite (大⁠辞⁠泉): my deepest respects |
+| 三拝九拝 | さ⁠ん⁠ぱ⁠い⁠き⁠ゅ⁠う⁠は⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂)<br>さ⁠ん⁠ぱ⁠い⁠￣ き⁠ゅ⁠う⁠は⁠い⁠￣ (NHK, 新⁠明⁠解) | polite (大⁠辞⁠泉): my deepest respects |
 | 直覧 | じ⁠き⁠ら⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): respectfully looking at (something) |
 | 私見 | し⁠け⁠ん⁠￣ (all four) | humble (大⁠辞⁠泉): personal opinion |
 | 侍史 | じ⁠＼⁠し (all four) | honorific: respectfully / private secretary |
@@ -1941,7 +1945,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 尊像 | そ⁠ん⁠ぞ⁠う⁠￣ (all four) | honorific (大⁠辞⁠泉): statue of a noble character; your picture |
 | 尊体 | そ⁠＼⁠ん⁠た⁠い (新⁠明⁠解)<br>そ⁠ん⁠た⁠い⁠￣ (新⁠明⁠解 2nd) | honorific: your (his, her) health / image (e.g. of Buddha) |
 | 尊台 | そ⁠＼⁠ん⁠だ⁠い (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>そ⁠ん⁠だ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) | honorific (大⁠辞⁠泉): you |
-| 尊宅 | そ⁠＼⁠ん⁠た⁠く (大⁠辞⁠泉)<br>そ⁠ん⁠た⁠く⁠￣ (新⁠明⁠解) | honorific (大⁠辞⁠泉): your house |
+| 尊宅 | そ⁠ん⁠た⁠く⁠￣ (新⁠明⁠解)<br>そ⁠＼⁠ん⁠た⁠く (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your house |
 | 尊堂 | そ⁠＼⁠ん⁠ど⁠う (大⁠辞⁠泉, 新⁠明⁠解) | honorific (大⁠辞⁠泉): your family; your mother |
 | 尊父 | そ⁠＼⁠ん⁠ぷ (all four) | honorific: your father |
 | 尊母 | そ⁠＼⁠ん⁠ぼ (新⁠明⁠解) | honorific: your mother |
@@ -1951,7 +1955,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 尊来 | そ⁠ん⁠ら⁠い⁠￣ (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your visit |
 | 尊慮 | そ⁠＼⁠ん⁠り⁠ょ (NHK, 大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your will; your idea |
 | <a name="q69"></a>大王 | だ⁠い⁠お⁠＼⁠う (all four) | honorific: great king |
-| 大恩教主 | 🚩 だいおんきょうしゅ (REVIEW ACCENT) | honorific: Gautama Buddha; Shakyamuni; the historical Buddha |
+| 大恩教主 | 🚩 だ⁠い⁠お⁠ん⁠き⁠ょ⁠＼⁠う⁠し⁠ゅ (Wadoku) | honorific: Gautama Buddha; Shakyamuni; the historical Buddha |
 | 台下 | だ⁠＼⁠い⁠か (大⁠辞⁠泉, 新⁠明⁠解) | honorific: your honor (honour); his (or her) honor (honour) |
 | 台顔 | た⁠い⁠が⁠ん⁠￣ (大⁠辞⁠泉) | honorific (大⁠辞⁠泉): your face |
 | 大愚 | た⁠＼⁠い⁠ぐ (大⁠辞⁠泉, 新⁠明⁠解) | humble (大⁠辞⁠泉): great folly or fool |
@@ -2068,6 +2072,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 芳心 | ほ⁠う⁠し⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: kind intentions |
 | 芳信 | ほ⁠う⁠し⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | honorific: letter / news that flowers have bloomed |
 | 鳳声 | ほ⁠う⁠せ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific (新⁠明⁠解): verbal message |
+| 豊太閤 | 🚩 ほ⁠う⁠た⁠＼⁠い⁠こ⁠う (Wadoku) | polite: Toyotomi Hideyoshi |
 | 芳墨 | ほ⁠う⁠ぼ⁠く⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | honorific: your esteemed letter; your highly regarded writing |
 | 芳名 | ほ⁠う⁠め⁠い⁠￣ (all four) | honorific: your name / one's good name; one's good reputation |
 | 茅門 | 🚩 ぼうもん (REVIEW ACCENT) | humble: my home |
@@ -2334,7 +2339,7 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 | 申し聞かせる | も⁠う⁠し⁠き⁠か⁠せ⁠＼⁠る (三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠き⁠か⁠せ⁠る⁠￣ (新⁠明⁠解 2nd) | humble | to tell; to (try to) persuade; to advise |
 | 申し添える | も⁠う⁠し⁠そ⁠え⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>も⁠う⁠し⁠そ⁠え⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | humble | to add (to what was said before); to say in addition |
 | 申し付ける | も⁠う⁠し⁠つ⁠け⁠＼⁠る (all four)<br>も⁠う⁠し⁠つ⁠け⁠る⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | humble | to instruct; to tell to do; to ask to do |
-| 申し伝える | も⁠う⁠し⁠つ⁠た⁠え⁠＼⁠る (NHK, 三⁠省⁠堂)<br>も⁠う⁠し⁠つ⁠た⁠＼⁠え⁠る (NHK 2nd)<br>も⁠う⁠し⁠つ⁠た⁠え⁠る⁠￣ (NHK 3rd) | humble | to convey (a message, e.g. to one's superior); to communicate |
+| 申し伝える | も⁠う⁠し⁠つ⁠た⁠え⁠＼⁠る (NHK, 三⁠省⁠堂)<br>も⁠う⁠し⁠つ⁠た⁠え⁠る⁠￣ (NHK 3rd)<br>も⁠う⁠し⁠つ⁠た⁠＼⁠え⁠る (NHK 2nd) | humble | to convey (a message, e.g. to one's superior); to communicate |
 | 申し述べる | も⁠う⁠し⁠の⁠べ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解) | humble | to state; to say; to tell |
 | <a name="q189"></a>申す | も⁠＼⁠う⁠す (all four) | humble | to say; to be called / to do |
 | 詣でる | も⁠う⁠で⁠＼⁠る (all four) | humble (大⁠辞⁠泉) | to make a pilgrimage |
@@ -2343,4 +2348,280 @@ With お, ご, み or おん, some words get a new meaning (🔄) or an extra on
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
-<sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典, kezi. Meanings: JMdict.</sub>
+## Polite words without English
+
+267 words, in kana order. The dictionaries call these words honorific, humble or polite, but JMdict has no English for them.
+
+| Word | Accent |
+|---|---|
+| あなかしこ | あ⁠な⁠か⁠＼⁠し⁠こ (大⁠辞⁠泉) |
+| 兄君 | 🚩 あ⁠に⁠＼⁠ぎ⁠み (大⁠辞⁠林) |
+| 尼君 | あ⁠ま⁠＼⁠ぎ⁠み (新⁠明⁠解) |
+| 尼御前 | 🚩 あまごぜん (REVIEW ACCENT) |
+| 天照らす | あ⁠＼⁠ま⁠て⁠ら⁠す (新⁠明⁠解) |
+| あらあらかしこ | あ⁠ら⁠あ⁠ら⁠か⁠＼⁠し⁠こ (三⁠省⁠堂, 新⁠明⁠解) |
+| あられる | あ⁠ら⁠れ⁠＼⁠る (三⁠省⁠堂) |
+| 祈り上げる | い⁠の⁠り⁠あ⁠げ⁠＼⁠る (新⁠明⁠解) |
+| 入らせられる | い⁠ら⁠せ⁠ら⁠れ⁠＼⁠る (新⁠明⁠解)<br>い⁠ら⁠せ⁠ら⁠れ⁠る⁠￣ (新⁠明⁠解 2nd) |
+| 雲箋 | 🚩 う⁠ん⁠せ⁠ん⁠￣ (大⁠辞⁠林) |
+| 御庵 | 🚩 おあん (REVIEW ACCENT) |
+| 枉駕 | お⁠＼⁠う⁠が (新⁠明⁠解) |
+| 枉顧 | お⁠＼⁠う⁠こ (大⁠辞⁠泉) |
+| 大上 | 🚩 おおうえ (REVIEW ACCENT) |
+| 大刀自 | 🚩 お⁠お⁠と⁠＼⁠じ (大⁠辞⁠林) |
+| 大主 | 🚩 おおぬし (REVIEW ACCENT) |
+| 大政所 | お⁠お⁠ま⁠ん⁠ど⁠＼⁠こ⁠ろ (新⁠明⁠解)<br>お⁠お⁠ま⁠ん⁠ど⁠こ⁠ろ⁠￣ (大⁠辞⁠泉) |
+| おしょさん | 🚩 お⁠し⁠ょ⁠＼⁠さ⁠ん (大⁠辞⁠林) |
+| 御頼み | 🚩 お⁠た⁠の⁠み⁠￣ (大⁠辞⁠林) |
+| 小母様 | お⁠ば⁠さ⁠ま⁠￣ (NHK, 新⁠明⁠解) |
+| おまらす | 🚩 おまらす (REVIEW ACCENT) |
+| おもしゃる | 🚩 おもしゃる (REVIEW ACCENT) |
+| お薬師様 | お⁠や⁠＼⁠く⁠し⁠さ⁠ま (新⁠明⁠解) |
+| おられる | お⁠ら⁠れ⁠＼⁠る (三⁠省⁠堂) |
+| 恩簡 | 🚩 お⁠ん⁠か⁠ん⁠￣ (大⁠辞⁠林) |
+| 華翰 | か⁠か⁠ん⁠￣ (大⁠辞⁠泉) |
+| 覚王 | 🚩 か⁠く⁠お⁠＼⁠う (大⁠辞⁠林) |
+| 寡君 | か⁠く⁠ん⁠￣ (大⁠辞⁠泉) |
+| 雅旨 | が⁠＼⁠し (大⁠辞⁠泉) |
+| 華箋 | か⁠＼⁠せ⁠ん (大⁠辞⁠泉) |
+| 家大人 | 🚩 か⁠た⁠＼⁠い⁠じ⁠ん (大⁠辞⁠林) |
+| 華墨 | 🚩 か⁠ぼ⁠く⁠￣ (大⁠辞⁠林)<br>🚩 か⁠＼⁠ぼ⁠く (大⁠辞⁠林 2nd) |
+| 寒生 | か⁠ん⁠せ⁠い⁠￣ (大⁠辞⁠泉) |
+| 貴院 | き⁠＼⁠い⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) |
+| 貴会 | き⁠＼⁠か⁠い (大⁠辞⁠泉, 三⁠省⁠堂) |
+| 貴艦 | き⁠＼⁠か⁠ん (三⁠省⁠堂) |
+| 貴書 | き⁠＼⁠し⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 貴丈 | き⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉) |
+| 貴状 | き⁠＼⁠じ⁠ょ⁠う (三⁠省⁠堂) |
+| 貴著 | き⁠＼⁠ち⁠ょ (新⁠明⁠解) |
+| 貴弟 | き⁠＼⁠て⁠い (大⁠辞⁠泉) |
+| 貴党 | き⁠＼⁠と⁠う (三⁠省⁠堂) |
+| 貴辺 | き⁠へ⁠ん⁠￣ (大⁠辞⁠泉) |
+| 貴邦 | き⁠＼⁠ほ⁠う (大⁠辞⁠泉) |
+| 貴報 | き⁠ほ⁠う⁠￣ (大⁠辞⁠泉) |
+| 貴命 | き⁠め⁠い⁠￣ (大⁠辞⁠泉)<br>き⁠＼⁠め⁠い (大⁠辞⁠泉 2nd) |
+| 玉案 | ぎ⁠ょ⁠く⁠あ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 玉札 | 🚩 ぎ⁠ょ⁠く⁠さ⁠つ⁠￣ (大⁠辞⁠林) |
+| 玉手 | 🚩 ぎ⁠ょ⁠＼⁠く⁠し⁠ゅ (大⁠辞⁠林) |
+| 玉什 | ぎ⁠ょ⁠く⁠じ⁠ゅ⁠う⁠￣ (新⁠明⁠解) |
+| 玉堂 | 🚩 ぎ⁠ょ⁠く⁠ど⁠う⁠￣ (大⁠辞⁠林)<br>🚩 ぎ⁠ょ⁠く⁠＼⁠ど⁠う (大⁠辞⁠林 2nd) |
+| 玉歩 | ぎ⁠ょ⁠＼⁠く⁠ほ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 玉貌 | 🚩 ぎ⁠ょ⁠く⁠ぼ⁠う⁠￣ (大⁠辞⁠林) |
+| 玉葉 | 🚩 ぎ⁠ょ⁠く⁠よ⁠う⁠￣ (大⁠辞⁠林) |
+| 御剣 | 🚩 ぎ⁠ょ⁠け⁠ん⁠￣ (大⁠辞⁠林) |
+| 玉簡 | 🚩 ぎ⁠ょ⁠っ⁠か⁠ん⁠￣ (大⁠辞⁠林) |
+| 吉利支丹バテレン | キ⁠リ⁠＼⁠シ⁠タ⁠ン⁠バ⁠テ⁠レ⁠ン (新⁠選⁠国⁠語) |
+| 禁廷様 | 🚩 き⁠ん⁠て⁠い⁠さ⁠ま⁠＼ (大⁠辞⁠林)<br>🚩 き⁠ん⁠て⁠い⁠さ⁠＼⁠ま (大⁠辞⁠林 2nd) |
+| 愚詠 | ぐ⁠え⁠い⁠￣ (新⁠明⁠解) |
+| 愚札 | ぐ⁠さ⁠つ⁠￣ (新⁠選⁠国⁠語) |
+| 愚察 | 🚩 ぐ⁠さ⁠つ⁠￣ (大⁠辞⁠林) |
+| 愚状 | 🚩 ぐ⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠林) |
+| 愚心 | ぐ⁠し⁠ん⁠￣ (大⁠辞⁠泉) |
+| 愚推 | 🚩 ぐ⁠す⁠い⁠￣ (大⁠辞⁠林) |
+| 愚存 | 🚩 ぐ⁠ぞ⁠ん⁠￣ (大⁠辞⁠林) |
+| 下され物 | く⁠だ⁠さ⁠れ⁠も⁠の⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) |
+| 下される | く⁠だ⁠さ⁠れ⁠＼⁠る (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解)<br>く⁠だ⁠さ⁠れ⁠る⁠￣ (大⁠辞⁠泉 2nd) |
+| 愚忠 | 🚩 ぐ⁠ち⁠ゅ⁠う⁠￣ (大⁠辞⁠林) |
+| 愚衷 | 🚩 ぐ⁠ち⁠ゅ⁠う⁠￣ (大⁠辞⁠林) |
+| 愚輩 | 🚩 ぐ⁠は⁠い⁠￣ (大⁠辞⁠林) |
+| 愚筆 | 🚩 ぐ⁠ひ⁠つ⁠￣ (大⁠辞⁠林) |
+| 愚婦 | ぐ⁠＼⁠ふ (大⁠辞⁠泉) |
+| 愚辺 | 🚩 ぐ⁠へ⁠ん⁠￣ (大⁠辞⁠林) |
+| 愚命 | 🚩 ぐ⁠め⁠い⁠￣ (大⁠辞⁠林) |
+| 愚慮 | 🚩 ぐ⁠＼⁠り⁠ょ (大⁠辞⁠林) |
+| 君侯 | く⁠＼⁠ん⁠こ⁠う (大⁠辞⁠泉) |
+| 君公 | く⁠＼⁠ん⁠こ⁠う (大⁠辞⁠泉, 三⁠省⁠堂)<br>く⁠ん⁠こ⁠う⁠￣ (新⁠明⁠解) |
+| 恵送 | け⁠い⁠そ⁠う⁠￣ (三⁠省⁠堂) |
+| 荊婦 | 🚩 け⁠＼⁠い⁠ふ (大⁠辞⁠林) |
+| 化主 | 🚩 け⁠＼⁠し⁠ゅ (大⁠辞⁠林) |
+| 賢息 | け⁠ん⁠そ⁠く⁠￣ (大⁠辞⁠泉) |
+| 賢台 | け⁠＼⁠ん⁠だ⁠い (新⁠明⁠解)<br>け⁠ん⁠だ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解 2nd) |
+| 玄覧 | 🚩 げ⁠ん⁠ら⁠ん⁠￣ (大⁠辞⁠林) |
+| 御一緒する | 🚩 ご⁠い⁠っ⁠し⁠ょ⁠す⁠る⁠￣ (大⁠辞⁠林) |
+| 高詠 | こ⁠う⁠え⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 高閲 | こ⁠う⁠え⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 高屋 | 🚩 こ⁠う⁠お⁠く⁠￣ (大⁠辞⁠林) |
+| 黄屋 | 🚩 こ⁠う⁠お⁠く⁠￣ (大⁠辞⁠林) |
+| 高議 | こ⁠＼⁠う⁠ぎ (大⁠辞⁠泉) |
+| 高作 | こ⁠う⁠さ⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 高書 | こ⁠＼⁠う⁠し⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 高台 | こ⁠う⁠だ⁠い⁠￣ (大⁠辞⁠泉) |
+| 皇大神 | 🚩 こ⁠う⁠た⁠＼⁠い⁠じ⁠ん (大⁠辞⁠林) |
+| 高庇 | こ⁠＼⁠う⁠ひ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 高免 | 🚩 こ⁠う⁠め⁠ん⁠￣ (大⁠辞⁠林) |
+| 高諭 | こ⁠う⁠ゆ⁠￣ (大⁠辞⁠泉) |
+| 高慮 | こ⁠＼⁠う⁠り⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 高話 | こ⁠う⁠わ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 梧下 | ご⁠＼⁠か (大⁠辞⁠泉) |
+| ごきげんよろしゅう | ご⁠き⁠げ⁠ん⁠よ⁠ろ⁠し⁠ゅ⁠＼⁠う (新⁠明⁠解)<br>ご⁠き⁠げ⁠ん⁠￣ よ⁠ろ⁠し⁠ゅ⁠う⁠￣ (新⁠明⁠解 2nd) |
+| 御酒家 | 🚩 ご⁠し⁠ゅ⁠か⁠￣ (大⁠辞⁠林) |
+| 小旦那 | 🚩 こ⁠だ⁠＼⁠ん⁠な (大⁠辞⁠林) |
+| 小御門 | 🚩 こみかど (REVIEW ACCENT) |
+| 金口 | 🚩 こ⁠＼⁠ん⁠く (大⁠辞⁠林) |
+| 金仙 | 🚩 こ⁠ん⁠せ⁠ん⁠￣ (大⁠辞⁠林) |
+| 最勝尊 | 🚩 さ⁠い⁠し⁠ょ⁠＼⁠う⁠そ⁠ん (大⁠辞⁠林) |
+| 座前 | ざ⁠ぜ⁠ん⁠￣ (大⁠辞⁠泉) |
+| さっしゃる | さ⁠っ⁠し⁠ゃ⁠＼⁠る (三⁠省⁠堂, 新⁠明⁠解) |
+| 里主 | 🚩 さ⁠と⁠ぬ⁠し⁠￣ (大⁠辞⁠林)<br>🚩 さ⁠と⁠＼⁠ぬ⁠し (大⁠辞⁠林 2nd) |
+| 山妻 | さ⁠ん⁠さ⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 三蔵法師 | さ⁠ん⁠ぞ⁠う⁠ほ⁠＼⁠う⁠し (新⁠明⁠解) |
+| 三殿 | さ⁠ん⁠で⁠ん⁠￣ (大⁠辞⁠泉) |
+| 師君 | 🚩 し⁠＼⁠く⁠ん (大⁠辞⁠林)<br>🚩 し⁠く⁠＼⁠ん (大⁠辞⁠林 2nd) |
+| 嗣君 | 🚩 し⁠＼⁠く⁠ん (大⁠辞⁠林)<br>🚩 し⁠く⁠＼⁠ん (大⁠辞⁠林 2nd) |
+| 師の君 | し⁠＼⁠の⁠き⁠み (三⁠省⁠堂)<br>し⁠＼⁠の き⁠み⁠￣ (新⁠明⁠解) |
+| 芝眉 | し⁠＼⁠び (大⁠辞⁠泉) |
+| 車駕 | し⁠ゃ⁠＼⁠が (大⁠辞⁠泉) |
+| 舅御 | し⁠ゅ⁠う⁠と⁠ご⁠￣ (新⁠明⁠解) |
+| 姑御 | 🚩 し⁠ゅ⁠う⁠と⁠め⁠＼⁠ご (大⁠辞⁠林)<br>🚩 し⁠ゅ⁠う⁠と⁠め⁠ご⁠￣ (大⁠辞⁠林 2nd) |
+| 入来 | じ⁠ゅ⁠ら⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 小見 | し⁠ょ⁠う⁠け⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 小臣 | し⁠ょ⁠う⁠し⁠ん⁠￣ (大⁠辞⁠泉) |
+| 小文 | し⁠ょ⁠う⁠ぶ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 諸嬢 | し⁠ょ⁠＼⁠じ⁠ょ⁠う (三⁠省⁠堂)<br>し⁠ょ⁠じ⁠ょ⁠う⁠￣ (大⁠辞⁠泉) |
+| 白御飯 | し⁠ろ⁠ご⁠＼⁠は⁠ん (三⁠省⁠堂) |
+| 寸功 | 🚩 す⁠ん⁠こ⁠う⁠￣ (大⁠辞⁠林) |
+| 寸心 | 🚩 す⁠ん⁠し⁠ん⁠￣ (大⁠辞⁠林) |
+| 寸節 | 🚩 す⁠ん⁠せ⁠つ⁠￣ (大⁠辞⁠林) |
+| 寸忠 | 🚩 す⁠ん⁠ち⁠ゅ⁠う⁠￣ (大⁠辞⁠林) |
+| 寸衷 | 🚩 す⁠ん⁠ち⁠ゅ⁠う⁠￣ (大⁠辞⁠林) |
+| 清興 | せ⁠い⁠き⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 聖朝 | せ⁠い⁠ち⁠ょ⁠う⁠￣ (大⁠辞⁠泉) |
+| 清覧 | せ⁠い⁠ら⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 尺楮 | 🚩 せ⁠＼⁠き⁠ち⁠ょ (大⁠辞⁠林) |
+| 拙詠 | せ⁠つ⁠え⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 拙歌 | せ⁠＼⁠っ⁠か (大⁠辞⁠泉) |
+| 拙家 | せ⁠＼⁠っ⁠か (大⁠辞⁠泉) |
+| 拙吟 | 🚩 せ⁠つ⁠ぎ⁠ん⁠￣ (大⁠辞⁠林) |
+| 拙妻 | 🚩 せ⁠っ⁠さ⁠い⁠￣ (大⁠辞⁠林) |
+| 拙子 | せ⁠＼⁠っ⁠し (大⁠辞⁠泉) |
+| 拙生 | せ⁠っ⁠せ⁠い⁠￣ (大⁠辞⁠泉) |
+| 拙夫 | 🚩 せ⁠＼⁠っ⁠ぷ (大⁠辞⁠林) |
+| セレニティー | 🚩 セ⁠レ⁠＼⁠ニ⁠テ⁠ィ⁠ー (大⁠辞⁠林) |
+| 浅知短才 | 🚩 せ⁠＼⁠ん⁠ち⁠た⁠ん⁠さ⁠い (大⁠辞⁠林) |
+| 草亭 | そ⁠う⁠て⁠い⁠￣ (大⁠辞⁠泉) |
+| 草廬 | そ⁠＼⁠う⁠ろ (NHK, 大⁠辞⁠泉) |
+| 続貂 | ぞ⁠く⁠ち⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 粗景 | そ⁠け⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 粗肴 | そ⁠こ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 粗膳 | 🚩 そ⁠ぜ⁠ん⁠￣ (大⁠辞⁠林) |
+| 粗葉 | そ⁠＼⁠は (新⁠明⁠解) |
+| 楚筆 | 🚩 そ⁠ひ⁠つ⁠￣ (大⁠辞⁠林) |
+| 尊翁 | 🚩 そ⁠ん⁠お⁠＼⁠う (大⁠辞⁠林) |
+| 尊骸 | そ⁠ん⁠が⁠い⁠￣ (大⁠辞⁠泉) |
+| 尊閣 | 🚩 そ⁠ん⁠か⁠く⁠￣ (大⁠辞⁠林) |
+| 尊儀 | そ⁠＼⁠ん⁠ぎ (大⁠辞⁠泉) |
+| 尊見 | 🚩 そ⁠ん⁠け⁠ん⁠￣ (大⁠辞⁠林) |
+| 尊札 | 🚩 そ⁠ん⁠さ⁠つ⁠￣ (大⁠辞⁠林) |
+| 存じ寄り | ぞ⁠ん⁠じ⁠よ⁠り⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 存じ寄る | ぞ⁠ん⁠じ⁠よ⁠＼⁠る (新⁠明⁠解)<br>ぞ⁠ん⁠じ⁠よ⁠る⁠￣ (新⁠明⁠解 2nd) |
+| 尊前 | そ⁠ん⁠ぜ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 尊姐 | 🚩 そ⁠＼⁠ん⁠そ (大⁠辞⁠林) |
+| 尊大人 | 🚩 そ⁠ん⁠た⁠＼⁠い⁠じ⁠ん (大⁠辞⁠林) |
+| 尊邸 | 🚩 そ⁠ん⁠て⁠い⁠￣ (大⁠辞⁠林) |
+| 尊牌 | 🚩 そ⁠ん⁠ぱ⁠い⁠￣ (大⁠辞⁠林) |
+| 尊筆 | 🚩 そ⁠ん⁠ぴ⁠つ⁠￣ (大⁠辞⁠林) |
+| 尊面 | 🚩 そ⁠ん⁠め⁠ん⁠￣ (大⁠辞⁠林) |
+| 尊霊 | 🚩 そ⁠ん⁠り⁠ょ⁠う⁠￣ (大⁠辞⁠林) |
+| 尊老 | そ⁠ん⁠ろ⁠う⁠￣ (新⁠明⁠解) |
+| 尊話 | 🚩 そ⁠ん⁠わ⁠￣ (大⁠辞⁠林)<br>🚩 そ⁠＼⁠ん⁠わ (大⁠辞⁠林 2nd) |
+| 大和尚 | だ⁠い⁠お⁠＼⁠し⁠ょ⁠う (NHK, 大⁠辞⁠泉) |
+| 台駕 | た⁠＼⁠い⁠が (大⁠辞⁠泉) |
+| 台翰 | た⁠い⁠か⁠ん⁠￣ (大⁠辞⁠泉) |
+| 大行天皇 | た⁠い⁠こ⁠う⁠て⁠ん⁠の⁠＼⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) |
+| 台書 | た⁠＼⁠い⁠し⁠ょ (大⁠辞⁠泉) |
+| 大夫人 | 🚩 た⁠い⁠ふ⁠＼⁠じ⁠ん (大⁠辞⁠林) |
+| 台墨 | た⁠い⁠ぼ⁠く⁠￣ (大⁠辞⁠泉) |
+| 大菩薩 | だ⁠い⁠ぼ⁠＼⁠さ⁠つ (NHK) |
+| 大和尚 | 🚩 だ⁠い⁠わ⁠＼⁠じ⁠ょ⁠う (大⁠辞⁠林) |
+| 朶雲 | だ⁠＼⁠う⁠ん (新⁠明⁠解)<br>だ⁠う⁠ん⁠￣ (新⁠明⁠解 2nd) |
+| 朶翰 | だ⁠か⁠ん⁠￣ (大⁠辞⁠泉) |
+| 短才 | た⁠ん⁠さ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 短札 | た⁠ん⁠さ⁠つ⁠￣ (大⁠辞⁠泉) |
+| 樗櫟 | 🚩 ち⁠ょ⁠れ⁠き⁠￣ (大⁠辞⁠林) |
+| 天神様 | て⁠ん⁠じ⁠ん⁠さ⁠＼⁠ま (NHK 2nd, 三⁠省⁠堂, 新⁠明⁠解)<br>て⁠ん⁠じ⁠ん⁠さ⁠ま⁠＼ (NHK) |
+| 天朝様 | て⁠ん⁠ち⁠ょ⁠う⁠さ⁠ま⁠￣ (新⁠明⁠解)<br>て⁠＼⁠ん⁠ち⁠ょ⁠う⁠さ⁠ま (新⁠明⁠解 2nd) |
+| 電覧 | 🚩 で⁠ん⁠ら⁠ん⁠￣ (大⁠辞⁠林) |
+| デーム | 🚩 デ⁠＼⁠ー⁠ム (大⁠辞⁠林) |
+| 兎園冊 | 🚩 と⁠え⁠＼⁠ん⁠さ⁠つ (大⁠辞⁠林) |
+| 内君 | 🚩 な⁠＼⁠い⁠く⁠ん (大⁠辞⁠林) |
+| 入道禅下 | 🚩 に⁠ゅ⁠う⁠ど⁠う⁠ぜ⁠＼⁠ん⁠か (大⁠辞⁠林) |
+| 願い上げる | ね⁠が⁠い⁠あ⁠げ⁠＼⁠る (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>ね⁠が⁠い⁠あ⁠げ⁠る⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) |
+| 拝芝 | は⁠＼⁠い⁠し (大⁠辞⁠泉) |
+| 拝誦 | は⁠い⁠し⁠ょ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 拝進 | は⁠い⁠し⁠ん⁠￣ (大⁠辞⁠泉) |
+| 拝診 | は⁠い⁠し⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) |
+| 拝贈 | は⁠い⁠ぞ⁠う⁠￣ (大⁠辞⁠泉) |
+| 拝戴 | は⁠い⁠た⁠い⁠￣ (大⁠辞⁠泉) |
+| 拝納 | は⁠い⁠の⁠う⁠￣ (大⁠辞⁠泉) |
+| 拝披 | 🚩 は⁠＼⁠い⁠ひ (大⁠辞⁠林) |
+| 拝覧 | は⁠い⁠ら⁠ん⁠￣ (大⁠辞⁠泉) |
+| 薄才 | は⁠く⁠さ⁠い⁠￣ (大⁠辞⁠泉) |
+| 薄徳 | 🚩 は⁠く⁠と⁠く⁠￣ (大⁠辞⁠林) |
+| 卑官 | ひ⁠＼⁠か⁠ん (大⁠辞⁠泉)<br>ひ⁠か⁠ん⁠￣ (大⁠辞⁠泉 2nd) |
+| 微官 | び⁠か⁠ん⁠￣ (大⁠辞⁠泉) |
+| 微躯 | び⁠＼⁠く (大⁠辞⁠泉) |
+| 微功 | び⁠こ⁠う⁠￣ (大⁠辞⁠泉) |
+| 微才 | び⁠さ⁠い⁠￣ (大⁠辞⁠泉) |
+| 微臣 | び⁠＼⁠し⁠ん (大⁠辞⁠泉)<br>び⁠し⁠ん⁠￣ (新⁠明⁠解) |
+| 菲徳 | ひ⁠と⁠く⁠￣ (大⁠辞⁠泉) |
+| 賁臨 | ひ⁠り⁠ん⁠￣ (新⁠選⁠国⁠語) |
+| 広前 | ひ⁠ろ⁠ま⁠え⁠￣ (三⁠省⁠堂, 新⁠明⁠解)<br>ひ⁠ろ⁠＼⁠ま⁠え (大⁠辞⁠泉)<br>ひ⁠ろ⁠ま⁠＼⁠え (新⁠明⁠解 2nd) |
+| 貧僧 | ひ⁠ん⁠そ⁠う⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 蕪稿 | ぶ⁠こ⁠う⁠￣ (新⁠明⁠解) |
+| 仏天 | ぶ⁠っ⁠て⁠ん⁠￣ (大⁠辞⁠泉) |
+| 不腆 | ふ⁠て⁠ん⁠￣ (大⁠辞⁠泉) |
+| 不佞 | 🚩 ふ⁠ね⁠い⁠￣ (大⁠辞⁠林)<br>🚩 ふ⁠＼⁠ね⁠い (大⁠辞⁠林 2nd) |
+| 賁臨 | ふ⁠ん⁠り⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 弊屋 | 🚩 へ⁠い⁠お⁠く⁠￣ (大⁠辞⁠林) |
+| 弊会 | へ⁠＼⁠い⁠か⁠い (三⁠省⁠堂) |
+| 弊館 | へ⁠＼⁠い⁠か⁠ん (三⁠省⁠堂) |
+| 弊国 | 🚩 へ⁠＼⁠い⁠こ⁠く (大⁠辞⁠林) |
+| 弊舎 | へ⁠＼⁠い⁠し⁠ゃ (大⁠辞⁠泉) |
+| 弊宅 | 🚩 へ⁠い⁠た⁠く⁠￣ (大⁠辞⁠林)<br>🚩 へ⁠＼⁠い⁠た⁠く (大⁠辞⁠林 2nd) |
+| 弊廬 | へ⁠＼⁠い⁠ろ (大⁠辞⁠泉) |
+| 僻案 | 🚩 へ⁠き⁠あ⁠ん⁠￣ (大⁠辞⁠林) |
+| 芳意 | ほ⁠＼⁠う⁠い (大⁠辞⁠泉) |
+| 蓬屋 | 🚩 ほ⁠う⁠お⁠く⁠￣ (大⁠辞⁠林) |
+| 芳翰 | ほ⁠う⁠か⁠ん⁠￣ (大⁠辞⁠泉) |
+| 芳顔 | ほ⁠う⁠が⁠ん⁠￣ (大⁠辞⁠泉) |
+| 芳吟 | ほ⁠う⁠ぎ⁠ん⁠￣ (大⁠辞⁠泉) |
+| 芳札 | 🚩 ほ⁠う⁠さ⁠つ⁠￣ (大⁠辞⁠林) |
+| 芳躅 | 🚩 ほ⁠う⁠た⁠く⁠￣ (大⁠辞⁠林) |
+| 芳牘 | ほ⁠う⁠と⁠く⁠￣ (大⁠辞⁠泉) |
+| 芳念 | ほ⁠う⁠ね⁠ん⁠￣ (大⁠辞⁠泉) |
+| 蓬蓽 | 🚩 ほ⁠う⁠ひ⁠つ⁠￣ (大⁠辞⁠林) |
+| 芳命 | ほ⁠う⁠め⁠い⁠￣ (大⁠辞⁠泉) |
+| 蓬門 | ほ⁠う⁠も⁠ん⁠￣ (大⁠辞⁠泉) |
+| 芳容 | ほ⁠う⁠よ⁠う⁠￣ (大⁠辞⁠泉) |
+| 罷る | ま⁠か⁠＼⁠る (NHK) |
+| 末学 | ま⁠つ⁠が⁠く⁠￣ (NHK, 大⁠辞⁠泉 2nd, 新⁠明⁠解)<br>ま⁠つ⁠＼⁠が⁠く (大⁠辞⁠泉) |
+| 漫吟 | ま⁠ん⁠ぎ⁠ん⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 盟兄 | 🚩 め⁠い⁠け⁠い⁠￣ (大⁠辞⁠林) |
+| 申さば | も⁠＼⁠う⁠さ⁠ば (三⁠省⁠堂) |
+| 申し聞かす | も⁠う⁠し⁠き⁠か⁠＼⁠す (NHK)<br>も⁠う⁠し⁠き⁠か⁠す⁠￣ (NHK 2nd) |
+| 申し次ぐ | 🚩 も⁠う⁠し⁠つ⁠ぐ⁠￣ (大⁠辞⁠林) |
+| 申し開く | も⁠う⁠し⁠ひ⁠ら⁠＼⁠く (新⁠明⁠解)<br>も⁠う⁠し⁠ひ⁠ら⁠く⁠￣ (新⁠明⁠解 2nd) |
+| 漏れ承る | も⁠れ⁠う⁠け⁠た⁠ま⁠わ⁠＼⁠る (新⁠明⁠解)<br>も⁠＼⁠れ う⁠け⁠た⁠ま⁠わ⁠＼⁠る (新⁠明⁠解 2nd) |
+| 野僧 | や⁠そ⁠う⁠￣ (大⁠辞⁠泉) |
+| 児様 | 🚩 や⁠＼⁠や⁠さ⁠ん (大⁠辞⁠林) |
+| 来示 | ら⁠い⁠じ⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 竜象 | 🚩 りゅうぞう (REVIEW ACCENT) |
+| 劉覧 | 🚩 り⁠ゅ⁠う⁠ら⁠ん⁠￣ (大⁠辞⁠林) |
+| 両所 | り⁠ょ⁠＼⁠う⁠し⁠ょ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 両足尊 | 🚩 り⁠ょ⁠う⁠そ⁠く⁠＼⁠そ⁠ん (大⁠辞⁠林) |
+| 令厳 | れ⁠い⁠げ⁠ん⁠￣ (大⁠辞⁠泉) |
+| 令慈 | れ⁠＼⁠い⁠じ (大⁠辞⁠泉) |
+| 令郎 | れ⁠い⁠ろ⁠う⁠￣ (大⁠辞⁠泉) |
+| 劣生 | れ⁠っ⁠せ⁠い⁠￣ (大⁠辞⁠泉) |
+| 老兄 | ろ⁠う⁠け⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) |
+| 陋室 | 🚩 ろ⁠う⁠し⁠つ⁠￣ (大⁠辞⁠林) |
+| 老台 | ろ⁠う⁠だ⁠い⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) |
+| 老大人 | 🚩 ろ⁠う⁠た⁠＼⁠い⁠じ⁠ん (大⁠辞⁠林) |
+| 陋宅 | ろ⁠う⁠た⁠く⁠￣ (大⁠辞⁠泉) |
+| 矮屋 | 🚩 わ⁠い⁠お⁠く⁠￣ (大⁠辞⁠林) |
+| 若奥さん | わ⁠か⁠お⁠＼⁠く⁠さ⁠ん (NHK, 三⁠省⁠堂) |
+| 和子様 | 🚩 わ⁠＼⁠こ⁠さ⁠ま (大⁠辞⁠林) |
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+<sub>Sources: NHK 2016, 大⁠辞⁠泉, 三⁠省⁠堂国語辞典, 新⁠明⁠解国語辞典, 新⁠選⁠国⁠語辞典, kezi; with 🚩: 大⁠辞⁠林 and Wadoku. Meanings: JMdict.</sub>

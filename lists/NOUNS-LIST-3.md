@@ -75,7 +75,7 @@
 | 最高峰 <sub>さいこうほう</sub> | さいこ＼うほう (all four) | highest peak; highest mountain / greatest authority |
 | 最後の手段 <sub>さいごのしゅだん</sub> | さ＼いごの し⁠ゅ⁠＼⁠だ⁠ん (三⁠省⁠堂) | last resort |
 | 最後の最後 | 🚩 さいごのさいご (REVIEW ACCENT)<br><sub>最後 さ⁠＼⁠い⁠ご (all four)</sub> | the last moment; the very end |
-| サイコパス | サ＼イコパス (三⁠省⁠堂) / サ⁠イ⁠コ⁠パ⁠＼⁠ス (新⁠明⁠解) | psychopath |
+| サイコパス | サイコパ＼ス (新⁠明⁠解) / サ⁠＼⁠イ⁠コ⁠パ⁠ス (三⁠省⁠堂) | psychopath |
 | サイコロ | サイコ＼ロ (all four) / サ⁠イ⁠コ⁠ロ⁠＼ (NHK 2nd) | dice; die |
 | 再婚 | さいこん￣ (all four) | second marriage; remarriage |
 | 幸先 | さいさき￣ (all four) / さ⁠い⁠さ⁠き⁠＼ (NHK 2nd) | sign (of things to come) / good omen; good sign |
@@ -116,7 +116,7 @@
 | 最大 | さいだい￣ (all four) | biggest; greatest; largest |
 | 最大級 <sub>さいだいきゅう</sub> | さ⁠い⁠だ⁠＼⁠い⁠き⁠ゅ⁠う (NHK) | largest class; top category |
 | 最大限 <sub>さいだいげん</sub> | さいだ＼いげん (all four) | maximum / to the maximum degree; to the full |
-| 最高値 <sub>さいたかね</sub> | さいた＼かね (NHK) / さ⁠い⁠た⁠か⁠＼⁠ね (NHK 2nd, 三⁠省⁠堂) | all-time high (price, in trading) |
+| 最高値 <sub>さいたかね</sub> | さいたか＼ね (NHK 2nd, 三⁠省⁠堂) / さ⁠い⁠た⁠＼⁠か⁠ね (NHK) | all-time high (price, in trading) |
 | 埼玉 <sub>さいたま</sub> | さ＼いたま (NHK, 大⁠辞⁠泉) | Saitama (city, prefecture) |
 | 埼玉県 <sub>さいたまけん</sub> | さいたま＼けん (大⁠辞⁠泉) | Saitama Prefecture (Kanto area) |
 | 最短 | さいたん￣ (all four) | shortest |
@@ -647,9 +647,9 @@
 | 施行 | しこう⁠￣ (all four) | putting in force (a law) / carrying out (a plan, policy, etc.) |
 | 試行 | しこう⁠￣ (all four) | making an attempt; trial run |
 | 事項 | じ＼こう (NHK, 三⁠省⁠堂, 新⁠明⁠解) / じ⁠こ⁠う⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | matter; item; facts |
-| 自業自得 | じごう￣ じ⁠と⁠く⁠￣ (NHK, 新⁠明⁠解) / じ⁠ご⁠う⁠じ⁠と⁠く⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / じ⁠＼⁠ご⁠う じ⁠と⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / じ⁠ご⁠＼⁠う じ⁠と⁠く⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) | paying for one's mistakes |
 | 思考回路 | 🚩 しこうかいろ (REVIEW ACCENT)<br><sub>思考 し⁠こ⁠う⁠￣ (all four) + 回路 か⁠＼⁠い⁠ろ (all four)</sub> | patterns of thinking; train of thought |
 | 試行錯誤 <sub>しこうさくご</sub> | しこうさ＼くご (all four) | trial and error |
+| 自業自得 | じごうじとく￣ (大⁠辞⁠泉, 三⁠省⁠堂) / じ⁠ご⁠う⁠￣ じ⁠と⁠く⁠￣ (NHK, 新⁠明⁠解) / じ⁠＼⁠ご⁠う じ⁠と⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / じ⁠ご⁠＼⁠う じ⁠と⁠く⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) | paying for one's mistakes |
 | 四国 <sub>しこく</sub> | し＼こく (UniDic, NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / し⁠こ⁠＼⁠く (NHK, 三⁠省⁠堂, 新⁠明⁠解) | Shikoku (smallest of the four main islands of Japan) |
 | 時刻 <sub>じこく</sub> | じ＼こく (all four) | time; (the) hour / favourable time; opportunity; chance |
 | 自国 | じこく⁠￣ (all four) / じ⁠＼⁠こく (NHK 2nd, 大辞泉 2nd, 新明解 2nd) | one's own country |
@@ -836,7 +836,7 @@
 | 実態 | じったい￣ (all four) | true state; actual condition; reality |
 | 実体 | じったい￣ (all four) | substance; essence; entity |
 | 十中八九 <sub>じっちゅうはっく</sub> | じ⁠っ⁠ち⁠ゅ⁠う⁠は⁠＼⁠っ⁠く (all four) | in 8 or 9 cases out of ten |
-| 嫉妬 | しっと￣ (all four) / し⁠っ⁠と⁠＼ (NHK 2nd) / し⁠＼⁠っ⁠と (NHK 3rd, 新⁠明⁠解 2nd) | jealousy; envy |
+| 嫉妬 | しっと￣ (all four) / し⁠＼⁠っ⁠と (NHK 3rd, 新⁠明⁠解 2nd) / し⁠っ⁠と⁠＼ (NHK 2nd) | jealousy; envy |
 | 湿度 <sub>しつど</sub> | しつ＼ど (NHK, 三⁠省⁠堂, 新⁠明⁠解) / し⁠＼⁠つ⁠ど (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | humidity |
 | 室内 <sub>しつない</sub> | しつ＼ない (all four) | indoor; inside the room |
 | 失念 | しつねん￣ (all four) | forgetting; lapse of memory |
@@ -927,7 +927,7 @@
 | しびれ・痺れ | しびれ＼ (all four) | numbness; going to sleep (of a limb) |
 | 支部 <sub>しぶ</sub> | し＼ぶ (all four) | branch; branch office; subdivision |
 | 自負 <sub>じふ</sub> | じ＼ふ (all four) | pride; self-confidence |
-| しぶき・飛沫 | しぶき＼ (all four) / し⁠ぶ⁠き⁠￣ (NHK 2nd) / し⁠＼⁠ぶ⁠き (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | spray; splash |
+| しぶき・飛沫 | しぶき＼ (all four) / し⁠＼⁠ぶ⁠き (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / し⁠ぶ⁠き⁠￣ (NHK 2nd) | spray; splash |
 | 私服 | しふく￣ (all four) | ordinary clothes (i.e. non-uniform) / plainclothes police officer |
 | 至福 | しふく￣ (all four) | beatitude; supreme bliss |
 | 私物 | しぶつ￣ (all four) | private property; personal belongings |
@@ -945,7 +945,7 @@
 | 地べた <sub>じべた</sub> | じ＼べた (all four) | ground; (bare) earth |
 | 四方 <sub>しほう</sub> | しほ＼う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / し⁠＼⁠ほ⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | the four cardinal directions / surroundings |
 | 四方八方 <sub>しほうはっぽう</sub> | しほ＼う は⁠っ⁠ぽ⁠＼⁠う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / し⁠ほ⁠＼⁠う⁠は⁠っ⁠ぽ⁠う (大⁠辞⁠泉) / し⁠＼⁠ほ⁠う は⁠っ⁠ぽ⁠＼⁠う (NHK 2nd) | all directions; every direction |
-| 司法 | し⁠＼⁠ほう (NHK, 三省堂, 新明解 2nd) / しほう⁠￣ (NHK 2nd, 大辞泉, 新明解) | administration of justice; judicature |
+| 司法 | しほう⁠￣ (NHK 2nd, 大辞泉, 新明解) / し⁠＼⁠ほう (NHK, 三省堂, 新明解 2nd) | administration of justice; judicature |
 | 脂肪 | しぼう￣ (all four) | fat; grease; blubber |
 | 志望 | しぼう￣ (all four) | wish; desire; ambition |
 | 死亡 | しぼう￣ (all four) | death; dying; mortality |
@@ -958,7 +958,7 @@
 | シマウマ <sub>also written 縞馬</sub> | シマウマ⁠￣ (all four) | zebra |
 | 自前 | じまえ￣ (all four) | paying one's own expenses / going into business for oneself |
 | 字幕 | じまく￣ (all four) | subtitles; captioning |
-| 島田 | しまだ＼ (NHK, 三⁠省⁠堂)<br>しまだ￣ (UniDic, NHK, 大⁠辞⁠泉, 新⁠明⁠解) | しまだ＼: pompadour-like hair style, popular for unmarried women in the Edo period<br>しまだ￣: family name / place name |
+| 島田 | しまだ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ま⁠だ⁠＼ (NHK, 三⁠省⁠堂) | しまだ￣ / し⁠ま⁠だ⁠＼: pompadour-like hair style, popular for unmarried women in the Edo period<br>しまだ￣: family name / place name |
 | 始末 <sub>しまつ</sub> | し＼まつ (all four) | management; dealing with; settlement / course of events; circumstances |
 | 島根 <sub>しまね</sub> | し＼まね (NHK, 大⁠辞⁠泉) | Shimane (prefecture) |
 | 島根県 <sub>しまねけん</sub> | しまね＼けん (大⁠辞⁠泉) | Shimane Prefecture (Chūgoku area) |
@@ -1251,7 +1251,7 @@
 | 重要性 | じ⁠ゅ⁠う⁠よ⁠う⁠せ⁠い⁠￣ (NHK, 新⁠明⁠解) | importance; gravity |
 | 襲来 | しゅうらい￣ (all four) | invasion; raid; attack |
 | 従来 <sub>じゅうらい</sub> | じゅ＼うらい (all four) | up to now; so far / traditional; conventional; usual |
-| 集落 | しゅ＼うらく (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ゅ⁠う⁠ら⁠く⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | settlement; village; community / (bacterial) colony |
+| 集落 | しゅうらく￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ゅ⁠＼⁠う⁠ら⁠く (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | settlement; village; community / (bacterial) colony |
 | 修理 <sub>しゅうり</sub> | しゅ＼うり (all four) | repair; mending; fixing |
 | 終了 | しゅうりょう￣ (all four) | end; close; conclusion |
 | 修了 | しゅうりょう⁠￣ (all four) | completion (of a course) |
@@ -1386,7 +1386,7 @@
 | 受話器 <sub>じゅわき</sub> | じゅわ＼き (all four) | (telephone) receiver |
 | シュワシュワ | シュ＼ワシュワ (三⁠省⁠堂) | bubbliness (of a carbonated drink) |
 | 手腕 | しゅ＼わん (all four) / し⁠ゅ⁠わ⁠ん⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | ability; capability; skill |
-| 旬 | しゅん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / し⁠ゅ⁠＼⁠ん (大⁠辞⁠泉, 新⁠明⁠解) | season (for fruit, seafood, etc.) / in vogue; popular; hot |
+| 旬 | しゅ＼ん (大⁠辞⁠泉, 新⁠明⁠解) / し⁠ゅ⁠ん⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) | season (for fruit, seafood, etc.) / in vogue; popular; hot |
 | 順 | じゅん￣ (all four) | order; turn; sorting / obedient; docile; submissive |
 | 順位 <sub>じゅんい</sub> | じゅ＼んい (all four) | order; rank; position (e.g. in a race) |
 | 春夏秋冬 <sub>しゅんかしゅうとう</sub> | しゅ＼んか し⁠ゅ⁠う⁠と⁠う⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ゅ⁠＼⁠ん⁠か⁠し⁠ゅ⁠う⁠と⁠う (三⁠省⁠堂) | spring, summer, autumn (fall) and winter |
@@ -1486,7 +1486,7 @@
 | 情景 | じょうけい￣ (all four) | spectacle; sight; scene |
 | 衝撃 | しょうげき￣ (all four) | impact; shock; impulse / (psychological) shock |
 | 衝撃波 <sub>しょうげきは</sub> | しょうげ＼きは (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ょ⁠う⁠げ⁠き⁠＼⁠は (NHK 2nd, 新⁠明⁠解) | shock wave |
-| 証券 | しょ⁠＼⁠うけん (NHK, 三省堂) / しょうけん⁠￣ (NHK 2nd, 大辞泉, 新明解) | bond; bill; certificate |
+| 証券 | しょうけん⁠￣ (NHK 2nd, 大辞泉, 新明解) / しょ⁠＼⁠うけん (NHK, 三省堂) | bond; bill; certificate |
 | 証言 | しょうげ＼ん (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ょ⁠う⁠げ⁠ん⁠￣ (NHK 2nd, 新⁠明⁠解) | testimony; (verbal) evidence |
 | 条件 <sub>じょうけん</sub> | じょうけ＼ん (all four) | condition; term; requirement |
 | 上限 | じょうげん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / じ⁠ょ⁠う⁠げ⁠＼⁠ん (大⁠辞⁠泉) | upper limit / supremum |
@@ -1520,10 +1520,10 @@
 | 症状 <sub>しょうじょう</sub> | しょうじょ＼う (all four) | symptoms; condition (of a patient) |
 | 上昇 | じょうしょう￣ (all four) | rising; ascending; climbing |
 | 上々 | じょうじょう￣ (all four) / じ⁠ょ⁠う⁠じ⁠ょ⁠＼⁠う (NHK 2nd, 新⁠明⁠解 2nd) | the very best; excellent; superb |
-| 正真正銘 | しょうしん￣ し⁠ょ⁠う⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) / し⁠ょ⁠う⁠し⁠ん⁠し⁠ょ⁠う⁠め⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | genuine; authentic; true |
 | 昇進 | しょうしん￣ (all four) | promotion; advancement; rising in rank |
 | 精進 <sub>しょうじん</sub> | しょ＼うじん (all four) | concentration; diligence; devotion / asceticism |
 | 常人 | じょうじん￣ (all four) | ordinary person; run-of-the-mill people |
+| 正真正銘 | し⁠ょ⁠う⁠し⁠ん⁠し⁠ょ⁠う⁠め⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / し⁠ょ⁠う⁠し⁠ん⁠￣ し⁠ょ⁠う⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) | genuine; authentic; true |
 | 上手 | じょうず＼ (all four) | skillful; skilled; proficient / flattery |
 | 憔悴 | しょうすい￣ (all four) | haggardness; emaciation; wasting away |
 | 少数 <sub>しょうすう</sub> | しょうす＼う (all four) | small number; few; minority |
@@ -1659,7 +1659,7 @@
 | 食材 | しょくざい￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | foodstuff; ingredient |
 | 贖罪 | しょくざい￣ (all four) | atonement / the Atonement (of Jesus Christ) |
 | 食事 | しょくじ￣ (all four) | meal (e.g. lunch, dinner) / diet |
-| 触手 | しょ＼くしゅ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / し⁠ょ⁠く⁠し⁠ゅ⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | feeler; tentacle; antenna / touching (with one's hand); feeling |
+| 触手 | しょくしゅ￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / し⁠ょ⁠＼⁠く⁠し⁠ゅ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | feeler; tentacle; antenna / touching (with one's hand); feeling |
 | 職種 | しょくしゅ⁠￣ (all four) / しょ⁠＼⁠くしゅ (新明解 2nd) | type of occupation |
 | 食生活 <sub>しょくせいかつ</sub> | し⁠ょ⁠く⁠せ⁠＼⁠い⁠か⁠つ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | eating habits; diet; dietary pattern |
 | 食卓 | しょくたく￣ (all four) | dining table |
@@ -1773,7 +1773,7 @@
 | シリアス | シ＼リアス (all four) | serious |
 | 尻軽女 <sub>しりがるおんな</sub> | し⁠り⁠が⁠る⁠お⁠＼⁠ん⁠な (新⁠明⁠解) | promiscuous woman; wanton girl |
 | 自力 | じりき￣ (all four) | one's own strength; one's own efforts / self-salvation |
-| 尻込み | しりご＼み (all four) / し⁠り⁠ご⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) / し⁠り⁠ご⁠み⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) | hesitation; wavering; faltering |
+| 尻込み | しりご＼み (all four) / し⁠り⁠ご⁠み⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / し⁠り⁠ご⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | hesitation; wavering; faltering |
 | シリコン | シ＼リコン (all four) | silicon (Si) / silicone (synthetic polymer) |
 | 私立 <sub>しりつ</sub> | し＼りつ (all four)<br>people also say わ⁠た⁠く⁠し⁠＼⁠り⁠つ (all four) | private (establishment) |
 | 自立 | じりつ￣ (all four) | independence; self-reliance |
@@ -1896,7 +1896,7 @@
 | 人種 | じんしゅ￣ (all four) | race (of people) / type of person |
 | 信州 <sub>しんしゅう</sub> | し＼んしゅう (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | Shinshū (alt. name of former Shinano province) / place name |
 | 進出 | しんしゅつ￣ (all four) | advance (into a new market, industry, etc.) / advance (to the next round of a competition) |
-| 神出鬼没 | しんしゅつ￣ き⁠ぼ⁠つ⁠￣ (NHK, 新⁠明⁠解) / し⁠ん⁠し⁠ゅ⁠つ⁠き⁠ぼ⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / し⁠＼⁠ん⁠し⁠ゅ⁠つ き⁠ぼ⁠つ⁠￣ (NHK 2nd) | appearing in unexpected places and at unexpected moments |
+| 神出鬼没 | し⁠ん⁠し⁠ゅ⁠つ⁠き⁠ぼ⁠つ⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / し⁠ん⁠し⁠ゅ⁠つ⁠￣ き⁠ぼ⁠つ⁠￣ (NHK, 新⁠明⁠解) / し⁠＼⁠ん⁠し⁠ゅ⁠つ き⁠ぼ⁠つ⁠￣ (NHK 2nd) | appearing in unexpected places and at unexpected moments |
 | 心情 | しんじょう￣ (all four) | sentiment; emotions; one's feelings |
 | 信条 | しんじょう￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / し⁠＼⁠ん⁠じ⁠ょ⁠う (NHK 2nd, 大⁠辞⁠泉) | creed; belief; conviction |
 | 尋常 | じんじょう￣ (all four) | common; ordinary; usual / fair (e.g. fight); gracious; honorable |
@@ -2045,7 +2045,7 @@
 | 水素 <sub>すいそ</sub> | す＼いそ (all four) | hydrogen (H) |
 | 水槽 | すいそう￣ (all four) | fish tank; aquarium / water tank; cistern |
 | 推測 | すいそく￣ (all four) | guess; conjecture |
-| 水族館 <sub>すいぞくかん</sub> | すいぞ＼くかん (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / す⁠い⁠ぞ⁠く⁠＼⁠か⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解)<br>people also say す⁠い⁠ぞ⁠＼⁠っ⁠か⁠ん (NHK, 新⁠明⁠解) | aquarium (building); oceanarium |
+| 水族館 <sub>すいぞくかん</sub> | すいぞく＼かん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / す⁠い⁠ぞ⁠＼⁠く⁠か⁠ん (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd)<br>people also say す⁠い⁠ぞ⁠＼⁠っ⁠か⁠ん (NHK, 新⁠明⁠解) | aquarium (building); oceanarium |
 | 衰退 | すいたい⁠￣ (all four) | decline; degeneration; decay |
 | 水中 | すいちゅう￣ (all four) | underwater |
 | 垂直 | すいちょく￣ (all four) | vertical / perpendicular |
@@ -2587,8 +2587,8 @@
 | 節操 | せっそう￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / せ⁠っ⁠そ⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | integrity; fidelity; constancy |
 | 接続 | せつぞく￣ (all four) | connection; attachment; union / changing trains |
 | 接待 <sub>せったい</sub> | せ＼ったい (all four) | entertainment (of guests; esp. in the corporate world) |
-| 絶体絶命 | ぜったい￣ ぜ⁠つ⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) / ぜ⁠っ⁠た⁠い⁠ぜ⁠つ⁠め⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | desperate situation with no escape |
 | 絶大 | ぜつだい￣ (all four) | tremendous; immense; enormous |
+| 絶体絶命 | ぜ⁠っ⁠た⁠い⁠ぜ⁠つ⁠め⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / ぜ⁠っ⁠た⁠い⁠￣ ぜ⁠つ⁠め⁠い⁠￣ (NHK, 新⁠明⁠解) | desperate situation with no escape |
 | 切断 | せつだん￣ (all four) | cutting; severance; section |
 | 設置 | せっち￣ (all four) | installation (of a machine or equipment) / establishment; institution |
 | 接着 | せっちゃく⁠￣ (all four) | adhesion; glueing; gluing |
@@ -2612,7 +2612,7 @@
 | 絶妙 | ぜつみょう￣ (all four) | exquisite; superb; perfect |
 | 説明 | せつめい￣ (all four) | explanation; exposition; description |
 | 絶命 | ぜつめい￣ (all four) | end of life; death; breathing one's last |
-| 説明書 | せつめいしょ￣ (NHK, 新⁠明⁠解 2nd) / せ⁠つ⁠め⁠い⁠し⁠ょ⁠＼ (NHK 2nd, 新⁠明⁠解) | (printed) instructions; manual |
+| 説明書 | せつめいしょ＼ (NHK 2nd, 新⁠明⁠解) / せ⁠つ⁠め⁠い⁠し⁠ょ⁠￣ (NHK, 新⁠明⁠解 2nd) | (printed) instructions; manual |
 | 絶滅 | ぜつめつ￣ (all four) | extinction; extermination / eradication; stamping out; wiping out |
 | 節約 | せつやく￣ (all four) | saving (e.g. time, money, resources) |
 | 設立 | せつりつ￣ (all four) | establishment; founding / incorporation (of a business) |
@@ -2655,7 +2655,7 @@
 | 栓 <sub>せん</sub> | せ＼ん (all four) | stopper; cork; plug / tap; faucet; stopcock |
 | 全世界 <sub>ぜんせかい</sub> | ぜ＼ん せ⁠＼⁠か⁠い (NHK) / ぜ⁠ん⁠せ⁠＼⁠か⁠い (NHK 2nd) | the whole world |
 | 善 <sub>ぜん</sub> | ぜ＼ん (all four) | good; goodness; right |
-| 禅 | ぜん⁠￣ (NHK, 三省堂, 新明解 2nd) / ぜ⁠＼⁠ん (NHK 2nd, 大辞泉, 新明解) | dhyana (profound meditation) / Zen (Buddhism) |
+| 禅 | ぜ⁠＼⁠ん (NHK 2nd, 大辞泉, 新明解) / ぜん⁠￣ (NHK, 三省堂, 新明解 2nd) | dhyana (profound meditation) / Zen (Buddhism) |
 | 善悪 <sub>ぜんあく</sub> | ぜ＼んあく (all four) | right and wrong; good and evil |
 | 繊維 <sub>せんい</sub> | せ＼んい (all four) | fibre; fiber |
 | 戦意 <sub>せんい</sub> | せ＼んい (all four) | will to fight; fighting spirit; morale |
@@ -2732,8 +2732,8 @@
 | 先人 | せんじん￣ (all four) | predecessor; pioneer; ancestor |
 | 全身 | ぜんしん￣ (all four) | whole (body) / systemic |
 | 前進 | ぜんしん￣ (all four) | advance; moving forward; progress |
-| 全身全霊 | ぜんしん￣ ぜ⁠ん⁠れ⁠い⁠￣ (NHK, 新⁠明⁠解) / ぜ⁠ん⁠し⁠ん⁠ぜ⁠ん⁠れ⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | complete devotion; body and soul |
 | 先進国 <sub>せんしんこく</sub> | せんし⁠＼⁠んこく (all four) | developed country; advanced country |
+| 全身全霊 | ぜ⁠ん⁠し⁠ん⁠ぜ⁠ん⁠れ⁠い⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / ぜ⁠ん⁠し⁠ん⁠￣ ぜ⁠ん⁠れ⁠い⁠￣ (NHK, 新⁠明⁠解) | complete devotion; body and soul |
 | センス | セ＼ンス (all four) | taste (in fashion, music, etc.) |
 | 潜水艦 | せんすいかん⁠￣ (all four) | submarine |
 | 前世 <sub>ぜんせ</sub> | ぜ⁠＼⁠んせ (all four) | one's previous life; previous existence |
@@ -3024,7 +3024,7 @@
 | 外 <sub>そと</sub> | そ＼と (all four) | outside; exterior / the open (air) |
 | 外側 | そとがわ￣ (all four) | exterior; outside; outer |
 | 外箱 | そとばこ￣ (三⁠省⁠堂) | outer case; casing; slip-case |
-| 備え | そな＼え (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / そ⁠な⁠え⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | preparation; provision; arrangements / defenses; guard; defensive posture |
+| 備え | そなえ＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / そ⁠な⁠＼⁠え (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | preparation; provision; arrangements / defenses; guard; defensive posture |
 | 備え付け | そなえつけ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | equipment; provision |
 | そなた | そ＼なた (all four) / そ⁠な⁠＼⁠た (NHK 2nd, 新⁠明⁠解 2nd) | there; that way |
 | ソニック | 🚩 ソ＼ニック (大⁠辞⁠林) | sonic |

@@ -14,6 +14,7 @@
 
 - ⚠ no source prints an accent
 - 🚩 with (大⁠辞⁠林) = only 大⁠辞⁠林 prints this accent, so it still has to be checked
+- 🚩 with (Wadoku) = this accent is from [Wadoku](https://www.wadoku.de), so it still has to be checked
 - — nothing in the sources
 - 🔄 the word has a new meaning
 - a word in front of a meaning (“お茶 (おちゃ): tea break”) = the English is that of this word (the part comes from it, stands for it or is used in it).
@@ -82,7 +83,7 @@
 | <a name="h2105"></a>御衣勝ち | おおんぞがち | — | — | — | 大⁠辞⁠泉 |
 | <a name="h2106"></a>御時 | おおんとき | 時 | と⁠き⁠＼ (all four) | reign of an emperor of Japan | 大⁠辞⁠泉 |
 | <a name="h0943"></a>おかあ・お母 | 🚩 お⁠か⁠＼⁠あ (大⁠辞⁠林) | — | — | mother / wife | 大⁠辞⁠泉 |
-| <a name="h0944"></a>お会計 | おかいけい | 会計 | か⁠い⁠け⁠い⁠￣ (all four) | bill (at a restaurant); check | JMdict |
+| <a name="h0944"></a>お会計 | 🚩 お⁠か⁠＼⁠い⁠け⁠い (Wadoku) | 会計 | か⁠い⁠け⁠い⁠￣ (all four) | bill (at a restaurant); check | JMdict |
 | <a name="h0945"></a>お蚕ぐるめ | おかいこぐるめ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h0946"></a>お開帳 | おかいちょう | 開帳 | か⁠い⁠ち⁠ょ⁠う⁠￣ (all four) | public exhibition (of a Buddhist image); displaying (a Buddhist image) / revealing (something that is supposed to remain hidden) | 大⁠辞⁠泉 |
 | <a name="h0947"></a>お買い得感 | おかいどくかん | — | — | — | 大⁠辞⁠泉 |
@@ -91,7 +92,7 @@
 | <a name="h0950"></a>おかげ年 | おかげどし | — | — | — | 大⁠辞⁠泉 |
 | <a name="h0951"></a>お駕籠 | おかご | 駕籠 | か⁠ご⁠￣ (all four) | palanquin; litter; bier; kago | 三⁠省⁠堂 |
 | <a name="h0952"></a>お柏 | おかしわ | 柏 | か⁠し⁠わ⁠￣ (all four) | 🔄 —<br>柏 alone: daimyo oak (Quercus dentata); Japanese emperor oak | 大⁠辞⁠泉 |
-| <a name="h0953"></a>お数パン | おかずパン | — | — | — | 大⁠辞⁠泉 |
+| <a name="h0953"></a>お数パン | 🚩 お⁠か⁠ず⁠パ⁠＼⁠ン (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h0954"></a>お方狂ひ | おかたぐるひ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h0955"></a>お方さま | おかたさま | 方さま | ⚠ かたさま | — | 大⁠辞⁠泉 |
 | <a name="h0956"></a>お方打ち | おかたぶち | — | — | — | 大⁠辞⁠泉 |
@@ -145,14 +146,14 @@
 | <a name="h1004"></a>お事納め | 🚩 お⁠こ⁠と⁠お⁠＼⁠さ⁠め (大⁠辞⁠林) | 事納め | こ⁠と⁠お⁠＼⁠さ⁠め (新⁠明⁠解) | — | 大⁠辞⁠泉 |
 | <a name="h1005"></a>お事汁 | 🚩 お⁠こ⁠と⁠じ⁠＼⁠る (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1006"></a>お言葉に甘える・おことばに甘える | おことばにあまえる | 言葉に甘える・ことばに甘える | ⚠ ことばにあまえる | to accept a kind offer; to take someone up on their offer | 三⁠省⁠堂 |
-| <a name="h1007"></a>お好み食堂 | おこのみしょくどう | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1007"></a>お好み食堂 | 🚩 お⁠こ⁠の⁠み⁠し⁠ょ⁠＼⁠く⁠ど⁠う (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1008"></a>御零れにあずかる | おこぼれにあずかる | — | — | — | 新⁠明⁠解 |
 | <a name="h1009"></a>お困り | おこまり | 困り | こ⁠ま⁠り⁠＼ (新⁠明⁠解)<br>こ⁠ま⁠り⁠￣ (新⁠明⁠解 2nd) | — | 新⁠明⁠解 |
-| <a name="h1010"></a>おこめ券 | おこめけん | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1010"></a>おこめ券 | 🚩 お⁠こ⁠め⁠＼⁠け⁠ん (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1011"></a>お子良子 | おこらご | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1015"></a>お財布 | おさいふ | 財布 | さ⁠い⁠ふ⁠￣ (all four) | wallet; purse; coin purse; billfold; pocketbook | 三⁠省⁠堂 |
 | <a name="h1033"></a>お座がさめる | おざがさめる | — | — | — | 三⁠省⁠堂 |
-| <a name="h1034"></a>お座替わり | おざがわり | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1034"></a>お座替わり | 🚩 お⁠ざ⁠が⁠＼⁠わ⁠り (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1016"></a>お先ぎつね | おさきぎつね | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1017"></a>お先タバコ | 🚩 お⁠さ⁠き⁠タ⁠＼⁠バ⁠コ (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1018"></a>お先棒を担ぐ | おさきぼうをかつぐ | — | — | to be a willing cats-paw; to willingly act as someone's tool | 三⁠省⁠堂 |
@@ -161,7 +162,7 @@
 | <a name="h1022"></a>お下げ髪 | 🚩 お⁠さ⁠げ⁠＼⁠が⁠み (大⁠辞⁠林) | 下げ髪 | さ⁠げ⁠＼⁠が⁠み (all four) | pigtails; two plaits (braids) hanging about one's shoulders; two plaits (braids) hanging down one's back | 大⁠辞⁠泉 |
 | <a name="h1023"></a>お差し | おさし | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1024"></a>お匙 | おさじ | 匙 | さ⁠＼⁠じ (all four)<br>さ⁠じ⁠＼ (NHK 2nd) | spoon | 大⁠辞⁠泉 |
-| <a name="h1035"></a>お座敷遊び | おざしきあそび | 座敷遊び | ざ⁠し⁠き⁠あ⁠＼⁠そ⁠び (大⁠辞⁠泉) | (private) geisha entertainment; being entertained by one or more geisha (in a tea house or traditional Japanese restaurant) | 大⁠辞⁠泉 |
+| <a name="h1035"></a>お座敷遊び | 🚩 お⁠ざ⁠し⁠き⁠あ⁠＼⁠そ⁠び (Wadoku) | 座敷遊び | ざ⁠し⁠き⁠あ⁠＼⁠そ⁠び (大⁠辞⁠泉) | (private) geisha entertainment; being entertained by one or more geisha (in a tea house or traditional Japanese restaurant) | 大⁠辞⁠泉 |
 | <a name="h1036"></a>お座敷歌 | おざしきうた | 座敷歌 | ⚠ ざしきうた | — | 大⁠辞⁠泉 |
 | <a name="h1037"></a>お座敷がかかる | おざしきがかかる | — | — | to be invited (often to perform for an audience); to be called | 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 |
 | <a name="h1038"></a>お座敷長唄 | おざしきながうた | — | — | — | 大⁠辞⁠泉 |
@@ -182,13 +183,13 @@
 | <a name="h1061"></a>お直 | おじき | 直 | じ⁠き⁠￣ (all four) | direct | 大⁠辞⁠泉 |
 | <a name="h1062"></a>お直衆 | おじきしゅう | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1063"></a>お軸 | おじく | 軸 | じ⁠く⁠＼ (all four) | hanging scroll | 三⁠省⁠堂 |
-| <a name="h1042"></a>お師さん | おしさん | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1042"></a>お師さん | 🚩 お⁠し⁠＼⁠さ⁠ん (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1043"></a>お獅子 | おしし | 獅子 | し⁠＼⁠し (all four) | — | 三⁠省⁠堂 |
 | <a name="h1064"></a>お祖父 | おじじ | 祖父 | じ⁠＼⁠じ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | grandfather | 大⁠辞⁠泉 |
 | <a name="h1044"></a>お静まり | おしずまり | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1045"></a>お下 | おした | 下 | し⁠た⁠￣ (all four)<br>し⁠た⁠＼ (新⁠明⁠解 2nd) | — | 大⁠辞⁠泉 |
 | <a name="h1046"></a>お下の若い衆 | おしたのわかいしゅ | — | — | — | 大⁠辞⁠泉 |
-| <a name="h2133"></a>おしとやか・お淑やか | おしとやか | 淑やか | し⁠と⁠＼⁠や⁠か (NHK, 三⁠省⁠堂, 新⁠明⁠解) | graceful; ladylike; modest; gentle; polite; quiet; well-mannered; refined (behavior) | JMdict |
+| <a name="h2133"></a>おしとやか・お淑やか | 🚩 お⁠し⁠と⁠＼⁠や⁠か (Wadoku) | 淑やか | し⁠と⁠＼⁠や⁠か (NHK, 三⁠省⁠堂, 新⁠明⁠解) | graceful; ladylike; modest; gentle; polite; quiet; well-mannered; refined (behavior) | JMdict |
 | <a name="h1047"></a>御忍び駕籠 | 🚩 お⁠し⁠の⁠び⁠＼⁠か⁠ご (大⁠辞⁠林) | 忍び駕籠 | ⚠ しのびかご | special palanquin for carrying a daimyo or his wife incognito | 大⁠辞⁠泉 |
 | <a name="h1048"></a>お支払い方法 | おしはらいほうほう | 支払い方法 | ⚠ しはらいほうほう | payment method | JMdict |
 | <a name="h1049"></a>お霜月 | 🚩 お⁠し⁠も⁠＼⁠つ⁠き (大⁠辞⁠林) | 霜月 | し⁠も⁠＼⁠つ⁠き (all four) | — | 大⁠辞⁠泉 |
@@ -196,13 +197,13 @@
 | <a name="h1050"></a>お蝦蛄 | おしゃこ | 蝦蛄 | し⁠ゃ⁠＼⁠こ (all four) | 🔄 —<br>蝦蛄 alone: mantis shrimp (any marine crustacean of order Stomatopoda, esp. the species Oratosquilla oratoria); mantis crab; squilla | 大⁠辞⁠泉 |
 | <a name="h1051"></a>お三味 | おしゃみ | 三味 | し⁠ゃ⁠＼⁠み (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | — | 三⁠省⁠堂 |
 | <a name="h1052"></a>お洒落 | 🚩 お⁠し⁠ゃ⁠＼⁠ら⁠く (大⁠辞⁠林) | 洒落 | し⁠ゃ⁠ら⁠く⁠￣ (大⁠辞⁠泉, 新⁠明⁠解) | — | 大⁠辞⁠泉 |
-| <a name="h1053"></a>お舎利 | おしゃり | 舎利 | し⁠ゃ⁠＼⁠り (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>し⁠ゃ⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br>し⁠ゃ⁠り⁠＼ (大⁠辞⁠泉) | bones left after cremation (esp. those of a Buddha or Boddhisatva) | 大⁠辞⁠泉 |
+| <a name="h1053"></a>お舎利 | 🚩 お⁠し⁠ゃ⁠＼⁠り (Wadoku) / 🚩 お⁠し⁠ゃ⁠り⁠￣ (Wadoku 2nd) | 舎利 | し⁠ゃ⁠＼⁠り (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>し⁠ゃ⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd)<br>し⁠ゃ⁠り⁠＼ (大⁠辞⁠泉) | bones left after cremation (esp. those of a Buddha or Boddhisatva) | 大⁠辞⁠泉 |
 | <a name="h1054"></a>おしゃれ着 | おしゃれぎ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1066"></a>お錠口 | おじょうくち | 錠口 | ⚠ じょうくち | — | 大⁠辞⁠泉 |
 | <a name="h1067"></a>お嬢さん育ち | おじょうさんそだち | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1068"></a>お浄土 | おじょうど | 浄土 | じ⁠ょ⁠＼⁠う⁠ど (all four) | pure land (esp. the Western Pure Land paradise of Amitabha); (Buddhist) paradise | 三⁠省⁠堂 |
 | <a name="h1069"></a>お丈夫 | おじょうぶ | 丈夫 | じ⁠ょ⁠う⁠ぶ⁠￣ (all four) | healthy; robust; strong; solid; durable | 大⁠辞⁠泉, 三⁠省⁠堂 |
-| <a name="h2134"></a>お食事処 | おしょくじどころ | 食事処 | ⚠ しょくじどころ | (Japanese) restaurant | JMdict |
+| <a name="h2134"></a>お食事処 | 🚩 お⁠し⁠ょ⁠く⁠じ⁠ど⁠＼⁠こ⁠ろ (Wadoku) | 食事処 | ⚠ しょくじどころ | (Japanese) restaurant | JMdict |
 | <a name="h1055"></a>お職女郎 | 🚩 お⁠し⁠ょ⁠く⁠じ⁠ょ⁠＼⁠ろ⁠う (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1056"></a>お白州 | おしらす | 白州 | し⁠ら⁠す⁠￣ (all four)<br>し⁠＼⁠ら⁠す (NHK 2nd, 新⁠明⁠解 2nd) | court of law in the Edo period, in which the parties sat on white sand | 大⁠辞⁠泉 |
 | <a name="h1057"></a>お知らせメール | おしらせメール | — | — | notification email; email notification | JMdict |
@@ -241,11 +242,11 @@
 | <a name="h1095"></a>お為筋 | 🚩 お⁠た⁠め⁠＼⁠す⁠じ (大⁠辞⁠林) | 為筋 | た⁠め⁠す⁠＼⁠じ (新⁠明⁠解)<br>た⁠め⁠＼⁠す⁠じ (新⁠明⁠解 2nd) | valued customer; profitable customer | 大⁠辞⁠泉 |
 | <a name="h1096"></a>お盥 | おたらい | 盥 | た⁠ら⁠い⁠￣ (all four) | 🔄 —<br>盥 alone: tub; washbasin; washbowl | 大⁠辞⁠泉 |
 | <a name="h1104"></a>お談義 | 🚩 お⁠だ⁠＼⁠ん⁠ぎ (大⁠辞⁠林) | 談義 | だ⁠＼⁠ん⁠ぎ (all four) | (formal and tedious) talk; lecture; sermon | 新⁠明⁠解 |
-| <a name="h1097"></a>お誕生日 | おたんじょうび | 誕生日 | た⁠ん⁠じ⁠ょ⁠＼⁠う⁠び (all four) | birthday | JMdict |
+| <a name="h1097"></a>お誕生日 | 🚩 お⁠た⁠ん⁠じ⁠ょ⁠＼⁠う⁠び (Wadoku) | 誕生日 | た⁠ん⁠じ⁠ょ⁠＼⁠う⁠び (all four) | birthday | JMdict |
 | <a name="h1105"></a>お乳 | おち | 乳 | ち⁠＼ (all four) | 🔄 乳母 (うば): wet nurse; nursing mother<br>乳 alone: milk / breast | 大⁠辞⁠泉 |
-| <a name="h1106"></a>お近づき | おちかづき | 近づき | ち⁠か⁠づ⁠き⁠￣ (all four) | acquaintance; making someone's acquaintance | 大⁠辞⁠泉 |
+| <a name="h1106"></a>お近づき | 🚩 お⁠ち⁠か⁠づ⁠き⁠￣ (Wadoku) | 近づき | ち⁠か⁠づ⁠き⁠￣ (all four) | acquaintance; making someone's acquaintance | 大⁠辞⁠泉 |
 | <a name="h1107"></a>お稚児成り | おちごなり | — | — | — | 大⁠辞⁠泉 |
-| <a name="h1108"></a>お稚児わげ | おちごわげ | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1108"></a>お稚児わげ | 🚩 お⁠ち⁠ご⁠＼⁠わ⁠げ (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1109"></a>御茶子 | 🚩 お⁠ち⁠ゃ⁠こ⁠￣ (大⁠辞⁠林) | — | — | female usher at traditional Kansai theatrical events | 大⁠辞⁠泉 |
 | <a name="h1110"></a>お茶小姓 | おちゃこしょう | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1111"></a>お茶事 | おちゃじ | 茶事 | ち⁠ゃ⁠＼⁠じ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | tea gathering (for the tea ceremony) | 三⁠省⁠堂 |
@@ -262,7 +263,7 @@
 | <a name="h1122"></a>お帳付き | おちょうつき | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1123"></a>お鳥目 | おちょうもく | 鳥目 | ち⁠ょ⁠う⁠も⁠く⁠￣ (all four) | cash; money; zeni coin | 大⁠辞⁠泉 |
 | <a name="h1126"></a>お疲れさん | おつかれさん | 疲れ | つ⁠か⁠れ⁠＼ (all four) | — | 大⁠辞⁠泉 |
-| <a name="h1125"></a>お師匠さん | おっしょうさん | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1125"></a>お師匠さん | 🚩 お⁠っ⁠し⁠ょ⁠＼⁠う⁠さ⁠ん (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1127"></a>お壺 | おつぼ | 壺 | つ⁠ぼ⁠￣ (all four) | — | 大⁠辞⁠泉 |
 | <a name="h1128"></a>お壺口 | おつぼくち | 壺口 | ⚠ つぼくち | — | 大⁠辞⁠泉 |
 | <a name="h1129"></a>お局様 | 🚩 お⁠つ⁠ぼ⁠ね⁠さ⁠ま⁠￣ (大⁠辞⁠林) | — | — | senior female worker who supervises junior employees in a domineering fashion | 大⁠辞⁠泉 |
@@ -274,20 +275,20 @@
 | <a name="h1135"></a>お敵 | おてき | 敵 | て⁠き⁠￣ (all four) | — | 大⁠辞⁠泉 |
 | <a name="h1136"></a>お手子 | おてこ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1137"></a>お手ごろ感 | おてごろかん | — | — | — | 大⁠辞⁠泉 |
-| <a name="h1138"></a>お手伝いさん | おてつだいさん | 手伝い | て⁠つ⁠だ⁠＼⁠い (all four) | 🔄 maid<br>手伝い alone: helper; assistant / help; assistance | 大⁠辞⁠泉 |
+| <a name="h1138"></a>お手伝いさん | 🚩 お⁠て⁠＼⁠つ⁠だ⁠い⁠さ⁠ん (Wadoku) | 手伝い | て⁠つ⁠だ⁠＼⁠い (all four) | 🔄 maid<br>手伝い alone: helper; assistant / help; assistance | 大⁠辞⁠泉 |
 | <a name="h1139"></a>お手伝い普請 | おてつだいぶしん | 手伝い普請 | ⚠ てつだいぶしん | — | 大⁠辞⁠泉 |
 | <a name="h1145"></a>御出木偶 | 🚩 お⁠で⁠で⁠こ⁠￣ (大⁠辞⁠林) | — | — | doll used as part of a street performance (Edo period) | 大⁠辞⁠泉 |
 | <a name="h1146"></a>お出木偶芝居 | 🚩 お⁠で⁠で⁠こ⁠し⁠＼⁠ば⁠い (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1140"></a>お手長 | おてなが | 手長 | て⁠な⁠が⁠＼ (大⁠辞⁠泉)<br>て⁠な⁠が⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | — | 大⁠辞⁠泉 |
 | <a name="h1141"></a>お手を拝借 | おてをはいしゃく | — | — | — | 三⁠省⁠堂 |
 | <a name="h1142"></a>お天気師 | 🚩 お⁠て⁠ん⁠き⁠＼⁠し (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
-| <a name="h1143"></a>お天気者 | おてんきもの | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1143"></a>お天気者 | 🚩 お⁠て⁠ん⁠き⁠も⁠の⁠￣ (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1144"></a>お天守 | おてんしゅ | 天守 | て⁠＼⁠ん⁠し⁠ゅ (all four) | castle tower | 三⁠省⁠堂 |
 | <a name="h1147"></a>お問い合わせ | おといあわせ | 問い合わせ | と⁠い⁠あ⁠わ⁠せ⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | enquiry; inquiry | JMdict |
 | <a name="h1148"></a>お問い合わせ番号 | おといあわせばんごう | 問い合わせ番号 | ⚠ といあわせばんごう | reference number; order number; tracking number | JMdict |
 | <a name="h1149"></a>お頭会 | 🚩 お⁠と⁠＼⁠う⁠え (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1150"></a>お塔婆 | おとうば | 塔婆 | と⁠＼⁠う⁠ば (NHK, 三⁠省⁠堂, 新⁠明⁠解)<br>と⁠う⁠ば⁠￣ (新⁠明⁠解 2nd) | stupa; pagoda / wooden grave tablet | 三⁠省⁠堂 |
-| <a name="h1151"></a>おとぎ犬 | おとぎいぬ | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1151"></a>おとぎ犬 | 🚩 お⁠と⁠ぎ⁠＼⁠い⁠ぬ (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1152"></a>おとぎ小姓 | おとぎこしょう | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1153"></a>おとぎ芝居 | おとぎしばい | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1154"></a>おとぎ衆 | おとぎしゅう | — | — | — | 大⁠辞⁠泉 |
@@ -300,11 +301,11 @@
 | <a name="h1161"></a>お床入り | おとこいり | 床入り | と⁠こ⁠い⁠り⁠￣ (all four)<br>と⁠こ⁠い⁠り⁠＼ (NHK 2nd) | consummation of a marriage | 三⁠省⁠堂 |
 | <a name="h1162"></a>お父さん | おとっさん | — | — | father; dad; papa; pa; pop; daddy; dada / husband / you (of an elderly person older than the speaker); he; him | 大⁠辞⁠泉 |
 | <a name="h1163"></a>お父ちゃん | おとっちゃん | 父ちゃん | ⚠ とっちゃん | dad; daddy; papa; pa; pop | 大⁠辞⁠泉 |
-| <a name="h1164"></a>おとと・御魚 | おとと | 魚 | と⁠＼⁠と (新⁠明⁠解)<br>と⁠と⁠￣ (新⁠明⁠解 2nd) | fish | 大⁠辞⁠泉 |
+| <a name="h1164"></a>おとと・御魚 | 🚩 お⁠＼⁠と⁠と (Wadoku) | 魚 | と⁠＼⁠と (新⁠明⁠解)<br>と⁠と⁠￣ (新⁠明⁠解 2nd) | fish | 大⁠辞⁠泉 |
 | <a name="h1165"></a>お届け先 | おとどけさき | 届け先 | と⁠ど⁠け⁠さ⁠き⁠￣ (all four) | destination (of a letter, parcel, etc.); receiver's address; consignee | JMdict |
 | <a name="h1166"></a>お届け予定日 | おとどけよていび | — | — | estimated delivery date | JMdict |
 | <a name="h1167"></a>お隣さん | おとなりさん | 隣 | と⁠な⁠り⁠￣ (all four) | (next-door) neighbour; neighbor | JMdict |
-| <a name="h1168"></a>おとぼけ・お恍け | おとぼけ | 恍け | と⁠ぼ⁠け⁠＼ (NHK, 新⁠明⁠解) | feigned ignorance | 大⁠辞⁠泉 |
+| <a name="h1168"></a>おとぼけ・お恍け | 🚩 お⁠と⁠ぼ⁠け⁠￣ (Wadoku) | 恍け | と⁠ぼ⁠け⁠＼ (NHK, 新⁠明⁠解) | feigned ignorance | 大⁠辞⁠泉 |
 | <a name="h1169"></a>お留場 | おとめば | 留場 | ⚠ とめば | — | 大⁠辞⁠泉 |
 | <a name="h1170"></a>お供衆 | おともしゅう | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1171"></a>お友だち内閣 | おともだちないかく | — | — | — | 大⁠辞⁠泉 |
@@ -325,7 +326,7 @@
 | <a name="h1186"></a>お主 | おのし | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1187"></a>おのろけ豆 | おのろけまめ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1207"></a>おばあちゃま・お婆ちゃま・お祖母ちゃま | おばあちゃま | — | — | grandma; granny | JMdict |
-| <a name="h1188"></a>お歯黒親 | おはぐろおや | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1188"></a>お歯黒親 | 🚩 お⁠は⁠ぐ⁠ろ⁠お⁠や⁠￣ (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1189"></a>お歯黒壺 | 🚩 お⁠は⁠ぐ⁠ろ⁠＼⁠つ⁠ぼ (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1190"></a>お歯黒どぶ | おはぐろどぶ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1191"></a>お歯黒花 | 🚩 お⁠は⁠ぐ⁠ろ⁠＼⁠ば⁠な (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
@@ -337,7 +338,7 @@
 | <a name="h1195"></a>お鉢めぐり | おはちめぐり | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1196"></a>お花ごま | おはなごま | 花ごま | ⚠ はなごま | — | 大⁠辞⁠泉 |
 | <a name="h1197"></a>お話し合い | おはなしあい | 話し合い | は⁠な⁠し⁠あ⁠い⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | discussion; talk; tête-à-tête; conference | 三⁠省⁠堂 |
-| <a name="h1198"></a>お話し中・お話中 | おはなしちゅう | 話し中・話中 | は⁠な⁠し⁠ち⁠ゅ⁠う⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | busy (phone) | JMdict |
+| <a name="h1198"></a>お話し中・お話中 | 🚩 お⁠は⁠な⁠し⁠ち⁠ゅ⁠う⁠￣ (Wadoku) | 話し中・話中 | は⁠な⁠し⁠ち⁠ゅ⁠う⁠￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | busy (phone) | JMdict |
 | <a name="h1199"></a>御花料 | 🚩 お⁠は⁠な⁠＼⁠り⁠ょ⁠う (大⁠辞⁠林) | — | — | condolence gift; gift brought to a (Christian) funeral; flower money | 大⁠辞⁠泉 |
 | <a name="h1200"></a>お歯に合う | おはにあう | — | — | — | 三⁠省⁠堂 |
 | <a name="h1210"></a>お祖母 | おばば | 祖母 | ば⁠＼⁠ば (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | grandmother | 大⁠辞⁠泉 |
@@ -387,7 +388,7 @@
 | <a name="h1247"></a>お参る | おまいる | 参る | ま⁠＼⁠い⁠る (all four) | — | 大⁠辞⁠泉 |
 | <a name="h1248"></a>御前方 | おまえがた | — | — | you (plural) *(archaic)* | 大⁠辞⁠泉 |
 | <a name="h1249"></a>御前様・お前様 | おまえさま | — | — | you *(archaic)* | 大⁠辞⁠泉 |
-| <a name="h1250"></a>お前たち・お前達 | おまえたち | — | — | you (plural) | 大⁠辞⁠泉 |
+| <a name="h1250"></a>お前たち・お前達 | 🚩 お⁠ま⁠＼⁠え⁠た⁠ち (Wadoku) / 🚩 お⁠ま⁠え⁠＼⁠た⁠ち (Wadoku 2nd) | — | — | you (plural) | 大⁠辞⁠泉 |
 | <a name="h1251"></a>お前立ち | おまえだち | 前立ち | ま⁠え⁠だ⁠ち⁠￣ (新⁠明⁠解) | — | 大⁠辞⁠泉 |
 | <a name="h1252"></a>お前町 | 🚩 お⁠ま⁠＼⁠え⁠ま⁠ち (大⁠辞⁠林) / 🚩 お⁠ま⁠え⁠＼⁠ま⁠ち (大⁠辞⁠林 2nd) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h2140"></a>お前ら | おまえら | — | — | you (plural) | JMdict |
@@ -459,7 +460,7 @@
 | <a name="h1319"></a>お座そう | おわそう | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1320"></a>お座さうず | おわそうず | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1321"></a>お笑い芸人 | 🚩 お⁠わ⁠ら⁠い⁠げ⁠＼⁠い⁠に⁠ん (大⁠辞⁠林) | — | — | comedian; comic | 大⁠辞⁠泉 |
-| <a name="h1322"></a>お笑いタレント | おわらいタレント | — | — | comedian; comic celebrity; comic | 大⁠辞⁠泉 |
+| <a name="h1322"></a>お笑いタレント | 🚩 お⁠わ⁠ら⁠い⁠タ⁠＼⁠レ⁠ン⁠ト (Wadoku) | — | — | comedian; comic celebrity; comic | 大⁠辞⁠泉 |
 | <a name="h1323"></a>お椀くらげ | おわんくらげ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h2107"></a>御飯 | おんいい | 飯 | い⁠＼⁠い (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | steamed rice as an offering to a god | JMdict |
 | <a name="h2108"></a>御入り | おんいり | 入り | い⁠り⁠￣ (all four) | entering; entrance; entry | 大⁠辞⁠泉 |
@@ -471,7 +472,7 @@
 | <a name="h2114"></a>御暦の奏 | おんこよみのそう | 暦の奏 | ⚠ こよみのそう | — | 大⁠辞⁠泉 |
 | <a name="h2115"></a>御衣 | おんぞ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1324"></a>御衣がち | おんぞがち | — | — | — | 大⁠辞⁠泉 |
-| <a name="h2118"></a>御田 | おんだ | — | — | — | 大⁠辞⁠泉 |
+| <a name="h2118"></a>御田 | 🚩 お⁠ん⁠だ⁠￣ (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1325"></a>御嶽教 | おんたけきょう | — | — | Ontake-kyo (sect of Shinto); Mitake-kyo | 大⁠辞⁠泉 |
 | <a name="h2116"></a>御蓼 | おんたで | 蓼 | た⁠で⁠￣ (all four) | knotweed (Polygonaceae); jointweed; smartweed | 大⁠辞⁠泉 |
 | <a name="h1326"></a>御田祭り | おんだまつり | — | — | — | 大⁠辞⁠泉 |
@@ -630,7 +631,7 @@
 | <a name="h1664"></a>ご清聴 | ごせいちょう | 清聴 | せ⁠い⁠ち⁠ょ⁠う⁠￣ (all four) | attention; kind attention; courteous attention | 大⁠辞⁠泉 |
 | <a name="h1665"></a>ご静聴 | ごせいちょう | 静聴 | せ⁠い⁠ち⁠ょ⁠う⁠￣ (all four) | listening quietly | 大⁠辞⁠泉 |
 | <a name="h1666"></a>ご清適 | ごせいてき | 清適 | せ⁠い⁠て⁠き⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | (another's) well-being | 大⁠辞⁠泉 |
-| <a name="h1667"></a>御成敗式目 | ごせいばいしきもく | — | — | Formulary of Adjudications (51-article Joei legal code) | 大⁠辞⁠泉 |
+| <a name="h1667"></a>御成敗式目 | 🚩 ご⁠せ⁠い⁠ば⁠い⁠し⁠き⁠＼⁠も⁠く (Wadoku) | — | — | Formulary of Adjudications (51-article Joei legal code) | 大⁠辞⁠泉 |
 | <a name="h1668"></a>ご清福 | ごせいふく | 清福 | せ⁠＼⁠い⁠ふ⁠く (大⁠辞⁠泉)<br>せ⁠い⁠ふ⁠く⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | happiness | 大⁠辞⁠泉 |
 | <a name="h1669"></a>ご清覧 | ごせいらん | 清覧 | せ⁠い⁠ら⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | — | 大⁠辞⁠泉 |
 | <a name="h1671"></a>御前掛かり | ごぜんがかり | — | — | ring entering ceremony in presence of the emperor or crown prince *(sumo)* | 大⁠辞⁠泉 |
@@ -694,7 +695,7 @@
 | <a name="h1725"></a>ご飯粒・御飯粒 | 🚩 ご⁠は⁠ん⁠つ⁠＼⁠ぶ (大⁠辞⁠林) | — | — | grain of boiled rice | 大⁠辞⁠泉 |
 | <a name="h1726"></a>御判の御教書 | ごはんのみぎょうしょ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1727"></a>ご飯パン | ごはんパン | — | — | — | 大⁠辞⁠泉 |
-| <a name="h1728"></a>ご判物 | ごはんもつ | 判物 | ⚠ はんもつ | — | 大⁠辞⁠泉 |
+| <a name="h1728"></a>ご判物 | 🚩 ご⁠は⁠ん⁠も⁠つ⁠￣ (Wadoku) | 判物 | ⚠ はんもつ | — | 大⁠辞⁠泉 |
 | <a name="h1729"></a>御判焼 | 🚩 ご⁠は⁠ん⁠や⁠き⁠￣ (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1734"></a>ご批正 | ごひせい | 批正 | ひ⁠せ⁠い⁠￣ (三⁠省⁠堂, 新⁠明⁠解) | critique and correction; comment and correction | 新⁠明⁠解 |
 | <a name="h1735"></a>御廟・ご廟 | 🚩 ご⁠＼⁠び⁠ょ⁠う (大⁠辞⁠林) / 🚩 ご⁠び⁠ょ⁠＼⁠う (大⁠辞⁠林 2nd) | 廟 | び⁠ょ⁠＼⁠う (all four) | mausoleum / shrine / the (imperial) court | 大⁠辞⁠泉 |
@@ -790,7 +791,7 @@
 | <a name="h1890"></a>御阿禮木 | みあれぎ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1891"></a>御阿礼の宣旨 | みあれのせんじ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1892"></a>御阿礼祭り | みあれまつり | — | — | — | 大⁠辞⁠泉 |
-| <a name="h1893"></a>御井寺 | みいでら | — | — | — | 大⁠辞⁠泉 |
+| <a name="h1893"></a>御井寺 | 🚩 み⁠い⁠で⁠ら⁠￣ (Wadoku) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1894"></a>御打ち着 | みうちき | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1896"></a>御食し | みおし | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1897"></a>御母 | みおも | 母 | お⁠＼⁠も (大⁠辞⁠泉) | mother; wet nurse *(dated)* | 大⁠辞⁠泉 |
@@ -854,7 +855,7 @@
 | <a name="h1954"></a>御修法 | みしほ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1955"></a>御修法 | 🚩 み⁠し⁠ゅ⁠＼⁠ほ⁠う (大⁠辞⁠林) / 🚩 み⁠し⁠ゅ⁠ほ⁠う⁠￣ (大⁠辞⁠林 2nd) | 修法 | し⁠ゅ⁠ほ⁠う⁠￣ (大⁠辞⁠泉) | prayer and austerities | 大⁠辞⁠泉 |
 | <a name="h1956"></a>御正体 | みしょうだい | — | — | — | 大⁠辞⁠泉 |
-| <a name="h1957"></a>御璽 | みしるし | 璽 | し⁠る⁠し⁠￣ (大⁠辞⁠泉) | — | 大⁠辞⁠泉 |
+| <a name="h1957"></a>御璽 | 🚩 み⁠し⁠＼⁠る⁠し (Wadoku) | 璽 | し⁠る⁠し⁠￣ (大⁠辞⁠泉) | — | 大⁠辞⁠泉 |
 | <a name="h1958"></a>御簾入り | 🚩 み⁠す⁠い⁠り⁠￣ (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1959"></a>御簾内 | 🚩 み⁠す⁠う⁠ち⁠￣ (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1960"></a>御簾貝 | 🚩 み⁠す⁠＼⁠が⁠い (大⁠辞⁠林) | — | — | — | 大⁠辞⁠泉 |
@@ -873,7 +874,7 @@
 | <a name="h1971"></a>御園生 | みそのう | 園生 | そ⁠の⁠う⁠￣ (大⁠辞⁠泉) | garden (esp. with trees); park | 大⁠辞⁠泉 |
 | <a name="h1973"></a>御衣櫃 | みそびつ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1972"></a>御衣姫 | みそひめ | — | — | — | 大⁠辞⁠泉 |
-| <a name="h1991"></a>御台盤所 | みだいばんどころ | 台盤所 | ⚠ だいばんどころ | — | 大⁠辞⁠泉 |
+| <a name="h1991"></a>御台盤所 | 🚩 み⁠だ⁠い⁠ば⁠＼⁠ん⁠ど⁠こ⁠ろ (Wadoku) | 台盤所 | ⚠ だいばんどころ | — | 大⁠辞⁠泉 |
 | <a name="h1976"></a>御嶽教 | みたけきょう | — | — | Ontake-kyo (sect of Shinto); Mitake-kyo | 大⁠辞⁠泉 |
 | <a name="h1978"></a>御嶽精進 | みたけそうじ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h1979"></a>御嶽参り | みたけまいり | — | — | — | 大⁠辞⁠泉 |
@@ -894,7 +895,7 @@
 | <a name="h1998"></a>みと | みと | と | ⚠ と | genitalia *(archaic)* | 大⁠辞⁠泉 |
 | <a name="h1999"></a>御灯 | 🚩 み⁠と⁠う⁠￣ (大⁠辞⁠林) | 灯 | と⁠＼⁠う (大⁠辞⁠泉) | lighted lamp (or candle, etc.) provided as a religious offering | 大⁠辞⁠泉 |
 | <a name="h2004"></a>御堂関白 | みどうかんぱく | — | — | — | 大⁠辞⁠泉 |
-| <a name="h2005"></a>御読経 | みどきょう | 読経 | ど⁠き⁠ょ⁠う⁠￣ (all four) | sutra chanting | 大⁠辞⁠泉 |
+| <a name="h2005"></a>御読経 | 🚩 み⁠ど⁠＼⁠き⁠ょ⁠う (Wadoku) | 読経 | ど⁠き⁠ょ⁠う⁠￣ (all four) | sutra chanting | 大⁠辞⁠泉 |
 | <a name="h2000"></a>御年 | みとし | 年 | と⁠し⁠＼ (all four) | 🔄 grain (esp. rice) *(archaic)* / rice cultivation *(archaic)*<br>年 alone: year / age; years | 大⁠辞⁠泉 |
 | <a name="h2001"></a>御歳の神 | みとしのかみ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h2002"></a>御刀代 | みとしろ | — | — | — | 大⁠辞⁠泉 |
@@ -919,7 +920,7 @@
 | <a name="h2022"></a>み冬つぎ | みふゆつぎ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h2025"></a>御孫 | みま | — | — | — | 大⁠辞⁠泉 |
 | <a name="h2026"></a>御馬 | みま | 馬 | ⚠ ま | — | 大⁠辞⁠泉 |
-| <a name="h2027"></a>御牧 | みまき | 牧 | ま⁠き⁠￣ (大⁠辞⁠泉)<br>ま⁠＼⁠き (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | pasture; grazing land | 大⁠辞⁠泉 |
+| <a name="h2027"></a>御牧 | 🚩 み⁠＼⁠ま⁠き (Wadoku) | 牧 | ま⁠き⁠￣ (大⁠辞⁠泉)<br>ま⁠＼⁠き (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | pasture; grazing land | 大⁠辞⁠泉 |
 | <a name="h2028"></a>御馬草 | みまくさ | — | — | — | 大⁠辞⁠泉 |
 | <a name="h2029"></a>御座 | みまし | — | — | — | 大⁠辞⁠泉 |
 | <a name="h2030"></a>御孫尊 | みまのみこと | — | — | — | 大⁠辞⁠泉 |

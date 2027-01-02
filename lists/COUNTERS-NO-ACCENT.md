@@ -106,7 +106,7 @@
 | <a name="c0216"></a>～軸・じく<br><sub>Tofugu: somewhat common</sub> | じく<br>the word alone: じ⁠く⁠＼ (all four) | hanging scroll | — |
 | <a name="c0183"></a>～締め・しめ | しめ<br>the word alone: し⁠め⁠＼ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | counter for bundles (of wood, cotton, etc.) / counter for reams of 2000 sheets of Japanese writing paper | JMdict, 大⁠辞⁠泉, 三⁠省⁠堂 |
 | <a name="c0186"></a>～車・しゃ | しゃ | (train) car; carriage | JMdict, 大⁠辞⁠泉, 新⁠明⁠解 |
-| <a name="c0876"></a>～勺・しゃく | しゃく<br>the word alone: し⁠ゃ⁠く⁠＼ (大⁠辞⁠泉) / し⁠ゃ⁠＼⁠く (大⁠辞⁠泉 2nd, 三⁠省⁠堂) | shaku; traditional unit of volume, approx. 18 ml | — |
+| <a name="c0876"></a>～勺・しゃく | しゃく<br>the word alone: し⁠ゃ⁠＼⁠く (大⁠辞⁠泉 2nd, 三⁠省⁠堂) / し⁠ゃ⁠く⁠＼ (大⁠辞⁠泉) | shaku; traditional unit of volume, approx. 18 ml | — |
 | <a name="c0188"></a>～株・しゅ | しゅ | counter for trees | JMdict, 大⁠辞⁠泉 |
 | <a name="c0189"></a>～炷・しゅ | しゅ | — | 新⁠明⁠解 |
 | <a name="c0877"></a>～銖・しゅ | しゅ<br>the word alone: し⁠ゅ⁠＼ (大⁠辞⁠泉, 三⁠省⁠堂) | shu; unit of weight, 1/24th of a ryō | — |
@@ -143,7 +143,7 @@
 | <a name="c0301"></a>～貼・ちょう | ちょう | counter for doses of medicine, etc. | JMdict, 大⁠辞⁠泉, 新⁠明⁠解 |
 | <a name="c0310"></a>～杯・つき | つき<br>the word alone: つ⁠き⁠＼ (大⁠辞⁠泉, 新⁠明⁠解) | 杯 (さかずき): sake cup; cup for alcoholic beverages | 大⁠辞⁠泉 |
 | <a name="c0311"></a>～包み<br><sub>Tofugu: somewhat common</sub> | つつみ<br>the word alone: つ⁠つ⁠み⁠＼ (all four) | counter for wrapped objects<br>counts: wrapped packages (Tofugu) | — |
-| <a name="c0312"></a>～綴り<br><sub>Tofugu: somewhat common</sub> | つづり<br>the word alone: つ⁠づ⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / つ⁠づ⁠り⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | file; pad; bundle; binding<br>counts: sets of coupons, sets of discount tickets, sets of meal vouchers (Tofugu) | — |
+| <a name="c0312"></a>～綴り<br><sub>Tofugu: somewhat common</sub> | つづり<br>the word alone: つ⁠づ⁠り⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / つ⁠づ⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | file; pad; bundle; binding<br>counts: sets of coupons, sets of discount tickets, sets of meal vouchers (Tofugu) | — |
 | <a name="c0314"></a>～壺<br><sub>Tofugu: somewhat common</sub> | つぼ<br>the word alone: つ⁠ぼ⁠￣ (all four) | pot; jar; vase | — |
 | <a name="c0318"></a>～停・てい | てい | — | 三⁠省⁠堂 |
 | <a name="c0317"></a>～艇・てい<br><sub>Tofugu: somewhat common</sub> | てい<br>the word alone: て⁠＼⁠い (all four) | (small) boat<br>counts: racing boats (Tofugu) | — |
@@ -182,7 +182,7 @@
 | <a name="c0378"></a>～犯・はん<br><sub>Tofugu: somewhat common</sub> | はん | counts: criminal records (Tofugu) | — |
 | <a name="c0381"></a>～翻・はん | ハン | han; fan; unit that doubles the score of a hand | JMdict |
 | <a name="c0388"></a>～番個・ばんこ | ばんこ | -nth game (of 12 rounds) | JMdict |
-| <a name="c0837"></a>～パーミル | パーミル<br>the word alone: パ⁠ー⁠ミ⁠＼⁠ル (大⁠辞⁠泉, 新⁠明⁠解 2nd) / パ⁠＼⁠ー⁠ミ⁠ル (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | per mill; per mille; per mil | — |
+| <a name="c0837"></a>～パーミル | パーミル<br>the word alone: パ⁠＼⁠ー⁠ミ⁠ル (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / パ⁠ー⁠ミ⁠＼⁠ル (大⁠辞⁠泉, 新⁠明⁠解 2nd) | per mill; per mille; per mil | — |
 | <a name="c0395"></a>～火・ひ | ひ | — | 三⁠省⁠堂 |
 | <a name="c0879"></a>～尋・ひろ | ひろ<br>the word alone: ひ⁠＼⁠ろ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | fathom | — |
 | <a name="c0406"></a>～瓶・びん<br><sub>Tofugu: somewhat common</sub> | びん<br>the word alone: び⁠＼⁠ん (all four) | bottle; jar; decanter; flagon; phial; vial | — |
@@ -213,7 +213,7 @@
 |---|---|---|---|
 | <a name="c0451"></a>～枚組・まいぐみ | まいぐみ | counter for collections or assemblies of flat objects (e.g. CDs, DVDs, etc.) | JMdict |
 | <a name="c0452"></a>～巻き<br><sub>Tofugu: somewhat common</sub> | まき<br>the word alone: ま⁠き⁠￣ (大⁠辞⁠泉) / ま⁠＼⁠き (新⁠明⁠解) | roll (e.g. of cloth) | —<br>一巻 ⚠ ひとまき |
-| <a name="c0459"></a>～峰・みね<br><sub>Tofugu: somewhat common</sub> | みね<br>the word alone: み⁠ね⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠ね⁠￣ (NHK 2nd) / み⁠＼⁠ね (大⁠辞⁠泉) | peak; summit; ridge; top<br>counts: mountain peaks (Tofugu) | — |
+| <a name="c0459"></a>～峰・みね<br><sub>Tofugu: somewhat common</sub> | みね<br>the word alone: み⁠ね⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠＼⁠ね (大⁠辞⁠泉) / み⁠ね⁠￣ (NHK 2nd) | peak; summit; ridge; top<br>counts: mountain peaks (Tofugu) | — |
 | <a name="c0854"></a>～ミル | ミル<br>the word alone: ミ⁠＼⁠ル (大⁠辞⁠泉) | mil (one thousandth of an inch) | — |
 | <a name="c0461"></a>～疋・むら | むら | — | 大⁠辞⁠泉 |
 | <a name="c0464"></a>～名様・めいさま | めいさま | counter for people (usu. seating, reservations and such) | JMdict |

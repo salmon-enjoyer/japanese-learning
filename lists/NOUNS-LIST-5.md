@@ -431,7 +431,7 @@
 | パパイヤ | パパ＼イヤ (三⁠省⁠堂, 新⁠明⁠解)<br>people also say パ⁠パ⁠＼⁠イ⁠ア (NHK, 大⁠辞⁠泉) | papaya (Carica papaya); pawpaw |
 | 母親 | ははおや￣ (all four) | mother |
 | 派閥 | はばつ￣ (all four) | clique; faction |
-| ババ抜き | ババぬ＼き (all four) / バ⁠バ⁠ぬ⁠き⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) / バ⁠バ⁠ぬ⁠き⁠＼ (NHK 3rd, 大⁠辞⁠泉 3rd) | old maid (game) / living without one's mother-in-law |
+| ババ抜き | ババぬ＼き (all four) / バ⁠バ⁠ぬ⁠き⁠＼ (NHK 3rd, 大⁠辞⁠泉 3rd) / バ⁠バ⁠ぬ⁠き⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd) | old maid (game) / living without one's mother-in-law |
 | ハバネロ | ハバネロ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | Habanero (pepper) |
 | パビリオン | パビ＼リオン (all four) / パ⁠ビ⁠リ⁠＼⁠オ⁠ン (NHK 2nd, 新⁠明⁠解 2nd) | pavilion |
 | ハブ <sub>also written 波布</sub> | ハブ￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / ハ⁠＼⁠ブ (all four) | ハブ￣: hub<br>ハ＼ブ: habu (Trimeresurus flavoviridis) |
@@ -475,7 +475,7 @@
 | バラ・薔薇 | バラ￣ (all four) / バ⁠＼⁠ラ (all four) | バラ￣: rose<br>バ＼ラ: loose articles (not packaged with other things) |
 | 払い | はら＼い (all four) / は⁠ら⁠い⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | payment; bill; account / sweeping; clearing away |
 | 腹いせ | はらいせ￣ (all four) / は⁠ら⁠い⁠せ⁠＼ (NHK 2nd) | retaliation; revenge |
-| 腹いっぱい <sub>はらいっぱい</sub> | はら＼いっぱい (大⁠辞⁠泉, 三⁠省⁠堂) / は⁠ら⁠＼ い⁠っ⁠ぱ⁠い⁠￣ (NHK, 新⁠明⁠解 2nd) / は⁠ら⁠い⁠＼⁠っ⁠ぱ⁠い (NHK 2nd, 新⁠明⁠解) | having a full stomach; being full / to one's heart's content |
+| 腹いっぱい <sub>はらいっぱい</sub> | はら＼いっぱい (大⁠辞⁠泉, 三⁠省⁠堂) / は⁠ら⁠い⁠＼⁠っ⁠ぱ⁠い (NHK 2nd, 新⁠明⁠解) / は⁠ら⁠＼ い⁠っ⁠ぱ⁠い⁠￣ (NHK, 新⁠明⁠解 2nd) | having a full stomach; being full / to one's heart's content |
 | バラエティー・バラエティ | バラ＼エティー (all four) | variety / variety show |
 | 腹ごしらえ <sub>はらごしらえ</sub> | はらご＼しらえ (all four) | having a meal (before doing something) |
 | 原宿 | はらじゅく￣ (NHK) / は⁠ら⁠＼⁠じ⁠ゅ⁠く (NHK 2nd) | Harajuku (Shibuya Ward; Tokyo) / Harajuku / place name |
@@ -502,7 +502,7 @@
 | 張り手 | はりて￣ (all four) | slapping the opponent with the open hand *(sumo)* |
 | ハリネズミ <sub>also written 針鼠, 蝟</sub> | ハリネ＼ズミ (all four) | hedgehog (any mammal of family Erinaceidae) |
 | ハリバット | 🚩 ハリバ＼ット (大⁠辞⁠林) | halibut |
-| パリパリ | パリパリ￣ (all four) / パ⁠＼⁠リ⁠パ⁠リ (all four) | パリパリ￣ (as a noun, or with だ or な): crispy; crunchy / spirited; energetic; vigorous / brand-new and high quality (clothing)<br>パ＼リパリ (as an adverb): crispy; crunchy / tearing; ripping; cracking |
+| パリパリ | パ＼リパリ (all four) / パ⁠リ⁠パ⁠リ⁠￣ (all four) | パ＼リパリ (as an adverb): crispy; crunchy / tearing; ripping; cracking<br>パリパリ￣ (as a noun, or with だ or な): crispy; crunchy / spirited; energetic; vigorous / brand-new and high quality (clothing) |
 | パリピ | パリピ￣ (三⁠省⁠堂) | clubbers; frequenters of nightclubs |
 | ハリーポッター | 🚩 ハリーポッター (REVIEW ACCENT) | Harry Potter |
 | 春 <sub>はる</sub> | は＼る (all four) | spring; springtime / New Year |
@@ -771,7 +771,7 @@
 | 日サロ | 🚩 ひサロ￣ (大⁠辞⁠林) | tanning salon |
 | 悲惨 | ひさん￣ (all four) | disastrous; tragic; miserable |
 | 肘 | ひじ＼ (all four) | elbow |
-| 肘掛け | ひじか＼け (NHK, 大⁠辞⁠泉 3rd, 三⁠省⁠堂) / ひ⁠じ⁠か⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ひ⁠じ⁠か⁠け⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) / ひ⁠じ⁠＼⁠か⁠け (大⁠辞⁠泉 2nd) | armrest (of a chair); elbow rest |
+| 肘掛け | ひじかけ￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ひ⁠じ⁠か⁠＼⁠け (NHK, 大⁠辞⁠泉 3rd, 三⁠省⁠堂) / ひ⁠じ⁠か⁠け⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) / ひ⁠じ⁠＼⁠か⁠け (大⁠辞⁠泉 2nd) | armrest (of a chair); elbow rest |
 | ビジネス | ビ＼ジネス (all four) | business |
 | ビジネスクラス | ビ⁠ジ⁠ネ⁠ス⁠ク⁠＼⁠ラ⁠ス (NHK, 三⁠省⁠堂, 新⁠明⁠解) | business class |
 | ビジネスマン | ビジネス⁠＼⁠マン (all four) | businessman |
@@ -1209,7 +1209,7 @@
 | 無遠慮 <sub>ぶえんりょ</sub> | ぶえ＼んりょ (all four) | rude; outspoken; presumptuous |
 | フォア | フォ＼ア (all four) | four |
 | フォアボール | フォ＼アボール (all four) / フ⁠ォ⁠ア⁠ボ⁠＼⁠ー⁠ル (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / フ⁠ォ⁠ア⁠＼⁠ボ⁠ー⁠ル (NHK 3rd, 新⁠明⁠解 3rd) | base on balls; walk; pass |
-| フォルダ | フォ⁠＼⁠ルダ (三省堂)<br>people also say フォルダー⁠￣ (NHK, 大辞泉 2nd, 新明解) / フォ⁠＼⁠ルダー (NHK 2nd, 大辞泉, 三省堂, 新明解) | folder |
+| フォルダ | フォ⁠＼⁠ルダ (三省堂)<br>people also say フォ⁠＼⁠ルダー (NHK 2nd, 大辞泉, 三省堂, 新明解) / フォルダー⁠￣ (NHK, 大辞泉 2nd, 新明解) | folder |
 | フォルム | フォ＼ルム (NHK, 三⁠省⁠堂, 新⁠明⁠解) | form; shape |
 | フォレスト | 🚩 フォ＼レスト (大⁠辞⁠林) | forest |
 | フォロワー | フォロワー￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / フ⁠ォ⁠＼⁠ロ⁠ワ⁠ー (新⁠明⁠解 2nd) | follower / follower (on social media) |
@@ -1260,7 +1260,7 @@
 | 副 | ふく＼ (all four) | assistant; associate; vice- / duplicate; copy |
 | フグ <sub>also written 河豚</sub> | フ＼グ (all four) | puffer fish; blow fish; fugu |
 | 不具合 <sub>ふぐあい</sub> | ふぐ＼あい (all four) | flaw; defect; problem / inconvenient |
-| 福井 | ふくい￣ (UniDic)<br>ふ＼くい (UniDic, NHK 2nd, 大⁠辞⁠泉) / ふ⁠く⁠い⁠￣ (UniDic 2nd) / ふ⁠く⁠＼⁠い (NHK) | ふくい￣: family name<br>ふ＼くい / ふ⁠く⁠い⁠￣ / ふ⁠く⁠＼⁠い: Fukui (city, prefecture) |
+| 福井 | ふ＼くい (UniDic, NHK 2nd, 大⁠辞⁠泉) / ふ⁠く⁠＼⁠い (NHK) / ふ⁠く⁠い⁠￣ (UniDic 2nd)<br>ふくい￣ (UniDic) | ふ＼くい / ふ⁠く⁠＼⁠い / ふ⁠く⁠い⁠￣: Fukui (city, prefecture)<br>ふくい￣: family name |
 | 福井県 <sub>ふくいけん</sub> | ふくい＼けん (大⁠辞⁠泉) | Fukui Prefecture (Hokuriku area) |
 | 復縁 | ふくえん￣ (all four) | reconciliation (with one's spouse, adopted child, etc.) |
 | 福岡 <sub>ふくおか</sub> | ふく＼おか (NHK, 大⁠辞⁠泉) | Fukuoka (city, prefecture) / family name |
@@ -1449,7 +1449,7 @@
 | 船酔い | ふなよい￣ (all four) | seasickness |
 | 不慣れ <sub>ふなれ</sub> | ふ＼なれ (all four) | inexperienced; unfamiliar (with) |
 | 無難 | ぶなん￣ (all four) | safe (e.g. choice); secure; innocuous / acceptable; passable; satisfactory |
-| ふにゃふにゃ・フニャフニャ | ふにゃふにゃ⁠￣ (all four) / ふ⁠＼⁠にゃふにゃ (all four) | soft; limp; flabby<br>ふにゃふにゃ⁠￣: with だ or な<br>ふ⁠＼⁠にゃふにゃ: as an adverb |
+| ふにゃふにゃ・フニャフニャ | ふ⁠＼⁠にゃふにゃ (all four) / ふにゃふにゃ⁠￣ (all four) | soft; limp; flabby<br>ふ⁠＼⁠にゃふにゃ: as an adverb<br>ふにゃふにゃ⁠￣: with だ or な |
 | 赴任 | ふにん￣ (all four) | moving to a different location to start a new job |
 | 船・舟 <sub>ふね</sub> | ふ＼ね (all four) | ship; boat; watercraft / tank; tub; vat |
 | 不能 | ふのう￣ (all four) | impossible; incapable (of doing) / incompetence; inability |
@@ -1500,7 +1500,7 @@
 | プライド | プライド￣ (all four) | pride; dignity; self-worth |
 | プライバシー | プラ＼イバシー (all four) | privacy |
 | フライパン | フライパン￣ (all four) | fry pan; frying pan |
-| フライヤー | フライヤー￣ (三⁠省⁠堂, 新⁠明⁠解 2nd) / フ⁠ラ⁠＼⁠イ⁠ヤ⁠ー (新⁠明⁠解) | flier; flyer |
+| フライヤー | フラ＼イヤー (新⁠明⁠解) / フ⁠ラ⁠イ⁠ヤ⁠ー⁠￣ (三⁠省⁠堂, 新⁠明⁠解 2nd) | flier; flyer |
 | フライング | フライング￣ (all four) | flying / false start |
 | ブラウス | ブラ＼ウス (all four) | blouse |
 | ブラウン | ブラ＼ウン (all four) | brown |
@@ -1528,7 +1528,7 @@
 | フラン | フ＼ラン (NHK, 三⁠省⁠堂, 新⁠明⁠解) | franc (currency) |
 | プラン | プ＼ラン (all four) | plan; scheme / (payment) plan; package; deal |
 | ブランケット | ブラ＼ンケット (all four) / ブ⁠ラ⁠ン⁠ケ⁠＼⁠ッ⁠ト (大⁠辞⁠泉 2nd) | blanket / (rubber) blanket |
-| ブランコ | ブラ＼ンコ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ブ⁠＼⁠ラ⁠ン⁠コ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | swing; trapeze |
+| ブランコ | ブ＼ランコ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ブ⁠ラ⁠＼⁠ン⁠コ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | swing; trapeze |
 | フランス | フランス￣ (all four) | France |
 | フランス語 | フランスご￣ (NHK) | French (language) |
 | ブランド | ブランド￣ (all four) | brand / luxury brand; designer label |
@@ -1729,7 +1729,7 @@
 | 平静 | へいせい￣ (all four) | calm; peace; serenity / composure; equanimity; presence of mind |
 | 併設 | へいせつ￣ (all four) | joint establishment (esp. schools of different levels or different courses of study) |
 | 兵隊 | へいたい￣ (all four) | armed forces; military; troops / (common) soldier; rank-and-file soldier |
-| 平坦 | へいたん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / へ⁠い⁠た⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | even; flat; level / calm; peaceful; uneventful |
+| 平坦 | へいた＼ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / へ⁠い⁠た⁠ん⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) | even; flat; level / calm; peaceful; uneventful |
 | 閉店 | へいてん￣ (all four) | closing up shop (for the day) / stopping business; going out of business |
 | ベイビー | ベ＼イビー (三⁠省⁠堂, 新⁠明⁠解) | baby |
 | ベイブレード | ベイブレ＼ード (UniDic) | Beyblade (toy) |
@@ -1796,7 +1796,7 @@
 | 部屋着 | へやぎ￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / へ⁠や⁠ぎ⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | loungewear |
 | ヘラ <sub>also written 箆, 篦</sub> | ヘ＼ラ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ヘ⁠ラ⁠＼ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | spatula; (fabric) tracing spatula / (artificially cultured) Japanese crucian carp |
 | ベラ <sub>also written 遍羅, 倍良</sub> | ベラ￣ (大⁠辞⁠泉, 新⁠明⁠解) | wrasse (any fish of family Labridae) |
-| べらべら | べらべら￣ (all four) / べ⁠＼⁠ら⁠べ⁠ら (all four) | non-stop talking; speaking indiscreetly / thin; flimsy<br>べらべら￣: with だ or な<br>べ＼らべら: as an adverb |
+| べらべら | べ＼らべら (all four) / べ⁠ら⁠べ⁠ら⁠￣ (all four) | non-stop talking; speaking indiscreetly / thin; flimsy<br>べ＼らべら: as an adverb<br>べらべら￣: with だ or な |
 | ベランダ | ベランダ￣ (all four) | balcony / veranda; verandah; porch |
 | ヘリ | ヘ＼リ (all four) | helicopter |
 | ヘリウムガス | 🚩 ヘリウムガス (REVIEW ACCENT)<br><sub>ヘリウム ヘ⁠リ⁠＼⁠ウ⁠ム (all four) · ガス ガ⁠＼⁠ス (all four)</sub> | helium gas |
@@ -1881,7 +1881,7 @@
 | ベール | ベ＼ール (all four) / ベ⁠ー⁠ル⁠￣ (新⁠明⁠解 2nd) | veil |
 | 歩 | ほ＼ (all four) | step; stride / counter for steps |
 | 保安検査 | 🚩 ほあんけんさ (REVIEW ACCENT)<br><sub>保安 ほ⁠あ⁠ん⁠￣ (all four) · 検査 け⁠＼⁠ん⁠さ (all four)</sub> | security check; safety inspection |
-| 保育 | ほ⁠＼⁠いく (NHK, 大辞泉 2nd, 三省堂) / ほいく⁠￣ (NHK 2nd, 大辞泉, 新明解) | nurturing; rearing; childcare |
+| 保育 | ほいく⁠￣ (NHK 2nd, 大辞泉, 新明解) / ほ⁠＼⁠いく (NHK, 大辞泉 2nd, 三省堂) | nurturing; rearing; childcare |
 | 保育園 <sub>ほいくえん</sub> | ほいく＼えん (all four) | nursery school; day nursery |
 | 保育士 <sub>ほいくし</sub> | ほいく＼し (all four) | nursery school teacher; childcare worker |
 | 保育所 | ほいくしょ⁠￣ (NHK, 大辞泉, 三省堂) / ほいくしょ⁠＼ (NHK 2nd, 大辞泉 2nd) | nursery school; day care center |
@@ -2117,7 +2117,7 @@
 | ポテンシャル | ポテ＼ンシャル (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ポ⁠テ⁠ン⁠シ⁠ャ⁠ル⁠￣ (大⁠辞⁠泉 2nd) | potential |
 | ほど・程 | ほど￣ (all four) / ほ⁠ど⁠＼ (大⁠辞⁠泉 2nd) | extent; degree; measure / limit; bounds |
 | 歩道 | ほどう￣ (all four) | footpath; walkway; sidewalk |
-| 仏・ほとけ | ほとけ＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ほ⁠と⁠け⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | Buddha; Shakyamuni / Buddhist image; figure of Buddha |
+| 仏・ほとけ | ほとけ￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ほ⁠と⁠け⁠＼ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | Buddha; Shakyamuni / Buddhist image; figure of Buddha |
 | ボトムス | ボトムス￣ (NHK, 三⁠省⁠堂) | lower garment (e.g. jeans, slacks, skirt) |
 | ボトル | ボトル￣ (all four) | bottle |
 | 母乳 | ぼにゅう￣ (all four) | mother's milk |
@@ -2215,7 +2215,7 @@
 | ポンポン | ポ＼ンポン (all four) / ポ⁠ン⁠ポ⁠ン⁠￣ (大⁠辞⁠泉 by use)<br>ポ＼ンポン (大⁠辞⁠泉, 新⁠明⁠解) / ポ⁠ン⁠ポ⁠＼⁠ン (大⁠辞⁠泉 2nd, 三⁠省⁠堂) | ポ＼ンポン: bang-bang; pop-pop; tap-tap / one after another; successively<br>ポンポン￣: — (with だ or な: 腹などがいっぱいになってふくれるさま)<br>ポ＼ンポン / ポ⁠ン⁠ポ⁠＼⁠ン: pompom; pompon; pom-pom |
 | ほんま・ホンマ | ほんま￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | truth; reality *(Kansai-ben)* |
 | 本マグロ | 🚩 ホンマグロ (REVIEW ACCENT)<br><sub>本⁠～ ほ⁠＼⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) + マグロ マ⁠グ⁠ロ⁠￣ (all four)</sub> | Pacific bluefin tuna (Thunnus orientalis) |
-| 本末転倒 <sub>ほんまつてんとう</sub> | ほ＼んまつ て⁠ん⁠と⁠う⁠￣ (NHK, 新⁠明⁠解) / ほ⁠＼⁠ん⁠ま⁠つ⁠て⁠ん⁠と⁠う (大⁠辞⁠泉, 三⁠省⁠堂) / ほ⁠ん⁠ま⁠つ⁠￣ て⁠ん⁠と⁠う⁠￣ (NHK 2nd) | putting the cart before the horse |
+| 本末転倒 <sub>ほんまつてんとう</sub> | ほ⁠＼⁠ん⁠ま⁠つ⁠て⁠ん⁠と⁠う (大⁠辞⁠泉, 三⁠省⁠堂) / ほ⁠＼⁠ん⁠ま⁠つ て⁠ん⁠と⁠う⁠￣ (NHK, 新⁠明⁠解) / ほ⁠ん⁠ま⁠つ⁠￣ て⁠ん⁠と⁠う⁠￣ (NHK 2nd) | putting the cart before the horse |
 | ほんまもん | 🚩 ほんまもん (REVIEW ACCENT)<br><sub>ほんま ほ⁠ん⁠ま⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) + ～⁠もん ＼⁠も⁠ん (NHK in place names, 大⁠辞⁠泉)</sub> | genuine article; real thing; real deal *(Kansai-ben)* |
 | 本名 <sub>ほんみょう</sub> | ほ＼んみょう (all four) | real name |
 | 本目 | 🚩 ほんめ￣ (大⁠辞⁠林) | type of flat knot used in nets |
@@ -2274,7 +2274,7 @@
 | 毎週 | まいしゅう￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | every week |
 | 枚数 <sub>まいすう</sub> | まいす＼う (all four) | the number of flat things / win-loss difference which influences the ranking of wrestlers |
 | 埋葬 | まいそう￣ (all four) | burial |
-| 舞茸 | まいたけ￣ (三⁠省⁠堂, 新⁠明⁠解 3rd) / ま⁠＼⁠い⁠た⁠け (新⁠明⁠解) / ま⁠い⁠＼⁠た⁠け (新⁠明⁠解 2nd) | hen-of-the-woods (species of polypore mushroom, Grifola frondosa) |
+| 舞茸 | ま＼いたけ (新⁠明⁠解) / ま⁠い⁠た⁠け⁠￣ (三⁠省⁠堂, 新⁠明⁠解 3rd) / ま⁠い⁠＼⁠た⁠け (新⁠明⁠解 2nd) | hen-of-the-woods (species of polypore mushroom, Grifola frondosa) |
 | 毎月 | まいつき￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | every month; each month; monthly |
 | 毎度 | まいど￣ (all four) | each time; every time; always / thank you for your continued patronage |
 | 毎年 | まいとし￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | every year; yearly; annually |
@@ -2307,7 +2307,7 @@
 | まがい <sub>also written 紛い, 擬い</sub> | まがい￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / ま⁠が⁠＼⁠い (NHK 2nd, 新⁠明⁠解 2nd) | imitation; sham; -like |
 | 真顔 | まがお￣ (all four) | serious look (on one's face) |
 | マガジン | マ⁠＼⁠ガジン (all four) | magazine (periodical) / magazine (for a firearm) |
-| 曲がり角 | まがりかど￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ま⁠が⁠り⁠か⁠＼⁠ど (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | (street) corner; turn (in the road) / turning point; watershed |
+| 曲がり角 | まがりか＼ど (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ま⁠が⁠り⁠か⁠ど⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | (street) corner; turn (in the road) / turning point; watershed |
 | 巻き・巻 | まき￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) / ま⁠＼⁠き (NHK, 三⁠省⁠堂, 新⁠明⁠解) | まき￣: winding (e.g. watch) / speeding up<br>ま＼き: volume (of book) |
 | 薪 | まき￣ (all four) | piece(s) of firewood (esp. chopped or split from logs) |
 | 牧 <sub>まき</sub> | ま⁠＼⁠き (UniDic) | family name |
@@ -2376,7 +2376,7 @@
 | 待ち合わせ場所 | 🚩 まちあわせばしょ (REVIEW ACCENT)<br><sub>待ち合わせ ま⁠ち⁠あ⁠わ⁠せ⁠￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) + 場所 ば⁠し⁠ょ⁠￣ (all four)</sub> | meeting place |
 | 待ち受け | まちうけ⁠￣ (NHK, 三省堂) | waiting (for); expecting / standby screen (on a mobile phone) |
 | 町おこし <sub>まちおこし</sub> | まちお＼こし (all four) | revitalization of a town |
-| 間近 | まぢか￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ま⁠＼⁠ぢ⁠か (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | near; close (to); nearby / (drawing) near; approaching; almost here |
+| 間近 | ま＼ぢか (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ま⁠ぢ⁠か⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | near; close (to); nearby / (drawing) near; approaching; almost here |
 | 間違い <sub>まちがい</sub> | まちが＼い (all four) | mistake; error; blunder / accident; mishap; trouble |
 | 待ち時間 <sub>まちじかん</sub> | まちじ＼かん (NHK, 三⁠省⁠堂, 新⁠明⁠解) | waiting time; latency |
 | 町中華 | 🚩 まちちゅうか (REVIEW ACCENT)<br><sub>町 ま⁠ち⁠＼ (all four) + 中華 ち⁠ゅ⁠＼⁠う⁠か (all four)</sub> | simple, inexpensive Chinese restaurant |
@@ -2474,7 +2474,7 @@
 | 眉 <sub>まゆ</sub> | ま＼ゆ (all four) | eyebrow; eyebrows |
 | 眉毛 <sub>まゆげ</sub> | ま＼ゆげ (all four) | eyebrow |
 | マヨ | マ＼ヨ (三⁠省⁠堂) | mayonnaise |
-| 迷い | まよ＼い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / ま⁠よ⁠い⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | hesitation; bewilderment; perplexity / illusion; delusion |
+| 迷い | まよい＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / ま⁠よ⁠＼⁠い (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | hesitation; bewilderment; perplexity / illusion; delusion |
 | 魔除け | まよけ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ま⁠よ⁠け⁠＼ (NHK 2nd, 大⁠辞⁠泉) | charm against evil spirits; talisman |
 | 真横 | まよこ￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / ま⁠よ⁠こ⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | (right at the) side; just beside |
 | 真夜中 <sub>まよなか</sub> | まよ＼なか (all four) | dead of night; midnight |
@@ -2710,7 +2710,7 @@
 | 見張り | みはり￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / み⁠は⁠り⁠＼ (大⁠辞⁠泉) | watch; guard; lookout |
 | 身震い <sub>みぶるい</sub> | みぶ＼るい (all four) | shivering (with cold) |
 | 身分 <sub>みぶん</sub> | み＼ぶん (all four) | (social) standing; status; position / identity; birth; origin |
-| 身分証明書 | みぶんしょうめいしょ⁠￣ (大辞泉, 新明解 2nd) / みぶんしょうめいしょ⁠＼ (大辞泉 2nd, 新明解) | identification papers |
+| 身分証明書 | みぶんしょうめいしょ⁠＼ (大辞泉 2nd, 新明解) / みぶんしょうめいしょ⁠￣ (大辞泉, 新明解 2nd) | identification papers |
 | 未亡人 <sub>みぼうじん</sub> | みぼ⁠＼⁠うじん (大辞泉, 三省堂, 新明解) | widow |
 | 見本 | みほん￣ (all four) | sample; specimen; pattern / model; example |
 | 見舞い | みまい￣ (all four) | visit (to someone affected by illness or misfortune) / letter of inquiry; letter of sympathy |
@@ -2781,7 +2781,6 @@
 | ムエタイ | ムエタイ￣ (all four) | Muay Thai; Thai boxing |
 | 無縁 | むえん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / む⁠＼⁠え⁠ん (大⁠辞⁠泉) | unrelated; unconnected; irrelevant / without relations (esp. of a deceased person) |
 | 無音 | むおん￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | silence |
-| 無我夢中 <sub>むがむちゅう</sub> | む＼が む⁠ち⁠ゅ⁠う⁠￣ (NHK, 新⁠明⁠解) / む⁠＼⁠が⁠む⁠ち⁠ゅ⁠う (大⁠辞⁠泉, 三⁠省⁠堂) | losing oneself (in); being absorbed (in) |
 | 向かい | むかい￣ (all four) | facing; opposite; across the street |
 | 無害 <sub>むがい</sub> | む＼がい (all four) | harmless |
 | 向かい側 | むかいがわ￣ (NHK) | opposite side; other side; other party |
@@ -2789,6 +2788,7 @@
 | 昔 | むかし￣ (all four) | the old days; the past; former times / the past ten years; the past decade |
 | 昔話 <sub>むかしばなし</sub> | むかしば＼なし (all four) | old tale; folk tale; legend / reminiscence |
 | ムカデ <sub>also written 百足, 蜈蚣</sub> | ムカデ⁠￣ (all four) | centipede |
+| 無我夢中 <sub>むがむちゅう</sub> | む＼がむちゅう (大⁠辞⁠泉, 三⁠省⁠堂) / む⁠＼⁠が む⁠ち⁠ゅ⁠う⁠￣ (NHK, 新⁠明⁠解) | losing oneself (in); being absorbed (in) |
 | 無関係 <sub>むかんけい</sub> | むか＼んけい (all four) | unrelated |
 | 無関心 <sub>むかんしん</sub> | むか＼んしん (all four) | apathetic; indifferent; nonchalant |
 | 向き | む＼き (all four) / ～む⁠き⁠￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | む＼き: direction; orientation; aspect / tendency; inclination<br>～む⁠き⁠￣: direction; orientation; aspect / suited to; suitable for; designed for |
@@ -2868,7 +2868,7 @@
 | 旨 | むね＼ (all four) / む⁠＼⁠ね (NHK 2nd, 新⁠明⁠解 2nd) | むね＼: principle; aim; main purpose / purport; gist; drift<br>む＼ね: principle; aim; main purpose |
 | 胸の内 | 🚩 むねのうち (REVIEW ACCENT)<br><sub>胸 む⁠ね⁠＼ (all four) · 内 う⁠ち⁠￣ (all four)</sub> | what's in one's heart |
 | 胸の谷間 | 🚩 むねのたにま (REVIEW ACCENT)<br><sub>胸 む⁠ね⁠＼ (all four) · 谷間 た⁠に⁠ま⁠￣ (all four)</sub> | cleavage (between breasts) |
-| 無念 | む＼ねん (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / む⁠ね⁠ん⁠￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | regret; chagrin; mortification / freedom from obstructive thoughts |
+| 無念 | むねん￣ (大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / む⁠＼⁠ね⁠ん (NHK, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | regret; chagrin; mortification / freedom from obstructive thoughts |
 | 無能 | むのう￣ (all four) | incompetence; inefficiency; inability / incompetent person |
 | 無表情 <sub>むひょうじょう</sub> | む⁠ひ⁠ょ⁠＼⁠う⁠じ⁠ょ⁠う (all four) / む⁠ひ⁠ょ⁠う⁠じ⁠ょ⁠＼⁠う (NHK 2nd) | lack of expression; lack of emotion |
 | 無謀 | むぼう￣ (all four) | reckless; thoughtless; rash |
@@ -2881,8 +2881,8 @@
 | 紫色 | むらさきいろ￣ (NHK, 大⁠辞⁠泉) | purple; violet |
 | 村人 | むらびと￣ (all four) | villager |
 | 無理 <sub>むり</sub> | む＼り (all four) | impossible / unreasonable; unnatural; unjustifiable |
-| 無理難題 <sub>むりなんだい</sub> | む＼り な⁠ん⁠だ⁠い⁠￣ (NHK, 新⁠明⁠解) / む⁠＼⁠り⁠な⁠ん⁠だ⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | unreasonable demand |
 | 無理強い | むりじい￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / む⁠り⁠じ⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉) | forcing; compulsion; coercion |
+| 無理難題 <sub>むりなんだい</sub> | む＼りなんだい (大⁠辞⁠泉, 三⁠省⁠堂) / む⁠＼⁠り な⁠ん⁠だ⁠い⁠￣ (NHK, 新⁠明⁠解) | unreasonable demand |
 | 無料 | むりょう￣ (all four) / む⁠＼⁠り⁠ょ⁠う (NHK 2nd) | free (of charge); gratuitous |
 | 無力 <sub>むりょく</sub> | む＼りょく (all four) | powerlessness; helplessness |
 | 無力感 <sub>むりょくかん</sub> | むりょく＼かん (新⁠明⁠解) / む⁠り⁠ょ⁠＼⁠く⁠か⁠ん (新⁠明⁠解 2nd) | sense of helplessness |
@@ -3116,7 +3116,7 @@
 | 者 | もの＼ (all four) | person |
 | 物言い | ものい＼い (all four) / も⁠の⁠い⁠い⁠￣ (大⁠辞⁠泉 2nd) | manner of speaking / verbal argument |
 | 物置・物置き | ものお＼き (all four) / も⁠の⁠お⁠き⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | storage room; storeroom; lumber room |
-| 物怖じ | ものおじ￣ (all four) / も⁠の⁠お⁠じ⁠＼ (NHK 2nd) / も⁠の⁠お⁠＼⁠じ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) | timidity; nervousness |
+| 物怖じ | ものおじ￣ (all four) / も⁠の⁠お⁠＼⁠じ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 2nd) / も⁠の⁠お⁠じ⁠＼ (NHK 2nd) | timidity; nervousness |
 | 物音 | ものお＼と (all four) / も⁠の⁠お⁠と⁠＼ (NHK 2nd) | noise; sound |
 | 物陰 | ものかげ￣ (all four) / も⁠の⁠か⁠＼⁠げ (NHK 2nd) | place hidden from view; cover; shelter |
 | 物語 <sub>ものがたり</sub> | ものが＼たり (all four) | story; tale; narrative |
@@ -3173,7 +3173,7 @@
 | 問題 | もんだい￣ (all four) | question (e.g. on a test); problem / problem (e.g. societal, political) |
 | 問題児 <sub>もんだいじ</sub> | もんだ＼いじ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | problem child |
 | 問題点 <sub>もんだいてん</sub> | もんだ＼いてん (NHK, 新⁠明⁠解) | the problem (at issue) |
-| 問答無用 | もんど＼う む⁠よ⁠う⁠￣ (NHK) / も⁠＼⁠ん⁠ど⁠う⁠む⁠よ⁠う (大⁠辞⁠泉) / も⁠ん⁠ど⁠う⁠￣ む⁠よ⁠う⁠￣ (NHK 2nd) / も⁠ん⁠ど⁠＼⁠う⁠む⁠よ⁠う (大⁠辞⁠泉 2nd) / も⁠ん⁠ど⁠う⁠む⁠よ⁠う⁠￣ (大⁠辞⁠泉 3rd) | there being no use in arguing (about it) |
+| 問答無用 | もんど＼う む⁠よ⁠う⁠￣ (NHK) / も⁠＼⁠ん⁠ど⁠う⁠む⁠よ⁠う (大⁠辞⁠泉) / も⁠ん⁠ど⁠＼⁠う⁠む⁠よ⁠う (大⁠辞⁠泉 2nd) / も⁠ん⁠ど⁠う⁠￣ む⁠よ⁠う⁠￣ (NHK 2nd) / も⁠ん⁠ど⁠う⁠む⁠よ⁠う⁠￣ (大⁠辞⁠泉 3rd) | there being no use in arguing (about it) |
 | 問答 <sub>もんどう</sub> | もんど＼う (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / も⁠＼⁠ん⁠ど⁠う (大⁠辞⁠泉) | questions and answers; dialogue / exchange of questions and answers between a Zen student and master |
 | モンハン | モンハン￣ (UniDic) | Monster Hunter (video game series and media franchise) (abbr) |
 | 門番 <sub>もんばん</sub> | も＼んばん (all four) | gatekeeper; door guard; doorman |
@@ -3275,7 +3275,7 @@
 | 奴め | 🚩 や＼つめ (大⁠辞⁠林) | fellow; guy; chap *(derogatory)* / he; him; she |
 | 奴ら <sub>やつら</sub> | や＼つら (NHK, 三⁠省⁠堂, 新⁠明⁠解) | they; those guys *(derogatory)* |
 | 宿 <sub>やど</sub> | や＼ど (all four) | lodging; inn; hotel / house; home; dwelling |
-| 雇い主 <sub>やといぬし</sub> | やと＼いぬし (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) / や⁠と⁠い⁠＼⁠ぬ⁠し (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | employer |
+| 雇い主 <sub>やといぬし</sub> | やとい＼ぬし (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / や⁠と⁠＼⁠い⁠ぬ⁠し (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂) | employer |
 | 野党 <sub>やとう</sub> | や⁠＼⁠とう (all four) | opposition party; the opposition |
 | 宿屋 | やどや￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / や⁠ど⁠＼⁠や (大⁠辞⁠泉) | inn |
 | 柳 | やなぎ￣ (all four)<br>や＼なぎ (UniDic, 大⁠辞⁠泉) | やなぎ￣: willow (any tree of genus Salix) / weeping willow (Salix babylonica)<br>や＼なぎ: family name |
@@ -3328,7 +3328,7 @@
 | やり直し | やりなおし￣ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) | redoing; doing over again |
 | ヤリマン | 🚩 ヤリマン (REVIEW ACCENT) | slut; slag; whore *(vulgar)* |
 | やる気 | やるき￣ (all four) | will (to do something); drive |
-| 野郎 | やろう￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / や⁠ろ⁠＼⁠う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | guy; fellow; chap / bastard; asshole; arsehole *(derogatory)* |
+| 野郎 | やろ＼う (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / や⁠ろ⁠う⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | guy; fellow; chap / bastard; asshole; arsehole *(derogatory)* |
 | 野郎ども | 🚩 やろうども (REVIEW ACCENT) | bastards; guys; lads *(derogatory)* |
 | 柔らかさ <sub>やわらかさ</sub> | やわらか＼さ (新⁠明⁠解) | softness; tenderness |
 | ヤンキー | ヤ＼ンキー (all four) / ヤ⁠ン⁠キ⁠ー⁠￣ (三⁠省⁠堂) / ヤ⁠ン⁠キ⁠＼⁠ー (NHK 2nd, 大⁠辞⁠泉 2nd) | ヤ＼ンキー: (juvenile) delinquent / Yankee; Yank; American<br>ヤンキー￣: (juvenile) delinquent |
@@ -3370,7 +3370,7 @@
 | 融資 | ゆ⁠＼⁠うし (all four) / ゆうし⁠￣ (NHK 2nd) | financing; loan |
 | 勇者 <sub>ゆうしゃ</sub> | ゆ＼うしゃ (all four) | hero; the brave; man of valour (valor) |
 | 優秀 | ゆうしゅう￣ (all four) | superior; excellent; brilliant |
-| 優柔不断 | ゆうじゅう￣ ふ⁠だ⁠ん⁠￣ (NHK, 新⁠明⁠解) / ゆ⁠う⁠じ⁠ゅ⁠う⁠ふ⁠だ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | indecisive; irresolute; shilly-shally |
+| 優柔不断 | ゆ⁠う⁠じ⁠ゅ⁠う⁠ふ⁠だ⁠ん⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / ゆ⁠う⁠じ⁠ゅ⁠う⁠￣ ふ⁠だ⁠ん⁠￣ (NHK, 新⁠明⁠解) | indecisive; irresolute; shilly-shally |
 | 優勝 | ゆうしょう￣ (all four) | overall victory; championship / (being in) heaven; bliss |
 | 友情 | ゆうじょう￣ (all four) | friendship; fellowship; camaraderie |
 | 優勝候補 <sub>ゆうしょうこうほ</sub> | ゆ⁠う⁠し⁠ょ⁠う⁠こ⁠＼⁠う⁠ほ (新⁠明⁠解) | favorite (top choice) for the championship (favourite) |
@@ -3423,7 +3423,7 @@
 | ゆかり <sub>also written 縁</sub> | ゆかり￣ (all four) | connection (to a person, place, etc.) |
 | 雪 | ゆき＼ (all four) | snow; snowfall |
 | ゆきおとこ・雪男 | ゆきお＼とこ (all four) | abominable snowman; yeti |
-| 行き来 <sub>ゆきき; also read いきき</sub> | ゆき＼き (all four) / ゆ⁠き⁠き⁠＼ (NHK 2nd) / ゆ⁠き⁠き⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) | coming and going; keeping in touch / street traffic; highway |
+| 行き来 <sub>ゆきき; also read いきき</sub> | ゆき＼き (all four) / ゆ⁠き⁠き⁠￣ (NHK 3rd, 新⁠明⁠解 2nd) / ゆ⁠き⁠き⁠＼ (NHK 2nd) | coming and going; keeping in touch / street traffic; highway |
 | 雪国 <sub>ゆきぐに</sub> | ゆき＼ぐに (all four) | snow country; snowy region |
 | 雪だるま <sub>ゆきだるま</sub> | ゆきだ＼るま (all four) | snowman |
 | 諭吉 | 🚩 ゆきち￣ (大⁠辞⁠林) | 10,000 yen note |
@@ -3508,7 +3508,7 @@
 | 養護 <sub>ようご</sub> | よ⁠＼⁠うご (all four) | nursing; (protective) care |
 | 陽光 | ようこう￣ (all four) | sunshine; sunlight |
 | 要塞 | ようさい￣ (all four) | fort; stronghold; fortification |
-| 用紙 | よ＼うし (NHK, 三⁠省⁠堂) / よ⁠う⁠し⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | blank form / sheets of paper; sheet of paper |
+| 用紙 | ようし￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / よ⁠＼⁠う⁠し (NHK, 三⁠省⁠堂) | blank form / sheets of paper; sheet of paper |
 | 容姿 <sub>ようし</sub> | よ＼うし (all four) | (physical) appearance (of a person) |
 | 養子 | ようし￣ (all four) | adopted child (usu. male); son-in-law |
 | 用事 | ようじ￣ (all four) | business; things to do; engagement |
@@ -3563,7 +3563,7 @@
 | 翌朝 | よくあさ￣ (all four) | next morning |
 | 抑圧 | よくあつ⁠￣ (all four) | check; restraint; oppression / repression |
 | よくあること <sub>also written よくある事</sub> | 🚩 よくあること (REVIEW ACCENT)<br><sub>よく よ⁠＼⁠く (all four) · ある あ⁠＼⁠る (all four) · こと こ⁠と⁠＼ (all four)</sub> | common occurrence; everyday occurrence |
-| 抑止 | よくし⁠￣ (NHK, 大辞泉, 新明解 2nd) / よ⁠＼⁠くし (NHK 2nd, 三省堂, 新明解) | keeping in check; holding back |
+| 抑止 | よ⁠＼⁠くし (NHK 2nd, 三省堂, 新明解) / よくし⁠￣ (NHK, 大辞泉, 新明解 2nd) | keeping in check; holding back |
 | 浴室 | よくしつ￣ (all four) | bathroom |
 | 翌日 | よくじつ￣ (all four) | next day |
 | 浴場 | よくじょう￣ (all four) | bathhouse; (public) bath / bathroom |
@@ -3645,7 +3645,7 @@
 | 読み | よみ＼ (all four) | reading / reading (of a kanji, esp. kun reading) |
 | 読売 | よみうり￣ (新⁠明⁠解) | Yomiuri (newspaper, etc. group) |
 | 読み書き <sub>よみかき</sub> | よみ⁠＼⁠かき (NHK, 大辞泉 2nd, 三省堂, 新明解) / よ⁠＼⁠みかき (NHK 2nd, 大辞泉, 新明解 2nd) | reading and writing |
-| 読み方 | よみかた＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / よ⁠み⁠か⁠＼⁠た (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | pronunciation; reading (e.g. of a kanji) / way of reading (out loud) |
+| 読み方 | よみか＼た (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / よ⁠み⁠か⁠た⁠＼ (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) | pronunciation; reading (e.g. of a kanji) / way of reading (out loud) |
 | 夜道 <sub>よみち</sub> | よ＼みち (all four) | street at night; making a night journey |
 | 嫁 | よめ￣ (all four) | wife *(Kansai-ben)* / (one's) daughter-in-law |
 | 嫁さん | 🚩 よめさん (REVIEW ACCENT)<br><sub>嫁 よ⁠め⁠￣ (all four)</sub> | wife |
@@ -3668,7 +3668,7 @@
 | 弱音 | よわね￣ (all four) / よ⁠わ⁠＼⁠ね (NHK 2nd, 大⁠辞⁠泉 2nd) | feeble complaint; whine |
 | 弱み | よわみ＼ (all four) | (a) weakness; shortcoming; failing |
 | 弱虫 <sub>よわむし</sub> | よわ＼むし (all four) | coward; weakling; scaredy cat |
-| 四駆 | よんく￣ (三⁠省⁠堂, 新⁠明⁠解 2nd) / よ⁠＼⁠ん⁠く (新⁠明⁠解) | four-wheel drive |
+| 四駆 | よ＼んく (新⁠明⁠解) / よ⁠ん⁠く⁠￣ (三⁠省⁠堂, 新⁠明⁠解 2nd) | four-wheel drive |
 | 四歳 <sub>よんさい</sub> | よ＼んさい (NHK) | four-year-old; four year old |
 | 四種 <sub>よんしゅ</sub> | よ⁠＼⁠んしゅ (NHK, 三省堂) | four kinds; four sorts / fourth-class mail |
 | 四十代 <sub>よんじゅうだい</sub> | よ⁠ん⁠じ⁠ゅ⁠＼⁠う⁠だ⁠い (NHK) | (one's) 40s; forties |

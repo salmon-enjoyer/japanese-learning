@@ -44,7 +44,6 @@
 | 第二 | だ＼い に⁠＼ (大⁠辞⁠泉, 新⁠明⁠解) / だ⁠＼⁠い⁠に (三⁠省⁠堂) / だ⁠い⁠に⁠￣ (大⁠辞⁠泉 2nd) | second |
 | 代 | だい￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / だ⁠＼⁠い (all four) | だい￣: charge; cost; price<br>だ＼い: generation; age; (school) year / a representative of; on behalf of |
 | 第一位 <sub>だいいちい</sub> | だ＼い い⁠ち⁠＼⁠い (第⁠～, ～⁠位: NHK) | first place |
-| 第一声 <sub>だいいっせい</sub> | だ＼い い⁠っ⁠せ⁠い⁠￣ (NHK, 新⁠明⁠解) / だ⁠＼⁠い⁠い⁠っ⁠せ⁠い (大⁠辞⁠泉, 三⁠省⁠堂) | first words said (e.g. when meeting someone) / first speech; inaugural address |
 | 第一歩 <sub>だいいっぽ</sub> | だ＼い い⁠＼⁠っ⁠ぽ (NHK, 大⁠辞⁠泉, 新⁠明⁠解) / だ⁠＼⁠い⁠い⁠っ⁠ぽ (三⁠省⁠堂) | first step |
 | 第三者 <sub>だいさんしゃ</sub> | だ＼い さ⁠＼⁠ん⁠し⁠ゃ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / だ⁠い⁠さ⁠＼⁠ん⁠し⁠ゃ (大⁠辞⁠泉) | third party; third person; outsider |
 | 題 <sub>だい</sub> | だ⁠＼⁠い (all four) | title; subject; theme / problem (on a test); question |
@@ -55,6 +54,7 @@
 | 体育の日 <sub>たいいくのひ</sub> | た⁠＼⁠いいくの ひ⁠＼ (大辞泉, 三省堂, 新明解) | Health and Sports Day (national holiday; second Monday in October) |
 | 第一 <sub>だいいち</sub> | だ＼いいち (all four) / だ⁠＼⁠い い⁠ち⁠＼ (新⁠明⁠解) | だ＼いいち: first; foremost; number one / most important / above all; besides; in any case<br>だ＼い い⁠ち⁠＼: first; foremost; number one / most important |
 | 第一印象 <sub>だいいちいんしょう</sub> | だ⁠い⁠い⁠ち⁠い⁠＼⁠ん⁠し⁠ょ⁠う (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | first impression |
+| 第一声 <sub>だいいっせい</sub> | だ＼いいっせい (大⁠辞⁠泉, 三⁠省⁠堂) / だ⁠＼⁠い い⁠っ⁠せ⁠い⁠￣ (NHK, 新⁠明⁠解) | first words said (e.g. when meeting someone) / first speech; inaugural address |
 | 退院 | たいいん￣ (all four) | leaving hospital |
 | 隊員 | たいいん￣ (all four) | troops; group members; team members |
 | 体液 <sub>たいえき</sub> | た＼いえき (all four) | body fluid / semen |
@@ -82,10 +82,10 @@
 | 待機 <sub>たいき</sub> | た＼いき (all four) | standing by; awaiting an opportunity / quarantine |
 | 大気 <sub>たいき</sub> | た＼いき (all four) | atmosphere; air |
 | 大義 <sub>たいぎ</sub> | た＼いぎ (all four) | great cause; moral law; justice |
-| 大義名分 <sub>たいぎめいぶん</sub> | た＼いぎ め⁠い⁠ぶ⁠ん⁠￣ (NHK, 新⁠明⁠解) / た⁠＼⁠い⁠ぎ⁠め⁠い⁠ぶ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) | just cause; good reason; pretext / duty (to one's country, sovereign, etc.) |
 | 大企業 <sub>だいきぎょう</sub> | だいき＼ぎょう (NHK) | large company; large enterprise |
 | 大吉 | だいきち￣ (all four) | excellent luck (esp. in fortune-telling) |
 | 大規模 <sub>だいきぼ</sub> | だいき＼ぼ (all four) | large-scale |
+| 大義名分 <sub>たいぎめいぶん</sub> | た⁠＼⁠い⁠ぎ⁠め⁠い⁠ぶ⁠ん (大⁠辞⁠泉, 三⁠省⁠堂) / た⁠＼⁠い⁠ぎ め⁠い⁠ぶ⁠ん⁠￣ (NHK, 新⁠明⁠解) | just cause; good reason; pretext / duty (to one's country, sovereign, etc.) |
 | 退却 | たいきゃく￣ (all four) | retreat; withdrawal; retirement |
 | 退去 <sub>たいきょ</sub> | た⁠＼⁠いきょ (all four) | departure; leaving; going away / recession |
 | 大金 | たいきん￣ (all four) | large amount of money; great cost |
@@ -288,7 +288,7 @@
 | 宝 | たから＼ (all four) | treasure |
 | 宝くじ <sub>たからくじ</sub> | たから＼くじ (all four) / た⁠か⁠ら⁠く⁠＼⁠じ (NHK 2nd) | lottery / lottery ticket |
 | 宝箱 <sub>たからばこ</sub> | たから＼ばこ (三⁠省⁠堂) | treasure chest; strongbox |
-| 宝物 <sub>たからもの; also read ほうもつ</sub> | たからもの￣ (all four) / た⁠か⁠ら⁠も⁠＼⁠の (NHK 2nd) / た⁠か⁠ら⁠も⁠の⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) / た⁠か⁠ら⁠＼⁠も⁠の (大⁠辞⁠泉 2nd) | treasure; treasured item |
+| 宝物 <sub>たからもの; also read ほうもつ</sub> | たからもの￣ (all four) / た⁠か⁠ら⁠も⁠の⁠＼ (NHK 3rd, 新⁠明⁠解 2nd) / た⁠か⁠ら⁠も⁠＼⁠の (NHK 2nd) / た⁠か⁠ら⁠＼⁠も⁠の (大⁠辞⁠泉 2nd) | treasure; treasured item |
 | 高笑い <sub>たかわらい</sub> | たかわ＼らい (all four) | loud laughter; roaring with laughter |
 | 滝 | たき￣ (all four) | waterfall |
 | 多岐 <sub>たき</sub> | た⁠＼⁠き (all four) | diverse; various; wide-ranging |
@@ -299,7 +299,7 @@
 | 卓 | たく￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) / た⁠＼⁠く (NHK 2nd, 大⁠辞⁠泉) | table; desk / counter for tables, desks, etc. |
 | 宅 | たく￣ (all four) | house; home / one's house; one's home |
 | タグ | タ＼グ (all four) / タ⁠グ⁠￣ (NHK 2nd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | タ＼グ: tag; label / tag-team match<br>タグ￣: tag; label |
-| 類い・類 | たぐい￣ (all four) / た⁠＼⁠ぐ⁠い (NHK 2nd) / た⁠ぐ⁠＼⁠い (NHK 3rd, 大⁠辞⁠泉 2nd) | kind; sort; type / equal; match; peer |
+| 類い・類 | たぐい￣ (all four) / た⁠ぐ⁠＼⁠い (NHK 3rd, 大⁠辞⁠泉 2nd) / た⁠＼⁠ぐ⁠い (NHK 2nd) | kind; sort; type / equal; match; peer |
 | たくさん・沢山 | たくさ＼ん (all four) / た⁠く⁠さ⁠ん⁠￣ (NHK, 大⁠辞⁠泉 as an adverb, 三⁠省⁠堂 as an adverb, 新⁠明⁠解 as an adverb) | たくさ＼ん (as a noun, or with だ or な, before の): a lot; lots; plenty / enough; sufficient<br>たくさん￣ (as an adverb): a lot; lots; plenty |
 | タクシー | タ＼クシー (all four) | taxi |
 | 匠 | たくみ￣ (all four) / た⁠＼⁠く⁠み (NHK 2nd) | craftsman; artisan; workman |
@@ -322,7 +322,7 @@
 | 出し入れ <sub>だしいれ</sub> | だし＼いれ (all four) / だ⁠＼⁠し⁠い⁠れ (NHK 2nd) | deposit and withdraw; taking in and out |
 | 確かめ | たしかめ￣ (新⁠明⁠解) / た⁠し⁠か⁠め⁠＼ (新⁠明⁠解 2nd) / た⁠し⁠か⁠＼⁠め (新⁠明⁠解 3rd) | confirmation; certification |
 | 足し算 <sub>たしざん</sub> | たし⁠＼⁠ざん (all four) | addition |
-| 出し物 <sub>だしもの</sub> | だし＼もの (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / だ⁠し⁠も⁠＼⁠の (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | program (e.g. theatre, theater) / (theatrical) piece; number; performance |
+| 出し物 <sub>だしもの</sub> | だしも＼の (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / だ⁠し⁠＼⁠も⁠の (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | program (e.g. theatre, theater) / (theatrical) piece; number; performance |
 | 他社 <sub>たしゃ</sub> | た＼しゃ (all four) | another company; other company |
 | 他者 <sub>たしゃ</sub> | た＼しゃ (all four) | another person; others |
 | ダジャレ <sub>also written 駄洒落</sub> | ダジャレ￣ (all four) | feeble joke; poor joke; corny joke |
@@ -384,7 +384,7 @@
 | 脱力 | だつりょく￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / だ⁠つ⁠＼⁠り⁠ょ⁠く (NHK 2nd, 大⁠辞⁠泉) | loss of strength; exhaustion; weakness |
 | 縦 <sub>たて</sub> | た＼て (all four) | the vertical; height / front-to-back; length |
 | 盾 | た＼て (NHK, 三⁠省⁠堂, 新⁠明⁠解) / た⁠て⁠＼ (大⁠辞⁠泉) | shield; buckler; escutcheon / pretext; excuse; grounds (for) |
-| 殺陣 | た＼て (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / た⁠て⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | sword fight (in a film, play, etc.) |
+| 殺陣 | たて＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / た⁠＼⁠て (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) | sword fight (in a film, play, etc.) |
 | 伊達 | だて￣ (all four) / だ⁠て⁠＼ (NHK 2nd) | elegance; dandyism; sophistication / affectation; showing off |
 | ダディ | ダ＼ディ (三⁠省⁠堂) | daddy |
 | 立て続け | たてつづけ￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | succession; continuation; series |
@@ -407,7 +407,7 @@
 | 種 <sub>たね; also read しゅ</sub> | た＼ね (all four) | seed (e.g. of a plant); pip; kernel / progeny; offspring; issue |
 | 種子島 <sub>たねがしま</sub> | たねが＼しま (all four) | Tanegashima (Japanese matchlock gun) |
 | 楽しい思い出 | 🚩 たのしいおもいで (REVIEW ACCENT)<br><sub>楽しい た⁠の⁠し⁠＼⁠い (all four) · 思い出 お⁠も⁠い⁠で⁠￣ (all four)</sub> | happy memory; sweet memory |
-| 楽しみ | たのし＼み (all four) / た⁠の⁠し⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) / た⁠の⁠し⁠み⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) | enjoyment; pleasure; amusement / anticipation; looking forward to |
+| 楽しみ | たのし＼み (all four) / た⁠の⁠し⁠み⁠￣ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解 3rd) / た⁠の⁠し⁠み⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | enjoyment; pleasure; amusement / anticipation; looking forward to |
 | 頼み | たのみ＼ (all four) / た⁠＼⁠の⁠み (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) | たのみ＼: request; favor; favour<br>た＼のみ: reliance; dependence; trust |
 | 頼み事 | 🚩 たのみごと (REVIEW ACCENT)<br><sub>頼み た⁠の⁠み⁠＼ (all four) + ～⁠事 ご⁠と⁠￣ (NotOrange)</sub> | favour; favor |
 | 束 <sub>たば</sub> | た＼ば (all four) | bundle; bunch; sheaf |
@@ -553,11 +553,11 @@
 | 探偵 | たんてい￣ (all four) | detective; investigator; sleuth / detective work; secret investigation |
 | 断定 | だんてい￣ (all four) | conclusion; decision; judgement / affirmative |
 | 担当 | たんとう￣ (all four) | being in charge (of an area of responsibility) / person in charge; person responsible |
-| 単刀直入 | たんとう￣ ち⁠ょ⁠く⁠に⁠ゅ⁠う⁠￣ (NHK, 新⁠明⁠解) / た⁠ん⁠と⁠う⁠ち⁠ょ⁠く⁠に⁠ゅ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | straight to the point; point-blank |
 | 担当者 <sub>たんとうしゃ</sub> | たんと＼うしゃ (新⁠明⁠解) | person in charge (e.g. of an area of work) |
+| 単刀直入 | た⁠ん⁠と⁠う⁠ち⁠ょ⁠く⁠に⁠ゅ⁠う⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) / た⁠ん⁠と⁠う⁠￣ ち⁠ょ⁠く⁠に⁠ゅ⁠う⁠￣ (NHK, 新⁠明⁠解) | straight to the point; point-blank |
 | 単独行動 <sub>たんどくこうどう</sub> | た⁠ん⁠ど⁠く⁠こ⁠＼⁠う⁠ど⁠う (NHK, 新⁠明⁠解) | independent action; acting alone |
 | ダントツ・断トツ | ダントツ￣ (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | far and away the best; the very best |
-| 段取り | だんど＼り (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / だ⁠ん⁠ど⁠り⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / だ⁠ん⁠ど⁠り⁠＼ (NHK 3rd) | programme; program; plans |
+| 段取り | だんどり￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / だ⁠ん⁠ど⁠＼⁠り (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / だ⁠ん⁠ど⁠り⁠＼ (NHK 3rd) | programme; program; plans |
 | 旦那 | だんな￣ (all four) | husband / master (of a house, shop, etc.) |
 | 旦那様 | だんなさ＼ま (NHK, 新⁠明⁠解) / だ⁠ん⁠な⁠さ⁠ま⁠￣ (NHK 2nd, 新⁠明⁠解 2nd) | husband / master (of a house, shop, etc.) |
 | 担任 | たんにん￣ (all four) | being in charge of (esp. a class or subject) / class teacher; homeroom teacher |
@@ -571,7 +571,7 @@
 | 単品 | たんぴん￣ (NHK, 三⁠省⁠堂, 新⁠明⁠解) | individual item (i.e. not part of a set) / single item out of a set |
 | ダンプ | ダ＼ンプ (NHK, 三⁠省⁠堂) | dump / dump truck |
 | ダンベル | ダンベル￣ (all four) / ダ⁠＼⁠ン⁠ベ⁠ル (NHK 2nd, 新⁠明⁠解 2nd) | dumbbell |
-| 断片 | だんぺん￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / だ⁠ん⁠ぺ⁠＼⁠ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | fragment; scrap; piece |
+| 断片 | だんぺ＼ん (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / だ⁠ん⁠ぺ⁠ん⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | fragment; scrap; piece |
 | 田んぼ | たんぼ￣ (all four) | rice field; rice paddy; paddy field |
 | 担保 <sub>たんぽ</sub> | た⁠＼⁠んぽ (all four) | security; guarantee; collateral / guarantee (e.g. of safety) |
 | 暖房 | だんぼう￣ (all four) | (indoor) heating |
@@ -1018,7 +1018,7 @@
 | 続き | つづき￣ (all four) | continuation / flow (e.g. of a piece of writing) |
 | 続けざま | つづけざま￣ (all four) | successive; consecutive; back-to-back |
 | ツッコミ・突っ込み | ツッコミ￣ (all four) | straight man (of a comedy duo) / quip; gibe; jab |
-| つつじ | つつ⁠＼⁠じ (NHK, 大辞泉 2nd, 三省堂) / つつじ⁠￣ (NHK 2nd, 大辞泉, 新明解) | azalea; rhododendron |
+| つつじ | つつじ⁠￣ (NHK 2nd, 大辞泉, 新明解) / つつ⁠＼⁠じ (NHK, 大辞泉 2nd, 三省堂) | azalea; rhododendron |
 | 筒抜け | つつぬけ￣ (all four) | being heard (by others); being overheard / going in one ear and out the other |
 | 突っ張り | つっぱり⁠￣ (all four) | prop; strut; support / becoming taut; tightness; stiffness |
 | 突っ張り棒 <sub>つっぱりぼう</sub> | つっぱり＼ぼう (大⁠辞⁠泉) | (spring) tension rod; tension pole |
@@ -1032,8 +1032,8 @@
 | 綱引き | つな＼ひき (all four) / つ⁠な⁠ひ⁠き⁠＼ (NHK 2nd) | tug of war / forward puller (of a rickshaw) |
 | 津波 | つなみ￣ (all four) | tsunami; tidal wave |
 | 常 <sub>つね</sub> | つ＼ね (all four) | usual state of things |
-| 常日頃 <sub>つねひごろ</sub> | つ＼ね ひ⁠ご⁠ろ⁠￣ (NHK, 新⁠明⁠解) / つ⁠＼⁠ね⁠ひ⁠ご⁠ろ (大⁠辞⁠泉, 三⁠省⁠堂) | everyday; always; at all times |
 | 常々 <sub>つねづね</sub> | つね＼づね (all four) / つ⁠ね⁠づ⁠＼⁠ね (NHK 2nd) | always; usually |
+| 常日頃 <sub>つねひごろ</sub> | つ＼ねひごろ (大⁠辞⁠泉, 三⁠省⁠堂) / つ⁠＼⁠ね ひ⁠ご⁠ろ⁠￣ (NHK, 新⁠明⁠解) | everyday; always; at all times |
 | 唾 | つ＼ば (all four) / つ⁠ば⁠＼ (NHK 2nd) | saliva; spit; spittle |
 | 椿 <sub>つばき</sub> | つ＼ばき (all four) | common camellia (Camellia japonica) |
 | 翼 | つばさ￣ (all four) | wing |
@@ -1755,13 +1755,13 @@
 | 栃木県 <sub>とちぎけん</sub> | とちぎ⁠＼⁠けん (大辞泉) | Tochigi Prefecture (Kanto area) |
 | 途中 | とちゅう￣ (all four) | on the way; en route / in the middle of; midway; halfway |
 | どちら様 <sub>どちらさま</sub> | ど＼ちらさま (NHK) | who |
-| 特化 | と＼っか (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) / と⁠っ⁠か⁠￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | specialization; specialisation |
+| 特化 | とっか￣ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / と⁠＼⁠っ⁠か (NHK, 三⁠省⁠堂, 新⁠明⁠解 2nd) | specialization; specialisation |
 | どっか | ど＼っか (大⁠辞⁠泉, 三⁠省⁠堂, 新⁠明⁠解) | somewhere / in some respects; in some way |
 | 突起 | とっき￣ (all four) | protuberance; projection; prominence |
 | 特急 | とっきゅう￣ (all four) | limited express (train for which a limited-express ticket is required) / limited express (train making a limited no. of stops) |
 | 特許 <sub>とっきょ</sub> | と⁠＼⁠っきょ (all four) | patent / special permission; license; licence |
 | ドッグ | ド＼ッグ (大⁠辞⁠泉) | dog / hotdog |
-| とっくの昔 | とっくの￣ む⁠か⁠し⁠￣ (NHK) / と⁠っ⁠く⁠の⁠む⁠か⁠し⁠￣ (三⁠省⁠堂) / と⁠っ⁠く⁠＼⁠の む⁠か⁠し⁠￣ (NHK 2nd) | a long, long time ago; very long ago |
+| とっくの昔 | と⁠っ⁠く⁠の⁠む⁠か⁠し⁠￣ (三⁠省⁠堂) / と⁠っ⁠く⁠の⁠￣ む⁠か⁠し⁠￣ (NHK) / と⁠っ⁠く⁠＼⁠の む⁠か⁠し⁠￣ (NHK 2nd) | a long, long time ago; very long ago |
 | 特訓 | とっくん￣ (all four) | special training; intensive training |
 | 突撃 | とつげき￣ (all four) | charge; rush; dash |
 | 特権 | とっけん￣ (all four) | privilege; special right |
@@ -1945,7 +1945,7 @@
 | トンネル | トンネル￣ (all four) | tunnel / to tunnel (through a potential barrier) |
 | トンビ <sub>also written 鳶, 鴟</sub> | ト＼ンビ (all four) | black kite (Milvus migrans) / Inverness cape |
 | ドン引き | ドンビキ￣ (三⁠省⁠堂) | being put off (by someone's words, behaviour, etc.) / zooming out or pulling the camera back to get a wider image |
-| ドンピシャ | ド＼ンピシャ (大⁠辞⁠泉, 新⁠明⁠解 2nd) / ド⁠ン⁠ピ⁠シ⁠ャ⁠￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解) / ド⁠ン⁠ピ⁠シ⁠ャ⁠＼ (三⁠省⁠堂) | right on; dead on; fitting to a T |
+| ドンピシャ | ドンピシャ￣ (大⁠辞⁠泉 2nd, 新⁠明⁠解) / ド⁠＼⁠ン⁠ピ⁠シ⁠ャ (大⁠辞⁠泉, 新⁠明⁠解 2nd) / ド⁠ン⁠ピ⁠シ⁠ャ⁠＼ (三⁠省⁠堂) | right on; dead on; fitting to a T |
 | 丼 | どんぶり￣ (all four) / ～ど⁠＼⁠ん⁠ぶ⁠り (大⁠辞⁠泉, 三⁠省⁠堂) | どんぶり￣: porcelain bowl / donburi; bowl of meat, fish, etc. served over rice<br>～ど⁠＼⁠ん⁠ぶ⁠り: donburi; bowl of meat, fish, etc. served over rice |
 | どん兵衛 | ど＼んべえ (UniDic) | Donbei (Nissin cup noodles) |
 | トンボ <sub>also written 蜻蛉</sub> | トンボ⁠￣ (all four) | dragonfly |
@@ -1998,7 +1998,7 @@
 | 直き <sub>なおき</sub> | な＼おき (新⁠明⁠解) | straight; upright |
 | 中 <sub>なか; also read ちゅう</sub> | な＼か (all four) | inside; interior / among; within |
 | 仲 <sub>なか</sub> | な＼か (all four) | relation; relationship |
-| 長居 | ながい￣ (NHK, 大⁠辞⁠泉 3rd, 三⁠省⁠堂) / な⁠が⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) / な⁠が⁠い⁠＼ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) | long visit; overstaying |
+| 長居 | ながい￣ (NHK, 大⁠辞⁠泉 3rd, 三⁠省⁠堂) / な⁠が⁠い⁠＼ (NHK 3rd, 大⁠辞⁠泉 2nd, 新⁠明⁠解) / な⁠が⁠＼⁠い (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解 2nd) | long visit; overstaying |
 | 長い間 | 🚩 ながいあいだ (REVIEW ACCENT)<br><sub>長い な⁠が⁠＼⁠い (all four) · 間 あ⁠い⁠だ⁠￣ (all four)</sub> | long time; long interval |
 | 長生き | ながい＼き (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解) / な⁠が⁠＼⁠い⁠き (大⁠辞⁠泉) / な⁠が⁠い⁠き⁠＼ (NHK 2nd, 新⁠明⁠解 2nd) | longevity; long life |
 | 中入 | なかいり￣ (all four) / な⁠か⁠い⁠り⁠＼ (NHK 2nd) | intermission (during a play, sumo, etc.) / temporary departure of an actor (between the first and second halves of a noh or kyogen performance) |
@@ -2098,7 +2098,7 @@
 | 何者か | 🚩 なにものか (REVIEW ACCENT)<br><sub>何者 な⁠に⁠も⁠の⁠￣ (all four); か stays high after a flat word</sub> | someone |
 | 難波 | なにわ￣ (NHK, 大⁠辞⁠泉, 三⁠省⁠堂) | Naniwa (former name for Osaka region) |
 | 七日 | なのか￣ (all four) | 7th day of the month / seven days |
-| 名乗り | なのり￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) / な⁠の⁠り⁠＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) | giving one's name; self-introduction / Japanese kanji reading used in names |
+| 名乗り | なのり＼ (NHK 2nd, 大⁠辞⁠泉, 新⁠明⁠解) / な⁠の⁠り⁠￣ (NHK, 大⁠辞⁠泉 2nd, 三⁠省⁠堂, 新⁠明⁠解 2nd) | giving one's name; self-introduction / Japanese kanji reading used in names |
 | 那覇 <sub>なは</sub> | な＼は (NHK) | Naha (city in Okinawa) |
 | ナビ | ナ＼ビ (三⁠省⁠堂) | navigation; (car) navigation system / navigator |
 | 鍋 <sub>なべ</sub> | な＼べ (all four) | pan; pot; saucepan / stew; hot pot |
@@ -2430,7 +2430,7 @@
 | 沼 | ぬま＼ (all four) | marsh; swamp; wetland / obsession; addiction; being hooked on |
 | 沼田 | ぬまた￣ (NHK) | deep-mud paddy / family name / place name |
 | 塗り | ぬり￣ (all four) | coating (esp. lacquering) |
-| ぬるぬる | ぬるぬる￣ (all four) / ぬ⁠＼⁠る⁠ぬ⁠る (all four) | ぬるぬる￣ (as a noun): slimy; slippery; greasy<br>ぬ＼るぬる (as an adverb): slimy; slippery; greasy / smoothly (of CGI movements, video streaming, etc.) |
+| ぬるぬる | ぬ＼るぬる (all four) / ぬ⁠る⁠ぬ⁠る⁠￣ (all four) | ぬ＼るぬる (as an adverb): slimy; slippery; greasy / smoothly (of CGI movements, video streaming, etc.)<br>ぬるぬる￣ (as a noun): slimy; slippery; greasy |
 | ヌー | ヌ＼ー (NHK, 三⁠省⁠堂) | gnu; wildebeest |
 | ヌードル | ヌ＼ードル (all four) | noodle; noodles |
 | 根 | ね＼ (all four) / ね⁠￣ (大⁠辞⁠泉, 三⁠省⁠堂) | ね＼: root (of a plant) / root (of all evil, etc.); source; origin<br>ね￣: one's true nature |
